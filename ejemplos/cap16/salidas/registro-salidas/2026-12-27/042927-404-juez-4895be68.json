@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:29:27.404+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:4895be68928de576dd23cfba531781b16d1ffb936fc2921e5d1044607c7e4ddb",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿La garantía cubre que se me caiga el monitor al suelo?\n\n\tResponse:\n\tNo, la garantía no cubre las caídas.\n\n\tContext:\n\t# Garantía\n\n\t## Qué cubre\n\n\tLa garantía cubre cualquier fallo de fabricación o de funcionamiento que\n\taparezca con un uso normal del producto: una tecla que deja de responder,\n\tun píxel muerto en el centro de la pantalla, un auricular que deja de\n\tsonar o un cable que pierde la señal sin haber sufrido daños.\n\n\tDurante la garantía, la tienda repara el producto o lo cambia por otro\n\tigual, sin coste para el cliente. Si ya no quedan unidades del mismo\n\tmodelo, lo cambia por uno de características iguales o superiores o, si\n\tel cliente lo prefiere, le devuelve el dinero.\n\t# Garantía\n\n\t## Lo que no cubre\n\n\tLa garantía no cubre los golpes, las caídas, los líquidos derramados ni\n\tel desgaste normal de las piezas que se gastan con el uso, como las\n\talmohadillas de los auriculares o la pila del ratón. Tampoco cubre un\n\tproducto abierto o reparado por alguien que no sea la tienda.\n\n\tUn cable doblado o pisado hasta romperse no es un fallo de fabricación,\n\taunque deje de funcionar dentro de los tres años.\n\t# Garantía\n\n\t## Garantía de los proveedores\n\n\tLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\n\tal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\n\tcuenta, sin repercutirlo en el precio.\n\t# Devoluciones\n\n\t## Estado del producto\n\n\tEl producto tiene que volver completo, con sus accesorios, sus manuales y\n\tsu caja original, y sin señales de uso más allá de haberlo probado. Un\n\tteclado con las teclas cambiadas o un monitor con el pie montado de otra\n\tforma se aceptan si se devuelven como venían.\n\n\tLos auriculares solo se aceptan si el precinto de higiene de las\n\talmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 683,
+  "tokensSalida" : 64,
+  "error" : null
+}

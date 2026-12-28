@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 05:25:17 +0100
+Orden: docker compose logs -t catalogo | grep -E 'Ingesta al arrancar|Started CatalogoApplication|ERROR|Exception' (con la fecha que pone Docker a cada línea)
+Código de salida: 0
+
+catalogo-2  | 2026-12-27T04:25:06.996357083Z 2026-12-27T04:25:06.995Z  INFO 1 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 5.031 seconds (process running for 5.307)
+catalogo-2  | 2026-12-27T04:25:13.448089552Z 2026-12-27T04:25:13.447Z  INFO 1 --- [catalogo] [           main] c.e.c.asistente.IngestaAlArrancar        : Ingesta al arrancar: 9 documentos, 33 fragmentos
+catalogo-1  | 2026-12-27T04:25:06.916977841Z 2026-12-27T04:25:06.916Z  INFO 1 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 5.085 seconds (process running for 5.346)
+catalogo-1  | 2026-12-27T04:25:10.916959878Z 2026-12-27T04:25:10.916Z  INFO 1 --- [catalogo] [           main] c.e.c.asistente.IngestaAlArrancar        : Ingesta al arrancar: 9 documentos, 33 fragmentos

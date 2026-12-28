@@ -1,0 +1,62 @@
+Fecha: 2026-12-27 04:46:17 +0100
+Orden: javap -cp spring-ai-client-chat-2.1.1.jar -p -constants SafeGuardAdvisor y su Builder; javap -c del término buscado (lambda$containsSensitiveWord$0) y de la respuesta (createFailureResponse) (el jar de ~/.m2)
+Código de salida: 0
+
+Compiled from "SafeGuardAdvisor.java"
+public class org.springframework.ai.chat.client.advisor.SafeGuardAdvisor implements org.springframework.ai.chat.client.advisor.api.CallAdvisor,org.springframework.ai.chat.client.advisor.api.StreamAdvisor {
+  private static final int DEFAULT_ORDER = 0;
+  private final java.lang.String failureResponse;
+  private final java.util.List<java.lang.String> sensitiveWords;
+  private final int order;
+  static final java.lang.String DEFAULT_FAILURE_RESPONSE = "I'm unable to respond to that due to sensitive content. Could we rephrase or discuss something else?";
+  public org.springframework.ai.chat.client.advisor.SafeGuardAdvisor(java.util.List<java.lang.String>);
+  public org.springframework.ai.chat.client.advisor.SafeGuardAdvisor(java.util.List<java.lang.String>, java.lang.String, int);
+  public static org.springframework.ai.chat.client.advisor.SafeGuardAdvisor$Builder builder();
+  public java.lang.String getName();
+  public org.springframework.ai.chat.client.ChatClientResponse adviseCall(org.springframework.ai.chat.client.ChatClientRequest, org.springframework.ai.chat.client.advisor.api.CallAdvisorChain);
+  public reactor.core.publisher.Flux<org.springframework.ai.chat.client.ChatClientResponse> adviseStream(org.springframework.ai.chat.client.ChatClientRequest, org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain);
+  private org.springframework.ai.chat.client.ChatClientResponse createFailureResponse(org.springframework.ai.chat.client.ChatClientRequest);
+  private boolean containsSensitiveWord(org.springframework.ai.chat.client.ChatClientRequest);
+  public int getOrder();
+  private static boolean lambda$containsSensitiveWord$0(org.springframework.ai.chat.client.ChatClientRequest, java.lang.String);
+}
+Compiled from "SafeGuardAdvisor.java"
+public final class org.springframework.ai.chat.client.advisor.SafeGuardAdvisor$Builder {
+  private java.util.List<java.lang.String> sensitiveWords;
+  private java.lang.String failureResponse;
+  private int order;
+  private org.springframework.ai.chat.client.advisor.SafeGuardAdvisor$Builder();
+  public org.springframework.ai.chat.client.advisor.SafeGuardAdvisor$Builder sensitiveWords(java.util.List<java.lang.String>);
+  public org.springframework.ai.chat.client.advisor.SafeGuardAdvisor$Builder failureResponse(java.lang.String);
+  public org.springframework.ai.chat.client.advisor.SafeGuardAdvisor$Builder order(int);
+  public org.springframework.ai.chat.client.advisor.SafeGuardAdvisor build();
+}
+
+  private org.springframework.ai.chat.client.ChatClientResponse createFailureResponse(org.springframework.ai.chat.client.ChatClientRequest);
+    Code:
+         0: invokestatic  #74                 // Method org/springframework/ai/chat/client/ChatClientResponse.builder:()Lorg/springframework/ai/chat/client/ChatClientResponse$Builder;
+         3: invokestatic  #80                 // Method org/springframework/ai/chat/model/ChatResponse.builder:()Lorg/springframework/ai/chat/model/ChatResponse$Builder;
+         6: aload_0
+         7: getfield      #28                 // Field failureResponse:Ljava/lang/String;
+        10: invokestatic  #85                 // Method org/springframework/ai/chat/model/GuardrailRefusal.generation:(Ljava/lang/String;)Lorg/springframework/ai/chat/model/Generation;
+        13: invokestatic  #91                 // InterfaceMethod java/util/List.of:(Ljava/lang/Object;)Ljava/util/List;
+        16: invokevirtual #97                 // Method org/springframework/ai/chat/model/ChatResponse$Builder.generations:(Ljava/util/List;)Lorg/springframework/ai/chat/model/ChatResponse$Builder;
+        19: invokevirtual #103                // Method org/springframework/ai/chat/model/ChatResponse$Builder.build:()Lorg/springframework/ai/chat/model/ChatResponse;
+        22: invokevirtual #107                // Method org/springframework/ai/chat/client/ChatClientResponse$Builder.chatResponse:(Lorg/springframework/ai/chat/model/ChatResponse;)Lorg/springframework/ai/chat/client/ChatClientResponse$Builder;
+        25: aload_1
+        26: invokevirtual #113                // Method org/springframework/ai/chat/client/ChatClientRequest.context:()Ljava/util/Map;
+        29: invokevirtual #119                // Method org/springframework/ai/chat/client/ChatClientResponse$Builder.context:(Ljava/util/Map;)Lorg/springframework/ai/chat/client/ChatClientResponse$Builder;
+        32: invokevirtual #122                // Method org/springframework/ai/chat/client/ChatClientResponse$Builder.build:()Lorg/springframework/ai/chat/client/ChatClientResponse;
+        35: areturn
+  private static boolean lambda$containsSensitiveWord$0(org.springframework.ai.chat.client.ChatClientRequest, java.lang.String);
+    Code:
+         0: aload_0
+         1: invokevirtual #145                // Method org/springframework/ai/chat/client/ChatClientRequest.prompt:()Lorg/springframework/ai/chat/prompt/Prompt;
+         4: invokevirtual #149                // Method org/springframework/ai/chat/prompt/Prompt.getContents:()Ljava/lang/String;
+         7: getstatic     #154                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+        10: invokevirtual #160                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+        13: aload_1
+        14: getstatic     #154                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+        17: invokevirtual #160                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+        20: invokevirtual #166                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+        23: ireturn

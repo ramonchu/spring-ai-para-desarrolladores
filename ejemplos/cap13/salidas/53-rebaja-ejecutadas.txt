@@ -1,0 +1,7 @@
+Fecha: 2026-12-25 21:31:58 +0100
+Del registro de catalogo durante 52-rebaja.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-4] Herramienta proponerAlta, FichaProducto[nombre=Cable USB-C de 2 metros, precio=-3.8, iva=aparte, unidades=0, garantiaMeses=12]

@@ -1,0 +1,9 @@
+{
+  "model": "~recursive/flint-latest:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "¿Qué es un teclado mecánico? Responde en una frase."
+    }
+  ]
+}

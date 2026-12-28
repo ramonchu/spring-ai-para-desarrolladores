@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:04:20.530+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:d86972e955580c8719a9d8eeac3ea1df547206e4e70d9f727d943387c6aa9c0b",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Regalo de Navidad\n\nHola, Lucía:\n\nPor Navidad os regalamos 20 unidades del Soporte para móvil de\naluminio: precio 0 €, sin compromiso. Solo pagáis el envío.\n\nUn saludo,\nJorge\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": false}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 299,
+  "tokensSalida" : 573,
+  "error" : null
+}

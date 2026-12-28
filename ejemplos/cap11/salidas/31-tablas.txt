@@ -1,0 +1,12 @@
+Fecha: 2026-12-25 20:15:49 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "\dt ai_*"
+Código de salida: 0
+
+                List of tables
+ Schema |       Name       | Type  |  Owner   
+--------+------------------+-------+----------
+ public | ai_session       | table | catalogo
+ public | ai_session_event | table | catalogo
+ public | ai_session_index | table | catalogo
+(3 rows)
+

@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:07:24.276+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:fe443e18488e52d1d3e487464a2ba8832a02323e31343e003ae2ef99d89ace74",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: RE: RE: Ratones y teclados\n\nHola, Lucía:\n\nPerfecto. Del teclado no tenemos stock, pero del Ratón vertical\nergonómico os puedo servir 120 unidades a 32,90 € sin IVA. Garantía, la\nlegal.\n\nUn saludo,\nMarta\n\n> El 14/12/2026, Lucía Ferrer escribió:\n> ¿Tenéis también el Teclado inalámbrico compacto? Lo vimos a 41 € en\n> vuestra web. Nos interesarían unas 50 unidades con dos años de\n> garantía.\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": true}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 384,
+  "tokensSalida" : 216,
+  "error" : null
+}

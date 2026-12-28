@@ -1,0 +1,79 @@
+Fecha: 2026-12-25 23:12:14 +0100
+De salidas/registro.jsonl, lo que vio registro.py durante 42-comprobar-todos.txt.
+
+Peticiones al modelo de chat: 6; de la primera a la última respuesta: 40,0 s
+A la vez, como mucho: 1; en el minuto más cargado empezaron 6
+  +   0,0 s    5,3 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   5,6 s    4,8 s  HTTP 200  «Compruebas la ficha de producto que se ha ex…»
+  +  10,4 s    8,2 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +  18,6 s    7,7 s  HTTP 200  «Compruebas la ficha de producto que se ha ex…»
+  +  26,3 s    4,0 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +  30,3 s    9,7 s  HTTP 200  «Compruebas la ficha de producto que se ha ex…»
+
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 5,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1414 caracteres: «De: Pau Serra <pau.serra@sonido-balear.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 541 de entrada, 354 de salida (313 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 327 caracteres: «Compruebas la ficha de producto que se ha extraído del correo de un»
+    user, 1196 caracteres: «Correo:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 448 de entrada, 421 de salida (375 de razonamiento); coste: 0
+  Contenido de la respuesta: {\n  "completa": false,\n  "fallos": [\n    "precio está a null",\n    "iva está a null",\n    "garantiaMeses está a null"\n  ]\n}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1570 caracteres: «De: Pau Serra <pau.serra@sonido-balear.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 586 de entrada, 505 de salida (464 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 7,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 327 caracteres: «Compruebas la ficha de producto que se ha extraído del correo de un»
+    user, 1196 caracteres: «Correo:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 448 de entrada, 646 de salida (621 de razonamiento); coste: 0
+  Contenido de la respuesta: {"completa":false,"fallos":["precio","iva","garantiaMeses"]}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1534 caracteres: «De: Pau Serra <pau.serra@sonido-balear.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 577 de entrada, 291 de salida (244 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre": "Altavoz Bluetooth portátil resistente al agua", "precio": null, "iva": null, "unidades": 200, "garantiaMeses": null}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 9,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 327 caracteres: «Compruebas la ficha de producto que se ha extraído del correo de un»
+    user, 1196 caracteres: «Correo:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 448 de entrada, 714 de salida (689 de razonamiento); coste: 0
+  Contenido de la respuesta: {"completa":false,"fallos":["precio","iva","garantiaMeses"]}
+  Llamadas pedidas en la respuesta: 0

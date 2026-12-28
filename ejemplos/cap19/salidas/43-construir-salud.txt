@@ -1,0 +1,106 @@
+Fecha: 2026-12-27 05:22:14 +0100
+Orden: docker compose build --progress=plain catalogo (con ModeloHealthIndicator.java en src/main/java/com/ejemplo/catalogo/asistente)
+Código de salida: 0
+Duración (date +%s, antes y después): 1 s
+
+ Image catalogo:0.5 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 732B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.39kB done
+#2 DONE 0.0s
+
+#3 [context documentos] load .dockerignore
+#3 transferring documentos: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/eclipse-temurin:25.0.5.1_2-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+#4 DONE 0.0s
+
+#5 [internal] load metadata for docker.io/library/eclipse-temurin:25.0.5.1_2-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+#5 DONE 0.0s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 71B done
+#6 DONE 0.0s
+
+#7 [build 1/7] FROM docker.io/library/eclipse-temurin:25.0.5.1_2-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+#7 resolve docker.io/library/eclipse-temurin:25.0.5.1_2-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677 0.0s done
+#7 DONE 0.0s
+
+#8 [stage-1  1/10] FROM docker.io/library/eclipse-temurin:25.0.5.1_2-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+#8 resolve docker.io/library/eclipse-temurin:25.0.5.1_2-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a 0.0s done
+#8 DONE 0.0s
+
+#9 [context documentos] load from client
+#9 transferring documentos: 278B done
+#9 DONE 0.0s
+
+#10 [context documentos] load from client
+#10 transferring documentos: 244B done
+#10 DONE 0.0s
+
+#11 [internal] load build context
+#11 transferring context: 10.50kB done
+#11 DONE 0.0s
+
+#12 [stage-1  6/10] RUN mkdir salidas && chown 1001:1001 salidas
+#12 CACHED
+
+#13 [stage-1  3/10] WORKDIR /app
+#13 CACHED
+
+#14 [stage-1  8/10] COPY --from=build /src/extraido/spring-boot-loader/ ./
+#14 CACHED
+
+#15 [build 4/7] COPY .mvn .mvn
+#15 CACHED
+
+#16 [build 5/7] COPY src src
+#16 CACHED
+
+#17 [build 7/7] RUN java -Djarmode=tools -jar target/*.jar     extract --layers --destination extraido
+#17 CACHED
+
+#18 [build 2/7] WORKDIR /src
+#18 CACHED
+
+#19 [stage-1  2/10] RUN groupadd --gid 1001 app  && useradd --uid 1001 --gid app --no-create-home app
+#19 CACHED
+
+#20 [build 6/7] RUN --mount=type=cache,target=/root/.m2     ./mvnw --batch-mode --no-transfer-progress package -DskipTests
+#20 CACHED
+
+#21 [stage-1  7/10] COPY --from=build /src/extraido/dependencies/ ./
+#21 CACHED
+
+#22 [stage-1  5/10] COPY --from=documentos politicas documentos/politicas
+#22 CACHED
+
+#23 [stage-1  9/10] COPY --from=build /src/extraido/snapshot-dependencies/ ./
+#23 CACHED
+
+#24 [build 3/7] COPY mvnw pom.xml ./
+#24 CACHED
+
+#25 [stage-1  4/10] COPY --from=documentos manuales documentos/manuales
+#25 CACHED
+
+#26 [stage-1 10/10] COPY --from=build /src/extraido/application/ ./
+#26 CACHED
+
+#27 exporting to image
+#27 exporting layers done
+#27 exporting manifest sha256:89bae56dbb0504a25fe103b6dc6471a840a6119b1710b7f8140467d82f7b5cca done
+#27 exporting config sha256:fce8abb6d8172df5a914fb847fdebffce2c65c255f895e2ece067caff2aa291a done
+#27 exporting attestation manifest sha256:901ed08aa25a2677ac5fa778085ffd59303be3b465e0ebad83b78f0ba7508b92 done
+#27 exporting manifest list sha256:7eb9c9b2e050a78f91cf95fbadd42f4077c8aa9c0b92a66baf5b188809f9d407 done
+#27 naming to docker.io/library/catalogo:0.5 done
+#27 unpacking to docker.io/library/catalogo:0.5 0.0s done
+#27 DONE 0.1s
+
+#28 resolving provenance for metadata file
+#28 DONE 0.0s
+ Image catalogo:0.5 Built 

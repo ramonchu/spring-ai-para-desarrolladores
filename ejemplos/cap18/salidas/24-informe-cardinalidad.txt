@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 04:53:50 +0100
+Fichero: target/cap18/cardinalidad.txt, el que escribe Cap18Test en
+22-cap18-sin-etiqueta.txt, copiado a informes/cardinalidad.txt
+
+Tras 10 preguntas, las etiquetas con más valores:
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+  jvm.memory.used · id: 8 valores
+Tras 20 preguntas, las etiquetas con más valores:
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+  jvm.memory.used · id: 8 valores
+Tras 30 preguntas, las etiquetas con más valores:
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+  jvm.memory.used · id: 8 valores
+Etiquetas con el texto de una pregunta: ninguna

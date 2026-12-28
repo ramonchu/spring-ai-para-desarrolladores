@@ -1,0 +1,26 @@
+Fecha: 2026-12-24 12:36:43 +0100
+Salida: salidas/2026-12-24/123300-674-ficha-f3c51735.json (la ficha de 01-webcam.txt de «Registrar cada salida»)
+Precios: los de https://openrouter.ai/api/v1/models, leída al empezar el guion, en dólares por token
+Orden: jq --slurpfile lista modelos.json '. as $s | $lista[0].data[] | select(.id == "nvidia/nemotron-3.5-super-vl:free" or .id == "nvidia/nemotron-3.5-super-vl") | {id, canonical_slug, prompt: .pricing.prompt, completion: .pricing.completion, tokensEntrada: $s.tokensEntrada, tokensSalida: $s.tokensSalida, dolares: (($s.tokensEntrada * (.pricing.prompt | tonumber) + $s.tokensSalida * (.pricing.completion | tonumber)) * 1e8 | round / 1e8)}' salidas/2026-12-24/123300-674-ficha-f3c51735.json
+
+{
+  "id": "nvidia/nemotron-3.5-super-vl",
+  "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
+  "prompt": "0.00000015",
+  "completion": "0.00000047",
+  "tokensEntrada": 558,
+  "tokensSalida": 458,
+  "dolares": 0.00029896
+}
+{
+  "id": "nvidia/nemotron-3.5-super-vl:free",
+  "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
+  "prompt": "0",
+  "completion": "0",
+  "tokensEntrada": 558,
+  "tokensSalida": 458,
+  "dolares": 0
+}
+
+El usage.cost que devolvió OpenRouter en esa petición (registro.jsonl):
+0

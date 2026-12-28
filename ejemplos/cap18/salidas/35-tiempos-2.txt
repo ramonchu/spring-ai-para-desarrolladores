@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 04:55:59 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-1/mensajes -H 'Content-Type: text/plain;charset=UTF-8' -d '¿Y cómo sé que se está acabando?' | jq
+Respuesta de catalogo: HTTP 200, en 12,6 s (time_total de curl)
+Peticiones que vio registro.py: 3
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,7 s · reescritura · tokens: 179 de entrada, 151 de salida (133 de razonamiento)
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 3,1 s · embeddings de 1 texto · tokens: 16 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 6,8 s · respuesta con fragmentos · tokens: 1218 de entrada, 535 de salida (468 de razonamiento)
+
+{
+  "texto": "Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo.",
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

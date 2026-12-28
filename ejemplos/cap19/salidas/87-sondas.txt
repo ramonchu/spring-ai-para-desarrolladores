@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 05:26:25 +0100
+Orden: kubectl -n catalogo describe pod -l app=catalogo | grep -E '^ +(Liveness|Readiness|Startup):'
+Código de salida: 0
+
+    Liveness:   http-get http://:8080/actuator/health/liveness delay=0s timeout=1s period=10s successThreshold=1 failureThreshold=3
+    Readiness:  http-get http://:8080/actuator/health/readiness delay=0s timeout=1s period=5s successThreshold=1 failureThreshold=3
+    Startup:    http-get http://:8080/actuator/health/liveness delay=0s timeout=1s period=2s successThreshold=1 failureThreshold=30

@@ -1,0 +1,21 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://ejemplo.com/vex/catalogo-1",
+  "author": "equipo de catalogo",
+  "timestamp": "2026-09-30T11:30:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {"name": "CVE-2025-5278"},
+      "products": [{"@id": "pkg:deb/ubuntu/coreutils"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present"
+    },
+    {
+      "vulnerability": {"name": "CVE-2026-56391"},
+      "products": [{"@id": "pkg:deb/ubuntu/coreutils"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_present"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+Fecha: 2026-12-25 20:15:05 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-2/mensajes -H 'Content-Type: text/plain' -d '¿Y la garantía?'
+Conversación: raton-2, turno 3
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 3,4 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 6
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 31 caracteres: «¿Cuánto dura la pila del ratón?»
+    assistant, 94 caracteres: «Depende del modelo y del uso. ¿Podrías decirme cuál es el ratón para darte la duración exa…»
+    user, 32 caracteres: «¿Y cómo sé que se está acabando?»
+    assistant, 116 caracteres: «Por lo general:»
+    user, 15 caracteres: «¿Y la garantía?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 162 de entrada, 150 de salida (110 de razonamiento); coste: 0
+  Contenido de la respuesta: La garantía depende de la marca y el modelo del producto. \n\n¿Podrías decirme cuál es el ratón para consultarte los plazos y condiciones exactas?
+
+{
+  "texto": "La garantía depende de la marca y el modelo del producto. \n\n¿Podrías decirme cuál es el ratón para consultarte los plazos y condiciones exactas?",
+  "citas": []
+}

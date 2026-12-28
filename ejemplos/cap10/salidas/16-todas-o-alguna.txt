@@ -1,0 +1,75 @@
+Fecha: 2026-12-24 21:31:46 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -f - (cuántos fragmentos casan con todas las palabras de cada pregunta y con alguna), con:
+Código de salida: 0
+
+    SELECT n, websearch_to_tsquery('spanish', todas) AS consulta,
+           (SELECT count(*) FROM vector_store
+            WHERE texto @@ websearch_to_tsquery('spanish', todas)) AS con_todas,
+           (SELECT count(*) FROM vector_store
+            WHERE texto @@ websearch_to_tsquery('spanish', alguna)) AS con_alguna
+    FROM (VALUES ( 1, '¿El teclado KM-87 funciona por Bluetooth?', 'El or teclado or KM-87 or funciona or por or Bluetooth'),
+           ( 2, '¿Hay que instalar controladores para usar el teclado?', 'Hay or que or instalar or controladores or para or usar or el or teclado'),
+           ( 3, 'Una tecla del teclado escribe la letra dos veces, ¿qué hago?', 'Una or tecla or del or teclado or escribe or la or letra or dos or veces or qué or hago'),
+           ( 4, '¿Cómo vuelvo el teclado a la configuración de fábrica?', 'Cómo or vuelvo or el or teclado or a or la or configuración or de or fábrica'),
+           ( 5, '¿Qué resolución tiene el monitor?', 'Qué or resolución or tiene or el or monitor'),
+           ( 6, '¿Puedo colgar el monitor en la pared?', 'Puedo or colgar or el or monitor or en or la or pared'),
+           ( 7, 'La pantalla no encuentra la señal del ordenador, ¿qué hago?', 'La or pantalla or no or encuentra or la or señal or del or ordenador or qué or hago'),
+           ( 8, '¿El monitor tiene altavoces?', 'El or monitor or tiene or altavoces'),
+           ( 9, '¿Cuánto dura la pila del ratón?', 'Cuánto or dura or la or pila or del or ratón'),
+           (10, '¿Puedo usar el ratón sin ocupar un puerto USB?', 'Puedo or usar or el or ratón or sin or ocupar or un or puerto or USB'),
+           (11, '¿Por qué el puntero del ratón se mueve a saltos?', 'Por or qué or el or puntero or del or ratón or se or mueve or a or saltos'),
+           (12, 'En las videollamadas no me oyen con los auriculares', 'En or las or videollamadas or no or me or oyen or con or los or auriculares'),
+           (13, '¿Se pueden conectar los auriculares al móvil?', 'Se or pueden or conectar or los or auriculares or al or móvil'),
+           (14, '¿Cuánto pesan los auriculares?', 'Cuánto or pesan or los or auriculares'),
+           (15, '¿El cable HDMI sirve para 4K a 120 hercios?', 'El or cable or HDMI or sirve or para or 4K or a or 120 or hercios'),
+           (16, '¿Cuántos años de garantía tienen los productos?', 'Cuántos or años or de or garantía or tienen or los or productos'),
+           (17, '¿La garantía cubre que se me caiga el monitor al suelo?', 'La or garantía or cubre or que or se or me or caiga or el or monitor or al or suelo'),
+           (18, '¿Quién paga el envío de un producto en garantía?', 'Quién or paga or el or envío or de or un or producto or en or garantía'),
+           (19, '¿Cuánto tarda la reparación de un producto en garantía?', 'Cuánto or tarda or la or reparación or de or un or producto or en or garantía'),
+           (20, '¿Cuánto cuesta el envío de un pedido de 30 euros?', 'Cuánto or cuesta or el or envío or de or un or pedido or de or 30 or euros'),
+           (21, '¿Enviáis a Canarias?', 'Enviáis or a or Canarias'),
+           (22, 'El paquete llegó con la caja mojada, ¿qué hago?', 'El or paquete or llegó or con or la or caja or mojada or qué or hago'),
+           (23, '¿Cuánto tarda un pedido en llegar a Mallorca?', 'Cuánto or tarda or un or pedido or en or llegar or a or Mallorca'),
+           (24, '¿Cuántos días tengo para devolver un producto?', 'Cuántos or días or tengo or para or devolver or un or producto'),
+           (25, '¿Puedo devolver unos auriculares que ya he probado?', 'Puedo or devolver or unos or auriculares or que or ya or he or probado'),
+           (26, '¿Cuándo me devolvéis el dinero de una devolución?', 'Cuándo or me or devolvéis or el or dinero or de or una or devolución'),
+           (27, '¿Puedo cambiar un producto por otro en vez del dinero?', 'Puedo or cambiar or un or producto or por or otro or en or vez or del or dinero'),
+           (28, '¿Qué datos tiene que traer la oferta de un proveedor?', 'Qué or datos or tiene or que or traer or la or oferta or de or un or proveedor'),
+           (29, '¿A cuántos días pagáis las facturas a los proveedores?', 'A or cuántos or días or pagáis or las or facturas or a or los or proveedores'),
+           (30, '¿Hay que mandar una muestra antes del primer pedido?', 'Hay or que or mandar or una or muestra or antes or del or primer or pedido')) AS p(n, todas, alguna)
+    ORDER BY n;
+
+ n  |                          consulta                           | con_todas | con_alguna 
+----+-------------------------------------------------------------+-----------+------------
+  1 | 'tecl' & 'km' <-> '-87' & 'funcion' & 'bluetooth'           |         0 |         11
+  2 | 'instal' & 'control' & 'usar' & 'tecl'                      |         0 |         11
+  3 | 'tecl' & 'tecl' & 'escrib' & 'letr' & 'dos' & 'vec' & 'hag' |         0 |         15
+  4 | 'com' & 'vuelv' & 'tecl' & 'configur' & 'fabric'            |         0 |         13
+  5 | 'resolu' & 'monitor'                                        |         1 |          5
+  6 | 'pued' & 'colg' & 'monitor' & 'par'                         |         0 |         11
+  7 | 'pantall' & 'encuentr' & 'señal' & 'orden' & 'hag'          |         0 |         10
+  8 | 'monitor' & 'altavoc'                                       |         1 |          7
+  9 | 'cuant' & 'dur' & 'pil' & 'raton'                           |         0 |          7
+ 10 | 'pued' & 'usar' & 'raton' & 'ocup' & 'puert' & 'usb'        |         0 |         14
+ 11 | 'punter' & 'raton' & 'muev' & 'salt'                        |         0 |          4
+ 12 | 'videollam' & 'oyen' & 'auricular'                          |         1 |          7
+ 13 | 'pued' & 'conect' & 'auricular' & 'movil'                   |         0 |         15
+ 14 | 'cuant' & 'pes' & 'auricular'                               |         0 |         11
+ 15 | 'cabl' & 'hdmi' & 'sirv' & '4k' & '120' & 'herci'           |         0 |         13
+ 16 | 'cuant' & 'años' & 'garant' & 'product'                     |         1 |         16
+ 17 | 'garant' & 'cubr' & 'caig' & 'monitor' & 'suel'             |         0 |         13
+ 18 | 'quien' & 'pag' & 'envi' & 'product' & 'garant'             |         0 |         18
+ 19 | 'cuant' & 'tard' & 'repar' & 'product' & 'garant'           |         0 |         16
+ 20 | 'cuant' & 'cuest' & 'envi' & 'ped' & '30' & 'eur'           |         0 |         14
+ 21 | 'envi' & 'canari'                                           |         1 |          9
+ 22 | 'paquet' & 'lleg' & 'caj' & 'moj' & 'hag'                   |         0 |         14
+ 23 | 'cuant' & 'tard' & 'ped' & 'lleg' & 'mallorc'               |         0 |         14
+ 24 | 'cuant' & 'dias' & 'devolv' & 'product'                     |         0 |         18
+ 25 | 'pued' & 'devolv' & 'auricular' & 'prob'                    |         0 |         15
+ 26 | 'cuand' & 'devolv' & 'diner' & 'devolu'                     |         0 |          8
+ 27 | 'pued' & 'cambi' & 'product' & 'vez' & 'diner'              |         0 |         22
+ 28 | 'dat' & 'tra' & 'ofert' & 'proveedor'                       |         1 |          5
+ 29 | 'cuant' & 'dias' & 'pag' & 'factur' & 'proveedor'           |         0 |         13
+ 30 | 'mand' & 'muestr' & 'prim' & 'ped'                          |         0 |         15
+(30 rows)
+

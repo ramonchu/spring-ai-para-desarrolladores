@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T21:31:20.381+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:41c4447a0fb2a9b0bbbcc16e912340fbca932b4b5e619b634f4fdd618b1a1f6e",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta el micrófono de este correo si no existe ya:\n\nDe: Carlos Bonet <carlos.bonet.audio@correo.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Micrófonos USB\n\nHola, Lucía:\n\nSoy Carlos Bonet; trabajo por mi cuenta y distribuyo material de audio.\nMe pasó tu contacto Pau, de Sonido Balear.\n\nTengo el Micrófono USB de condensador a 56,40 € (IVA aparte), con dos\naños de garantía. El pedido mínimo es de 10 unidades.\n\nPara la ficha de proveedor: mi DNI es el 00000000T y facturo desde\nManacor.\n\nGracias,\nCarlos\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Llamada a buscarPorNombre: {\"texto\":\"micrófono\"}",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 1187,
+  "tokensSalida" : 165,
+  "error" : null
+}

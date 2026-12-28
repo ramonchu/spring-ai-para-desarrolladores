@@ -1,0 +1,6 @@
+Recorte de 06-estado7-manual.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Guardado 1-teclado.md como un Document: 1577 caracteres
+  id 0662a621-3ff1-4af7-bc97-13010e348b66

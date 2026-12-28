@@ -1,0 +1,135 @@
+Fecha: 2026-12-27 04:51:16 +0100
+Orden: ./mvnw spring-boot:run (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18216/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1, SERVER_PORT=8090; management.endpoints.web.exposure.include=metrics)
+Resultado: arrancó (Started CatalogoApplication); el registro, hasta ese momento
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25077 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 17 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 53 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap18/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 27 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-27T04:51:12.880+01:00  INFO 18627 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 18627 (…/cap18/catalogo/target/classes started by … in …/cap18/catalogo)
+2026-12-27T04:51:12.882+01:00  INFO 18627 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T04:51:12.917+01:00  INFO 18627 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/cap18/catalogo/compose-desarrollo.yaml
+2026-12-27T04:51:13.232+01:00  INFO 18627 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : There are already Docker Compose services running, skipping startup
+2026-12-27T04:51:13.922+01:00  INFO 18627 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-27T04:51:13.993+01:00  INFO 18627 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 1 JDBC repository interface.
+2026-12-27T04:51:14.451+01:00  INFO 18627 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+2026-12-27T04:51:14.459+01:00  INFO 18627 --- [catalogo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-27T04:51:14.459+01:00  INFO 18627 --- [catalogo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-27T04:51:14.485+01:00  INFO 18627 --- [catalogo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1038 ms
+2026-12-27T04:51:14.720+01:00  INFO 18627 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:34515/catalogo?ApplicationName=catalogo (PostgreSQL 18.7)
+2026-12-27T04:51:14.765+01:00  INFO 18627 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-27T04:51:14.768+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.018s)
+2026-12-27T04:51:14.788+01:00  INFO 18627 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-27T04:51:14.851+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-27T04:51:14.857+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-27T04:51:14.884+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-27T04:51:14.900+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-27T04:51:14.910+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-27T04:51:14.918+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-27T04:51:14.947+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-27T04:51:14.962+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - memoria"
+2026-12-27T04:51:14.979+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - altas pendientes"
+2026-12-27T04:51:14.988+01:00  INFO 18627 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 8 migrations to schema "public", now at version v8 (execution time 00:00.055s)
+2026-12-27T04:51:15.001+01:00  INFO 18627 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-27T04:51:15.023+01:00  INFO 18627 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@33f2eb04
+2026-12-27T04:51:15.023+01:00  INFO 18627 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-27T04:51:15.420+01:00 DEBUG 18627 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-27T04:51:15.635+01:00  INFO 18627 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-27T04:51:15.635+01:00  INFO 18627 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:51:15.635+01:00  INFO 18627 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-27T04:51:15.652+01:00  INFO 18627 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:51:15.662+01:00  INFO 18627 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-27T04:51:15.693+01:00 DEBUG 18627 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "completa" : {
+      "type" : "boolean"
+    },
+    "fallos" : {
+      "type" : "array",
+      "items" : {
+        "type" : "string"
+      }
+    }
+  },
+  "required" : [ "completa", "fallos" ],
+  "additionalProperties" : false
+}
+2026-12-27T04:51:16.026+01:00  INFO 18627 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern tools: 4
+2026-12-27T04:51:16.043+01:00  WARN 18627 --- [catalogo] [           main] .a.m.a.p.r.SyncModernMcpResourceProvider : No resource methods found in the provided resource objects: [com.ejemplo.catalogo.asistente.ManualesCatalogo@c29e967]
+2026-12-27T04:51:16.062+01:00  INFO 18627 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern resources: 0, resource templates: 1
+2026-12-27T04:51:16.066+01:00  WARN 18627 --- [catalogo] [           main] .s.a.m.a.p.p.SyncModernMcpPromptProvider : No prompt methods found in the provided prompt objects: []
+2026-12-27T04:51:16.067+01:00  INFO 18627 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern prompts: 0
+2026-12-27T04:51:16.072+01:00  WARN 18627 --- [catalogo] [           main] i.m.modern.server.HmacRequestStateCodec  : HmacRequestStateCodec: no key configured, generated a random per-process key. State sealed by this instance cannot be opened by another instance; configure a shared key for multi-instance deployments.
+2026-12-27T04:51:16.240+01:00  INFO 18627 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-27T04:51:16.276+01:00  INFO 18627 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8090 (http) with context path '/'
+2026-12-27T04:51:16.283+01:00  INFO 18627 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 3.604 seconds (process running for 3.806)

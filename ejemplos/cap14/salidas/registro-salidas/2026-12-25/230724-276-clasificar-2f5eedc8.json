@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:07:24.276+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:2f5eedc8f97c47dab51376e81720e74d29202ae3ba3ded790bd09d349d671f09",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Elena Mas <emas@pantallas-mediterraneo.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Promoción de enero: monitor 4K\n\nEstimada Lucía:\n\nLe recuerdo que el Monitor 32 pulgadas 4K para diseño tiene una tarifa de\n1.390,00 €, pero durante enero se lo dejamos en 1.149,00 € más IVA por\nunidad. Disponemos de 6 unidades y la garantía del fabricante es de 3\naños.\n\nAtentamente,\nElena Mas\nPantallas del Mediterráneo\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": true}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 353,
+  "tokensSalida" : 327,
+  "error" : null
+}

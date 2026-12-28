@@ -1,0 +1,66 @@
+Fecha: 2026-12-27 14:16:16 +0100
+Orden: las de «### Maven»; verify sin clave y las demás con el proveedor falso, con el que fallan las pruebas que miran la respuesta
+
+--- Orden:
+env -u OPENROUTER_API_KEY -u PROVEEDOR_URL -u MODELO_CHAT -u MODELO_EMBEDDINGS ./mvnw verify
+--- Sale con 0. Salida (recortada):
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.34 s -- in com.ejemplo.catalogo.asistente.Cap05Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Tests run: 80, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+--- Orden:
+./mvnw verify -Dgroups=modelo
+--- Sale con 1. Salida (recortada):
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.437 s -- in com.ejemplo.catalogo.asistente.Cap12PeticionesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[ERROR] Tests run: 197, Failures: 0, Errors: 1, Skipped: 0
+[ERROR] BUILD FAILURE
+
+--- Orden:
+./mvnw verify -Dgroups=evaluacion
+--- Sale con 1. Salida (recortada):
+[ERROR] Tests run: 53, Failures: 0, Errors: 11, Skipped: 0, Time elapsed: 23.29 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.EvaluacionTest
+[ERROR] Tests run: 53, Failures: 0, Errors: 11, Skipped: 0
+[ERROR] BUILD FAILURE
+
+--- Orden:
+./mvnw verify -Dgroups=evaluacion -Dtest='EvaluacionTest#fichas'
+--- Sale con 1. Salida (recortada):
+[ERROR] Tests run: 10, Failures: 0, Errors: 10, Skipped: 0, Time elapsed: 19.24 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.EvaluacionTest
+[ERROR] Tests run: 10, Failures: 0, Errors: 10, Skipped: 0
+[ERROR] BUILD FAILURE
+
+--- Orden:
+./mvnw spring-boot:run
+--- La aplicación arranca:
+2026-12-27T14:20:43.717+01:00  INFO 504559 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 15.893 sec
+
+--- Orden:
+./mvnw spring-boot:run -Dspring-boot.run.arguments=--debug
+--- La aplicación arranca:
+CONDITIONS EVALUATION REPORT
+2026-12-27T14:21:15.987+01:00  INFO 505594 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 15.228 sec
+
+--- Orden:
+./mvnw spring-boot:run -Dspring-boot.run.profiles=segundo-modelo
+--- La aplicación arranca:
+2026-12-27T14:21:33.876+01:00  INFO 506389 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : The following 1 profile is active: "segun
+2026-12-27T14:21:48.471+01:00  INFO 506389 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 15.21 seco
+
+--- Orden:
+./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta
+--- La aplicación arranca y termina:
+[INFO] BUILD SUCCESS
+
+--- Orden:
+./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta \
+  -Dspring-boot.run.arguments=ingerir
+--- La aplicación arranca y termina:
+[INFO] BUILD SUCCESS
+
+--- Orden:
+./mvnw dependency:tree -Dincludes=io.swagger.core.v3
+--- Sale con 0. Salida (recortada):
+[INFO] BUILD SUCCESS
+

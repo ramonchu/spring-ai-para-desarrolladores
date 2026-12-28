@@ -1,0 +1,35 @@
+Recorte de 29-serie.txt: lo que escribe BandejaProveedores,
+sin las líneas de Maven (salvo BUILD FAILURE) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Bandeja de distribuidores en serie: 10 correos
+Semáforo: 20 llamadas al modelo por minuto
+
+Correo           Camino           Llamadas  Entrada  Salida  Segundos
+01-webcam.txt    ya existe               2      907     623      10,6
+02-hub.txt       alta pendiente          2      871     825      12,4
+03-silla.txt     alta pendiente          2      861     629       8,3
+04-cable.txt     alta pendiente          2      869    1387      14,6
+05-altavoz.txt   sin precio              2      873     525      12,8
+06-monitor.txt   alta pendiente          2      915    1061      10,2
+07-raton.txt     alta pendiente          2      977     976      12,3
+08-soporte.txt   no es una oferta        1      299     573       9,3
+09-microfono.txt alta pendiente          2      937     944      11,3
+10-lampara.txt   alta pendiente          2      853     803       8,3
+Total                                   19     8362    8346     110,2
+Suma de los segundos de cada correo: 110,2
+Llamadas que esperaron al semáforo: 0
+
+Lo que dejó cada correo:
+01-webcam.txt    producto 6, Webcam Full HD 1080p
+02-hub.txt       alta 4ff88558, pendiente, Hub USB-C de 7 puertos
+03-silla.txt     alta a5a6668b, pendiente, Silla ergonómica de oficina con
+                 reposacabezas
+04-cable.txt     alta 92c95732, pendiente, Cable USB-C de 2 metros
+05-altavoz.txt   La ficha no tiene precio: sin precio no se propone el alta
+06-monitor.txt   alta cebfcca4, pendiente, Monitor 32 pulgadas 4K para diseño
+07-raton.txt     alta bcf6c390, pendiente, Ratón vertical ergonómico
+08-soporte.txt   El correo no ofrece ningún producto
+09-microfono.txt alta db2ec9cb, pendiente, Micrófono USB de condensador
+10-lampara.txt   alta 14ee8162, pendiente, Lámpara LED de escritorio con
+                 regulador

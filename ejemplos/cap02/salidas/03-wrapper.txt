@@ -1,0 +1,20 @@
+Fecha: 2026-12-24 10:41:06 +0100
+Orden: ./mvnw wrapper:wrapper -Dmaven=3.10.3
+Código de salida: 0
+
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- wrapper:3.3.4:wrapper (default-cli) @ catalogo ---
+[INFO] Unpacked only-script type wrapper distribution org.apache.maven.wrapper:maven-wrapper-distribution:zip:only-script:3.3.4
+[INFO] Configuring .mvn/wrapper/maven-wrapper.properties to use Maven 3.10.3 and download from https://repo.maven.apache.org/maven2
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.454 s
+[INFO] Finished at: 2026-12-24T10:41:06+01:00
+[INFO] ------------------------------------------------------------------------

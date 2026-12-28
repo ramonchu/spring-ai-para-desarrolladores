@@ -1,0 +1,71 @@
+Fecha: 2026-12-24 12:35:42 +0100
+Orden: for c in ../../documentos/correos/[0-9]*.txt; do curl -s localhost:8081/asistente/fichas -H 'Content-Type: text/plain' --data-binary @"$c"; echo; done
+catalogo: ./mvnw spring-boot:run -Dspring-boot.run.profiles=segundo-modelo; OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18568/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1) (el perfil pide particle-ai/particle-1:free)
+Modelo pedido: particle-ai/particle-1:free; identificador fechado: particle-ai/particle-1-20261027
+
+01-webcam.txt: HTTP 200, en 5,4 s; peticiones a chat/completions que vio registro.py: 2
+  /api/v1/chat/completions, HTTP 429, en 0,5 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 200, en 3,3 s; finish_reason stop; tokens 635 + 82 (47 de razonamiento); coste 0
+{"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+
+02-hub.txt: HTTP 200, en 9,1 s; peticiones a chat/completions que vio registro.py: 5
+  /api/v1/chat/completions, HTTP 429, en 0,8 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 200, en 3 s; finish_reason stop; tokens 619 + 93 (56 de razonamiento); coste 0
+{"nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12}
+
+03-silla.txt: HTTP 500, en 6,8 s; peticiones a chat/completions que vio registro.py: 5
+  /api/v1/chat/completions, HTTP 429, en 0,6 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,5 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,8 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+{"timestamp":"2026-12-24T11:36:04.180Z","status":500,"error":"Internal Server Error","path":"/asistente/fichas"}
+
+04-cable.txt: HTTP 200, en 4,6 s; peticiones a chat/completions que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 4,6 s; finish_reason stop; tokens 617 + 108 (71 de razonamiento); coste 0
+{"nombre":"Cable USB-C de 2 metros","precio":6.2,"iva":"aparte","unidades":0,"garantiaMeses":12}
+
+05-altavoz.txt: HTTP 200, en 2,6 s; peticiones a chat/completions que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 2,6 s; finish_reason stop; tokens 613 + 92 (54 de razonamiento); coste 0
+{"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+
+06-monitor.txt: HTTP 500, en 6,0 s; peticiones a chat/completions que vio registro.py: 5
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+{"timestamp":"2026-12-24T11:36:17.576Z","status":500,"error":"Internal Server Error","path":"/asistente/fichas"}
+
+07-raton.txt: HTTP 200, en 9,3 s; peticiones a chat/completions que vio registro.py: 5
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,5 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 200, en 3,7 s; finish_reason stop; tokens 665 + 128 (92 de razonamiento); coste 0
+{"nombre":"Ratón vertical ergonómico","precio":32.9,"iva":"aparte","unidades":120,"garantiaMeses":null}
+
+08-soporte.txt: HTTP 500, en 5,8 s; peticiones a chat/completions que vio registro.py: 5
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+{"timestamp":"2026-12-24T11:36:32.804Z","status":500,"error":"Internal Server Error","path":"/asistente/fichas"}
+
+09-microfono.txt: HTTP 500, en 6,1 s; peticiones a chat/completions que vio registro.py: 5
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,6 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,4 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 429, en 0,3 s; error: Provider returned error
+{"timestamp":"2026-12-24T11:36:39.001Z","status":500,"error":"Internal Server Error","path":"/asistente/fichas"}
+
+10-lampara.txt: HTTP 200, en 3,9 s; peticiones a chat/completions que vio registro.py: 2
+  /api/v1/chat/completions, HTTP 429, en 0,5 s; error: Provider returned error
+  /api/v1/chat/completions, HTTP 200, en 2,3 s; finish_reason stop; tokens 608 + 83 (46 de razonamiento); coste 0
+{"nombre":"Lámpara LED de escritorio con regulador","precio":18.0,"iva":"aparte","unidades":30,"garantiaMeses":24}
+

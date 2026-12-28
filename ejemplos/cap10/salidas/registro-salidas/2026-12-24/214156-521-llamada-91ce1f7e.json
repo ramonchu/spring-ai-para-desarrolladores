@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:41:56.521+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:91ce1f7e4360c9e860e5655a70ceb252143953497ec8189533085b4b1e7888f5",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: Una tecla del teclado escribe la letra dos veces, ¿qué hago?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Cómo arreglar que una tecla del teclado escriba la letra dos veces en Windows\nTecla del teclado repite caracteres al escribir: limpieza y solución de fallo mecánico\n¿Por qué mi teclado escribe doble letra al presionar una tecla y cómo diagnosticar si es software o hardware?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 125,
+  "tokensSalida" : 517,
+  "error" : null
+}

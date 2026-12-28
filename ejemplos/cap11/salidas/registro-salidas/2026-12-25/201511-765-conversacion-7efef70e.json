@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:15:11.765+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:7efef70e020610eccb66c0d0ac27814de8868739d93c558e2a15f6a5e2c628ca",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Soy Lucía y compré el teclado mecánico. ¿Cómo se limpia?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Hola Lucía. Para limpiar tu teclado mecánico: desconéctalo, sacúdelo suavemente y usa aire comprimido entre las teclas. Si deseas una limpieza profunda, retira las teclas con un extractor, lávalas con agua y jabón, y sécalas completamente. Limpia la base con un paño ligeramente húmedo con alcohol isopropílico. Vuelve a ensamblar solo cuando todo esté totalmente seco.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 64,
+  "tokensSalida" : 416,
+  "error" : null
+}

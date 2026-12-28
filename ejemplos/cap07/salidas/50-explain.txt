@@ -1,0 +1,16 @@
+Fecha: 2026-12-24 21:20:30 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -At -v pregunta="$(cat pregunta.txt)" -f - < explain.sql (el vector, cambiado por '[…]')
+Código de salida: 0
+
+Limit  (cost=18.41..18.90 rows=5 width=24)
+  ->  Index Scan using spring_ai_vector_index on vector_store  (cost=18.41..75.60 rows=580 width=24)
+        Order By: (embedding <=> '[…]'::vector)
+ANALYZE
+Limit  (cost=1.12..1.13 rows=5 width=24)
+  ->  Sort  (cost=1.12..1.13 rows=5 width=24)
+        Sort Key: ((embedding <=> '[…]'::vector))
+        ->  Seq Scan on vector_store  (cost=0.00..1.06 rows=5 width=24)
+SET
+Limit  (cost=24.04..28.10 rows=5 width=24)
+  ->  Index Scan using spring_ai_vector_index on vector_store  (cost=24.04..28.10 rows=5 width=24)
+        Order By: (embedding <=> '[…]'::vector)

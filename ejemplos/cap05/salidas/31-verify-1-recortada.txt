@@ -1,0 +1,13 @@
+Recorte de 30-verify-1.txt: las líneas de Surefire y el resultado
+de Maven, cortadas a 240 caracteres.
+
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.267 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.300 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap05Test
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.098 s -- in com.ejemplo.catalogo.asistente.Cap05Test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

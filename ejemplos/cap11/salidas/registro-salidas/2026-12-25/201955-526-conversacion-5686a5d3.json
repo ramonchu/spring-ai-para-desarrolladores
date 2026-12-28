@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T20:19:55.526+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:5686a5d378317cdc33f93c3add7c599cafa7b0d838de8ed56ac36f1a63cc94fe",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y la garantía?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Qué cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Lo que no cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Cuánto dura\"\n    }\n  ],\n  \"texto\": \"La garantía cubre fallos de fabricación o de funcionamiento con uso normal, como una tecla que deja de responder, un píxel muerto, un auricular que deja de sonar o un cable que pierde señal sin daños. Durante la garantía, la tienda repara o cambia el producto sin coste; si no quedan unidades iguales, lo cambia por uno de características iguales o superiores o devuelve el dinero. Dura tres años desde la entrega, según el albarán. No cubre golpes, caídas, líquidos derramados, desgaste normal (almohadillas, pila del ratón), productos abiertos o reparados por terceros, ni cables doblados o pisados hasta romperse.\"\n}"
+  }, {
+    "tipo" : "user",
+    "texto" : "Ningún fragmento de los manuales y las políticas de catalogo responde\na la pregunta. Pon en texto exactamente «No lo sé: los manuales y las\npolíticas de catalogo no hablan de eso.» y deja citas vacía.\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [],\n  \"texto\": \"No lo sé: los manuales y las políticas de catalogo no hablan de eso.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 613,
+  "tokensSalida" : 147,
+  "error" : null
+}

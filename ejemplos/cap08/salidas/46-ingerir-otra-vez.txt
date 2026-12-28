@@ -1,0 +1,79 @@
+Fecha: 2026-12-24 21:24:22 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=ingerir" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; otra ingesta con los identificadores aleatorios)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 2,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 33
+    «\n\n# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-87 se conecta con el cable USB-C a U…» (506 caracteres)
+    «\n\n# Teclado mecánico KM-87\n\n## Especificaciones\n\nEl KM-87 es un teclado sin bloque numérico, d…» (646 caracteres)
+    «\n\n# Teclado mecánico KM-87\n\n## Problemas frecuentes\n\nSi una tecla escribe dos veces la misma l…» (478 caracteres)
+    «\n\n# Monitor 27 pulgadas\n\n## Instalación\n\nMonta el pie antes de sacar la pantalla de la caja: e…» (503 caracteres)
+    «\n\n# Monitor 27 pulgadas\n\n## Especificaciones\n\nLa pantalla es de 27 pulgadas, con panel IPS y r…» (468 caracteres)
+    «\n\n# Monitor 27 pulgadas\n\n## Problemas frecuentes\n\nSi la pantalla dice «Sin señal», comprueba q…» (506 caracteres)
+    «\n\n# Ratón inalámbrico\n\n## Instalación\n\nQuita la tapa de la parte de abajo, pon la pila AA que …» (504 caracteres)
+    «\n\n# Ratón inalámbrico\n\n## Especificaciones\n\nEl ratón funciona con una sola pila AA, que dura u…» (573 caracteres)
+    «\n\n# Ratón inalámbrico\n\n## Problemas frecuentes\n\nSi el puntero va a saltos, limpia el sensor de…» (459 caracteres)
+    «\n\n# Auriculares con micrófono\n\n## Instalación\n\nLos auriculares se conectan por USB-A o, con el…» (520 caracteres)
+    «\n\n# Auriculares con micrófono\n\n## Especificaciones\n\nSon auriculares cerrados de diadema, con a…» (461 caracteres)
+    «\n\n# Auriculares con micrófono\n\n## Problemas frecuentes\n\nSi en la videollamada no te oyen, comp…» (495 caracteres)
+    «\n\n# Cable HDMI\n\n## Instalación\n\nEnchufa un extremo a la salida HDMI del ordenador o de la cons…» (309 caracteres)
+    «\n\n# Cable HDMI\n\n## Especificaciones\n\nEl cable mide 2 metros y cumple la norma HDMI 2.1, con un…» (454 caracteres)
+    «\n\n# Cable HDMI\n\n## Problemas frecuentes\n\nSi no hay imagen, desenchufa el cable de los dos lado…» (520 caracteres)
+    «\n\n# Alta de proveedores\n\n## Qué tiene que traer una oferta\n\nCada oferta de un proveedor tiene …» (480 caracteres)
+    «\n\n# Alta de proveedores\n\n## Condiciones que pedimos\n\nLa garantía mínima es de 24 meses, la mis…» (470 caracteres)
+    «\n\n# Alta de proveedores\n\n## Muestra antes del primer pedido\n\nAntes del primer pedido pedimos u…» (464 caracteres)
+    «\n\n# Alta de proveedores\n\n## Datos del proveedor\n\nPara dar de alta a un proveedor necesitamos s…» (441 caracteres)
+    «\n\n# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en los 30 días na…» (204 caracteres)
+    «\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus acces…» (441 caracteres)
+    «\n\n# Devoluciones\n\n## Cómo devolver\n\nPide la devolución en devoluciones@tienda.example con el n…» (440 caracteres)
+    «\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el pr…» (296 caracteres)
+    «\n\n# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, dilo al pedir la…» (239 caracteres)
+    «\n\n# Envíos\n\n## Plazos de entrega\n\nLos pedidos hechos antes de las 14:00 de un día laborable sa…» (440 caracteres)
+    «\n\n# Envíos\n\n## Precio del envío\n\nEl envío es gratis en los pedidos de 50 € o más, IVA incluido…» (284 caracteres)
+    «\n\n# Envíos\n\n## Seguimiento del pedido\n\nCuando el pedido sale del almacén te llega un correo co…» (484 caracteres)
+    «\n\n# Envíos\n\n## Paquetes dañados\n\nAntes de firmar la entrega, mira el estado de la caja. Si est…» (395 caracteres)
+    «\n\n# Garantía\n\n## Qué cubre\n\nLa garantía cubre cualquier fallo de fabricación o de funcionamien…» (566 caracteres)
+    «\n\n# Garantía\n\n## Cuánto dura\n\nTodos los productos tienen tres años de garantía desde el día de…» (435 caracteres)
+    «\n\n# Garantía\n\n## Cómo se tramita\n\nEscribe a garantia@tienda.example con el número de pedido, u…» (518 caracteres)
+    «\n\n# Garantía\n\n## Lo que no cubre\n\nLa garantía no cubre los golpes, las caídas, los líquidos de…» (428 caracteres)
+    «\n\n# Garantía\n\n## Garantía de los proveedores\n\nLa tienda solo da de alta productos cuyo proveed…» (229 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 33 vectores de dimensión 1024; tokens: 3701; coste: 0.00003701
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Ingeridos 9 documentos en 33 fragmentos
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.906 s
+[INFO] Finished at: 2026-12-24T21:24:22+01:00
+[INFO] ------------------------------------------------------------------------

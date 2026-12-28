@@ -1,0 +1,8 @@
+Recorte de 23-verify.txt: las líneas de Surefire y el resultado de Maven.
+
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.762 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

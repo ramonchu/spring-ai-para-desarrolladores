@@ -1,0 +1,26 @@
+Fecha: 2026-12-24 12:36:43 +0100
+Orden: jq -r '[.hashPrompt[7:15], .modeloPedido, (.identificadorFechado // "-"), (if .error then "error" else .motivoParada end)] | @tsv' salidas/*/*-ficha-*.json | sort
+(las salidas de las fichas que guardó RegistroSalidasAdvisor hasta aquí,
+una por llamada, con los primeros ocho caracteres del hash del prompt)
+
+0b2ffdcc	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+0b2ffdcc	particle-ai/particle-1:free	-	error
+1ed76640	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+1ed76640	particle-ai/particle-1:free	-	error
+5147202f	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+5147202f	particle-ai/particle-1:free	particle-ai/particle-1-20261027	STOP
+6117a154	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+6117a154	particle-ai/particle-1:free	-	error
+78d23126	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+78d23126	particle-ai/particle-1:free	particle-ai/particle-1-20261027	STOP
+8f311ab0	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+8f311ab0	particle-ai/particle-1:free	-	error
+c2f7bc31	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+c2f7bc31	particle-ai/particle-1:free	particle-ai/particle-1-20261027	STOP
+d1558697	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+d1558697	particle-ai/particle-1:free	particle-ai/particle-1-20261027	STOP
+dbf2611d	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+dbf2611d	particle-ai/particle-1:free	particle-ai/particle-1-20261027	STOP
+f3c51735	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+f3c51735	nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	STOP
+f3c51735	particle-ai/particle-1:free	particle-ai/particle-1-20261027	STOP

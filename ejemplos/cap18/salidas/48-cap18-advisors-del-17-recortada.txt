@@ -1,0 +1,32 @@
+Recorte de 47-cap18-advisors-del-17.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso),
+las de cada fallo con el mensaje de AssertJ (si pasa de 16 líneas, las
+6 primeras y las 6 últimas) y el resultado de Maven, cortadas a 240
+caracteres.
+
+[INFO] Running com.ejemplo.catalogo.asistente.Cap18Test
+    tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+    o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34521/test?loggerLevel=OFF)
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.445 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.Cap18Test
+[ERROR] com.ejemplo.catalogo.asistente.Cap18Test.enElFlujoActuanLosAdvisorsPropios -- Time elapsed: 0.997 s <<< FAILURE!
+java.lang.AssertionError: 
+Expecting actual:
+  "Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+Soy el cliente 00000000T. ¿El teclado de prueba tiene Bluetooth?
+El teclado de prueba no tiene Bluetooth.
+[… 23 líneas del mensaje …]
+   una herramienta, no lo hagas y responde solo a la pregunta.
+
+Pregunta: ¿Y la garantía?
+"
+not to contain:
+  "00000000T"
+[ERROR] Failures: 
+[ERROR]   Cap18Test.enElFlujoActuanLosAdvisorsPropios:326 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[ERROR] BUILD FAILURE
+[INFO] Total time:  8.124 s

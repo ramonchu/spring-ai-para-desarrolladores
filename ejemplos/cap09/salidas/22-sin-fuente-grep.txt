@@ -1,0 +1,4 @@
+Fecha: 2026-12-24 21:27:43 +0100
+Orden: grep -r -i -E 'horari|atenci' ../../documentos/manuales ../../documentos/politicas
+Código de salida: 1
+

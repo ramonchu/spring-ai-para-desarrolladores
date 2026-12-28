@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 05:24:32 +0100
+Orden: docker image inspect catalogo:0.5 --format '{{json .RootFS.Layers}}' | jq -r '.[]', frente a las de construir-con-compose (diff)
+Código de salida: 0
+
+Las mismas 15 capas.

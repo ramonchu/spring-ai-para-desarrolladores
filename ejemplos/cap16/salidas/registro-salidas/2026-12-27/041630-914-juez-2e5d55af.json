@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:16:30.914+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:2e5d55af6f1c0125c63af333a7ca86a396f0ed8d6e7645a9d301714a75fe687c",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Quién paga el envío de un producto en garantía?\n\n\tResponse:\n\tEl envío del producto en garantía corre a cargo de la tienda, en los dos sentidos.\n\n\tContext:\n\t# Garantía\n\n\t## Cómo se tramita\n\n\tEscribe a garantia@tienda.example con el número de pedido, una\n\tdescripción del fallo y, si se puede, una foto o un vídeo corto en el que\n\tse vea. En dos días laborables te contestamos con una de estas dos\n\tsalidas: una solución que puedes aplicar tú mismo o una etiqueta de envío\n\tpara mandarnos el producto.\n\n\tEl envío del producto en garantía corre a cargo de la tienda, en los dos\n\tsentidos. La reparación o el cambio tardan como mucho quince días desde\n\tque el producto llega al taller.\n\t# Alta de proveedores\n\n\t## Condiciones que pedimos\n\n\tLa garantía mínima es de 24 meses, la misma que exige la política de\n\tgarantía. El proveedor tiene que aceptar las devoluciones de producto\n\tdefectuoso durante toda la garantía, con los portes a su cargo.\n\n\tPagamos las facturas a 60 días desde la fecha de recepción de la\n\tmercancía, por transferencia. No trabajamos con pagos por adelantado\n\tsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n\t2.000 €.\n\t# Garantía\n\n\t## Qué cubre\n\n\tLa garantía cubre cualquier fallo de fabricación o de funcionamiento que\n\taparezca con un uso normal del producto: una tecla que deja de responder,\n\tun píxel muerto en el centro de la pantalla, un auricular que deja de\n\tsonar o un cable que pierde la señal sin haber sufrido daños.\n\n\tDurante la garantía, la tienda repara el producto o lo cambia por otro\n\tigual, sin coste para el cliente. Si ya no quedan unidades del mismo\n\tmodelo, lo cambia por uno de características iguales o superiores o, si\n\tel cliente lo prefiere, le devuelve el dinero.\n\t# Garantía\n\n\t## Garantía de los proveedores\n\n\tLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\n\tal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\n\tcuenta, sin repercutirlo en el precio.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 721,
+  "tokensSalida" : 49,
+  "error" : null
+}

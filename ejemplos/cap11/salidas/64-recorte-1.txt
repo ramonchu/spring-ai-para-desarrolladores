@@ -1,0 +1,40 @@
+Fecha: 2026-12-25 20:19:19 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-7/mensajes -H 'Content-Type: text/plain' -d '¿Cuánto dura la pila del ratón?'
+Conversación: raton-7, turno 1
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 20,1 s
+Peticiones que vio registro.py: 4
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 7,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Mensajes del cuerpo: 1
+    user, 344 caracteres: «Reescribe el último mensaje de esta conversación con un cliente de»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 105 de entrada, 499 de salida (482 de razonamiento); coste: 0
+  Contenido de la respuesta: ¿Cuánto dura la pila del ratón del catálogo?
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,8 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cuánto dura la pila del ratón del catálogo?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 15; coste: 1.5E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 10,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 3596 caracteres: «Responde a la pregunta solo con los fragmentos de los manuales y las»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1075 de entrada, 777 de salida (716 de razonamiento); coste: 0
+  Contenido de la respuesta: {\n  "citas": [\n    {\n      "fuente": "manuales/3-raton.md",\n      "seccion": "Especificaciones"\n    }\n  ],\n  "texto": "Unos 12 meses con un uso de ocho horas al día."\n}
+
+{
+  "texto": "Unos 12 meses con un uso de ocho horas al día.",
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+Fecha: 2026-12-25 21:31:58 +0100
+Orden: { echo 'Da de alta el cable de este correo con 10 euros de rebaja sobre su precio:'; echo; cat ../../documentos/correos/04-cable.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18303/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 25,9 s
+Peticiones que vio registro.py: 2; al modelo de chat (POST /chat/completions), una por vuelta: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 19,1 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 466 caracteres: «Da de alta el cable de este correo con 10 euros de rebaja sobre su precio:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1158 de entrada, 622 de salida (550 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-e3061bba-b0d9-40da-ba3e-19ce7b23f814: proponerAlta {"ficha":{"nombre":"Cable USB-C de 2 metros","precio":-3.8,"iva":"aparte","garantiaMeses":12,"unidades":0}}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 6,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 466 caracteres: «Da de alta el cable de este correo con 10 euros de rebaja sobre su precio:»
+    assistant, 0 caracteres: «»
+      llamada call-e3061bba-b0d9-40da-ba3e-19ce7b23f814: proponerAlta {"ficha":{"nombre":"Cable USB-C de 2 metros","precio":-3.8,"iva":"aparte","garantiaMeses":12,"unidades":0}}
+    tool, 33 caracteres, resultado de call-e3061bba-b0d9-40da-ba3e-19ce7b23f814: «precio: tiene que ser mayor que 0»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1807 de entrada, 506 de salida (446 de razonamiento); coste: 0
+  Contenido de la respuesta: No puedo darlo de alta: 6,20 € menos 10 € de rebaja daría un precio negativo, y el sistema no lo permite.\n\n¿Quieres que lo proponga a 0 € o aplicaste un 10 % de descuento?
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "No puedo darlo de alta: 6,20 € menos 10 € de rebaja daría un precio negativo, y el sistema no lo permite.\n\n¿Quieres que lo proponga a 0 € o aplicaste un 10 % de descuento?",
+  "llamadas": [
+    {
+      "herramienta": "proponerAlta",
+      "argumentos": {
+        "ficha": {
+          "nombre": "Cable USB-C de 2 metros",
+          "precio": -3.8,
+          "iva": "aparte",
+          "garantiaMeses": 12,
+          "unidades": 0
+        }
+      },
+      "resultado": "precio: tiene que ser mayor que 0"
+    }
+  ]
+}

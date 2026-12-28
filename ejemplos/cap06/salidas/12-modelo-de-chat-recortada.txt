@@ -1,0 +1,8 @@
+Recorte de 11-modelo-de-chat.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+2026-12-24T21:16:39.938+01:00 ERROR 68618 --- [catalogo] [           main] o.s.boot.SpringApplication               : Application run failed
+
+com.openai.errors.BadRequestException: 400: Model nvidia/nemotron-3.5-super-vl does not exist
+

@@ -1,0 +1,10 @@
+Fecha: 2026-12-25 21:31:32 +0100
+Del registro de catalogo durante 49-microfono.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-2] Herramienta buscarPorNombre, texto «micrófono»
+INFO [nio-8090-exec-2] Herramienta buscarPorNombre, texto «microfono»
+INFO [nio-8090-exec-2] Herramienta buscarPorNombre, texto «condensador»
+INFO [nio-8090-exec-2] Herramienta proponerAlta, FichaProducto[nombre=Micrófono USB de condensador, precio=56.4, iva=aparte, unidades=10, garantiaMeses=24]

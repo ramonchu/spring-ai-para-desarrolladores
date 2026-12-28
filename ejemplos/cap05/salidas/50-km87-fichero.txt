@@ -1,0 +1,32 @@
+Fecha: 2026-12-24 12:36:52 +0100
+Orden: jq 'def corta: if . and length > 60 then .[0:60] + "…" else . end; .mensajes[].texto |= corta | .formato |= corta' salidas/2026-12-24/123647-544-pregunta-3487c1e3.json
+
+{
+  "fecha": "2026-12-24T12:36:47.544+01:00",
+  "etiqueta": "pregunta",
+  "hashPrompt": "sha256:3487c1e3eccb96854e908914e3398d3256c70be49d88318b6a3ec2ac52b73781",
+  "modeloPedido": "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido": "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado": "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones": {
+    "temperature": 0.0,
+    "maxTokens": null,
+    "seed": 42
+  },
+  "mensajes": [
+    {
+      "tipo": "system",
+      "texto": "Atiendes dudas sobre los productos de catalogo, una tienda d…"
+    },
+    {
+      "tipo": "user",
+      "texto": "¿Qué dice el manual del teclado sobre el KM-87?"
+    }
+  ],
+  "formato": null,
+  "respuesta": "No tengo acceso al manual específico del KM-87. Te recomiendo revisar la caja del producto, la web del fabricante o contactar con soporte de la tienda para obtenerlo.",
+  "motivoParada": "STOP",
+  "tokensEntrada": 61,
+  "tokensSalida": 173,
+  "error": null
+}

@@ -1,0 +1,6 @@
+Fecha: 2026-12-26 10:53:47 +0100
+Del registro de catalogo durante 20-pregunta.txt: todas sus
+líneas, sin la fecha, el proceso ni el hilo, sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+
+INFO c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarProductos, precioMaximo 50.0

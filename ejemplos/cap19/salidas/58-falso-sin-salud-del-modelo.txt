@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 05:24:40 +0100
+Lo que apuntó el proveedor falso (java src/test/java/com/ejemplo/catalogo/asistente/ProveedorFalso.java 18931 429) desde la línea 68
+de su salida: los segundos desde la primera petición que recibió, la petición y lo que
+respondió.
+
+ 138,7 s  POST /v1/chat/completions → 429
+ 139,2 s  POST /v1/chat/completions → 429
+ 140,1 s  POST /v1/chat/completions → 429

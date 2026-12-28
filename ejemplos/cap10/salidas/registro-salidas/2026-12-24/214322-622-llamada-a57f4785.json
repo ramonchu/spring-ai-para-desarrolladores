@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:43:22.622+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:a57f4785d6b7bb89e7416fac8964c3d4149712034747bd95fca0cec0d5455b39",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Puedo usar el ratón sin ocupar un puerto USB?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Puedo conectar un ratón por Bluetooth sin ocupar ningún puerto USB?\n¿Existen ratones que funcionen mediante puertos PS/2 o inalámbricos sin usar USB?\n¿Hay formas de usar un ratón sin ocupar un puerto USB disponible en la computadora?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 122,
+  "tokensSalida" : 387,
+  "error" : null
+}

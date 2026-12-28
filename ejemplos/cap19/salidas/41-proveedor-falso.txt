@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 05:22:13 +0100
+Orden: java src/test/java/com/ejemplo/catalogo/asistente/ProveedorFalso.java 18931 429 (en segundo plano; la primera línea que escribe)
+Código de salida: 0
+
+Proveedor falso en http://127.0.0.1:18931/v1; responde, por orden: 429 (la última se repite).

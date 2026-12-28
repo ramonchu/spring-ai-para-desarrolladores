@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 10:41:10 +0100
+Orden: ./mvnw -q help:evaluate -Dexpression=tomcat.version -DforceStdout; echo; ./mvnw -q help:evaluate -Dexpression=jackson-bom.version -DforceStdout; echo (sin las dos propiedades: pasos/pom-1.xml)
+Código de salida: 0
+
+11.0.30
+3.1.9

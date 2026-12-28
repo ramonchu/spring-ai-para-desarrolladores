@@ -1,0 +1,15 @@
+Fecha: 2026-12-27 04:48:46 +0100
+Orden: unzip -p <jar> META-INF/spring-configuration-metadata.json | jq -r '.properties[] | select(.name | test("observations")) | "\(.name) = \(.defaultValue)"' de spring-ai-autoconfigure-model-chat-observation, -model-chat-client, -model-tool y -vector-store-observation 2.1.1 (los jar de ~/.m2)
+Código de salida: 0
+
+== spring-ai-autoconfigure-model-chat-observation-2.1.1.jar
+spring.ai.chat.observations.include-error-logging = false
+spring.ai.chat.observations.log-completion = false
+spring.ai.chat.observations.log-prompt = false
+== spring-ai-autoconfigure-model-chat-client-2.1.1.jar
+spring.ai.chat.client.observations.log-completion = false
+spring.ai.chat.client.observations.log-prompt = false
+== spring-ai-autoconfigure-model-tool-2.1.1.jar
+spring.ai.tools.observations.include-content = false
+== spring-ai-autoconfigure-vector-store-observation-2.1.1.jar
+spring.ai.vectorstore.observations.log-query-response = false

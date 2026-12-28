@@ -1,0 +1,11 @@
+Fecha: 2026-12-27 04:47:47 +0100
+Orden: diff <RegistroSalidasConfig.java del 16> src/main/java/com/ejemplo/catalogo/asistente/RegistroSalidasConfig.java
+Código de salida: 1
+
+27a28,33
+> 
+>     /** El DNI, el teléfono y el correo, enmascarados en cada ChatClient. */
+>     @Bean
+>     ChatClientBuilderCustomizer conDatosEnmascarados() {
+>         return builder -> builder.defaultAdvisors(new EnmascararDatosAdvisor());
+>     }

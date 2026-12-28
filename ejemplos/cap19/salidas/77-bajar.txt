@@ -1,0 +1,24 @@
+Fecha: 2026-12-27 05:25:18 +0100
+Orden: docker compose -f compose.yaml -f compose-dos-replicas.yaml down -v; rm compose-dos-replicas.yaml
+Código de salida: 0
+
+ Container catalogo-catalogo-1 Stopping 
+ Container catalogo-catalogo-2 Stopping 
+ Container catalogo-catalogo-1 Stopped 
+ Container catalogo-catalogo-1 Removing 
+ Container catalogo-catalogo-2 Stopped 
+ Container catalogo-catalogo-2 Removing 
+ Container catalogo-catalogo-1 Removed 
+ Container catalogo-catalogo-2 Removed 
+ Container catalogo-db-1 Stopping 
+ Container catalogo-db-1 Stopped 
+ Container catalogo-db-1 Removing 
+ Container catalogo-db-1 Removed 
+ Volume catalogo_salidas Removing 
+ Volume catalogo_datos Removing 
+ Network catalogo_bd Removing 
+ Network catalogo_frontal Removing 
+ Volume catalogo_salidas Removed 
+ Volume catalogo_datos Removed 
+ Network catalogo_bd Removed 
+ Network catalogo_frontal Removed 

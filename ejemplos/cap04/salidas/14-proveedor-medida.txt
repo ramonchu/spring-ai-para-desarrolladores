@@ -1,0 +1,38 @@
+Fecha: 2026-12-24 11:47:54 +0100
+Lote: 13-proveedor.jsonl (salida estructurada del proveedor con el esquema de FichaProducto, sin null)
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free; identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Comparación: nombre carácter a carácter; precio redondeado al céntimo;
+iva, unidades y garantiaMeses, el mismo valor.
+
+correo           nombre    precio    iva       unidades  garantiaMeses
+01-webcam.txt    acierto   acierto   acierto   acierto   acierto
+02-hub.txt       acierto   fallo     acierto   acierto   acierto
+03-silla.txt     acierto   acierto   acierto   acierto   acierto
+04-cable.txt     acierto   acierto   acierto   acierto   acierto
+05-altavoz.txt   acierto   inventado inventado acierto   inventado
+06-monitor.txt   acierto   acierto   acierto   acierto   acierto
+07-raton.txt     fallo     fallo     fallo     fallo     inventado
+08-soporte.txt   acierto   inventado inventado acierto   inventado
+09-microfono.txt acierto   acierto   acierto   inventado acierto
+10-lampara.txt   acierto   acierto   acierto   acierto   acierto
+
+Fichas que llegaron: 10 de 10; campos contados: 50.
+Acertados: 37 de 42; fallados: 5 de 42.
+Nulos correctos: 0 de 8; inventados: 8 de 8.
+Fichas enteras: 5 de 10.
+Peticiones al modelo que vio registro.py: 10 para 10 correos.
+
+Lo que no es acierto ni nulo correcto:
+- 02-hub.txt, precio: se esperaba 27.3 y la ficha da 27.0
+- 05-altavoz.txt, precio: se esperaba null y la ficha da 200.0
+- 05-altavoz.txt, iva: se esperaba null y la ficha da "incluido"
+- 05-altavoz.txt, garantiaMeses: se esperaba null y la ficha da 200
+- 07-raton.txt, nombre: se esperaba "Ratón vertical ergonómico" y la ficha da "Teclado inalámbrico compacto"
+- 07-raton.txt, precio: se esperaba 32.9 y la ficha da 41.0
+- 07-raton.txt, iva: se esperaba "aparte" y la ficha da "incluido"
+- 07-raton.txt, unidades: se esperaba 120 y la ficha da 50
+- 07-raton.txt, garantiaMeses: se esperaba null y la ficha da 24
+- 08-soporte.txt, precio: se esperaba null y la ficha da 0.0
+- 08-soporte.txt, iva: se esperaba null y la ficha da "incluido"
+- 08-soporte.txt, garantiaMeses: se esperaba null y la ficha da 0
+- 09-microfono.txt, unidades: se esperaba null y la ficha da 10

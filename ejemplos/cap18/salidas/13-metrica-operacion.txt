@@ -1,0 +1,57 @@
+Fecha: 2026-12-27 04:51:26 +0100
+Orden: curl -s localhost:8090/actuator/metrics/gen_ai.client.operation | jq
+Código de salida: 0
+
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "chat",
+        "embedding"
+      ]
+    },
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free",
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free",
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 3.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 9.342932541
+    },
+    {
+      "statistic": "MAX",
+      "value": 4.074908125
+    }
+  ],
+  "name": "gen_ai.client.operation"
+}

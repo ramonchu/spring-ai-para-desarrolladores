@@ -1,0 +1,10 @@
+Fecha: 2026-12-25 22:59:50 +0100
+Del registro de catalogo durante 06-mixta-13.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-1] Herramienta buscarPorNombre, texto «webcam»
+INFO [nio-8090-exec-1] Herramienta buscarPorNombre, texto «ratón inalámbrico»
+INFO [nio-8090-exec-1] Herramienta consultarProducto, id 3
+INFO [nio-8090-exec-1] Herramienta proponerAlta, FichaProducto[nombre=Webcam Full HD 1080p, precio=45.0, iva=aparte, unidades=60, garantiaMeses=24]

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:47:04.060+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:1c788c436f4cceecdcc7881932060068f9a490430c39dd504ee8591547ca0881",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Puedo devolver unos auriculares que ya he probado?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuáles son mis derechos de devolución por auriculares usados bajo la ley de protección al consumidor?\nPolítica de devolución de auriculares abiertos o probados en comercios físicos y online\nCómo devolver auriculares que ya he probado y solicitar el reembolso: requisitos y pasos",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 124,
+  "tokensSalida" : 651,
+  "error" : null
+}

@@ -1,0 +1,20 @@
+Fecha: 2026-12-24 12:36:43 +0100
+Lotes: 39-fichas-libro.jsonl (nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-super-vl-20261015) y 41-fichas-segundo.jsonl (particle-ai/particle-1:free, particle-ai/particle-1-20261027)
+Casillas: A acierto, F fallo, N nulo correcto, I inventado, - sin ficha;
+en cada celda, el modelo del libro / el segundo modelo.
+
+correo           nombre  precio  iva     unidades  garantiaMeses
+01-webcam.txt    A/A     A/A     A/A     A/A       A/A
+02-hub.txt       A/A     A/A     A/A     A/A       A/A
+03-silla.txt     A/-     A/-     A/-     A/-       A/-
+04-cable.txt     A/A     A/A     A/A     A/A       A/A
+05-altavoz.txt   A/A     N/N     N/N     A/A       N/N
+06-monitor.txt   A/-     A/-     A/-     A/-       A/-
+07-raton.txt     A/A     A/A     A/A     A/A       N/N
+08-soporte.txt   -/-     -/-     -/-     -/-       -/-
+09-microfono.txt A/-     A/-     A/-     N/-       A/-
+10-lampara.txt   A/A     A/A     A/A     A/A       A/A
+
+Campos con ficha de los dos modelos: 30.
+Con el mismo valor: 30; con valores distintos: 0.
+Correos sin ficha de alguno de los dos: 03-silla.txt, 06-monitor.txt, 08-soporte.txt, 09-microfono.txt.

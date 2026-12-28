@@ -1,0 +1,13 @@
+Fecha: 2026-12-26 10:54:52 +0100
+Del registro de asistente-mcp durante 49-renombrada.txt: todas
+sus líneas, sin la fecha, el proceso ni el hilo, sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+
+INFO c.e.asistentemcp.PreguntasController     : Herramientas por MCP: [catalogo_buscarPorNombre, catalogo_buscarProductos, catalogo_consultarProducto, catalogo_listarProductos]
+DEBUG o.s.a.m.tool.DefaultToolCallingManager   : Executing tool call: catalogo_buscarProductos
+ERROR o.s.a.m.m.c.SyncModernMcpToolCallback    : Protocol error while calling tool: buscarProductos
+io.modelcontextprotocol.modern.McpException: Unknown tool: buscarProductos
+	Suppressed: java.lang.Exception: #block terminated with an error
+ERROR o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: io.modelcontextprotocol.modern.McpException: Unknown tool: buscarProducto
+io.modelcontextprotocol.modern.McpException: Unknown tool: buscarProductos
+	Suppressed: java.lang.Exception: #block terminated with an error

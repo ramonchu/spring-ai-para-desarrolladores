@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T21:31:00.562+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:17730cbfe23f06bd516a4807065c08b7d006b580d666d2913814555cd8382253",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta el hub de este correo si no existe ya:\n\nDe: Marta Ruiz <marta.ruiz@conecta-perifericos.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: RE: Hubs USB\n\nBuenas tardes, Lucía:\n\nLe escribo por el Hub USB-C de 7 puertos que nos preguntó. Precio:\n27,30 EUR sin impuestos. Tenemos 80 unidades en almacén y garantía de\nun año.\n\nQuedo a la espera de su pedido.\n\nMarta Ruiz\nDepartamento comercial\nConecta Periféricos\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Llamada a buscarPorNombre: {\"texto\":\"hub\"}",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 1152,
+  "tokensSalida" : 185,
+  "error" : null
+}

@@ -1,0 +1,56 @@
+Fecha: 2026-12-27 04:57:44 +0100
+Orden: diff <LimitePorMinuto.java del 17> src/main/java/com/ejemplo/catalogo/asistente/LimitePorMinuto.java
+Código de salida: 1
+
+12a13,14
+> import org.springframework.ai.chat.client.advisor.api.StreamAdvisor;
+> import org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain;
+14a17,18
+> import reactor.core.publisher.Flux;
+> 
+21a26,27
+>  * Una llamada por partes toma el permiso al empezar y empieza a devolverlo
+>  * cuando acaba el flujo, con la última parte o con un error.
+23c29
+< class LimitePorMinuto implements CallAdvisor {
+---
+> class LimitePorMinuto implements CallAdvisor, StreamAdvisor {
+58,65c64
+<         if (permisos != null) {
+<             if (!permisos.tryAcquire()) {
+<                 esperas.incrementAndGet();
+<                 log.warn("Llamada al modelo en espera: los {} permisos del"
+<                     + " minuto están tomados", porMinuto);
+<                 permisos.acquireUninterruptibly();
+<             }
+<         }
+---
+>         tomar();
+69,71c68,90
+<             if (permisos != null) {
+<                 Thread.ofVirtual().start(this::devolverAlFinalDeLaVentana);
+<             }
+---
+>             devolver();
+>         }
+>     }
+> 
+>     @Override
+>     public Flux<ChatClientResponse> adviseStream(ChatClientRequest llamada,
+>             StreamAdvisorChain cadena) {
+>         tomar();
+>         return cadena.nextStream(llamada).doFinally(fin -> devolver());
+>     }
+> 
+>     private void tomar() {
+>         if (permisos != null && !permisos.tryAcquire()) {
+>             esperas.incrementAndGet();
+>             log.warn("Llamada al modelo en espera: los {} permisos del"
+>                 + " minuto están tomados", porMinuto);
+>             permisos.acquireUninterruptibly();
+>         }
+>     }
+> 
+>     private void devolver() {
+>         if (permisos != null) {
+>             Thread.ofVirtual().start(this::devolverAlFinalDeLaVentana);

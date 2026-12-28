@@ -1,0 +1,112 @@
+Recorte de 21-con-nivel-registro.txt: las dos líneas de SimpleLoggerAdvisor.
+De la respuesta, hasta "results" (la lista que repite "result"), con el
+texto del razonamiento (reasoningContent y las partes "reasoning") cortado a
+60 caracteres con «…».
+OPENROUTER_API_KEY buscada en el registro completo: 0 apariciones.
+Cabecera Authorization buscada en el registro completo: 0 apariciones.
+
+2026-12-24T11:02:58.242+01:00 DEBUG 8966 --- [catalogo] [nio-8081-exec-1] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+', parts=[TextPart[text=Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@9fc6cf6d}, context={}]
+2026-12-24T11:03:02.763+01:00 DEBUG 8966 --- [catalogo] [nio-8081-exec-1] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798106578-zA08KLkIfGJJvBMTq8J8",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 100,
+      "completionTokens" : 270,
+      "totalTokens" : 370,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 270,
+        "prompt_tokens" : 100,
+        "total_tokens" : 370,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 241,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798106578-zA08KLkIfGJJvBMTq8J8",
+        "reasoningContent" : "El usuario quiere una descripción de dos frases para una pá…"
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una pá…",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una pá…",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  …
+}

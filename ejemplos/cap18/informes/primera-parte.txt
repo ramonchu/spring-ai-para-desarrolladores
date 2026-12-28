@@ -1,0 +1,2 @@
+Partes: 7, una cada 200 ms
+Primera parte a 0,21 s; última a 1,46 s

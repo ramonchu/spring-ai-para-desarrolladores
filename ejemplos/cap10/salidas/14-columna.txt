@@ -1,0 +1,17 @@
+Fecha: 2026-12-24 21:31:45 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "\d vector_store"
+Código de salida: 0
+
+                                                Table "public.vector_store"
+  Column   |     Type     | Collation | Nullable |                                 Default                                 
+-----------+--------------+-----------+----------+-------------------------------------------------------------------------
+ id        | uuid         |           | not null | 
+ content   | text         |           |          | 
+ metadata  | json         |           |          | 
+ embedding | vector(1024) |           |          | 
+ texto     | tsvector     |           |          | generated always as (to_tsvector('spanish'::regconfig, content)) stored
+Indexes:
+    "vector_store_pkey" PRIMARY KEY, btree (id)
+    "spring_ai_vector_index" hnsw (embedding vector_cosine_ops)
+    "vector_store_texto" gin (texto)
+

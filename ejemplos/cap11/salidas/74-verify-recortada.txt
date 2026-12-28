@@ -1,0 +1,43 @@
+Recorte de 73-verify.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso)
+y el resultado de Maven, cortadas a 240 caracteres.
+
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+    tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+    o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33557/test?loggerLevel=OFF)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.837 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap07Test
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33558/test?loggerLevel=OFF)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.688 s -- in com.ejemplo.catalogo.asistente.Cap07Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap10Test
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33559/test?loggerLevel=OFF)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.553 s -- in com.ejemplo.catalogo.asistente.Cap10Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.187 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap09Test
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33560/test?loggerLevel=OFF)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.624 s -- in com.ejemplo.catalogo.asistente.Cap09Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap05Test
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33561/test?loggerLevel=OFF)
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.561 s -- in com.ejemplo.catalogo.asistente.Cap05Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap11Test
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33562/test?loggerLevel=OFF)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.882 s -- in com.ejemplo.catalogo.asistente.Cap11Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap08Test
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33563/test?loggerLevel=OFF)
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.264 s -- in com.ejemplo.catalogo.asistente.Cap08Test
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  26.359 s

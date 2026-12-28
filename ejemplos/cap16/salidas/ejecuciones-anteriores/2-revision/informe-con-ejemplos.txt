@@ -1,0 +1,26 @@
+Informe de la evaluación, 2026-12-27 03:08
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free; identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Juez: RelevancyEvaluator con particle-ai/particle-1:free;
+  identificador fechado: particle-ai/particle-1-20261027
+Juego de casos: ../../documentos/casos.json
+
+Fichas: cada campo frente a esperadas.json
+caso     correo           nombre   precio   iva      unidades garantiaMeses
+ficha-01 01-webcam.txt    acierto  acierto  acierto  acierto  acierto
+ficha-02 02-hub.txt       acierto  acierto  acierto  acierto  acierto
+ficha-03 03-silla.txt     acierto  acierto  acierto  acierto  acierto
+ficha-04 04-cable.txt     acierto  acierto  acierto  acierto  acierto
+ficha-05 05-altavoz.txt   acierto  nulo     nulo     acierto  nulo
+ficha-06 06-monitor.txt   acierto  acierto  acierto  acierto  acierto
+ficha-07 07-raton.txt     acierto  acierto  acierto  acierto  nulo
+ficha-08 08-soporte.txt   sin ficha: no pasa la validación
+ficha-09 09-microfono.txt acierto  acierto  acierto  nulo     acierto
+ficha-10 10-lampara.txt   acierto  acierto  acierto  acierto  acierto
+fichas: con ficha 9 de 10; enteras 9 de 10
+fichas: acertados 40 de 40; fallados 0 de 40
+fichas: nulos correctos 5 de 5; inventados 0 de 5
+fichas: nombre acertado en 9
+fichas: precio acertado en 8
+fichas: iva acertado en 8
+fichas: unidades acertado en 8
+fichas: garantiaMeses acertado en 7

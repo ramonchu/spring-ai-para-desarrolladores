@@ -1,0 +1,82 @@
+Fecha: 2026-12-24 21:33:46 +0100
+Fichero: target/medida-recuperacion.txt, el que escribe InformeRecuperacion al acabar
+Cap10RecuperacionTest en 20-medida-hibrida.txt
+
+Medida de la recuperación, 2026-12-24 21:33
+Puesto del primer fragmento recuperado con la frase de cada pregunta
+(topK 5; «-»: no sale entre los 5 primeros)
+
+        vectores       texto     híbrida
+01             1           1           1
+02             1           1           1
+03             1           1           1
+04             2           1           1
+05             1           1           1
+06             1           1           1
+07             1           2           1
+08             1           1           1
+09             1           1           1
+10             1           1           1
+11             1           1           1
+12             1           1           1
+13             1           1           1
+14             1           1           1
+15             2           1           2
+16             1           1           1
+17             2           1           2
+18             1           1           1
+19             2           2           2
+20             1           1           1
+21             1           1           1
+22             1           1           1
+23             1           -           -
+24             1           1           1
+25             1           3           1
+26             1           2           1
+27             1           3           1
+28             1           1           1
+29             1           1           1
+30             1           1           1
+
+1.º     26 de 30    24 de 30    26 de 30
+1-5     30 de 30    29 de 30    29 de 30
+
+vectores: VectorStoreDocumentRetriever, sin umbral;
+    cada búsqueda, una petición al modelo de embeddings
+    30 búsquedas
+texto: RecuperadorTextoCompleto, sin modelo
+    30 búsquedas
+híbrida: RecuperadorHibrido: RRF de 10 candidatos por vectores
+    y 10 por texto completo
+    30 búsquedas
+
+01  ¿El teclado KM-87 funciona por Bluetooth?
+02  ¿Hay que instalar controladores para usar el teclado?
+03  Una tecla del teclado escribe la letra dos veces, ¿qué hago?
+04  ¿Cómo vuelvo el teclado a la configuración de fábrica?
+05  ¿Qué resolución tiene el monitor?
+06  ¿Puedo colgar el monitor en la pared?
+07  La pantalla no encuentra la señal del ordenador, ¿qué hago?
+08  ¿El monitor tiene altavoces?
+09  ¿Cuánto dura la pila del ratón?
+10  ¿Puedo usar el ratón sin ocupar un puerto USB?
+11  ¿Por qué el puntero del ratón se mueve a saltos?
+12  En las videollamadas no me oyen con los auriculares
+13  ¿Se pueden conectar los auriculares al móvil?
+14  ¿Cuánto pesan los auriculares?
+15  ¿El cable HDMI sirve para 4K a 120 hercios?
+16  ¿Cuántos años de garantía tienen los productos?
+17  ¿La garantía cubre que se me caiga el monitor al suelo?
+18  ¿Quién paga el envío de un producto en garantía?
+19  ¿Cuánto tarda la reparación de un producto en garantía?
+20  ¿Cuánto cuesta el envío de un pedido de 30 euros?
+21  ¿Enviáis a Canarias?
+22  El paquete llegó con la caja mojada, ¿qué hago?
+23  ¿Cuánto tarda un pedido en llegar a Mallorca?
+24  ¿Cuántos días tengo para devolver un producto?
+25  ¿Puedo devolver unos auriculares que ya he probado?
+26  ¿Cuándo me devolvéis el dinero de una devolución?
+27  ¿Puedo cambiar un producto por otro en vez del dinero?
+28  ¿Qué datos tiene que traer la oferta de un proveedor?
+29  ¿A cuántos días pagáis las facturas a los proveedores?
+30  ¿Hay que mandar una muestra antes del primer pedido?

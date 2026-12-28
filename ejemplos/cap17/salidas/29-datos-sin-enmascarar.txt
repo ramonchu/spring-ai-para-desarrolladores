@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 04:47:47 +0100
+Orden: de cada dato de correo-proveedor.txt, las peticiones de chat de
+26-correo-sin-enmascarar.txt (líneas 96 a 97 de registro.jsonl) que lo
+llevan, y las salidas de salidas/ del proyecto que guardó
+RegistroSalidasAdvisor en ese paso y lo llevan
+
+«00000000T»: en 1 de 1 peticiones al proveedor; en 1 de 1 salidas del registro de salidas
+«000 000 000»: en 1 de 1 peticiones al proveedor; en 1 de 1 salidas del registro de salidas
+«joan.mas.fundas@correo.example»: en 1 de 1 peticiones al proveedor; en 1 de 1 salidas del registro de salidas
+«[DNI]»: en 0 de 1 peticiones; en 0 de 1 salidas
+«[TELÉFONO]»: en 0 de 1 peticiones; en 0 de 1 salidas
+«[CORREO]»: en 0 de 1 peticiones; en 0 de 1 salidas

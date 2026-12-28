@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:19:18.126+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:3c362de4158579330281325e26a5e4dcf2235ca09cf527e46eb283b71a27a19e",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Hay que mandar una muestra antes del primer pedido?\n\n\tResponse:\n\tSí. Antes del primer pedido se pide una unidad de muestra de cada producto.\n\n\tContext:\n\t# Alta de proveedores\n\n\t## Muestra antes del primer pedido\n\n\tAntes del primer pedido pedimos una unidad de muestra de cada producto.\n\tLa probamos durante al menos una semana con el uso que le daría un\n\tcliente: un teclado se usa para escribir a diario y unos auriculares, en\n\tvideollamadas.\n\n\tSi la muestra no pasa la prueba, el producto no se da de alta y se le\n\texplica al proveedor por qué. La muestra no se devuelve, salvo que el\n\tproveedor lo pida y pague el envío.\n\t# Alta de proveedores\n\n\t## Condiciones que pedimos\n\n\tLa garantía mínima es de 24 meses, la misma que exige la política de\n\tgarantía. El proveedor tiene que aceptar las devoluciones de producto\n\tdefectuoso durante toda la garantía, con los portes a su cargo.\n\n\tPagamos las facturas a 60 días desde la fecha de recepción de la\n\tmercancía, por transferencia. No trabajamos con pagos por adelantado\n\tsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n\t2.000 €.\n\t# Envíos\n\n\t## Paquetes dañados\n\n\tAntes de firmar la entrega, mira el estado de la caja. Si está abollada,\n\tmojada o abierta, firma indicando «caja dañada» o rechaza el paquete.\n\n\tSi el daño aparece al abrirlo, avísanos en las 48 horas siguientes a la\n\tentrega con fotos de la caja y del producto. Pasado ese plazo lo\n\ttratamos como una devolución o como una garantía, no como un daño del\n\ttransporte.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 696,
+  "tokensSalida" : 84,
+  "error" : null
+}

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:41:26.394+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:cf60ae0f310cf4eb0bebcb84e0a4ad512aa58f02d207c4ac186c35e98e73a523",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿El teclado KM-87 funciona por Bluetooth?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿El teclado KM-87 tiene conectividad Bluetooth inalámbrica?\nEspecificaciones técnicas del teclado KM-87: ¿soporta conexión por Bluetooth?\n¿Cómo se empareja el teclado KM-87 mediante Bluetooth y es compatible con dispositivos inalámbricos?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 120,
+  "tokensSalida" : 360,
+  "error" : null
+}

@@ -1,0 +1,317 @@
+Fecha: 2026-12-24 21:23:09 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=medir" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; los fragmentos en tokens de jtokkit y del modelo de embeddings, una petición por fragmento)
+Código de salida: 0
+Peticiones que vio registro.py: 33
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,8 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-87 se conecta con el cable USB-C a USB-A…» (504 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 130; coste: 0.0000013
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Teclado mecánico KM-87\n\n## Especificaciones\n\nEl KM-87 es un teclado sin bloque numérico, de 87…» (644 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 168; coste: 0.00000168
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Teclado mecánico KM-87\n\n## Problemas frecuentes\n\nSi una tecla escribe dos veces la misma letra…» (476 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 126; coste: 0.00000126
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Monitor 27 pulgadas\n\n## Instalación\n\nMonta el pie antes de sacar la pantalla de la caja: encaj…» (501 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 131; coste: 0.00000131
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Monitor 27 pulgadas\n\n## Especificaciones\n\nLa pantalla es de 27 pulgadas, con panel IPS y resol…» (466 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 118; coste: 0.00000118
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Monitor 27 pulgadas\n\n## Problemas frecuentes\n\nSi la pantalla dice «Sin señal», comprueba que e…» (504 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 130; coste: 0.0000013
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Ratón inalámbrico\n\n## Instalación\n\nQuita la tapa de la parte de abajo, pon la pila AA que vien…» (502 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 132; coste: 0.00000132
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 2,4 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Ratón inalámbrico\n\n## Especificaciones\n\nEl ratón funciona con una sola pila AA, que dura unos …» (571 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 145; coste: 0.00000145
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Ratón inalámbrico\n\n## Problemas frecuentes\n\nSi el puntero va a saltos, limpia el sensor de la …» (457 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 120; coste: 0.0000012
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Auriculares con micrófono\n\n## Instalación\n\nLos auriculares se conectan por USB-A o, con el ada…» (518 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 136; coste: 0.00000136
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Auriculares con micrófono\n\n## Especificaciones\n\nSon auriculares cerrados de diadema, con altav…» (459 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 126; coste: 0.00000126
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Auriculares con micrófono\n\n## Problemas frecuentes\n\nSi en la videollamada no te oyen, comprueb…» (493 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 134; coste: 0.00000134
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Cable HDMI\n\n## Instalación\n\nEnchufa un extremo a la salida HDMI del ordenador o de la consola …» (307 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 74; coste: 7.4E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Cable HDMI\n\n## Especificaciones\n\nEl cable mide 2 metros y cumple la norma HDMI 2.1, con un anc…» (452 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 121; coste: 0.00000121
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Cable HDMI\n\n## Problemas frecuentes\n\nSi no hay imagen, desenchufa el cable de los dos lados, v…» (518 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 135; coste: 0.00000135
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Alta de proveedores\n\n## Qué tiene que traer una oferta\n\nCada oferta de un proveedor tiene que …» (478 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 113; coste: 0.00000113
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,4 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Alta de proveedores\n\n## Condiciones que pedimos\n\nLa garantía mínima es de 24 meses, la misma q…» (468 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 107; coste: 0.00000107
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,6 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Alta de proveedores\n\n## Muestra antes del primer pedido\n\nAntes del primer pedido pedimos una u…» (462 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 114; coste: 0.00000114
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Alta de proveedores\n\n## Datos del proveedor\n\nPara dar de alta a un proveedor necesitamos su ra…» (439 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 94; coste: 9.4E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,6 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en los 30 días natura…» (202 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 44; coste: 4.4E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus accesorio…» (439 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 111; coste: 0.00000111
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Devoluciones\n\n## Cómo devolver\n\nPide la devolución en devoluciones@tienda.example con el númer…» (438 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 118; coste: 0.00000118
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,4 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el produc…» (294 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 78; coste: 7.8E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,8 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, dilo al pedir la\nde…» (237 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 58; coste: 5.8E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,4 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Envíos\n\n## Plazos de entrega\n\nLos pedidos hechos antes de las 14:00 de un día laborable salen …» (438 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 113; coste: 0.00000113
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Envíos\n\n## Precio del envío\n\nEl envío es gratis en los pedidos de 50 € o más, IVA incluido. En…» (282 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 76; coste: 7.6E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Envíos\n\n## Seguimiento del pedido\n\nCuando el pedido sale del almacén te llega un correo con el…» (482 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 120; coste: 0.0000012
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Envíos\n\n## Paquetes dañados\n\nAntes de firmar la entrega, mira el estado de la caja. Si está ab…» (393 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 108; coste: 0.00000108
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Garantía\n\n## Qué cubre\n\nLa garantía cubre cualquier fallo de fabricación o de funcionamiento q…» (564 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 131; coste: 0.00000131
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Garantía\n\n## Cuánto dura\n\nTodos los productos tienen tres años de garantía desde el día de la\…» (433 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 100; coste: 0.000001
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Garantía\n\n## Cómo se tramita\n\nEscribe a garantia@tienda.example con el número de pedido, una\n…» (516 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 125; coste: 0.00000125
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Garantía\n\n## Lo que no cubre\n\nLa garantía no cubre los golpes, las caídas, los líquidos derram…» (426 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 113; coste: 0.00000113
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «# Garantía\n\n## Garantía de los proveedores\n\nLa tienda solo da de alta productos cuyo proveedor o…» (227 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 52; coste: 5.2E-7
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+33 fragmentos de 9 documentos (tamaño 400, solape 0)
+  seccion                          fragmento caracteres jtokkit  modelo
+manuales/1-teclado.md
+  Instalación                            1/1        504     152     130
+  Especificaciones                       1/1        644     191     168
+  Problemas frecuentes                   1/1        476     135     126
+manuales/2-monitor.md
+  Instalación                            1/1        501     150     131
+  Especificaciones                       1/1        466     150     118
+  Problemas frecuentes                   1/1        504     156     130
+manuales/3-raton.md
+  Instalación                            1/1        502     155     132
+  Especificaciones                       1/1        571     186     145
+  Problemas frecuentes                   1/1        457     140     120
+manuales/4-auriculares.md
+  Instalación                            1/1        518     150     136
+  Especificaciones                       1/1        459     143     126
+  Problemas frecuentes                   1/1        493     147     134
+manuales/5-cable-hdmi.md
+  Instalación                            1/1        307      87      74
+  Especificaciones                       1/1        452     140     121
+  Problemas frecuentes                   1/1        518     155     135
+politicas/alta-proveedores.md
+  Qué tiene que traer una oferta         1/1        478     128     113
+  Condiciones que pedimos                1/1        468     131     107
+  Muestra antes del primer pedido        1/1        462     122     114
+  Datos del proveedor                    1/1        439     110      94
+politicas/devoluciones.md
+  Plazo para devolver                    1/1        202      52      44
+  Estado del producto                    1/1        439     121     111
+  Cómo devolver                          1/1        438     128     118
+  Reembolso                              1/1        294      87      78
+  Cambios                                1/1        237      66      58
+politicas/envios.md
+  Plazos de entrega                      1/1        438     131     113
+  Precio del envío                       1/1        282      87      76
+  Seguimiento del pedido                 1/1        482     136     120
+  Paquetes dañados                       1/1        393     126     108
+politicas/garantia.md
+  Qué cubre                              1/1        564     154     131
+  Cuánto dura                            1/1        433     118     100
+  Cómo se tramita                        1/1        516     143     125
+  Lo que no cubre                        1/1        426     129     113
+  Garantía de los proveedores            1/1        227      66      52
+Tokens jtokkit (cl100k_base): mínimo 52, máximo 191, media 129,5, total 4272
+Tokens del modelo de embeddings: mínimo 44, máximo 168, media 112,2, total 3701
+Tokens del modelo por cada token de jtokkit: 0,87
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  40.813 s
+[INFO] Finished at: 2026-12-24T21:23:09+01:00
+[INFO] ------------------------------------------------------------------------

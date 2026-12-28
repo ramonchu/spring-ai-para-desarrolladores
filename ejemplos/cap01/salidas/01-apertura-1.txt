@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:05:25 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: ninguno (los del modelo)
+HTTP: 200, en 6,8 s
+
+{
+  "id": "gen-1798103119-a0SbXA0tA77shrcabD6K",
+  "object": "chat.completion",
+  "created": 1798103119,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "No dispongo de esa información; indícame la marca y el modelo del teclado mecánico para consultarte el precio en euros.",
+        "refusal": null,
+        "reasoning": "El usuario pregunta por el precio de un teclado mecánico, pero no ha especificado qué teclado mecánico exactamente (marca, modelo, tienda, etc.). Soy un asistente de IA, no tengo acceso a un catálogo real o precios actualizados en tiempo real, a menos que el usuario me haya proporcionado información previa (que no es el caso en esta conversación).\n\nAdemás, el system prompt dice: \"Atiendes la tienda catalogo. Da siempre el precio en euros.\" Esto sugiere que debo actuar como si atendiera una tienda de catálogo y dar precios en euros, pero no tengo datos específicos del producto.\n\nDado que no tengo información sobre qué teclado mecánico específico ni su precio, debo ser honesto y decir que no tengo esa información, o pedir más detalles. Sin embargo, el usuario pide \"Responde en una frase\".\n\nOpciones:\n1. Inventar un precio (no es ético ni preciso).\n2. Decir que no dispongo de esa información y pedir el modelo.\n3. Suponer que se refiere a un catálogo genérico y dar un rango (también arriesgado).\n\nLo más adecuado es decir que no tengo la información del catálogo específica y pedir el modelo, todo en una frase y mencionando euros si es posible, o simplemente indicar la falta de datos.\n\nPero el system prompt dice \"Da siempre el precio en euros\". Como no tengo el precio, no puedo darlo en euros. Debo indicar que no puedo atender la solicitud sin más detalles.\n\nRespuesta en una frase: \"Lo siento, no dispongo del precio de ese teclado mecánico; indícame la marca y el modelo para consultarlo en euros.\"\n\nO más corta: \"No tengo esa información; indícame el modelo del teclado mecánico para darte el precio en euros.\"\n\nVoy con algo directo y en una frase.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario pregunta por el precio de un teclado mecánico, pero no ha especificado qué teclado mecánico exactamente (marca, modelo, tienda, etc.). Soy un asistente de IA, no tengo acceso a un catálogo real o precios actualizados en tiempo real, a menos que el usuario me haya proporcionado información previa (que no es el caso en esta conversación).\n\nAdemás, el system prompt dice: \"Atiendes la tienda catalogo. Da siempre el precio en euros.\" Esto sugiere que debo actuar como si atendiera una tienda de catálogo y dar precios en euros, pero no tengo datos específicos del producto.\n\nDado que no tengo información sobre qué teclado mecánico específico ni su precio, debo ser honesto y decir que no tengo esa información, o pedir más detalles. Sin embargo, el usuario pide \"Responde en una frase\".\n\nOpciones:\n1. Inventar un precio (no es ético ni preciso).\n2. Decir que no dispongo de esa información y pedir el modelo.\n3. Suponer que se refiere a un catálogo genérico y dar un rango (también arriesgado).\n\nLo más adecuado es decir que no tengo la información del catálogo específica y pedir el modelo, todo en una frase y mencionando euros si es posible, o simplemente indicar la falta de datos.\n\nPero el system prompt dice \"Da siempre el precio en euros\". Como no tengo el precio, no puedo darlo en euros. Debo indicar que no puedo atender la solicitud sin más detalles.\n\nRespuesta en una frase: \"Lo siento, no dispongo del precio de ese teclado mecánico; indícame la marca y el modelo para consultarlo en euros.\"\n\nO más corta: \"No tengo esa información; indícame el modelo del teclado mecánico para darte el precio en euros.\"\n\nVoy con algo directo y en una frase.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 421,
+    "total_tokens": 470,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 391,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

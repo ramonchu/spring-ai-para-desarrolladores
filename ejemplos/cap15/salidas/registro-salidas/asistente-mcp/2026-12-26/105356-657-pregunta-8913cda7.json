@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-26T10:53:56.657+01:00",
+  "etiqueta" : "pregunta",
+  "hashPrompt" : "sha256:8913cda7e6cb4f54ffbc71f62f0c34a7e7975d3db965a3a7d0a92d4b037bb815",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué productos cuestan menos de 50 euros?"
+  } ],
+  "formato" : null,
+  "respuesta" : "No tengo acceso al catálogo ni a los precios actualizados de la tienda. Te recomiendo filtrar por precio en la web o revisar la sección de ofertas. \n\nPor lo general, artículos como ratones básicos, alfombrillas, cables, hubs USB y algunos teclados de entrada suelen costar menos de 50 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 58,
+  "tokensSalida" : 246,
+  "error" : null
+}

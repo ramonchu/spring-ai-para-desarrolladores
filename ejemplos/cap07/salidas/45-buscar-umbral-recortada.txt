@@ -1,0 +1,8 @@
+Recorte de 44-buscar-umbral.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«algo para escribir»
+  topK 5, umbral de similitud 0,82: la búsqueda devuelve 1
+  #  texto                      producto_id    precio  distancia  similitud
+  1  Teclado mecánico                     1   89,90 €     0,1691     0,8309

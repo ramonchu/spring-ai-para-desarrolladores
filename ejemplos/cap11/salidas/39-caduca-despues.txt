@@ -1,0 +1,9 @@
+Fecha: 2026-12-25 20:16:39 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT count(*) FROM ai_session_event WHERE session_id = 'caduca-1'"
+Código de salida: 0
+
+ count 
+-------
+     0
+(1 row)
+

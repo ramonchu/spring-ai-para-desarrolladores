@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 04:52:39 +0100
+Fichero: target/cap18/cardinalidad.txt, el que escribe Cap18Test en
+18-cap18-etiqueta.txt, copiado a informes/cardinalidad-con-etiqueta.txt
+
+Tras 10 preguntas, las etiquetas con más valores:
+  asistente.preguntas · pregunta: 10 valores
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+Tras 20 preguntas, las etiquetas con más valores:
+  asistente.preguntas · pregunta: 20 valores
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+Tras 30 preguntas, las etiquetas con más valores:
+  asistente.preguntas · pregunta: 30 valores
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+Etiquetas con el texto de una pregunta: [asistente.preguntas · pregunta]

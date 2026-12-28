@@ -1,0 +1,30 @@
+Fecha: 2026-12-24 21:28:56 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=¿Quién paga el envío de un producto en garantía?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18375/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 9,2 s
+Peticiones que vio registro.py: 2
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Quién paga el envío de un producto en garantía?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 13; coste: 1.3E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 3458 caracteres: «Responde a la pregunta solo con los fragmentos de los manuales y las»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 975 de entrada, 632 de salida (565 de razonamiento); coste: 0
+  Contenido de la respuesta: {\n  "citas": [\n    {\n      "fuente": "politicas/garantia.md",\n      "seccion": "Cómo se tramita"\n    }\n  ],\n  "texto": "El envío del producto en garantía corre a cargo de la tienda, en los dos sentidos."\n}
+
+{
+  "texto": "El envío del producto en garantía corre a cargo de la tienda, en los dos sentidos.",
+  "citas": [
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Cómo se tramita"
+    }
+  ]
+}

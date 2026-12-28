@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:57:23 +0100
+De salidas/registro.jsonl, por modelo pedido: las peticiones POST de
+todo el guion, los tokens y la suma de usage.cost de cada respuesta, en
+dólares; y la diferencia de usage en https://openrouter.ai/api/v1/key.
+
+nvidia/nemotron-3.5-super-vl:free: 15 peticiones (15 con HTTP 200); tokens: 10185 de entrada, 3946 de salida; usage.cost sumado: 0
+
+usage de la clave: 0.004407319 antes de la primera petición y 0.004407319 al terminar
+Diferencia: 0 dólares

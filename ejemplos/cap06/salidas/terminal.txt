@@ -1,0 +1,52 @@
+Pasos del capítulo 6 en …, 2026-12-24 21:16
+Modelo de embeddings: intfloat/multilingual-e5-large (intfloat/multilingual-e5-large-20251117)
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+catalogo de partida: ejemplos/cap05/catalogo de HEAD (…)
+
+El catalogo del capítulo 5
+01-copia                           guardado
+
+Buscar por palabras
+02-productos                       guardado
+03-productos-escribir              guardado
+
+Pedir un embedding
+04-modelo-embeddings               guardado
+05-origen                          guardado
+06-clave-antes                     guardado
+07-primer-embedding                salida 0
+08-primer-embedding-recortada      guardado
+09-dimensiones                     salida 0
+10-dimensiones-recortada           guardado
+11-modelo-de-chat                  salida 1
+12-modelo-de-chat-recortada        guardado
+
+Distancia y similitud
+13-verify                          salida 0
+14-verify-recortada                guardado
+15-similitud                       salida 0
+16-similitud-recortada             guardado
+17-texto-largo                     salida 0
+18-texto-largo-recortada           guardado
+
+Lo que un embedding no distingue
+19-dos-modelos                     guardado
+20-similitud-otra-vez              salida 0
+21-similitud-otra-vez-recortada    guardado
+22-verify-final                    salida 0
+23-verify-final-recortada          guardado
+
+Lo que ha costado
+24-clave-despues                   guardado
+25-coste                           guardado
+  intfloat/multilingual-e5-large: 9 peticiones (9 con HTTP 200); 1799 tokens; usage.cost sumado: 0.00001799
+  nvidia/nemotron-3.5-super-vl:free: 1 petición (1 con HTTP 400); 0 tokens; usage.cost sumado: 0
+  
+  usage de la clave: 0.002616409 antes de la primera petición y 0.002634399 al terminar
+  Diferencia: 0.00001799 dólares
+Pruebas por defecto: Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+Comparación con ejemplos/cap06/catalogo de HEAD: sin diferencias.
+
+./ejecutar.sh comparar, 2026-12-24 21:54
+Comparación con ejemplos/cap06/catalogo de HEAD: sin diferencias.

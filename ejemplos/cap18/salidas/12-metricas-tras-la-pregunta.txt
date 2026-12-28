@@ -1,0 +1,11 @@
+Fecha: 2026-12-27 04:51:26 +0100
+Orden: curl -s localhost:8090/actuator/metrics | jq '[.names[] | select(test("^(gen_ai|spring\\.ai|db\\.vector)"))]'
+Código de salida: 0
+
+[
+  "db.vector.client.operation",
+  "gen_ai.client.operation",
+  "gen_ai.client.token.usage",
+  "spring.ai.advisor",
+  "spring.ai.chat.client"
+]

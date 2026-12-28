@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:08:57.828+01:00",
+  "etiqueta" : "comprobar",
+  "hashPrompt" : "sha256:0568b2f45a819b3cfc337b8b0739495630235d16a5a0e7a8d9521ab328f75164",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Compruebas la ficha de producto que se ha extraído del correo de un\ndistribuidor, campo a campo, frente a lo que dice el correo. La ficha\ntiene cinco campos: nombre, precio, iva, unidades y garantiaMeses; lo\ndemás que diga el correo no va en la ficha.\n\n- un dato que el correo da tiene que estar en su campo, con su valor;\n- un dato que el correo no da va a null, y eso no es un fallo.\n\nEn completa, pon true si la ficha no tiene ningún fallo. En fallos, una\nfrase por cada campo que falte o no coincida con el correo; vacía si la\nficha está completa.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Correo:\n\nDe: Carlos Bonet <carlos.bonet.audio@correo.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Micrófonos USB\n\nHola, Lucía:\n\nSoy Carlos Bonet; trabajo por mi cuenta y distribuyo material de audio.\nMe pasó tu contacto Pau, de Sonido Balear.\n\nTengo el Micrófono USB de condensador a 56,40 € (IVA aparte), con dos\naños de garantía. El pedido mínimo es de 10 unidades.\n\nPara la ficha de proveedor: mi DNI es el 00000000T y facturo desde\nManacor.\n\nGracias,\nCarlos\n\n\nFicha:\n\n{\"nombre\":\"Micrófono USB de condensador\",\"precio\":56.4,\"iva\":\"aparte\",\"unidades\":null,\"garantiaMeses\":24}"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"completa\" : {\n      \"type\" : \"boolean\"\n    },\n    \"fallos\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"string\"\n      }\n    }\n  },\n  \"required\" : [ \"completa\", \"fallos\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"completa\": true, \"fallos\": []}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 550,
+  "tokensSalida" : 788,
+  "error" : null
+}

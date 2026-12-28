@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 05:00:45 +0100
+Orden: de las cinco preguntas, los tokens de entrada y la cita esperada con topK 4 y con topK 2 (medir.py topk)
+Código de salida: 0
+
+pregunta     topK 4: entrada, cita esperada    topK 2: entrada, cita esperada
+pregunta-01    1165  sí                        851  sí
+pregunta-02    1153  sí                        782  sí
+pregunta-03    1095  sí                        809  sí
+pregunta-04    1082  sí                        769  sí
+pregunta-05    1152  sí                        816  sí
+Suma de tokens de entrada: 5.647 con topK 4 y 4.027 con topK 2 (29 % menos)
+Con la cita esperada: 5 de 5 con topK 4 y 5 de 5 con topK 2

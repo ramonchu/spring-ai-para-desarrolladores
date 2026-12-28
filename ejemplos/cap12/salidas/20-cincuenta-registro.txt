@@ -1,0 +1,44 @@
+Fecha: 2026-12-25 21:00:19 +0100
+Orden: curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -d '¿Qué puedo comprar con 50 euros?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18410/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 4,6 s
+Peticiones que vio registro.py: 3; al modelo de chat (POST /chat/completions), una por vuelta: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,1 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 32 caracteres: «¿Qué puedo comprar con 50 euros?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 728 de entrada, 90 de salida (58 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-e046cada-afa8-49eb-8ce6-d98aae09af57: buscarProductos {"precioMaximo":50}
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 32 caracteres: «¿Qué puedo comprar con 50 euros?»
+    assistant, 0 caracteres: «»
+      llamada call-e046cada-afa8-49eb-8ce6-d98aae09af57: buscarProductos {"precioMaximo":50}
+    tool, 98 caracteres, resultado de call-e046cada-afa8-49eb-8ce6-d98aae09af57: «[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 878 de entrada, 109 de salida (55 de razonamiento); coste: 0
+  Contenido de la respuesta: Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?",
+  "llamadas": [
+    {
+      "herramienta": "buscarProductos",
+      "argumentos": {
+        "precioMaximo": 50
+      }
+    }
+  ]
+}

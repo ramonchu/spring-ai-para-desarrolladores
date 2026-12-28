@@ -1,0 +1,35 @@
+apiVersion: policies.kyverno.io/v1
+kind: ImageValidatingPolicy
+metadata:
+  name: catalogo-firmado
+spec:
+  validationActions: [Deny]
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        operations: ["CREATE", "UPDATE"]
+        resources: ["pods"]
+    namespaceSelector:
+      matchLabels:
+        kubernetes.io/metadata.name: catalogo-pro
+  matchImageReferences:
+    - glob: "registro:5000/catalogo*"
+  credentials:
+    allowInsecureRegistry: true
+  attestors:
+    - name: clave
+      cosign:
+        key:
+          data: |
+            -----BEGIN PUBLIC KEY-----
+            MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOBlSl7i3QS7ywJUs8M+2Afw1NmPP
+            mY6ZpreA/Ot5Fsmm7GxAn/+yqLUddX9aW433HiSV4OzlFJsk7pOD5AnyRw==
+            -----END PUBLIC KEY-----
+        ctlog:
+          insecureIgnoreTlog: true
+  validations:
+    - expression: >-
+        images.containers.map(image,
+          verifyImageSignatures(image, [attestors.clave])).all(e, e > 0)
+      message: la imagen no lleva la firma de la clave de catalogo

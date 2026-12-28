@@ -1,0 +1,81 @@
+Fecha: 2026-12-27 04:58:11 +0100
+Orden: curl -s -g 'localhost:8090/actuator/metrics/spring.ai.chat.client?tag=spring.ai.chat.client.stream:true' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.operation.name:chat' | jq
+
+/actuator/metrics/spring.ai.chat.client?tag=spring.ai.chat.client.stream:true
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "framework"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "chat_client"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "spring_ai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 1.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 18.517070916
+    },
+    {
+      "statistic": "MAX",
+      "value": 18.517070916
+    }
+  ],
+  "name": "spring.ai.chat.client"
+}
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 1177.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+

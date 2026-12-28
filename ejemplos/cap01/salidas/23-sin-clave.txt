@@ -1,0 +1,14 @@
+Fecha: 2026-12-24 10:07:08 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/primera.json
+Clave: ninguna (sin la cabecera Authorization)
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: ninguno (los del modelo)
+HTTP: 401, en 0,1 s
+
+{
+  "error": {
+    "message": "No cookie auth credentials found",
+    "code": 401
+  }
+}

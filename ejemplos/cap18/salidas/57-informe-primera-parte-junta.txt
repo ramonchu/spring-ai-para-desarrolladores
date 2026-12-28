@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 04:57:44 +0100
+Fichero: target/cap18/primera-parte.txt, el que escribe Cap18Test en
+55-cap18-junta.txt, copiado a informes/primera-parte-junta.txt
+
+Partes: 7, una cada 200 ms
+Primera parte a 1,76 s; última a 1,76 s

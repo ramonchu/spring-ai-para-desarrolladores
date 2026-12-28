@@ -1,0 +1,14 @@
+Fecha: 2026-12-24 21:20:29 +0100
+Orden: curl -s https://openrouter.ai/api/v1/embeddings -H "Authorization: Bearer $OPENROUTER_API_KEY" -H 'Content-Type: application/json' -d '{"model": "intfloat/multilingual-e5-large", "input": "algo para escribir"}' | jq -c '.data[0].embedding' > pregunta.txt; y de pregunta.txt, jq length y sus primeros 80 caracteres (por http://127.0.0.1:18920/api/v1, registro.py)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,6 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: ninguna
+  Textos del cuerpo: 1
+    «algo para escribir»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 5; coste: 5E-8
+
+1024
+[0.016242925077676773,-0.00997394323348999,-0.003472055308520794,-0.045187164098…

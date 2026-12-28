@@ -1,0 +1,5 @@
+Fecha: 2026-12-24 11:02:52 +0100
+Orden: grep -c SimpleLoggerAdvisor <registro de catalogo del paso anterior>
+Entorno: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18285/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); SERVER_PORT=8081
+
+0

@@ -1,0 +1,133 @@
+Fecha: 2026-12-25 20:18:52 +0100
+Fichero: salidas/2026-12-25/201846-508-conversacion-a6b05ba7.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-25/201846-508-conversacion-a6b05ba7.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 1293 de entrada, 417 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 31 caracteres
+¿Cuánto dura la pila del ratón?
+--- assistant, 168 caracteres
+{
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ],
+  "texto": "Unos 12 meses con un uso de ocho horas al día."
+}
+--- user, 32 caracteres
+¿Y cómo sé que se está acabando?
+--- assistant, 216 caracteres
+{
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ],
+  "texto": "Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo."
+}
+--- user, 15 caracteres
+¿Y la garantía?
+--- assistant, 571 caracteres
+{
+  "citas": [
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Cuánto dura"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Qué cubre"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Lo que no cubre"
+    }
+  ],
+  "texto": "Todos los productos tienen tres años de garantía desde el día de la entrega. Cubre fallos de fabricación o de funcionamiento con uso normal, y la tienda repara o cambia el producto sin coste. No cubre golpes, caídas, líquidos derramados ni desgaste normal, como la pila del ratón."
+}
+--- user, 2188 caracteres
+Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/3-raton.md
+Sección: Especificaciones
+
+# Ratón inalámbrico
+
+## Especificaciones
+
+El ratón funciona con una sola pila AA, que dura unos 12 meses con un uso
+de ocho horas al día. Cuando le queda poca carga, la luz de arriba se pone
+roja durante unos segundos al encenderlo.
+
+El sensor óptico tiene tres sensibilidades, 800, 1.200 y 1.600 puntos por
+pulgada, que se cambian con el botón de debajo de la rueda. Los botones
+son silenciosos y el ratón pesa 85 gramos con la pila puesta. Es
+simétrico y sirve para zurdos.
+
+El receptor USB trabaja en la banda de 2,4 gigahercios y llega hasta 10
+metros sin obstáculos.
+
+Fuente: manuales/3-raton.md
+Sección: Instalación
+
+# Ratón inalámbrico
+
+## Instalación
+
+Quita la tapa de la parte de abajo, pon la pila AA que viene en la caja y
+saca el receptor USB de su hueco. Enchufa el receptor al ordenador y
+enciende el ratón con el interruptor de abajo: se empareja solo, sin
+instalar nada.
+
+Si prefieres no ocupar un puerto USB, el ratón también se conecta por
+Bluetooth. Mantén pulsado el botón de debajo de la rueda durante tres
+segundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de
+Bluetooth del ordenador.
+
+Fuente: manuales/3-raton.md
+Sección: Problemas frecuentes
+
+# Ratón inalámbrico
+
+## Problemas frecuentes
+
+Si el puntero va a saltos, limpia el sensor de la parte de abajo y no
+uses el ratón sobre cristal o superficies brillantes. Si el receptor está
+detrás de la torre del ordenador, acércalo con un alargador USB.
+
+Si el ratón no responde al volver de una pausa, muévelo o pulsa un botón:
+se duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin
+responder, cambia la pila y vuelve a enchufar el receptor.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Y cuánto pesa?
+
+--- formato, 907 caracteres
+Your response should be in JSON format.
+Do not include any explanations, only pr
+--- respuesta
+{
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ],
+  "texto": "85 gramos con la pila puesta."
+}

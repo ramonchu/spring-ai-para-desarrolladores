@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:26:26 +0100
+Orden: kubectl -n catalogo port-forward svc/catalogo 18080:80 (en segundo plano; lo que escribe al empezar)
+Código de salida: 0
+
+Forwarding from 127.0.0.1:18080 -> 8080
+Forwarding from [::1]:18080 -> 8080

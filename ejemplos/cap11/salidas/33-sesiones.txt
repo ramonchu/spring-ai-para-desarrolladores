@@ -1,0 +1,9 @@
+Fecha: 2026-12-25 20:15:50 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT id, created_at, expires_at, event_version FROM ai_session ORDER BY created_at"
+Código de salida: 0
+
+   id    |         created_at         |         expires_at         | event_version 
+---------+----------------------------+----------------------------+---------------
+ raton-4 | 2026-12-25 19:15:28.480835 | 2027-02-23 19:15:28.480835 |             8
+(1 row)
+

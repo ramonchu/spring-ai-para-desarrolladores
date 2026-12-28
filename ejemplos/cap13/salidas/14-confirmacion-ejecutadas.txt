@@ -1,0 +1,7 @@
+Fecha: 2026-12-25 21:30:15 +0100
+Del registro de catalogo durante 13-confirmacion.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-1] Herramienta buscarPorNombre, texto «webcam»

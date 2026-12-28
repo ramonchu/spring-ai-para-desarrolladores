@@ -1,0 +1,22 @@
+Fecha: 2026-12-27 04:59:23 +0100
+Fichero: target/cap18/por-partes.txt, el que escribe Cap18Test en
+68-cap18.txt, copiado a informes/por-partes.txt
+
+Content-Type: text/event-stream
+Eventos: 7
+Cuerpo:
+data: El 
+
+data: teclado 
+
+data: de 
+
+data: prueba 
+
+data: no 
+
+data: tiene 
+
+data: Bluetooth.
+
+

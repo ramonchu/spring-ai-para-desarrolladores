@@ -1,0 +1,9 @@
+Fecha: 2026-12-25 23:00:08 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT left(id::text, 8) AS id, nombre, precio, iva, unidades, garantia_meses, solicitante, estado, producto_id FROM alta_pendiente ORDER BY creada"
+Código de salida: 0
+
+    id    |        nombre        | precio |  iva   | unidades | garantia_meses | solicitante  |  estado   | producto_id 
+----------+----------------------+--------+--------+----------+----------------+--------------+-----------+-------------
+ 20fa0d02 | Webcam Full HD 1080p |     45 | aparte |       60 |             24 | lucia.ferrer | pendiente |            
+(1 row)
+

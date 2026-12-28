@@ -1,0 +1,134 @@
+Fecha: 2026-12-27 14:22:59 +0100
+Orden: los dos bloques de sql, con psql en la base de desarrollo: el primero en una base vacía, «chuleta»; las consultas, en catalogo, con el vector de la pregunta del proveedor falso
+
+CREATE DATABASE
+CREATE EXTENSION
+CREATE TABLE
+CREATE INDEX
+ALTER TABLE
+CREATE INDEX
+INSERT 0 2
+docker compose -f compose-desarrollo.yaml exec -T db psql -U catalogo \
+  -v pregunta="$(cat pregunta.txt)" -f - < consultas.sql
+                                  content                                  | distancia 
+---------------------------------------------------------------------------+-----------
+ # Garantía                                                               +|    0.0000
+                                                                          +| 
+ ## Cuánto dura                                                           +| 
+                                                                          +| 
+ Todos los productos tienen tres años de garantía desde el día de la      +| 
+ entrega, también los que se compran rebajados. La fecha que cuenta es la +| 
+ del albarán de entrega, no la del pedido.                                +| 
+                                                                          +| 
+ Un producto reparado o cambiado dentro de la garantía no empieza una     +| 
+ garantía nueva: sigue con la del producto original, y si a esta le quedan+| 
+ menos de seis meses, se amplía hasta completar seis meses desde la       +| 
+ reparación.                                                               | 
+ # Garantía                                                               +|    0.0000
+                                                                          +| 
+ ## Qué cubre                                                             +| 
+                                                                          +| 
+ La garantía cubre cualquier fallo de fabricación o de funcionamiento que +| 
+ aparezca con un uso normal del producto: una tecla que deja de responder,+| 
+ un píxel muerto en el centro de la pantalla, un auricular que deja de    +| 
+ sonar o un cable que pierde la señal sin haber sufrido daños.            +| 
+                                                                          +| 
+ Durante la garantía, la tienda repara el producto o lo cambia por otro   +| 
+ igual, sin coste para el cliente. Si ya no quedan unidades del mismo     +| 
+ modelo, lo cambia por uno de características iguales o superiores o, si  +| 
+ el cliente lo prefiere, le devuelve el dinero.                            | 
+ # Envíos                                                                 +|    0.0000
+                                                                          +| 
+ ## Paquetes dañados                                                      +| 
+                                                                          +| 
+ Antes de firmar la entrega, mira el estado de la caja. Si está abollada, +| 
+ mojada o abierta, firma indicando «caja dañada» o rechaza el paquete.    +| 
+                                                                          +| 
+ Si el daño aparece al abrirlo, avísanos en las 48 horas siguientes a la  +| 
+ entrega con fotos de la caja y del producto. Pasado ese plazo lo         +| 
+ tratamos como una devolución o como una garantía, no como un daño del    +| 
+ transporte.                                                               | 
+ # Envíos                                                                 +|    0.0000
+                                                                          +| 
+ ## Seguimiento del pedido                                                +| 
+                                                                          +| 
+ Cuando el pedido sale del almacén te llega un correo con el número de    +| 
+ seguimiento y el enlace para ver por dónde va. Si en dos días laborables +| 
+ el seguimiento no se ha movido, escribe a envios@tienda.example con el   +| 
+ número de pedido.                                                        +| 
+                                                                          +| 
+ El repartidor hace dos intentos de entrega. Si los dos fallan, el paquete+| 
+ queda siete días en un punto de recogida cercano y después vuelve a la   +| 
+ tienda, que devuelve el importe del pedido sin el precio del envío.       | 
+ # Envíos                                                                 +|    0.0000
+                                                                          +| 
+ ## Precio del envío                                                      +| 
+                                                                          +| 
+ El envío es gratis en los pedidos de 50 € o más, IVA incluido. En los de +| 
+ menos, cuesta 4,90 €, sea cual sea el peso o el número de productos.     +| 
+                                                                          +| 
+ Un pedido que se divide en varios paquetes porque algún producto sale de +| 
+ otro almacén se cobra una sola vez.                                       | 
+(5 rows)
+
+                                  content                                   |    rango    
+----------------------------------------------------------------------------+-------------
+ # Ratón inalámbrico                                                       +| 0.079368256
+                                                                           +| 
+ ## Especificaciones                                                       +| 
+                                                                           +| 
+ El ratón funciona con una sola pila AA, que dura unos 12 meses con un uso +| 
+ de ocho horas al día. Cuando le queda poca carga, la luz de arriba se pone+| 
+ roja durante unos segundos al encenderlo.                                 +| 
+                                                                           +| 
+ El sensor óptico tiene tres sensibilidades, 800, 1.200 y 1.600 puntos por +| 
+ pulgada, que se cambian con el botón de debajo de la rueda. Los botones   +| 
+ son silenciosos y el ratón pesa 85 gramos con la pila puesta. Es          +| 
+ simétrico y sirve para zurdos.                                            +| 
+                                                                           +| 
+ El receptor USB trabaja en la banda de 2,4 gigahercios y llega hasta 10   +| 
+ metros sin obstáculos.                                                     | 
+ # Ratón inalámbrico                                                       +| 0.079368256
+                                                                           +| 
+ ## Problemas frecuentes                                                   +| 
+                                                                           +| 
+ Si el puntero va a saltos, limpia el sensor de la parte de abajo y no     +| 
+ uses el ratón sobre cristal o superficies brillantes. Si el receptor está +| 
+ detrás de la torre del ordenador, acércalo con un alargador USB.          +| 
+                                                                           +| 
+ Si el ratón no responde al volver de una pausa, muévelo o pulsa un botón: +| 
+ se duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin      +| 
+ responder, cambia la pila y vuelve a enchufar el receptor.                 | 
+ # Ratón inalámbrico                                                       +|  0.07176917
+                                                                           +| 
+ ## Instalación                                                            +| 
+                                                                           +| 
+ Quita la tapa de la parte de abajo, pon la pila AA que viene en la caja y +| 
+ saca el receptor USB de su hueco. Enchufa el receptor al ordenador y      +| 
+ enciende el ratón con el interruptor de abajo: se empareja solo, sin      +| 
+ instalar nada.                                                            +| 
+                                                                           +| 
+ Si prefieres no ocupar un puerto USB, el ratón también se conecta por     +| 
+ Bluetooth. Mantén pulsado el botón de debajo de la rueda durante tres     +| 
+ segundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de  +| 
+ Bluetooth del ordenador.                                                   | 
+ # Garantía                                                                +|  0.06079271
+                                                                           +| 
+ ## Lo que no cubre                                                        +| 
+                                                                           +| 
+ La garantía no cubre los golpes, las caídas, los líquidos derramados ni   +| 
+ el desgaste normal de las piezas que se gastan con el uso, como las       +| 
+ almohadillas de los auriculares o la pila del ratón. Tampoco cubre un     +| 
+ producto abierto o reparado por alguien que no sea la tienda.             +| 
+                                                                           +| 
+ Un cable doblado o pisado hasta romperse no es un fallo de fabricación,   +| 
+ aunque deje de funcionar dentro de los tres años.                          | 
+ La pila del ratón dura 12 meses                                            |  0.06079271
+(5 rows)
+
+ coseno |        l2        | interno 
+--------+------------------+---------
+      0 | 2.23606797749979 |     -10
+(1 row)
+
+DROP DATABASE

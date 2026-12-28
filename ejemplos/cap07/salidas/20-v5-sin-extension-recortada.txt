@@ -1,0 +1,115 @@
+Recorte de 19-v5-sin-extension.txt: el registro de Spring Boot sin la
+fecha, el proceso ni el hilo de cada línea, sin el dibujo de arranque,
+sin las líneas de Maven (salvo BUILD FAILURE), sin las de la pila de
+llamadas que empiezan por «at » y sin los pasos de la construcción de
+la imagen (las líneas que empiezan por #), cortadas a 240 caracteres.
+
+INFO c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 71442 (…/catalogo/target/classes started by … in …/catalogo)
+INFO c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/catalogo/compose-desarrollo.yaml
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Starting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Started 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Waiting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Healthy 
+INFO .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+INFO .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 1 JDBC repository interface.
+INFO o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+INFO o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+INFO o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+INFO b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 665 ms
+INFO org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:33382/catalogo?ApplicationName=catalogo (PostgreSQL 18.7)
+INFO o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.017s)
+INFO o.f.core.internal.command.DbMigrate      : Current version of schema "public": 4
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+ERROR o.f.core.internal.command.DbMigrate      : Migration of schema "public" to version "5 - vectores" failed! Changes successfully rolled back.
+WARN ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'productoContr
+INFO o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+INFO .s.b.a.l.ConditionEvaluationReportLogger : 
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+ERROR o.s.boot.SpringApplication               : Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'productoController' defined in file […/catalogo/target/classes/com/ejemplo/catalogo/ProductoController.class]: Unsatisfied dependency expressed
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'productoRepository' defined in com.ejemplo.catalogo.ProductoRepository defined in @EnableJdbcRepositories declared on DataJdbcRepositoriesReg
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jdbcAggregateTemplate' defined in class path resource [org/springframework/boot/data/jdbc/autoconfigure/DataJdbcRepositoriesAutoConf
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jdbcMappingContext' defined in class path resource [org/springframework/boot/data/jdbc/autoconfigure/DataJdbcRepositoriesAutoConfigu
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jdbcCustomConversions' defined in class path resource [org/springframework/boot/data/jdbc/autoconfigure/DataJdbcRepositoriesAutoConfiguration
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.data.jdbc.core.convert.JdbcCustomConversions]: Factory method 'jdbcCustomConversions' threw exception with message: Error creating b
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jdbcDialect' defined in class path resource [org/springframework/boot/data/jdbc/autoconfigure/DataJdbcRepositoriesAutoConfiguration$
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'namedParameterJdbcTemplate' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/NamedParameterJdbcTemplateConfigurati
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'flywayInitializer' defined in class path resource [org/springframework/boot/flyway/autoconfigure/FlywayAutoConfiguration$FlywayConfiguration.
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.flywaydb.core.internal.exception.FlywayMigrateException: Failed to execute script V5__vectores.sql
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.flywaydb.core.internal.sqlscript.FlywaySqlScriptException: Failed to execute script V5__vectores.sql
+-----------------------------------------
+SQL State  : 42704
+Error Code : 0
+Message    : ERROR: type "vector" does not exist
+  Position: 115
+Location   : db/migration/V5__vectores.sql (…/catalogo/target/classes/db/migration/V5__vectores.sql)
+Line       : 1
+Statement  : Run Flyway with -X option to see the actual statement causing the problem
+Caused by: org.postgresql.util.PSQLException: ERROR: type "vector" does not exist
+  Position: 115
+[ERROR] BUILD FAILURE

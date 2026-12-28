@@ -1,0 +1,167 @@
+Fecha: 2026-12-24 21:27:04 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=--asistente.vectores.top-k=6 buscar '¿Qué dice el manual del teclado sobre el KM-87?' '¿El teclado KM-87 funciona por Bluetooth?' '¿Quién paga el envío de un producto en garantía?' '¿Cuánto cuesta el envío de un pedido de 30 euros?' '¿Cuál es el horario de atención al cliente?' '¿El KM-78 tiene Bluetooth?'" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18375/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; las distancias de las preguntas del capítulo, con topK 6)
+Código de salida: 0
+Peticiones que vio registro.py: 6
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,3 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Qué dice el manual del teclado sobre el KM-87?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 15; coste: 1.5E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿El teclado KM-87 funciona por Bluetooth?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 12; coste: 1.2E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Quién paga el envío de un producto en garantía?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 13; coste: 1.3E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,7 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cuánto cuesta el envío de un pedido de 30 euros?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 17; coste: 1.7E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cuál es el horario de atención al cliente?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 12; coste: 1.2E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿El KM-78 tiene Bluetooth?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 10; coste: 1E-7
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 23 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap09/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 11 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+«¿Qué dice el manual del teclado sobre el KM-87?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1125  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1214  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,1574  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,1986  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  5      0,2108  manuales/2-monitor.md · Instalación
+     «Monta el pie antes de sacar la pantalla de la caja: encaja la base en …»
+  6      0,2144  manuales/2-monitor.md · Problemas frecuentes
+     «Si la pantalla dice «Sin señal», comprueba que el cable está bien enca…»
+«¿El teclado KM-87 funciona por Bluetooth?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1082  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1281  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,1580  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,1821  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  5      0,1876  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»
+  6      0,1884  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿Quién paga el envío de un producto en garantía?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1395  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  2      0,1575  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+  3      0,1596  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,1631  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  5      0,1647  politicas/envios.md · Paquetes dañados
+     «Antes de firmar la entrega, mira el estado de la caja. Si está abollad…»
+  6      0,1665  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+«¿Cuánto cuesta el envío de un pedido de 30 euros?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1360  politicas/envios.md · Precio del envío
+     «El envío es gratis en los pedidos de 50 € o más, IVA incluido. En los …»
+  2      0,1651  politicas/envios.md · Plazos de entrega
+     «Los pedidos hechos antes de las 14:00 de un día laborable salen ese mi…»
+  3      0,1652  politicas/devoluciones.md · Reembolso
+     «Devolvemos el dinero en los 14 días siguientes a recibir el producto e…»
+  4      0,1673  politicas/devoluciones.md · Plazo para devolver
+     «Puedes devolver cualquier producto en los 30 días naturales siguientes…»
+  5      0,1710  politicas/envios.md · Seguimiento del pedido
+     «Cuando el pedido sale del almacén te llega un correo con el número de …»
+  6      0,1746  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+«¿Cuál es el horario de atención al cliente?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,2035  politicas/envios.md · Plazos de entrega
+     «Los pedidos hechos antes de las 14:00 de un día laborable salen ese mi…»
+  2      0,2076  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  3      0,2108  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,2114  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+  5      0,2126  politicas/devoluciones.md · Reembolso
+     «Devolvemos el dinero en los 14 días siguientes a recibir el producto e…»
+  6      0,2129  politicas/envios.md · Seguimiento del pedido
+     «Cuando el pedido sale del almacén te llega un correo con el número de …»
+«¿El KM-78 tiene Bluetooth?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1366  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1695  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,2014  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,2025  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+  5      0,2052  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  6      0,2094  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.496 s
+[INFO] Finished at: 2026-12-24T21:27:04+01:00
+[INFO] ------------------------------------------------------------------------

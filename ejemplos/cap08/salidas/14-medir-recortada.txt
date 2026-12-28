@@ -1,0 +1,51 @@
+Recorte de 13-medir.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+33 fragmentos de 9 documentos (tamaño 400, solape 0)
+  seccion                          fragmento caracteres jtokkit  modelo
+manuales/1-teclado.md
+  Instalación                            1/1        504     152     130
+  Especificaciones                       1/1        644     191     168
+  Problemas frecuentes                   1/1        476     135     126
+manuales/2-monitor.md
+  Instalación                            1/1        501     150     131
+  Especificaciones                       1/1        466     150     118
+  Problemas frecuentes                   1/1        504     156     130
+manuales/3-raton.md
+  Instalación                            1/1        502     155     132
+  Especificaciones                       1/1        571     186     145
+  Problemas frecuentes                   1/1        457     140     120
+manuales/4-auriculares.md
+  Instalación                            1/1        518     150     136
+  Especificaciones                       1/1        459     143     126
+  Problemas frecuentes                   1/1        493     147     134
+manuales/5-cable-hdmi.md
+  Instalación                            1/1        307      87      74
+  Especificaciones                       1/1        452     140     121
+  Problemas frecuentes                   1/1        518     155     135
+politicas/alta-proveedores.md
+  Qué tiene que traer una oferta         1/1        478     128     113
+  Condiciones que pedimos                1/1        468     131     107
+  Muestra antes del primer pedido        1/1        462     122     114
+  Datos del proveedor                    1/1        439     110      94
+politicas/devoluciones.md
+  Plazo para devolver                    1/1        202      52      44
+  Estado del producto                    1/1        439     121     111
+  Cómo devolver                          1/1        438     128     118
+  Reembolso                              1/1        294      87      78
+  Cambios                                1/1        237      66      58
+politicas/envios.md
+  Plazos de entrega                      1/1        438     131     113
+  Precio del envío                       1/1        282      87      76
+  Seguimiento del pedido                 1/1        482     136     120
+  Paquetes dañados                       1/1        393     126     108
+politicas/garantia.md
+  Qué cubre                              1/1        564     154     131
+  Cuánto dura                            1/1        433     118     100
+  Cómo se tramita                        1/1        516     143     125
+  Lo que no cubre                        1/1        426     129     113
+  Garantía de los proveedores            1/1        227      66      52
+Tokens jtokkit (cl100k_base): mínimo 52, máximo 191, media 129,5, total 4272
+Tokens del modelo de embeddings: mínimo 44, máximo 168, media 112,2, total 3701
+Tokens del modelo por cada token de jtokkit: 0,87

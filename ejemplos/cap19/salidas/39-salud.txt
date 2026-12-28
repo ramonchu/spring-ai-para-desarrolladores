@@ -1,0 +1,13 @@
+Fecha: 2026-12-27 05:22:12 +0100
+Orden: curl -s localhost:18090/actuator/health | jq; curl -s localhost:18090/actuator/health/liveness; curl -s localhost:18090/actuator/health/readiness
+Código de salida: 0
+
+{
+  "groups": [
+    "liveness",
+    "readiness"
+  ],
+  "status": "UP"
+}
+{"status":"UP"}
+{"status":"UP"}

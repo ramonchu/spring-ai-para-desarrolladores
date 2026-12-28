@@ -1,0 +1,91 @@
+Pasos del capítulo 7 en …, 2026-12-24 21:17
+Modelo de embeddings: intfloat/multilingual-e5-large (intfloat/multilingual-e5-large-20251117)
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap06/catalogo de HEAD (…)
+Etiquetas antes del guion: catalogo:0.2 no, postgres:18 si, testcontainers/ryuk:0.14.0 si
+
+El catalogo del capítulo 6
+01-copia                           guardado
+
+De H2 a PostgreSQL con pgvector
+02-compose-heredado                no arranca
+03-compose-heredado-recortada      guardado
+04-compose-heredado-contrasena     no arranca
+05-compose-heredado-contrasena-recortada guardado
+06-compose-heredado-limpiar        salida 0
+07-imagenes-heredado               guardado
+08-postgres18                      arranca
+09-postgres18-recortada            guardado
+10-productos                       salida 0
+11-postgres18-ps                   salida 0
+12-postgres18-extension            salida 1
+13-pgvector-sin-etiqueta           no arranca
+14-pgvector-sin-etiqueta-recortada guardado
+15-pgvector                        arranca
+16-pgvector-recortada              guardado
+17-pgvector-extension              salida 0
+18-parada                          salida 0
+
+La tabla del almacén, con Flyway
+19-v5-sin-extension                no arranca
+20-v5-sin-extension-recortada      guardado
+21-v5                              arranca
+22-v5-recortada                    guardado
+23-dimensiones                     no arranca
+24-dimensiones-recortada           guardado
+25-validacion                      no arranca
+26-validacion-recortada            guardado
+27-initialize-schema               arranca
+28-initialize-schema-recortada     guardado
+29-extensiones                     salida 0
+30-quitar-extensiones              salida 0
+
+Guardar y buscar con el VectorStore
+31-clave-antes                     salida 0
+32-guardar                         salida 0
+33-guardar-recortada               guardado
+34-buscar                          salida 0
+35-buscar-recortada                guardado
+36-levantar                        salida 0
+37-vaciar                          salida 0
+38-guardar-sin-metadatos           salida 0
+39-guardar-sin-metadatos-recortada guardado
+40-buscar-sin-metadatos            salida 0
+41-buscar-sin-metadatos-recortada  guardado
+42-buscar-topk                     salida 0
+43-buscar-topk-recortada           guardado
+44-buscar-umbral                   salida 0
+45-buscar-umbral-recortada         guardado
+
+Lo mismo en SQL
+46-tabla                           salida 0
+47-filas                           salida 0
+48-vector-pregunta                 salida 0
+49-busqueda-sql                    salida 0
+50-explain                         salida 0
+51-borrar-contenedor               salida 0
+52-buscar-tras-borrar              salida 0
+53-buscar-tras-borrar-recortada    guardado
+
+Probar con Testcontainers
+54-verify-sin-base                 salida 1
+55-verify-sin-base-recortada       guardado
+56-verify                          salida 0
+57-verify-recortada                guardado
+58-manual                          salida 0
+59-manual-recortada                guardado
+60-verify-final                    salida 0
+61-verify-final-recortada          guardado
+
+Lo que ha costado
+62-clave-despues                   salida 0
+63-coste                           guardado
+  intfloat/multilingual-e5-large: 11 peticiones (11 con HTTP 200); 618 tokens; usage.cost sumado: 0.00000618
+  
+  usage de la clave: 0.002634399 antes de la primera petición y 0.002640579 al terminar
+  Diferencia: 0.00000618 dólares
+Pruebas por defecto: Tests run: 20, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap07/catalogo de HEAD: sin diferencias.

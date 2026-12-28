@@ -1,0 +1,5 @@
+Fecha: 2026-12-25 21:02:41 +0100
+Del registro de catalogo durante 47-webcam.txt, las líneas de
+HerramientasCatalogo (grep HerramientasCatalogo), con el hilo entre
+corchetes y sin la fecha, el proceso ni el nombre de la clase.
+

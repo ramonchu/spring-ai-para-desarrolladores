@@ -1,0 +1,65 @@
+Fecha: 2026-12-25 23:12:14 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=bandeja "-Dspring-boot.run.arguments=comprobar 05-altavoz.txt" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18619/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; un evaluador que pide los cinco campos, con el correo 05)
+Código de salida: 0
+Duración (date +%s, antes y después): 44 s
+Peticiones que vio registro.py: 7, por modelo pedido:
+  nvidia/nemotron-3.5-super-vl:free: 6 peticiones (6 con HTTP 200); tokens: 3048 de entrada, 2931 de salida; usage.cost sumado: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25058 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 17 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap14/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Fichas con comprobación, en paralelo: 1 correo, tope de 3 rondas
+Semáforo: 20 llamadas al modelo por minuto
+
+05-altavoz.txt: sin dar por buena tras 3 de 3 rondas; llamadas: 6; tokens: 3048
+  de entrada y 2931 de salida; 40,3 s
+  ronda 1: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    - precio está a null
+    - iva está a null
+    - garantiaMeses está a null
+  ronda 2: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    - precio
+    - iva
+    - garantiaMeses
+  ronda 3: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    - precio
+    - iva
+    - garantiaMeses
+
+Llamadas que esperaron al semáforo: 0
+Total: 0 de 1 fichas dadas por buenas; llamadas: 6; tokens: 3048 de entrada y
+  2931 de salida; 40,3 s
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  44.095 s
+[INFO] Finished at: 2026-12-25T23:12:14+01:00
+[INFO] ------------------------------------------------------------------------

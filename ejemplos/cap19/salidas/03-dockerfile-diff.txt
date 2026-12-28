@@ -1,0 +1,23 @@
+Fecha: 2026-12-27 05:21:15 +0100
+Orden: diff <Dockerfile del 18> Dockerfile
+Código de salida: 1
+
+2c2
+< FROM --platform=$BUILDPLATFORM eclipse-temurin:25-jdk AS build
+---
+> FROM --platform=$BUILDPLATFORM eclipse-temurin:25.0.5.1_2-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677 AS build
+8c8
+<     ./mvnw package -DskipTests
+---
+>     ./mvnw --batch-mode --no-transfer-progress package -DskipTests
+13c13
+< FROM eclipse-temurin:25-jre
+---
+> FROM eclipse-temurin:25.0.5.1_2-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+17a18,23
+> # Los manuales y las políticas que lee la ingesta, del contexto
+> # «documentos» (docker build --build-context documentos=../../documentos).
+> COPY --from=documentos manuales documentos/manuales
+> COPY --from=documentos politicas documentos/politicas
+> # La carpeta del registro de salidas, del usuario que ejecuta.
+> RUN mkdir salidas && chown 1001:1001 salidas

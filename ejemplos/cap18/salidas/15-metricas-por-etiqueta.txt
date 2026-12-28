@@ -1,0 +1,318 @@
+Fecha: 2026-12-27 04:51:27 +0100
+Orden: curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:embedding' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:input&tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/spring.ai.chat.client' | jq; curl -s -g 'localhost:8090/actuator/metrics/spring.ai.advisor' | jq; curl -s -g 'localhost:8090/actuator/metrics/db.vector.client.operation' | jq
+
+/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 1.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 4.074908125
+    },
+    {
+      "statistic": "MAX",
+      "value": 4.074908125
+    }
+  ],
+  "name": "gen_ai.client.operation"
+}
+
+/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:embedding
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 2.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 5.268024416
+    },
+    {
+      "statistic": "MAX",
+      "value": 3.9028495
+    }
+  ],
+  "name": "gen_ai.client.operation"
+}
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:input&tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 1165.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 371.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+
+/actuator/metrics/spring.ai.chat.client
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "framework"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "chat_client"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "spring.ai.chat.client.stream",
+      "values": [
+        "false"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "spring_ai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 1.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 5.683646
+    },
+    {
+      "statistic": "MAX",
+      "value": 5.683646
+    }
+  ],
+  "name": "spring.ai.chat.client"
+}
+
+/actuator/metrics/spring.ai.advisor
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "framework"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "advisor"
+      ]
+    },
+    {
+      "tag": "spring.ai.advisor.name",
+      "values": [
+        "call",
+        "SimpleLoggerAdvisor",
+        "Tool Calling Advisor",
+        "EnmascararDatosAdvisor",
+        "CuentaAdvisor",
+        "RegistroSalidasAdvisor",
+        "LimitePorMinuto",
+        "RetrievalAugmentationAdvisor"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "spring_ai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 8.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 39.216534792999994
+    },
+    {
+      "statistic": "MAX",
+      "value": 5.682404583
+    }
+  ],
+  "name": "spring.ai.advisor"
+}
+
+/actuator/metrics/db.vector.client.operation
+{
+  "availableTags": [
+    {
+      "tag": "db.system",
+      "values": [
+        "pg_vector"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "vector_store"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "db.operation.name",
+      "values": [
+        "add",
+        "delete",
+        "query"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 11.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 5.354916333
+    },
+    {
+      "statistic": "MAX",
+      "value": 3.970181709
+    }
+  ],
+  "name": "db.vector.client.operation"
+}
+

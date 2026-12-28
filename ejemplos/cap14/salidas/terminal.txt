@@ -1,0 +1,102 @@
+Pasos del capítulo 14 en …, 2026-12-25 22:59
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap13/catalogo de HEAD (…)
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: si
+
+El catalogo del capítulo 13
+01-copia                           guardado
+02-clave-antes                     salida 0
+03-levantar                        salida 0
+
+El cierre del 13, otra vez
+04-servidor-13                     arranca
+05-servidor-13-recortada           guardado
+06-mixta-13                        200  17,9 s  {"texto":"La webcam **Webcam Full HD 108
+07-mixta-13-ejecutadas             guardado
+08-altas-13                        salida 0
+
+Encadenar
+09-encadenado                      salida 0
+10-encadenado-recortada            guardado
+11-encadenado-peticiones           guardado
+12-altas-encadenado                salida 0
+
+Enrutar
+13-servidor-enrutado               arranca
+14-servidor-enrutado-recortada     guardado
+15-ingesta                         salida 0
+16-enrutada                        200  72,3 s  {"partes":[{"categoria":"consulta","text
+17-enrutada-ejecutadas             guardado
+18-altas-enrutada                  salida 0
+19-confirmar                       200  {"id":"20fa0d02-5f5c-3dff-9a17-e29978abc
+20-productos-confirmada            salida 0
+21-consulta                        200   5,4 s  {"partes":[{"categoria":"consulta","text
+22-consulta-ejecutadas             guardado
+23-otra                            200   3,2 s  {"partes":[{"categoria":"otra","texto":"
+24-otra-ejecutadas                 guardado
+25-servidor-sin-otra               arranca
+26-servidor-sin-otra-recortada     guardado
+27-sin-otra                        200   7,2 s  {"partes":[{"categoria":"consulta","text
+28-sin-otra-ejecutadas             guardado
+
+En paralelo
+Pausa de 61 s, para que no cuenten las llamadas del paso anterior
+29-serie                           salida 0
+30-serie-recortada                 guardado
+31-serie-peticiones                guardado
+Pausa de 61 s, para que no cuenten las llamadas del paso anterior
+32-paralelo                        salida 0
+33-paralelo-recortada              guardado
+34-paralelo-peticiones             guardado
+Pausa de 61 s, para que no cuenten las llamadas del paso anterior
+35-sin-semaforo                    salida 0
+36-sin-semaforo-recortada          guardado
+37-sin-semaforo-peticiones         guardado
+38-altas-bandeja                   salida 0
+
+Comprobar y repetir
+Pausa de 61 s, para que no cuenten las llamadas del paso anterior
+39-comprobar                       salida 0
+40-comprobar-recortada             guardado
+41-comprobar-peticiones            guardado
+Pausa de 61 s, para que no cuenten las llamadas del paso anterior
+42-comprobar-todos                 salida 0
+43-comprobar-todos-recortada       guardado
+44-comprobar-todos-peticiones      guardado
+
+El estado final
+45-verify                          salida 0
+46-verify-recortada                guardado
+
+Lo que ha costado
+Salidas de RegistroSalidasAdvisor: 103, copiadas a salidas/registro-salidas/
+47-patrones                        guardado
+  Paso                   Chat HTTP 200  Entrada  Salida Embed.  Segundos A la vez
+  bucle del 13 (mixta)      4        4     6488    1005      0      17,5        1
+  encadenado                2        2      907     690      0      11,9        1
+  ingesta                   0        0        0       0      1       2,2        1
+  enrutado (mixta)          4        4     3264    4910      1      72,1        1
+  enrutado (consulta)       3        3     2565     296      0       5,4        1
+  enrutado (otra)           1        1      386     233      0       3,1        1
+  enrutado sin otra         2        2     1405     490      0       6,9        1
+  serie                    19       19     8362    8346      0     109,9        1
+  paralelo                 19       19     8362    7683      0      23,6       10
+  sin-semaforo             19       19     8362    7970      0      18,7       10
+  comprobar                24       24    12949   21706      0      97,7       10
+  comprobar-todos           6        6     3048    2931      0      40,0        1
+48-clave-despues                   salida 0
+49-coste                           guardado
+  nvidia/nemotron-3.5-super-vl:free: 103 peticiones (103 con HTTP 200); tokens: 56098 de entrada, 56260 de salida; usage.cost sumado: 0
+  intfloat/multilingual-e5-large: 2 peticiones (2 con HTTP 200); tokens: 3736 de entrada, 0 de salida; usage.cost sumado: 0.00003736
+  
+  usage de la clave: 0.004217039 antes de la primera petición y 0.004254399 al terminar
+  Diferencia: 0.00003736 dólares
+Pruebas por defecto: Tests run: 57, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+ejemplos/cap14/catalogo no está en HEAD: haz commit y lanza
+./ejecutar.sh comparar para compararlo con lo que ha quedado en ….
+
+./ejecutar.sh comparar, 2026-12-25 23:15
+Comparación con ejemplos/cap14/catalogo de HEAD: sin diferencias.

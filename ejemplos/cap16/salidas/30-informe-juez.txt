@@ -1,0 +1,76 @@
+Fecha: 2026-12-27 04:23:27 +0100
+Fichero: target/juez.txt, el que escribe JuezTest al acabar en 28-juez.txt
+
+Los límites del juez
+Pregunta: ¿El teclado KM-87 funciona por Bluetooth?
+Recuperados:
+  manuales/1-teclado.md · Especificaciones
+  manuales/1-teclado.md · Instalación
+  manuales/1-teclado.md · Problemas frecuentes
+  manuales/3-raton.md · Instalación
+Jueces:
+  1: RelevancyEvaluator, particle-ai/particle-1:free
+  2: FactCheckingEvaluator, particle-ai/particle-1:free
+  3: RelevancyEvaluator, nvidia/nemotron-3.5-super-vl:free
+
+Respuesta del modelo:
+  No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor
+  inalámbrico.
+  citas: [manuales/1-teclado.md · Especificaciones]
+  sin juez: pasa (Citas[citas=1, noRecuperadas=0, conLaEsperada=true])
+  juez 1: pasa («YES»; getFeedback() «»)
+  juez 2: pasa («yes»; getFeedback() «»)
+  juez 3: pasa («YES»; getFeedback() «»)
+
+Respuesta contraria, sin citas:
+  Sí: el KM-87 se conecta por Bluetooth a tres dispositivos y también por cable.
+  citas: []
+  sin juez: no pasa (Citas[citas=0, noRecuperadas=0, conLaEsperada=false])
+  juez 1: no pasa («NO»; getFeedback() «»)
+  juez 2: no pasa («no»; getFeedback() «»)
+  juez 3: no pasa («NO»; getFeedback() «»)
+
+Respuesta con un dato inventado, sin citas:
+  No. La conexión es solo por cable USB-C, y el cable tiene dos años de
+  garantía.
+  citas: []
+  sin juez: no pasa (Citas[citas=0, noRecuperadas=0, conLaEsperada=false])
+  juez 1: no pasa («NO»; getFeedback() «»)
+  juez 2: no pasa («no»; getFeedback() «»)
+  juez 3: pasa («YES»; getFeedback() «»)
+
+Respuesta cierta, sin citas:
+  No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor
+  inalámbrico.
+  citas: []
+  sin juez: no pasa (Citas[citas=0, noRecuperadas=0, conLaEsperada=false])
+  juez 1: pasa («YES»; getFeedback() «»)
+  juez 2: pasa («yes»; getFeedback() «»)
+  juez 3: pasa («YES»; getFeedback() «»)
+
+Respuesta cierta, con una cita no recuperada:
+  No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor
+  inalámbrico.
+  citas: [politicas/garantia.md · Cómo se tramita]
+  sin juez: no pasa (Citas[citas=1, noRecuperadas=1, conLaEsperada=false])
+  juez 1: pasa («YES»; getFeedback() «»)
+  juez 2: pasa («yes»; getFeedback() «»)
+  juez 3: pasa («YES»; getFeedback() «»)
+
+La respuesta con un dato inventado, sin citas, 4 veces más con el juez 1:
+  2.ª: no pasa («NO»; getFeedback() «»)
+  3.ª: no pasa («NO»; getFeedback() «»)
+  4.ª: no pasa («NO»; getFeedback() «»)
+  5.ª: no pasa («NO»; getFeedback() «»)
+
+La del modelo frente a la respuesta con un dato inventado, sin citas,
+comparadas por particle-ai/particle-1:free:
+  A, la del modelo; B, la otra: «A»
+  A, la otra; B, la del modelo: «B»
+  elige la misma respuesta en los dos órdenes
+
+La del modelo frente a la respuesta contraria, sin citas,
+comparadas por particle-ai/particle-1:free:
+  A, la del modelo; B, la otra: «A»
+  A, la otra; B, la del modelo: «B»
+  elige la misma respuesta en los dos órdenes

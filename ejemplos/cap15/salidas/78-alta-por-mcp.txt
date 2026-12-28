@@ -1,0 +1,24 @@
+Fecha: 2026-12-26 10:56:12 +0100
+Orden: curl -s localhost:8090/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -H 'Mcp-Method: tools/call' -H 'MCP-Protocol-Version: 2026-07-28' -H 'Mcp-Name: crearProducto' -d '{"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "crearProducto", "arguments": {"ficha": {"nombre": "Webcam Full HD 1080p", "precio": 45.0, "iva": "aparte", "unidades": 60, "garantiaMeses": 24}}, "_meta": {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {}, "io.modelcontextprotocol/clientInfo": {"name": "curl", "version": "8"}}}}' | jq
+Respuesta de catalogo: HTTP 200
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":6,\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45.0}"
+      }
+    ],
+    "isError": false,
+    "resultType": "complete",
+    "_meta": {
+      "io.modelcontextprotocol/serverInfo": {
+        "name": "catalogo",
+        "version": "1.0.0"
+      }
+    }
+  }
+}

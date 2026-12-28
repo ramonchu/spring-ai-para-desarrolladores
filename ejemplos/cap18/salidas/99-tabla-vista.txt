@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 05:01:52 +0100
+Orden: los tokens de entrada de cada turno, con la vista de 20 eventos (los turnos de «Dónde se va el tiempo») y con la de 2 (medir.py vista)
+Código de salida: 0
+
+Tokens de entrada de cada turno (reescritura + respuesta) y mensajes de
+la respuesta
+turno   vista de 20 eventos              vista de 2 eventos
+1       105 + 1136 = 1241 (2 mensajes)   105 + 1136 = 1241 (2 mensajes)
+2       179 + 1218 = 1397 (4 mensajes)   179 + 1218 = 1397 (4 mensajes)
+3       253 + 1274 = 1527 (6 mensajes)   175 + 1190 = 1365 (4 mensajes)
+4       455 + 1369 = 1824 (8 mensajes)   282 + 1204 = 1486 (4 mensajes)
+Suma: 5.989 con 20 eventos y 5.489 con 2 (8 % menos)

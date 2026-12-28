@@ -1,0 +1,13 @@
+Recorte de 18-validar-registro.txt: las líneas de StructuredOutputValidationAdvisor y de FichasService
+(grep -E 'StructuredOutputValidationAdvisor +:|FichasService +:').
+
+2026-12-24T11:51:03.269+01:00 DEBUG 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+2026-12-24T11:51:30.035+01:00 DEBUG 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 3
+2026-12-24T11:51:30.042+01:00  WARN 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron null, se preveían integer; se encontraron null, se preveían string; no tiene un valor en la enumeración ["incluido", "aparte"]; se encontraron null, se preveían number]
+2026-12-24T11:52:35.693+01:00 DEBUG 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T11:52:35.693+01:00  WARN 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron null, se preveían integer; se encontraron null, se preveían string; no tiene un valor en la enumeración ["incluido", "aparte"]; se encontraron null, se preveían number]
+2026-12-24T11:53:35.449+01:00 DEBUG 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T11:53:35.450+01:00  WARN 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron null, se preveían integer; se encontraron null, se preveían string; no tiene un valor en la enumeración ["incluido", "aparte"]; se encontraron null, se preveían number]
+2026-12-24T11:54:39.499+01:00 DEBUG 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T11:54:39.499+01:00  WARN 3246 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron null, se preveían integer; se encontraron null, se preveían string; no tiene un valor en la enumeración ["incluido", "aparte"]; se encontraron null, se preveían number]
+2026-12-24T11:54:39.540+01:00  INFO 3246 --- [catalogo] [nio-8081-exec-1] c.e.catalogo.asistente.FichasService     : Extracción: 2178 tokens de entrada y 11682 de salida; motivo de parada STOP

@@ -1,0 +1,3394 @@
+Fecha: 2026-12-27 04:53:50 +0100
+Orden: ./mvnw verify -Dtest=Cap18Test#ningunaEtiquetaLlevaLaPregunta (sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL; TESTCONTAINERS_RYUK_DISABLED=false, TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock y DOCKER_HOST=unix://~/.colima/default/docker.sock; la misma prueba, con el DocumentosController del 17)
+Código de salida: 0
+Duración (date +%s, antes y después): 71 s
+Modelo: sin modelo: ./mvnw verify sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25077 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 17 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 53 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap18/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 28 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.catalogo.asistente.Cap18Test
+04:52:43.334 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap18Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-27T04:52:43.569+01:00  INFO 19771 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap18Test   : Starting Cap18Test using Java 25.0.5.1 with PID 19771 (started by … in …/cap18/catalogo)
+2026-12-27T04:52:43.573+01:00  INFO 19771 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap18Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T04:52:44.141+01:00  INFO 19771 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-27T04:52:44.214+01:00  INFO 19771 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 1 JDBC repository interface.
+2026-12-27T04:52:44.697+01:00  INFO 19771 --- [catalogo] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-27T04:52:44.700+01:00  INFO 19771 --- [catalogo] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-27T04:52:44.707+01:00  INFO 19771 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-27T04:52:45.070+01:00  INFO 19771 --- [catalogo] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix://~/.colima/default/docker.sock
+2026-12-27T04:52:45.072+01:00  INFO 19771 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-27T04:52:45.087+01:00  INFO 19771 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.2.1
+  API Version: 1.53
+  Operating System: Ubuntu 24.04.4 LTS
+  Total Memory: 7923 MB
+2026-12-27T04:52:45.226+01:00  INFO 19771 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-27T04:52:45.302+01:00  INFO 19771 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 244b9eafc92095a52da2b5a99b325190d014fa0e25c54aaa94e89820d23f5d0f
+2026-12-27T04:52:45.510+01:00  INFO 19771 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.284042S
+2026-12-27T04:52:45.515+01:00  INFO 19771 --- [catalogo] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-27T04:52:45.515+01:00  INFO 19771 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-27T04:52:45.516+01:00  INFO 19771 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-27T04:52:45.540+01:00  INFO 19771 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-27T04:52:45.579+01:00  INFO 19771 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 116b87f6bd68e598c89cafb527141cf567e96e0d4c73ec71eee4edb6ce9e877f
+2026-12-27T04:52:46.451+01:00  INFO 19771 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.910549S
+2026-12-27T04:52:46.452+01:00  INFO 19771 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34519/test?loggerLevel=OFF)
+2026-12-27T04:52:46.725+01:00  INFO 19771 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:34519/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-27T04:52:46.783+01:00  INFO 19771 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-27T04:52:46.787+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.015s)
+2026-12-27T04:52:46.808+01:00  INFO 19771 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-27T04:52:46.866+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-27T04:52:46.875+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-27T04:52:46.915+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-27T04:52:46.937+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-27T04:52:46.958+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-27T04:52:46.989+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-27T04:52:47.028+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-27T04:52:47.046+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - memoria"
+2026-12-27T04:52:47.070+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - altas pendientes"
+2026-12-27T04:52:47.083+01:00  INFO 19771 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 8 migrations to schema "public", now at version v8 (execution time 00:00.091s)
+2026-12-27T04:52:47.102+01:00  INFO 19771 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-27T04:52:47.127+01:00  INFO 19771 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6bc08a77
+2026-12-27T04:52:47.128+01:00  INFO 19771 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-27T04:52:47.400+01:00 DEBUG 19771 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-27T04:52:47.629+01:00  INFO 19771 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-27T04:52:47.630+01:00  INFO 19771 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:52:47.631+01:00  INFO 19771 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-27T04:52:47.644+01:00  INFO 19771 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:52:47.655+01:00  INFO 19771 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-27T04:52:47.691+01:00 DEBUG 19771 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "completa" : {
+      "type" : "boolean"
+    },
+    "fallos" : {
+      "type" : "array",
+      "items" : {
+        "type" : "string"
+      }
+    }
+  },
+  "required" : [ "completa", "fallos" ],
+  "additionalProperties" : false
+}
+2026-12-27T04:52:48.147+01:00  INFO 19771 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern tools: 4
+2026-12-27T04:52:48.161+01:00  WARN 19771 --- [catalogo] [           main] .a.m.a.p.r.SyncModernMcpResourceProvider : No resource methods found in the provided resource objects: [com.ejemplo.catalogo.asistente.ManualesCatalogo@21a58c4]
+2026-12-27T04:52:48.181+01:00  INFO 19771 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern resources: 0, resource templates: 1
+2026-12-27T04:52:48.186+01:00  WARN 19771 --- [catalogo] [           main] .s.a.m.a.p.p.SyncModernMcpPromptProvider : No prompt methods found in the provided prompt objects: []
+2026-12-27T04:52:48.186+01:00  INFO 19771 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern prompts: 0
+2026-12-27T04:52:48.191+01:00  WARN 19771 --- [catalogo] [           main] i.m.modern.server.HmacRequestStateCodec  : HmacRequestStateCodec: no key configured, generated a random per-process key. State sealed by this instance cannot be opened by another instance; configure a shared key for multi-instance deployments.
+2026-12-27T04:52:48.463+01:00  INFO 19771 --- [catalogo] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T04:52:48.463+01:00  INFO 19771 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T04:52:48.473+01:00  INFO 19771 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-27T04:52:48.486+01:00  INFO 19771 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 23 ms
+2026-12-27T04:52:48.529+01:00  INFO 19771 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap18Test   : Started Cap18Test in 5.116 seconds (process running for 5.837)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-27T04:52:49.047+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿El teclado KM-87 funciona por Bluetooth?', parts=[TextPart[text=¿El teclado KM-87 funciona por Bluetooth?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.373+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.397+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Hay que instalar controladores para usar el teclado?', parts=[TextPart[text=¿Hay que instalar controladores para usar el teclado?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.402+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.407+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Una tecla del teclado escribe la letra dos veces, ¿qué hago?', parts=[TextPart[text=Una tecla del teclado escribe la letra dos veces, ¿qué hago?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.411+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.418+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cómo vuelvo el teclado a la configuración de fábrica?', parts=[TextPart[text=¿Cómo vuelvo el teclado a la configuración de fábrica?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.423+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.428+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué resolución tiene el monitor?', parts=[TextPart[text=¿Qué resolución tiene el monitor?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.432+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.437+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Puedo colgar el monitor en la pared?', parts=[TextPart[text=¿Puedo colgar el monitor en la pared?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.442+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.446+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='La pantalla no encuentra la señal del ordenador, ¿qué hago?', parts=[TextPart[text=La pantalla no encuentra la señal del ordenador, ¿qué hago?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.450+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.454+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿El monitor tiene altavoces?', parts=[TextPart[text=¿El monitor tiene altavoces?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.459+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.463+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto dura la pila del ratón?', parts=[TextPart[text=¿Cuánto dura la pila del ratón?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.466+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.470+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Puedo usar el ratón sin ocupar un puerto USB?', parts=[TextPart[text=¿Puedo usar el ratón sin ocupar un puerto USB?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.474+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.560+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Por qué el puntero del ratón se mueve a saltos?', parts=[TextPart[text=¿Por qué el puntero del ratón se mueve a saltos?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.565+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.568+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='En las videollamadas no me oyen con los auriculares', parts=[TextPart[text=En las videollamadas no me oyen con los auriculares, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.578+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.583+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Se pueden conectar los auriculares al móvil?', parts=[TextPart[text=¿Se pueden conectar los auriculares al móvil?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.587+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.591+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto pesan los auriculares?', parts=[TextPart[text=¿Cuánto pesan los auriculares?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.595+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.599+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿El cable HDMI sirve para 4K a 120 hercios?', parts=[TextPart[text=¿El cable HDMI sirve para 4K a 120 hercios?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.602+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.607+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuántos años de garantía tienen los productos?', parts=[TextPart[text=¿Cuántos años de garantía tienen los productos?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.612+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.616+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿La garantía cubre que se me caiga el monitor al suelo?', parts=[TextPart[text=¿La garantía cubre que se me caiga el monitor al suelo?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.619+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.622+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Quién paga el envío de un producto en garantía?', parts=[TextPart[text=¿Quién paga el envío de un producto en garantía?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.627+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.630+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto tarda la reparación de un producto en garantía?', parts=[TextPart[text=¿Cuánto tarda la reparación de un producto en garantía?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.634+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.638+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto cuesta el envío de un pedido de 30 euros?', parts=[TextPart[text=¿Cuánto cuesta el envío de un pedido de 30 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.642+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:52:49.694+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Enviáis a Canarias?', parts=[TextPart[text=¿Enviáis a Canarias?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:52:49.697+01:00  WARN 19771 --- [catalogo] [           main] c.e.catalogo.asistente.LimitePorMinuto   : Llamada al modelo en espera: los 20 permisos del minuto están tomados
+2026-12-27T04:53:49.104+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.108+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='El paquete llegó con la caja mojada, ¿qué hago?', parts=[TextPart[text=El paquete llegó con la caja mojada, ¿qué hago?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.113+01:00  WARN 19771 --- [catalogo] [           main] c.e.catalogo.asistente.LimitePorMinuto   : Llamada al modelo en espera: los 20 permisos del minuto están tomados
+2026-12-27T04:53:49.412+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.418+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto tarda un pedido en llegar a Mallorca?', parts=[TextPart[text=¿Cuánto tarda un pedido en llegar a Mallorca?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.422+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.426+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuántos días tengo para devolver un producto?', parts=[TextPart[text=¿Cuántos días tengo para devolver un producto?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.431+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.434+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Puedo devolver unos auriculares que ya he probado?', parts=[TextPart[text=¿Puedo devolver unos auriculares que ya he probado?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.437+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.441+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuándo me devolvéis el dinero de una devolución?', parts=[TextPart[text=¿Cuándo me devolvéis el dinero de una devolución?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.445+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.448+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Puedo cambiar un producto por otro en vez del dinero?', parts=[TextPart[text=¿Puedo cambiar un producto por otro en vez del dinero?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.451+01:00  WARN 19771 --- [catalogo] [           main] c.e.catalogo.asistente.LimitePorMinuto   : Llamada al modelo en espera: los 20 permisos del minuto están tomados
+2026-12-27T04:53:49.452+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.455+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué datos tiene que traer la oferta de un proveedor?', parts=[TextPart[text=¿Qué datos tiene que traer la oferta de un proveedor?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.458+01:00  WARN 19771 --- [catalogo] [           main] c.e.catalogo.asistente.LimitePorMinuto   : Llamada al modelo en espera: los 20 permisos del minuto están tomados
+2026-12-27T04:53:49.460+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.463+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿A cuántos días pagáis las facturas a los proveedores?', parts=[TextPart[text=¿A cuántos días pagáis las facturas a los proveedores?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.466+01:00  WARN 19771 --- [catalogo] [           main] c.e.catalogo.asistente.LimitePorMinuto   : Llamada al modelo en espera: los 20 permisos del minuto están tomados
+2026-12-27T04:53:49.470+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-27T04:53:49.473+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Hay que mandar una muestra antes del primer pedido?', parts=[TextPart[text=¿Hay que mandar una muestra antes del primer pedido?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.model.tool.DefaultToolCallingChatOptions@b3424380}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:53:49.476+01:00 DEBUG 19771 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 66.45 s -- in com.ejemplo.catalogo.asistente.Cap18Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+[INFO] Building jar: …/cap18/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+[INFO] Replacing main artifact …/cap18/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/cap18/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:10 min
+[INFO] Finished at: 2026-12-27T04:53:50+01:00
+[INFO] ------------------------------------------------------------------------

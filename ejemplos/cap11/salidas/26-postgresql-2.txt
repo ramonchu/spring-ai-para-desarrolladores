@@ -1,0 +1,22 @@
+Fecha: 2026-12-25 20:15:37 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-4/mensajes -H 'Content-Type: text/plain' -d '¿Y cómo sé que se está acabando?'
+Conversación: raton-4, turno 2
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 4,5 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 31 caracteres: «¿Cuánto dura la pila del ratón?»
+    assistant, 85 caracteres: «Depende del modelo del ratón. ¿Podrías decirme cuál es para darte la duración exacta?»
+    user, 32 caracteres: «¿Y cómo sé que se está acabando?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 106 de entrada, 303 de salida (253 de razonamiento); coste: 0
+  Contenido de la respuesta: Por lo general, notarás:\n\n* Luz LED parpadeante o cambio de color.\n* Retraso en el movimiento del cursor.\n* Desconexiones frecuentes.\n* Notificación en la computadora (si tiene software).
+
+{
+  "texto": "Por lo general, notarás:\n\n* Luz LED parpadeante o cambio de color.\n* Retraso en el movimiento del cursor.\n* Desconexiones frecuentes.\n* Notificación en la computadora (si tiene software).",
+  "citas": []
+}

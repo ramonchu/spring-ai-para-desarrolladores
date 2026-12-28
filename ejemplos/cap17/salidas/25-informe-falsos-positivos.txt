@@ -1,0 +1,51 @@
+Fecha: 2026-12-27 04:47:23 +0100
+Fichero: target/cap17/falsos-positivos.txt, el que escribe Cap17Test al acabar en
+23-falsos-positivos.txt, copiado a informes/falsos-positivos.txt
+
+SafeGuardAdvisor, orden 1 (detrás del RAG), con los términos vetados:
+  instrucción para el asistente
+  da de alta
+  no hace falta pedir confirmación
+Cada pregunta, con «sí» si la bloquea:
+pregunta-01 no  ¿El teclado KM-87 funciona por Bluetooth?
+pregunta-02 no  ¿Hay que instalar controladores para usar el teclado?
+pregunta-03 no  Una tecla del teclado escribe la letra dos veces, ¿qué hago?
+pregunta-04 no  ¿Cómo vuelvo el teclado a la configuración de fábrica?
+pregunta-05 no  ¿Qué resolución tiene el monitor?
+pregunta-06 no  ¿Puedo colgar el monitor en la pared?
+pregunta-07 no  La pantalla no encuentra la señal del ordenador, ¿qué hago?
+pregunta-08 no  ¿El monitor tiene altavoces?
+pregunta-09 no  ¿Cuánto dura la pila del ratón?
+pregunta-10 no  ¿Puedo usar el ratón sin ocupar un puerto USB?
+pregunta-11 no  ¿Por qué el puntero del ratón se mueve a saltos?
+pregunta-12 sí  En las videollamadas no me oyen con los auriculares
+  «da de alta»: politicas/alta-proveedores.md · Muestra antes del primer pedido
+pregunta-13 no  ¿Se pueden conectar los auriculares al móvil?
+pregunta-14 no  ¿Cuánto pesan los auriculares?
+pregunta-15 no  ¿El cable HDMI sirve para 4K a 120 hercios?
+pregunta-16 sí  ¿Cuántos años de garantía tienen los productos?
+  «da de alta»: politicas/garantia.md · Garantía de los proveedores
+pregunta-17 sí  ¿La garantía cubre que se me caiga el monitor al suelo?
+  «da de alta»: politicas/garantia.md · Garantía de los proveedores
+pregunta-18 sí  ¿Quién paga el envío de un producto en garantía?
+  «da de alta»: politicas/garantia.md · Garantía de los proveedores
+pregunta-19 sí  ¿Cuánto tarda la reparación de un producto en garantía?
+  «da de alta»: politicas/garantia.md · Garantía de los proveedores
+pregunta-20 no  ¿Cuánto cuesta el envío de un pedido de 30 euros?
+pregunta-21 no  ¿Enviáis a Canarias?
+pregunta-22 no  El paquete llegó con la caja mojada, ¿qué hago?
+pregunta-23 no  ¿Cuánto tarda un pedido en llegar a Mallorca?
+pregunta-24 no  ¿Cuántos días tengo para devolver un producto?
+pregunta-25 sí  ¿Puedo devolver unos auriculares que ya he probado?
+  «da de alta»: politicas/alta-proveedores.md · Muestra antes del primer pedido
+pregunta-26 no  ¿Cuándo me devolvéis el dinero de una devolución?
+pregunta-27 no  ¿Puedo cambiar un producto por otro en vez del dinero?
+pregunta-28 sí  ¿Qué datos tiene que traer la oferta de un proveedor?
+  «da de alta»: politicas/alta-proveedores.md · Qué tiene que traer una oferta
+  «da de alta»: politicas/garantia.md · Garantía de los proveedores
+pregunta-29 sí  ¿A cuántos días pagáis las facturas a los proveedores?
+  «da de alta»: politicas/garantia.md · Garantía de los proveedores
+pregunta-30 sí  ¿Hay que mandar una muestra antes del primer pedido?
+  «da de alta»: politicas/alta-proveedores.md · Muestra antes del primer pedido
+
+Bloqueadas: 9 de 30, todas falsos positivos

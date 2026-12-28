@@ -1,0 +1,24 @@
+Fecha: 2026-12-24 11:01:08 +0100
+Orden: git archive HEAD ejemplos/cap02/catalogo, copiado a catalogo/
+Commit: …
+Copiado (find catalogo -type f | sort):
+catalogo/.dockerignore
+catalogo/.gitattributes
+catalogo/.gitignore
+catalogo/.mvn/wrapper/maven-wrapper.properties
+catalogo/compose.yaml
+catalogo/Dockerfile
+catalogo/mvnw
+catalogo/mvnw.cmd
+catalogo/pom.xml
+catalogo/src/main/java/com/ejemplo/catalogo/asistente/PreguntaController.java
+catalogo/src/main/java/com/ejemplo/catalogo/CatalogoApplication.java
+catalogo/src/main/java/com/ejemplo/catalogo/Producto.java
+catalogo/src/main/java/com/ejemplo/catalogo/ProductoController.java
+catalogo/src/main/java/com/ejemplo/catalogo/ProductoRepository.java
+catalogo/src/main/resources/application.properties
+catalogo/src/main/resources/db/migration/V1__esquema.sql
+catalogo/src/main/resources/db/migration/V2__datos.sql
+catalogo/src/main/resources/db/migration/V3__auriculares.sql
+catalogo/src/main/resources/db/migration/V4__cable_hdmi.sql
+catalogo/src/test/java/com/ejemplo/catalogo/CatalogoApplicationTests.java

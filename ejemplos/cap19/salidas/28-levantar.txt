@@ -1,0 +1,29 @@
+Fecha: 2026-12-27 05:21:42 +0100
+Orden: docker compose up -d --wait (PUERTO=18090, PROVEEDOR_URL=http://host.docker.internal:18549/api/v1: registro.py, que reenvía a https://openrouter.ai/api/v1; desde cero: un volumen nuevo)
+Código de salida: 0
+Duración (date +%s, antes y después): 17 s
+Peticiones que vio registro.py: 1
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 2,1 s · embeddings de 33 textos · tokens: 3701 de entrada
+
+ Network catalogo_bd Creating 
+ Volume catalogo_salidas Creating 
+ Volume catalogo_datos Creating 
+ Network catalogo_frontal Creating 
+ Volume catalogo_salidas Created 
+ Volume catalogo_datos Created 
+ Network catalogo_bd Created 
+ Container catalogo-db-1 Creating 
+ Network catalogo_frontal Created 
+ Container catalogo-db-1 Created 
+ Container catalogo-catalogo-1 Creating 
+ Container catalogo-catalogo-1 Created 
+ Container catalogo-db-1 Starting 
+ Container catalogo-db-1 Started 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-1 Starting 
+ Container catalogo-catalogo-1 Started 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-catalogo-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-1 Healthy 

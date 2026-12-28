@@ -1,0 +1,9 @@
+Fecha: 2026-12-24 10:41:06 +0100
+Orden: ./mvnw -v
+Código de salida: 0
+
+Apache Maven 3.10.3 (4234abdc589185140e07bdddc1df8641e20288df)
+Maven home: ~/.m2/wrapper/dists/apache-maven-3.10.3/13a69af3
+Java version: 25.0.5.1, vendor: Eclipse Adoptium, runtime: ~/.local/share/mise/installs/java/temurin-25.0.5.1+2.0.LTS
+Default locale: es_ES, platform encoding: UTF-8, time zone: Europe/Madrid
+OS name: "mac os x", version: "27.2.1", arch: "aarch64", family: "mac"

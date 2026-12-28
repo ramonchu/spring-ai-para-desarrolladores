@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:26:49.853+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:26ba638d8d585f1f46cd6ebdcdf7e580f395b2e92ba888147771b96a0b57259b",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Puedo colgar el monitor en la pared?\n\n\tResponse:\n\tSí. El monitor admite un soporte de pared o un brazo con el anclaje VESA de 100 por 100 milímetros.\n\n\tContext:\n\t# Monitor 27 pulgadas\n\n\t## Instalación\n\n\tMonta el pie antes de sacar la pantalla de la caja: encaja la base en el\n\tbrazo y apriétala con el tornillo de mano. El monitor también admite un\n\tsoporte de pared o un brazo con el anclaje VESA de 100 por 100 milímetros.\n\n\tConecta el monitor al ordenador con el cable HDMI o con el DisplayPort que\n\tvienen en la caja, y el cable de corriente al adaptador externo. Al\n\tencenderlo, el monitor busca la señal en todas las entradas y se queda en\n\tla primera que la tiene.\n\t# Monitor 27 pulgadas\n\n\t## Especificaciones\n\n\tLa pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por 1440\n\tpíxeles a 75 hercios. El brillo llega a 350 candelas por metro cuadrado y\n\tcubre el 99 % del espacio de color sRGB, suficiente para fotografía y\n\tprogramación.\n\n\tTiene dos entradas HDMI 2.0, una DisplayPort 1.4 y una salida de\n\tauriculares. No tiene altavoces. El pie permite subir y bajar la pantalla\n\t11 centímetros, inclinarla y girarla en vertical.\n\t# Monitor 27 pulgadas\n\n\t## Problemas frecuentes\n\n\tSi la pantalla dice «Sin señal», comprueba que el cable está bien\n\tencajado en los dos extremos y elige la entrada a mano en el menú, con el\n\tbotón de la parte de atrás. Algunos portátiles necesitan que se active la\n\tpantalla externa desde el sistema.\n\n\tSi la imagen parpadea, cambia el cable: un cable HDMI antiguo o muy largo\n\tno siempre aguanta 2560 por 1440 a 75 hercios. Si los colores se ven\n\tapagados, restablece el modo de imagen a «Estándar» en el menú.\n\t# Devoluciones\n\n\t## Estado del producto\n\n\tEl producto tiene que volver completo, con sus accesorios, sus manuales y\n\tsu caja original, y sin señales de uso más allá de haberlo probado. Un\n\tteclado con las teclas cambiadas o un monitor con el pie montado de otra\n\tforma se aceptan si se devuelven como venían.\n\n\tLos auriculares solo se aceptan si el precinto de higiene de las\n\talmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 796,
+  "tokensSalida" : 68,
+  "error" : null
+}

@@ -1,0 +1,16 @@
+Fecha: 2026-12-27 05:00:38 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=¿Cómo vuelvo el teclado a la configuración de fábrica?' | jq
+Respuesta de catalogo: HTTP 200, en 4,8 s (time_total de curl)
+Peticiones que vio registro.py: 2
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 0,6 s · embeddings de 1 texto · tokens: 15 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 4,2 s · respuesta con fragmentos · tokens: 769 de entrada, 336 de salida (276 de razonamiento)
+
+{
+  "texto": "Mantén pulsadas Fn y Esc durante cinco segundos.",
+  "citas": [
+    {
+      "fuente": "manuales/1-teclado.md",
+      "seccion": "Problemas frecuentes"
+    }
+  ]
+}

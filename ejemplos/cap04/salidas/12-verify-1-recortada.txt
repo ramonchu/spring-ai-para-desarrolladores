@@ -1,0 +1,25 @@
+Recorte de 11-verify-1.txt: las líneas de Surefire, el resultado de
+Maven, las de la respuesta que imprime MockMvc (Status, Body y la excepción
+resuelta) y los avisos de StructuredOutputValidationAdvisor, cortadas a 240
+caracteres.
+
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.806 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+             Type = com.ejemplo.catalogo.asistente.FichasController
+Resolved Exception:
+             Type = null
+           Status = 200
+             Body = {"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+             Type = com.ejemplo.catalogo.asistente.FichasController
+Resolved Exception:
+             Type = tools.jackson.databind.exc.InvalidFormatException
+           Status = 502
+             Body = {"detail":"Cannot deserialize value of type `java.lang.Double` from String \"89,90 €\": not a valid `Double` value","status":502,"title":"La respuesta del modelo no es una ficha"}
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.247 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

@@ -1,0 +1,30 @@
+Fecha: 2026-12-25 20:59:57 +0100
+Orden: curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -d '¿Cuánto cuesta el teclado?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18410/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 2,3 s
+Peticiones que vio registro.py: 2; al modelo de chat (POST /chat/completions), una por vuelta: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 26 caracteres: «¿Cuánto cuesta el teclado?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 728 de entrada, 94 de salida (64 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-0a10c3d5-5439-480f-913a-ca8fe3acadb9: buscarPorNombre {"texto":"teclado"}
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,2 s
+
+{
+  "texto": "[{\"id\":1,\"nombre\":\"Teclado mecánico\",\"precio\":89.9}]",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "teclado"
+      }
+    }
+  ]
+}

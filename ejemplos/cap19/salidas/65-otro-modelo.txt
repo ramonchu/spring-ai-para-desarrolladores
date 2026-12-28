@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 05:24:53 +0100
+Orden: MODELO_CHAT=particle-ai/particle-1:free docker compose config --format json | jq '.services.catalogo.environment'
+Código de salida: 0
+
+{
+  "MODELO_CHAT": "particle-ai/particle-1:free",
+  "MODELO_EMBEDDINGS": "intfloat/multilingual-e5-large",
+  "PROVEEDOR_URL": "http://host.docker.internal:18549/api/v1",
+  "SPRING_DATASOURCE_URL": "jdbc:postgresql://db:5432/catalogo",
+  "SPRING_DATASOURCE_USERNAME": "catalogo",
+  "SPRING_PROFILES_ACTIVE": "despliegue"
+}

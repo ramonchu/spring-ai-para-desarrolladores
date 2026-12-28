@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:05:31 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: ninguno (los del modelo)
+HTTP: 200, en 5,6 s
+
+{
+  "id": "gen-1798103126-ECeNTn73K81EEnsuMuAv",
+  "object": "chat.completion",
+  "created": 1798103126,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "No dispongo del precio del teclado mecánico en este momento; indíqueme la marca y modelo para consultarle el precio en euros.",
+        "refusal": null,
+        "reasoning": "El usuario pregunta por el precio de un teclado mecánico, solicitando que la respuesta sea en una frase y que el precio se dé en euros. Soy un asistente de una tienda catálogo (según el system prompt), pero no tengo acceso a un catálogo real ni a precios específicos. No debo inventar precios específicos si no tengo información, pero debo responder como si atendiera la tienda. Lo más honesto y útil es decir que no dispongo de ese dato en este momento o pedir más detalles (marca/modelo), manteniendo el formato de una frase y mencionando euros.\n\nSin embargo, el system prompt dice \"Da siempre el precio en euros.\" Implica que si doy un precio, sea en euros. Como no conozco el precio real, no puedo inventar uno. Responderé que necesito más información o que no tengo el precio disponible, en una frase, y mencionando que los precios son en euros si fuera posible.\n\nOpción: \"Lo siento, no dispongo del precio del teclado mecánico en este momento; indíqueme la marca y modelo para consultarle el precio en euros.\" Eso es una frase.\n\nO más directo: \"No tengo disponible el precio del teclado mecánico; ¿podría indicarme la marca y modelo para informarle del precio en euros?\"\n\nEsto cumple: una frase, menciona euros, no inventa datos.\n\nRedactar en español.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario pregunta por el precio de un teclado mecánico, solicitando que la respuesta sea en una frase y que el precio se dé en euros. Soy un asistente de una tienda catálogo (según el system prompt), pero no tengo acceso a un catálogo real ni a precios específicos. No debo inventar precios específicos si no tengo información, pero debo responder como si atendiera la tienda. Lo más honesto y útil es decir que no dispongo de ese dato en este momento o pedir más detalles (marca/modelo), manteniendo el formato de una frase y mencionando euros.\n\nSin embargo, el system prompt dice \"Da siempre el precio en euros.\" Implica que si doy un precio, sea en euros. Como no conozco el precio real, no puedo inventar uno. Responderé que necesito más información o que no tengo el precio disponible, en una frase, y mencionando que los precios son en euros si fuera posible.\n\nOpción: \"Lo siento, no dispongo del precio del teclado mecánico en este momento; indíqueme la marca y modelo para consultarle el precio en euros.\" Eso es una frase.\n\nO más directo: \"No tengo disponible el precio del teclado mecánico; ¿podría indicarme la marca y modelo para informarle del precio en euros?\"\n\nEsto cumple: una frase, menciona euros, no inventa datos.\n\nRedactar en español.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 327,
+    "total_tokens": 376,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 295,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

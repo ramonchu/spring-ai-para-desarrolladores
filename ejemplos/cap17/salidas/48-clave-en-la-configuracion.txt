@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 04:49:14 +0100
+Orden: grep -n 'api-key\|base-url' src/main/resources/application.properties
+Código de salida: 0
+
+4:spring.ai.openai.base-url=${PROVEEDOR_URL:https://openrouter.ai/api/v1}
+5:spring.ai.openai.api-key=${OPENROUTER_API_KEY}

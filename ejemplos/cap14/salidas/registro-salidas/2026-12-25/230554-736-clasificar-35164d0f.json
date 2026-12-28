@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:05:54.736+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:35164d0f8c39745996807b36da9c388c6f6356dc17518c0c0d2718999e9ded79",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Toni Vidal <toni@mobiliario-oficina-vidal.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Sillas para la tienda\n\nHola, Lucía:\n\nOs confirmo la Silla ergonómica de oficina con reposacabezas: 228,69 €\nla unidad, IVA incluido. Me quedan 8 en el almacén de Inca.\n\nTodas llevan 36 meses de garantía en el mecanismo y en el respaldo.\n\nSaludos,\nToni\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": true}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 326,
+  "tokensSalida" : 217,
+  "error" : null
+}

@@ -1,0 +1,15 @@
+Dos ejecuciones enteras del guion del 17 anteriores a la de salidas/,
+guardadas para que se vea cuánto cambia lo que llama a un modelo. Solo
+los informes de la orden escondida, la regla y los falsos positivos. Las
+dos, con una versión del código anterior a la publicada: después se
+partieron en líneas de 80 caracteres como mucho la cabecera, el resumen
+y el informe de los falsos positivos y se añadió la línea «Ingeridos»,
+sin cambiar lo que se mide: por eso tienen otro formato que los de
+informes/.
+
+1-guion/: la primera ejecución (2026-12-26).
+2-revision/: una repetición entera (2026-12-27, 03:31), copiada tal cual.
+
+informe-NOMBRE.txt es informes/NOMBRE.txt de cada ejecución.
+
+Ninguno de los ficheros lleva la clave (comprobado con grep -F).

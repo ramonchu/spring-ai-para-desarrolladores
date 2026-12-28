@@ -1,0 +1,10 @@
+Fecha: 2026-12-26 10:55:23 +0100
+Del registro de asistente-mcp durante 63-locales.txt: todas
+sus líneas, sin la fecha, el proceso ni el hilo, sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+
+INFO o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+INFO o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+INFO c.e.asistentemcp.PreguntasController     : Herramientas por MCP: [catalogo_buscarPorNombre, catalogo_buscarProductos, catalogo_consultarProducto, catalogo_listarProductos]
+DEBUG o.s.a.m.tool.DefaultToolCallingManager   : Executing tool call: catalogo_buscarProductos

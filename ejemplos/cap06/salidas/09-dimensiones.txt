@@ -1,0 +1,57 @@
+Fecha: 2026-12-24 21:16:36 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=similitud -Dspring-boot.run.arguments="--spring.ai.openai.embedding.dimensions=256" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18732/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; con spring.ai.openai.embedding.dimensions=256)
+Código de salida: 0
+Peticiones que vio registro.py: 2
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,7 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: dimensions 256, encoding_format base64
+  Textos del cuerpo: 1
+    «Teclado mecánico»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 7; coste: 7E-8
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,9 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: dimensions 256, encoding_format base64
+  Textos del cuerpo: 1
+    «Teclado mecánico»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 7; coste: 7E-8
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] Copying 7 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Dimensión: 1024
+Primeros valores: [0.013779142, 0.01788013, -0.011880256, -0.0507668]
+Modelo: intfloat/multilingual-e5-large
+Tokens: 7
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.369 s
+[INFO] Finished at: 2026-12-24T21:16:36+01:00
+[INFO] ------------------------------------------------------------------------

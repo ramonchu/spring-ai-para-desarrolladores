@@ -1,0 +1,26 @@
+Fecha: 2026-12-26 10:53:34 +0100
+Orden: curl -s localhost:8090/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -H 'Mcp-Method: resources/read' -H 'MCP-Protocol-Version: 2026-07-28' -H 'Mcp-Name: manual://catalogo/raton' -d '{"jsonrpc": "2.0", "id": 1, "method": "resources/read", "params": {"uri": "manual://catalogo/raton", "_meta": {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {}, "io.modelcontextprotocol/clientInfo": {"name": "curl", "version": "8"}}}}' | jq
+Respuesta de catalogo: HTTP 200
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "contents": [
+      {
+        "uri": "manual://catalogo/raton",
+        "mimeType": "text/markdown",
+        "text": "# Ratón inalámbrico\n\n## Instalación\n\nQuita la tapa de la parte de abajo, pon la pila AA que viene en la caja y\nsaca el receptor USB de su hueco. Enchufa el receptor al ordenador y\nenciende el ratón con el interruptor de abajo: se empareja solo, sin\ninstalar nada.\n\nSi prefieres no ocupar un puerto USB, el ratón también se conecta por\nBluetooth. Mantén pulsado el botón de debajo de la rueda durante tres\nsegundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de\nBluetooth del ordenador.\n\n## Especificaciones\n\nEl ratón funciona con una sola pila AA, que dura unos 12 meses con un uso\nde ocho horas al día. Cuando le queda poca carga, la luz de arriba se pone\nroja durante unos segundos al encenderlo.\n\nEl sensor óptico tiene tres sensibilidades, 800, 1.200 y 1.600 puntos por\npulgada, que se cambian con el botón de debajo de la rueda. Los botones\nson silenciosos y el ratón pesa 85 gramos con la pila puesta. Es\nsimétrico y sirve para zurdos.\n\nEl receptor USB trabaja en la banda de 2,4 gigahercios y llega hasta 10\nmetros sin obstáculos.\n\n## Problemas frecuentes\n\nSi el puntero va a saltos, limpia el sensor de la parte de abajo y no\nuses el ratón sobre cristal o superficies brillantes. Si el receptor está\ndetrás de la torre del ordenador, acércalo con un alargador USB.\n\nSi el ratón no responde al volver de una pausa, muévelo o pulsa un botón:\nse duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin\nresponder, cambia la pila y vuelve a enchufar el receptor.\n"
+      }
+    ],
+    "ttlMs": 0,
+    "cacheScope": "private",
+    "resultType": "complete",
+    "_meta": {
+      "io.modelcontextprotocol/serverInfo": {
+        "name": "catalogo",
+        "version": "1.0.0"
+      }
+    }
+  }
+}

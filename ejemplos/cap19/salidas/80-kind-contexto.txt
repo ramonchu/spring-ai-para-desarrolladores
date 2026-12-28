@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:25:44 +0100
+Orden: kubectl config get-contexts (con KUBECONFIG=…/kubeconfig)
+Código de salida: 0
+
+CURRENT   NAME                  CLUSTER               AUTHINFO              NAMESPACE
+*         kind-catalogo-cap19   kind-catalogo-cap19   kind-catalogo-cap19   

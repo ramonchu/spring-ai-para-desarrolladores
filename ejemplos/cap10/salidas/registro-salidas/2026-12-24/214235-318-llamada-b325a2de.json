@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:42:35.318+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:b325a2de095660f68cc669e192cfe8412bf4333b80e90f45da68600ec718543b",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Puedo colgar el monitor en la pared?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Qué soporte de pared necesito para colgar un monitor de computadora?\n¿A qué altura debo colocar el monitor en la pared para evitar problemas de postura?\n¿Es posible montar un monitor en la pared sin perforar la pared?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 120,
+  "tokensSalida" : 452,
+  "error" : null
+}

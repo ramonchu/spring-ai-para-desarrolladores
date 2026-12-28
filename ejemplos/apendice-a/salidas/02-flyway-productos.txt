@@ -1,0 +1,4 @@
+Fecha: 2026-12-27 08:43:21 +0100
+Orden: curl -s localhost:18099/productos
+
+{"timestamp":"2026-12-27T07:43:22.369Z","status":500,"error":"Internal Server Error","path":"/productos"}

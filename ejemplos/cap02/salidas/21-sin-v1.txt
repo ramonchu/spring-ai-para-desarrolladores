@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 10:42:01 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Qué es un teclado mecánico? Responde en una frase.'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=https://openrouter.ai/api (sin /v1)
+Respuesta de catalogo: HTTP 500, en 0,8 s
+
+{"timestamp":"2026-12-24T09:42:01.235Z","status":500,"error":"Internal Server Error","path":"/asistente/pregunta"}

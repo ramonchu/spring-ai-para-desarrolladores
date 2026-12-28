@@ -1,0 +1,44 @@
+{
+  "fecha" : "2026-12-25T20:15:47.435+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:b64e924cb7cd55fc5196a73b312a3f33e5fa693480821732625cc97c10265811",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto dura la pila del ratón?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Depende del modelo del ratón. ¿Podrías decirme cuál es para darte la duración exacta?"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cómo sé que se está acabando?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Por lo general, notarás:\n\n* Luz LED parpadeante o cambio de color.\n* Retraso en el movimiento del cursor.\n* Desconexiones frecuentes.\n* Notificación en la computadora (si tiene software)."
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y la garantía?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "La garantía varía según la marca y el modelo. Te recomiendo revisar la factura o el manual del producto. \n\n¿Cuál es el modelo del ratón para buscar la información exacta?"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cuánto pesa?"
+  } ],
+  "formato" : null,
+  "respuesta" : "El peso varía según el modelo del ratón. \n\n¿Podrías decirme cuál es el modelo para buscar esa información?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 238,
+  "tokensSalida" : 152,
+  "error" : null
+}

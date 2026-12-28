@@ -1,0 +1,8 @@
+Fecha: 2026-12-26 10:56:17 +0100
+Orden: diff <prompts/extraer-ficha.st del 14> src/main/resources/prompts/extraer-ficha.st
+Código de salida: 1
+
+6c6
+< - garantiaMeses: la garantía, en meses.
+---
+> - garantiaMeses: la garantía, solo si el correo la da en meses.

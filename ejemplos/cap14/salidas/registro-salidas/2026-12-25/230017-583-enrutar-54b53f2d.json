@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:00:17.583+01:00",
+  "etiqueta" : "enrutar",
+  "hashPrompt" : "sha256:54b53f2dd3ae0c61ece5fcb6a68c450e91c199ea2beb2642bb277e156b7cf4ff",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Repartes una petición que llega al asistente de catalogo, una tienda de\nperiféricos, en tareas: una por cada cosa que pide, con su categoría.\n\n- alta: dar de alta en el catálogo un producto que ofrece un distribuidor;\n- consulta: una pregunta sobre los productos del catálogo;\n- reclamacion: un cliente reclama por un producto que ha comprado;\n- otra: cualquier otra cosa.\n\nEn texto, la parte de la petición que pide esa tarea, copiada tal cual,\nsin el correo que pueda traer detrás.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no está. Además, una clienta reclama porque su ratón inalámbrico ha dejado de funcionar a los 14 meses de comprarlo: ¿lo cubre la garantía?\n\nDe: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Oferta webcam\n\nHola, Lucía:\n\nComo hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.\nEl precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en\nalmacén para envío inmediato. La garantía es de dos años.\n\nSi te encaja, me dices y os la reservo.\n\nUn saludo,\nJorge Pons\nDistribuciones Llevant\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"tareas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"categoria\" : {\n            \"type\" : \"string\",\n            \"enum\" : [ \"alta\", \"consulta\", \"reclamacion\", \"otra\" ]\n          },\n          \"texto\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"categoria\", \"texto\" ],\n        \"additionalProperties\" : false\n      }\n    }\n  },\n  \"required\" : [ \"tareas\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"tareas\":[{\"categoria\":\"consulta\",\"texto\":\"Comprueba si la webcam de este correo ya está en el catálogo\"},{\"categoria\":\"alta\",\"texto\":\"dala de alta solo si no está\"},{\"categoria\":\"reclamacion\",\"texto\":\"Además, una clienta reclama porque su ratón inalámbrico ha dejado de funcionar a los 14 meses de comprarlo: ¿lo cubre la garantía?\"}]}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 577,
+  "tokensSalida" : 3071,
+  "error" : null
+}

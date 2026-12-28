@@ -1,0 +1,8 @@
+Fecha: 2026-12-25 23:01:29 +0100
+Del registro de catalogo durante 16-enrutada.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-3] Herramienta buscarPorNombre, texto «Webcam Full HD 1080p»
+INFO [nio-8090-exec-3] Herramienta proponerAlta, FichaProducto[nombre=Webcam Full HD 1080p, precio=45.0, iva=aparte, unidades=60, garantiaMeses=24]

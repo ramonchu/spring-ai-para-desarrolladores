@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T05:01:14.892+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:9eacdf866c6a0353a62b57bf3941d91cf717b0c38ebaed429ce9f58145aa8f8f",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Y cómo sé que se está acabando?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/3-raton.md\",\n      \"seccion\": \"Especificaciones\"\n    }\n  ],\n  \"texto\": \"Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo.\"\n}\nUSER: ¿Y la garantía?\n\nÚltimo mensaje: ¿Y la garantía?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuál es la garantía del ratón?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 175,
+  "tokensSalida" : 319,
+  "error" : null
+}

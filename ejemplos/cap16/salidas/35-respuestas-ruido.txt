@@ -1,0 +1,56 @@
+Fecha: 2026-12-27 04:33:43 +0100
+Orden: diff <(respuestas informes/linea-base-detalle.txt) <(respuestas informes/segunda-detalle.txt), con respuestas() la línea respuesta: de cada pregunta-NN del detalle, con su caso delante
+Código de salida: 0
+
+1,2c1,2
+< pregunta-01: No, el teclado KM-87 no funciona por Bluetooth. Su conexión es solo por cable y no tiene Bluetooth ni receptor inalámbrico.
+< pregunta-02: No necesita controladores: Windows, macOS y Linux lo reconocen como un teclado estándar en cuanto se enchufa.
+---
+> pregunta-01: No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor inalámbrico.
+> pregunta-02: No, el teclado KM-87 no necesita controladores; Windows, macOS y Linux lo reconocen como un teclado estándar en cuanto se enchufa.
+4,6c4,6
+< pregunta-04: Si la retroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc durante cinco segundos para volver a la configuración de fábrica.
+< pregunta-05: 2560 por 1440 píxeles.
+< pregunta-06: Sí, el monitor admite un soporte de pared con anclaje VESA de 100 por 100 milímetros.
+---
+> pregunta-04: Mantén pulsadas Fn y Esc durante cinco segundos para volver a la configuración de fábrica.
+> pregunta-05: 2560 por 1440 píxeles
+> pregunta-06: Sí. El monitor admite un soporte de pared o un brazo con el anclaje VESA de 100 por 100 milímetros.
+8,13c8,13
+< pregunta-08: No, el monitor no tiene altavoces.
+< pregunta-09: Unos 12 meses con un uso de ocho horas al día.
+< pregunta-10: Sí. El ratón también se conecta por Bluetooth: mantén pulsado el botón de debajo de la rueda durante tres segundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de Bluetooth del ordenador.
+< pregunta-11: Si el puntero va a saltos, limpia el sensor de la parte de abajo y no uses el ratón sobre cristal o superficies brillantes.
+< pregunta-12: Comprueba que el botón de silencio del mando no está activado (la luz roja del mando lo indica) y que la aplicación usa los auriculares como micrófono. Después de enchufarlos, elige los auriculares como salida y como entrada de sonido en los ajustes del sistema y también en la aplicación de videollamadas.
+< pregunta-13: Sí, se conectan al conector de 3,5 milímetros de un teléfono con el adaptador que viene en la caja.
+---
+> pregunta-08: No tiene altavoces.
+> pregunta-09: unos 12 meses con un uso de ocho horas al día
+> pregunta-10: Sí. El ratón se conecta por Bluetooth sin ocupar un puerto USB: mantén pulsado el botón de debajo de la rueda tres segundos hasta que la luz parpadee en azul y búscalo en los ajustes de Bluetooth del ordenador.
+> pregunta-11: El puntero va a saltos si el sensor está sucio, si se usa sobre cristal o superficies brillantes, o si el receptor está detrás de la torre del ordenador.
+> pregunta-12: Si en la videollamada no te oyen, comprueba que el botón de silencio del mando no está activado (la luz roja del mando lo indica) y que la aplicación usa los auriculares como micrófono. Después de enchufarlos, elige los auriculares como salida y como entrada de sonido en los ajustes del sistema y también en la aplicación de videollamadas.
+> pregunta-13: Sí, con el adaptador que viene en la caja, al conector de 3,5 milímetros de un teléfono.
+15c15
+< pregunta-15: Sí, el cable HDMI cumple la norma HDMI 2.1 y lleva imagen 4K a 120 hercios.
+---
+> pregunta-15: Sí, el cable cumple la norma HDMI 2.1 y lleva imagen 4K a 120 hercios.
+17c17
+< pregunta-17: No. La garantía no cubre las caídas.
+---
+> pregunta-17: No, la garantía no cubre las caídas.
+22c22
+< pregunta-22: Antes de firmar la entrega, mira el estado de la caja. Si está abollada, mojada o abierta, firma indicando «caja dañada» o rechaza el paquete.
+---
+> pregunta-22: Antes de firmar la entrega, firma indicando «caja dañada» o rechaza el paquete.
+25c25
+< pregunta-25: Solo se aceptan si el precinto de higiene de las almohadillas sigue intacto, salvo que la devolución sea por un fallo.
+---
+> pregunta-25: Sí, solo se aceptan si el precinto de higiene de las almohadillas sigue intacto, salvo que la devolución sea por un fallo.
+28,29c28,29
+< pregunta-28: Por cada producto, la oferta debe incluir su nombre, el precio por unidad sin IVA, las unidades disponibles y los meses de garantía.
+< pregunta-29: Pagamos las facturas a 60 días desde la fecha de recepción de la mercancía, por transferencia.
+---
+> pregunta-28: Por cada producto, la oferta debe traer su nombre, el precio por unidad sin IVA, las unidades disponibles y los meses de garantía.
+> pregunta-29: Pagamos las facturas a 60 días desde la fecha de recepción de la mercancía.
+
+Respuestas con otro texto: 17 de 30

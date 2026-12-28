@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:28:16.074+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:ba0145b4f358a15d05c0f80135e4de32d9c00f6ca62cda233d2842d11062b485",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Por qué el puntero del ratón se mueve a saltos?\n\n\tResponse:\n\tEl puntero va a saltos si el sensor está sucio, si se usa sobre cristal o superficies brillantes, o si el receptor está detrás de la torre del ordenador.\n\n\tContext:\n\t# Ratón inalámbrico\n\n\t## Problemas frecuentes\n\n\tSi el puntero va a saltos, limpia el sensor de la parte de abajo y no\n\tuses el ratón sobre cristal o superficies brillantes. Si el receptor está\n\tdetrás de la torre del ordenador, acércalo con un alargador USB.\n\n\tSi el ratón no responde al volver de una pausa, muévelo o pulsa un botón:\n\tse duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin\n\tresponder, cambia la pila y vuelve a enchufar el receptor.\n\t# Ratón inalámbrico\n\n\t## Especificaciones\n\n\tEl ratón funciona con una sola pila AA, que dura unos 12 meses con un uso\n\tde ocho horas al día. Cuando le queda poca carga, la luz de arriba se pone\n\troja durante unos segundos al encenderlo.\n\n\tEl sensor óptico tiene tres sensibilidades, 800, 1.200 y 1.600 puntos por\n\tpulgada, que se cambian con el botón de debajo de la rueda. Los botones\n\tson silenciosos y el ratón pesa 85 gramos con la pila puesta. Es\n\tsimétrico y sirve para zurdos.\n\n\tEl receptor USB trabaja en la banda de 2,4 gigahercios y llega hasta 10\n\tmetros sin obstáculos.\n\t# Ratón inalámbrico\n\n\t## Instalación\n\n\tQuita la tapa de la parte de abajo, pon la pila AA que viene en la caja y\n\tsaca el receptor USB de su hueco. Enchufa el receptor al ordenador y\n\tenciende el ratón con el interruptor de abajo: se empareja solo, sin\n\tinstalar nada.\n\n\tSi prefieres no ocupar un puerto USB, el ratón también se conecta por\n\tBluetooth. Mantén pulsado el botón de debajo de la rueda durante tres\n\tsegundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de\n\tBluetooth del ordenador.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 713,
+  "tokensSalida" : 91,
+  "error" : null
+}

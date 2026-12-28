@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:30:40.366+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:b0462c3bcc8aa18dd1fe984539af91c3b87de1439cd561a60cec0d7e832d44a1",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/envios.md\nSección: Paquetes dañados\n\n# Envíos\n\n## Paquetes dañados\n\nAntes de firmar la entrega, mira el estado de la caja. Si está abollada,\nmojada o abierta, firma indicando «caja dañada» o rechaza el paquete.\n\nSi el daño aparece al abrirlo, avísanos en las 48 horas siguientes a la\nentrega con fotos de la caja y del producto. Pasado ese plazo lo\ntratamos como una devolución o como una garantía, no como un daño del\ntransporte.\n\nFuente: politicas/devoluciones.md\nSección: Estado del producto\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus accesorios, sus manuales y\nsu caja original, y sin señales de uso más allá de haberlo probado. Un\nteclado con las teclas cambiadas o un monitor con el pie montado de otra\nforma se aceptan si se devuelven como venían.\n\nLos auriculares solo se aceptan si el precinto de higiene de las\nalmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\nFuente: politicas/devoluciones.md\nSección: Cambios\n\n# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, dilo al pedir la\ndevolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos,\nte devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n\nFuente: politicas/envios.md\nSección: Seguimiento del pedido\n\n# Envíos\n\n## Seguimiento del pedido\n\nCuando el pedido sale del almacén te llega un correo con el número de\nseguimiento y el enlace para ver por dónde va. Si en dos días laborables\nel seguimiento no se ha movido, escribe a envios@tienda.example con el\nnúmero de pedido.\n\nEl repartidor hace dos intentos de entrega. Si los dos fallan, el paquete\nqueda siete días en un punto de recogida cercano y después vuelve a la\ntienda, que devuelve el importe del pedido sin el precio del envío.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: El paquete llegó con la caja mojada, ¿qué hago?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/envios.md\",\n      \"seccion\": \"Paquetes dañados\"\n    }\n  ],\n  \"texto\": \"Antes de firmar la entrega, firma indicando «caja dañada» o rechaza el paquete.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 918,
+  "tokensSalida" : 804,
+  "error" : null
+}

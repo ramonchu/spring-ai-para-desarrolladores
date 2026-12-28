@@ -1,0 +1,11 @@
+Fecha: 2026-12-24 21:24:36 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT id, metadata->>'seccion' AS seccion FROM vector_store WHERE metadata->>'fuente' = 'manuales/1-teclado.md' ORDER BY 2, 1"
+Código de salida: 0
+
+                  id                  |       seccion        
+--------------------------------------+----------------------
+ 7d09a6a5-231a-3639-b458-cfe4d63d3e72 | Especificaciones
+ c062510a-daef-3354-96b1-0fd003e044f7 | Instalación
+ ab62c6d0-e8c2-3014-b95c-750902ba623b | Problemas frecuentes
+(3 rows)
+

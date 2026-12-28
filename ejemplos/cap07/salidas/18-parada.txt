@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 21:18:43 +0100
+Orden: docker compose -f compose-desarrollo.yaml ps -a (después de parar catalogo)
+Código de salida: 0
+
+NAME                       IMAGE                                                                                                  COMMAND                  SERVICE   CREATED         STATUS                              PORTS
+catalogo-desarrollo-db-1   pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d   "docker-entrypoint.s…"   db        9 seconds ago   Exited (0) Less than a second ago   

@@ -1,0 +1,10 @@
+Fecha: 2026-12-25 23:00:17 +0100
+Orden: curl -s -X POST localhost:8090/asistente/ingesta | jq
+Código de salida: 0
+Peticiones que vio registro.py: 1, por modelo pedido:
+  intfloat/multilingual-e5-large: 1 petición (1 con HTTP 200); tokens: 3701 de entrada, 0 de salida; usage.cost sumado: 0.00003701
+
+{
+  "documentos": 9,
+  "fragmentos": 33
+}

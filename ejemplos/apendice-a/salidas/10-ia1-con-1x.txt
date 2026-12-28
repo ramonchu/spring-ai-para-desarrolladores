@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 08:44:53 +0100
+Orden: ./mvnw -B --no-transfer-progress clean compile > ../ia1-1x.log
+  grep -E 'BUILD|WARNING|ERROR' ../ia1-1x.log
+
+[INFO] BUILD SUCCESS

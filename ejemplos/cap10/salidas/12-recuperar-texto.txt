@@ -1,0 +1,113 @@
+Fecha: 2026-12-24 21:31:45 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=recuperar texto '¿El teclado KM-87 funciona por Bluetooth?' '¿El KM-78 tiene Bluetooth?' '¿Cómo vuelvo el teclado a la configuración de fábrica?' '¿El cable HDMI sirve para 4K a 120 hercios?' '¿La garantía cubre que se me caiga el monitor al suelo?' '¿Cuánto tarda la reparación de un producto en garantía?'" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18439/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; RecuperadorTextoCompleto; Flyway aplica V6__texto_completo.sql al arrancar)
+Código de salida: 0
+Peticiones que vio registro.py: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 11 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 27 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap10/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 14 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+«¿El teclado KM-87 funciona por Bluetooth?»
+  texto, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0631  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,0509  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,0416  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,0243  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  5      0,0152  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿El KM-78 tiene Bluetooth?»
+  texto, topK 5: devuelve 2
+  #  puntuación  fuente · seccion
+  1      0,0478  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,0253  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+«¿Cómo vuelvo el teclado a la configuración de fábrica?»
+  texto, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0416  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  2      0,0300  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,0243  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,0178  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  5      0,0152  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿El cable HDMI sirve para 4K a 120 hercios?»
+  texto, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0604  manuales/5-cable-hdmi.md · Especificaciones
+     «El cable mide 2 metros y cumple la norma HDMI 2.1, con un ancho de ban…»
+  2      0,0467  manuales/5-cable-hdmi.md · Problemas frecuentes
+     «Si no hay imagen, desenchufa el cable de los dos lados, vuelve a enchu…»
+  3      0,0341  manuales/2-monitor.md · Problemas frecuentes
+     «Si la pantalla dice «Sin señal», comprueba que el cable está bien enca…»
+  4      0,0265  manuales/5-cable-hdmi.md · Instalación
+     «Enchufa un extremo a la salida HDMI del ordenador o de la consola y el…»
+  5      0,0228  manuales/2-monitor.md · Instalación
+     «Monta el pie antes de sacar la pantalla de la caja: encaja la base en …»
+«¿La garantía cubre que se me caiga el monitor al suelo?»
+  texto, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0317  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+  2      0,0317  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  3      0,0295  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  4      0,0243  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+  5      0,0173  manuales/2-monitor.md · Instalación
+     «Monta el pie antes de sacar la pantalla de la caja: encaja la base en …»
+«¿Cuánto tarda la reparación de un producto en garantía?»
+  texto, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0612  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+  2      0,0561  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  3      0,0395  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+  4      0,0317  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  5      0,0295  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.602 s
+[INFO] Finished at: 2026-12-24T21:31:45+01:00
+[INFO] ------------------------------------------------------------------------

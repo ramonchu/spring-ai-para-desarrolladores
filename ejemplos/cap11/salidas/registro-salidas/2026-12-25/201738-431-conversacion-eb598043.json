@@ -1,0 +1,44 @@
+{
+  "fecha" : "2026-12-25T20:17:38.431+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:eb5980436ae77c1df4f0ad687f71b4e71324a09648b538efa9073a1037c7f2cf",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto dura la pila del ratón?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/3-raton.md\",\n      \"seccion\": \"Especificaciones\"\n    }\n  ],\n  \"texto\": \"unos 12 meses con un uso de ocho horas al día\"\n}"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cómo sé que se está acabando?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "{\n  \"citas\": [],\n  \"texto\": \"No lo sé: los manuales y las políticas de catalogo no hablan de eso.\"\n}"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y la garantía?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Qué cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Lo que no cubre\"\n    },\n    {\n      \"fuente\": \"politicas/alta-proveedores.md\",\n      \"seccion\": \"Condiciones que pedimos\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Garantía de los proveedores\"\n    }\n  ],\n  \"texto\": \"La garantía cubre fallos de fabricación o de funcionamiento con uso normal. La tienda repara o cambia el producto sin coste; si no quedan unidades del mismo modelo, lo cambia por uno de características iguales o superiores o devuelve el dinero. No cubre golpes, caídas, líquidos derramados, desgaste normal de piezas como la pila del ratón, ni productos abiertos o reparados por alguien que no sea la tienda. La garantía mínima es de 24 meses y el tercer año lo cubre la tienda por su cuenta.\"\n}"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/envios.md\nSección: Precio del envío\n\n# Envíos\n\n## Precio del envío\n\nEl envío es gratis en los pedidos de 50 € o más, IVA incluido. En los de\nmenos, cuesta 4,90 €, sea cual sea el peso o el número de productos.\n\nUn pedido que se divide en varios paquetes porque algún producto sale de\notro almacén se cobra una sola vez.\n\nFuente: politicas/devoluciones.md\nSección: Cambios\n\n# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, dilo al pedir la\ndevolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos,\nte devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Y cuánto pesa?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [],\n  \"texto\": \"No lo sé: los fragmentos no indican el peso.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1015,
+  "tokensSalida" : 364,
+  "error" : null
+}

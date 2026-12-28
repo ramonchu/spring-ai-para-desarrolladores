@@ -1,0 +1,14 @@
+Fecha: 2026-12-24 21:31:45 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -f - (el tsvector de una sección de la garantía), con:
+Código de salida: 0
+
+    SELECT metadata->>'seccion' AS seccion, texto
+    FROM vector_store
+    WHERE metadata->>'fuente' = 'politicas/garantia.md'
+      AND metadata->>'seccion' = 'Cuánto dura';
+
+   seccion   |                                                                                                                                                              texto                                                                                                                                                              
+-------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Cuánto dura | 'albaran':31 'ampli':69 'años':9 'cambi':42 'complet':71 'compr':22 'cuant':2 'cuent':27 'dentr':43 'dia':14 'dur':3 'empiez':48 'entreg':17,33 'fech':25 'garant':1,11,46,50 'men':64 'mes':67,73 'nuev':51 'original':57 'ped':37 'product':6,39,56 'qued':63 'rebaj':23 'repar':40,76 'seis':66,72 'si':59 'sig':52 'tres':8
+(1 row)
+

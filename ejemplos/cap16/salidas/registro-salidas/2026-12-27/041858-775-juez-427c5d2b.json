@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:18:58.775+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:427c5d2b62250cd12883ac6716aeb7527641d8768a06e4f05f55ac052a3b0757",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Qué datos tiene que traer la oferta de un proveedor?\n\n\tResponse:\n\tPor cada producto, la oferta debe incluir su nombre, el precio por unidad sin IVA, las unidades disponibles y los meses de garantía.\n\n\tContext:\n\t# Alta de proveedores\n\n\t## Qué tiene que traer una oferta\n\n\tCada oferta de un proveedor tiene que decir, por cada producto, su\n\tnombre, el precio por unidad sin IVA, las unidades disponibles y los\n\tmeses de garantía. Una oferta a la que le falte alguno de esos datos no\n\tse da de alta: se contesta al proveedor pidiendo lo que falta.\n\n\tLos precios se aceptan con el IVA incluido si la oferta lo dice\n\tclaramente; la persona de compras los pasa a precio sin IVA antes de\n\tdarlos de alta.\n\t# Alta de proveedores\n\n\t## Datos del proveedor\n\n\tPara dar de alta a un proveedor necesitamos su razón social, su número\n\tde identificación fiscal, una dirección de correo para los pedidos y otra\n\tpara las facturas, y la cuenta bancaria en la que cobrará. La cuenta se\n\tconfirma por teléfono antes del primer pago.\n\n\tLos datos de las personas de contacto se guardan solo mientras dure la\n\trelación con el proveedor y se usan solo para los pedidos.\n\t# Garantía\n\n\t## Garantía de los proveedores\n\n\tLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\n\tal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\n\tcuenta, sin repercutirlo en el precio.\n\t# Alta de proveedores\n\n\t## Condiciones que pedimos\n\n\tLa garantía mínima es de 24 meses, la misma que exige la política de\n\tgarantía. El proveedor tiene que aceptar las devoluciones de producto\n\tdefectuoso durante toda la garantía, con los portes a su cargo.\n\n\tPagamos las facturas a 60 días desde la fecha de recepción de la\n\tmercancía, por transferencia. No trabajamos con pagos por adelantado\n\tsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n\t2.000 €.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 669,
+  "tokensSalida" : 54,
+  "error" : null
+}

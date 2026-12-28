@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T21:32:20.077+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:3afd53b190281a3c2ff20031e3b9fe0daa48dd3cd7ba37309d756d1224698022",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta la lámpara de este correo si no existe ya:\n\nDe: Toni Vidal <toni@mobiliario-oficina-vidal.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Lámparas\n\nHola, Lucía:\n\nLa Lámpara LED de escritorio con regulador sale a 18 € la unidad, IVA no\nincluido. Tengo 30 unidades y llevan 24 meses de garantía.\n\nEl envío son 6 € por pedido, sea cual sea el tamaño.\n\nSaludos,\nToni\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Llamada a buscarPorNombre: {\"texto\":\"lámpara\"}",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 1145,
+  "tokensSalida" : 150,
+  "error" : null
+}

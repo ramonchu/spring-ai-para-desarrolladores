@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:26:25 +0100
+Orden: kubectl -n catalogo exec deploy/catalogo -c catalogo -- touch /app/salidas/prueba
+Código de salida: 1
+
+touch: cannot touch '/app/salidas/prueba': Read-only file system
+command terminated with exit code 1

@@ -1,0 +1,11 @@
+.prueba/
+**/target/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.env.local
+.idea/
+*.iml
+.vscode/
+ejemplos/mio/

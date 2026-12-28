@@ -1,0 +1,47 @@
+Fecha: 2026-12-27 04:20:25 +0100
+Orden: javap -cp spring-ai-client-chat-2.1.1.jar:spring-ai-commons-2.1.1.jar <las cinco clases> (el jar de ~/.m2)
+Código de salida: 0
+
+Compiled from "Evaluator.java"
+public interface org.springframework.ai.evaluation.Evaluator {
+  public abstract org.springframework.ai.evaluation.EvaluationResponse evaluate(org.springframework.ai.evaluation.EvaluationRequest);
+  public default java.lang.String doGetSupportingData(org.springframework.ai.evaluation.EvaluationRequest);
+}
+Compiled from "EvaluationRequest.java"
+public class org.springframework.ai.evaluation.EvaluationRequest {
+  public org.springframework.ai.evaluation.EvaluationRequest(java.lang.String, java.lang.String);
+  public org.springframework.ai.evaluation.EvaluationRequest(java.util.List<org.springframework.ai.document.Document>, java.lang.String);
+  public org.springframework.ai.evaluation.EvaluationRequest(java.lang.String, java.util.List<org.springframework.ai.document.Document>, java.lang.String);
+  public java.lang.String getUserText();
+  public java.util.List<org.springframework.ai.document.Document> getDataList();
+  public java.lang.String getResponseContent();
+  public java.lang.String toString();
+  public boolean equals(java.lang.Object);
+  public int hashCode();
+}
+Compiled from "EvaluationResponse.java"
+public class org.springframework.ai.evaluation.EvaluationResponse {
+  public org.springframework.ai.evaluation.EvaluationResponse(boolean, float, java.lang.String, java.util.Map<java.lang.String, java.lang.Object>);
+  public org.springframework.ai.evaluation.EvaluationResponse(boolean, java.lang.String, java.util.Map<java.lang.String, java.lang.Object>);
+  public boolean isPass();
+  public float getScore();
+  public java.lang.String getFeedback();
+  public java.util.Map<java.lang.String, java.lang.Object> getMetadata();
+  public java.lang.String toString();
+  public boolean equals(java.lang.Object);
+  public int hashCode();
+}
+Compiled from "RelevancyEvaluator.java"
+public class org.springframework.ai.chat.evaluation.RelevancyEvaluator implements org.springframework.ai.evaluation.Evaluator {
+  public org.springframework.ai.chat.evaluation.RelevancyEvaluator(org.springframework.ai.chat.client.ChatClient$Builder);
+  public org.springframework.ai.evaluation.EvaluationResponse evaluate(org.springframework.ai.evaluation.EvaluationRequest);
+  public static org.springframework.ai.chat.evaluation.RelevancyEvaluator$Builder builder();
+  static {};
+}
+Compiled from "FactCheckingEvaluator.java"
+public class org.springframework.ai.chat.evaluation.FactCheckingEvaluator implements org.springframework.ai.evaluation.Evaluator {
+  protected org.springframework.ai.chat.evaluation.FactCheckingEvaluator(org.springframework.ai.chat.client.ChatClient$Builder, java.lang.String);
+  public static org.springframework.ai.chat.evaluation.FactCheckingEvaluator forBespokeMinicheck(org.springframework.ai.chat.client.ChatClient$Builder);
+  public org.springframework.ai.evaluation.EvaluationResponse evaluate(org.springframework.ai.evaluation.EvaluationRequest);
+  public static org.springframework.ai.chat.evaluation.FactCheckingEvaluator$Builder builder(org.springframework.ai.chat.client.ChatClient$Builder);
+}

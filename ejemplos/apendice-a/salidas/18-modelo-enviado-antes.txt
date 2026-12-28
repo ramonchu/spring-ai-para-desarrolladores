@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 08:45:51 +0100
+Orden: head -1 src/main/resources/application.properties
+  tail -1 ../falso.log
+
+spring.ai.openai.chat.options.model=modelo-antiguo
+POST /v1/chat/completions {"messages":[{"content":"hola","role":"user"}],"model":"modelo-antiguo"}

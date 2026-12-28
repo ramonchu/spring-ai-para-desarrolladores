@@ -1,0 +1,14 @@
+Recorte de 02-debug.txt: de las coincidencias positivas del informe
+de condiciones, los dos bloques de ChatClientAutoConfiguration que crean el
+ChatClient.Builder (la clase y su método chatClientBuilder).
+
+Positive matches:
+-----------------
+
+   ChatClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.ai.chat.client.ChatClient' (OnClassCondition)
+      - @ConditionalOnProperty (spring.ai.chat.client.enabled=true) matched (OnPropertyCondition)
+
+   ChatClientAutoConfiguration#chatClientBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.chat.client.ChatClient$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+

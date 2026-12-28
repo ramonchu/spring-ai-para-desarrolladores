@@ -1,0 +1,14 @@
+Fecha: 2026-12-27 04:48:46 +0100
+Orden: diff <application.properties del 16> src/main/resources/application.properties
+Código de salida: 1
+
+27a28,36
+> # Lo que vuelcan al registro el modelo, el cliente de chat y las
+> # herramientas: apagado, como viene por defecto. Encendido, va el prompt
+> # entero o la respuesta entera, con lo que lleven.
+> spring.ai.chat.observations.log-prompt=false
+> spring.ai.chat.observations.log-completion=false
+> spring.ai.chat.client.observations.log-prompt=false
+> spring.ai.chat.client.observations.log-completion=false
+> spring.ai.tools.observations.include-content=false
+> 

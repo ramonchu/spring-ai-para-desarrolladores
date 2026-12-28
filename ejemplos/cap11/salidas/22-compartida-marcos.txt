@@ -1,0 +1,22 @@
+Fecha: 2026-12-25 20:15:22 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/tienda/mensajes -H 'Content-Type: text/plain' -d 'Soy Marcos. ¿Me recuerdas qué producto compré?'
+Conversación: tienda, turno 2
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 3,7 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 56 caracteres: «Soy Lucía y compré el teclado mecánico. ¿Cómo se limpia?»
+    assistant, 369 caracteres: «Hola Lucía. Para limpiar tu teclado mecánico: desconéctalo, sacúdelo suavemente y usa aire…»
+    user, 46 caracteres: «Soy Marcos. ¿Me recuerdas qué producto compré?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 187 de entrada, 184 de salida (130 de razonamiento); coste: 0
+  Contenido de la respuesta: Hola Marcos. No tengo acceso a tu historial de compras ni a conversaciones previas, así que no sé qué producto adquiriste. Te recomiendo revisar tu correo de confirmación del pedido o contactar con atención al cliente de la tienda.
+
+{
+  "texto": "Hola Marcos. No tengo acceso a tu historial de compras ni a conversaciones previas, así que no sé qué producto adquiriste. Te recomiendo revisar tu correo de confirmación del pedido o contactar con atención al cliente de la tienda.",
+  "citas": []
+}

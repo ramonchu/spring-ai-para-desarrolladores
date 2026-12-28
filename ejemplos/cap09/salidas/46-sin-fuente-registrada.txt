@@ -1,0 +1,19 @@
+Fecha: 2026-12-24 21:29:36 +0100
+Fichero: salidas/2026-12-24/212933-199-documentos-12578d65.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/212933-199-documentos-12578d65.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 342 de entrada, 140 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 201 caracteres
+Ningún fragmento de los manuales y las políticas de catalogo responde
+a la pregunta. Pon en texto exactamente «No lo sé: los manuales y las
+políticas de catalogo no hablan de eso.» y deja citas vacía.
+
+--- formato, 907 caracteres
+Your response should be in JSON format.
+Do not include any explanations, only pr
+--- respuesta
+{"citas": [], "texto": "No lo sé: los manuales y las políticas de catalogo no hablan de eso."}

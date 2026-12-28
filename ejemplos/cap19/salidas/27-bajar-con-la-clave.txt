@@ -1,0 +1,20 @@
+Fecha: 2026-12-27 05:21:25 +0100
+Orden: docker compose down -v; rm compose-clave-en-el-entorno.yaml
+Código de salida: 0
+
+ Container catalogo-catalogo-1 Stopping 
+ Container catalogo-catalogo-1 Stopped 
+ Container catalogo-catalogo-1 Removing 
+ Container catalogo-catalogo-1 Removed 
+ Container catalogo-db-1 Stopping 
+ Container catalogo-db-1 Stopped 
+ Container catalogo-db-1 Removing 
+ Container catalogo-db-1 Removed 
+ Volume catalogo_salidas Removing 
+ Volume catalogo_datos Removing 
+ Network catalogo_frontal Removing 
+ Network catalogo_bd Removing 
+ Volume catalogo_salidas Removed 
+ Volume catalogo_datos Removed 
+ Network catalogo_frontal Removed 
+ Network catalogo_bd Removed 

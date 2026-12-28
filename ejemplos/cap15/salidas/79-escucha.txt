@@ -1,0 +1,6 @@
+Fecha: 2026-12-26 10:56:12 +0100
+Orden: lsof -nP -iTCP:8090 -sTCP:LISTEN | awk '{print $1, $5, $8, $9, $10}' (sin PID, USER, FD, DEVICE ni SIZE/OFF)
+Código de salida: 0
+
+COMMAND TYPE NODE NAME 
+java IPv6 TCP 127.0.0.1:8090 (LISTEN)

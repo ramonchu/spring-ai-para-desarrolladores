@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T21:33:49.680+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:417511b7298f2223275cadc1111012b894ad50a201df3a5d4d174f3cc31263c6",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no está. Además, una clienta reclama porque su ratón inalámbrico ha dejado de funcionar a los 14 meses de comprarlo: ¿lo cubre la garantía?\n\nDe: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Oferta webcam\n\nHola, Lucía:\n\nComo hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.\nEl precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en\nalmacén para envío inmediato. La garantía es de dos años.\n\nSi te encaja, me dices y os la reservo.\n\nUn saludo,\nJorge Pons\nDistribuciones Llevant\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Llamada a buscarPorNombre: {\"texto\":\"webcam\"}",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 1221,
+  "tokensSalida" : 201,
+  "error" : null
+}

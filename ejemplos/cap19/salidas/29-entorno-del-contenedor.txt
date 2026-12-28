@@ -1,0 +1,18 @@
+Fecha: 2026-12-27 05:21:42 +0100
+Orden: docker inspect catalogo-catalogo-1 --format '{{json .Config.Env}}' | jq
+Código de salida: 0
+
+[
+  "MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free",
+  "MODELO_EMBEDDINGS=intfloat/multilingual-e5-large",
+  "PROVEEDOR_URL=http://host.docker.internal:18549/api/v1",
+  "SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/catalogo",
+  "SPRING_DATASOURCE_USERNAME=catalogo",
+  "SPRING_PROFILES_ACTIVE=despliegue",
+  "PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "JAVA_HOME=/opt/java/openjdk",
+  "LANG=en_US.UTF-8",
+  "LANGUAGE=en_US:en",
+  "LC_ALL=en_US.UTF-8",
+  "JAVA_VERSION=jdk-25.0.5.1+2"
+]

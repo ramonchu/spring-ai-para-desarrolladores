@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:47:49.791+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:3d77f53dfae08714acf203e6ac539e4c31619dc5ba756e50b4ee244f9e3ed10c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Qué datos tiene que traer la oferta de un proveedor?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Qué información obligatoria debe incluir la oferta de un proveedor según la normativa vigente?\n¿Qué elementos técnicos, económicos y administrativos debe contener la propuesta de un proveedor?\n¿Qué datos son esenciales en una oferta de proveedor para su evaluación y selección en un proceso de compra?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 122,
+  "tokensSalida" : 543,
+  "error" : null
+}

@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:08:54.253+01:00",
+  "etiqueta" : "comprobar",
+  "hashPrompt" : "sha256:2a8ea3bce4b0c5dce75deacc949952814f440521469641ea637954eac797d2da",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Compruebas la ficha de producto que se ha extraído del correo de un\ndistribuidor, campo a campo, frente a lo que dice el correo. La ficha\ntiene cinco campos: nombre, precio, iva, unidades y garantiaMeses; lo\ndemás que diga el correo no va en la ficha.\n\n- un dato que el correo da tiene que estar en su campo, con su valor;\n- un dato que el correo no da va a null, y eso no es un fallo.\n\nEn completa, pon true si la ficha no tiene ningún fallo. En fallos, una\nfrase por cada campo que falte o no coincida con el correo; vacía si la\nficha está completa.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Correo:\n\nDe: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Oferta webcam\n\nHola, Lucía:\n\nComo hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.\nEl precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en\nalmacén para envío inmediato. La garantía es de dos años.\n\nSi te encaja, me dices y os la reservo.\n\nUn saludo,\nJorge Pons\nDistribuciones Llevant\n\n\nFicha:\n\n{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45.0,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"completa\" : {\n      \"type\" : \"boolean\"\n    },\n    \"fallos\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"string\"\n      }\n    }\n  },\n  \"required\" : [ \"completa\", \"fallos\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"completa\":true,\"fallos\":[]}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 539,
+  "tokensSalida" : 309,
+  "error" : null
+}

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:56.394+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:4a61817c246003ccb60059cd9d3088f372449bf7e50d1fa701887d3db41ea506",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿A cuántos días pagáis las facturas a los proveedores?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Plazo de pago de facturas a proveedores en días",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 71,
+  "tokensSalida" : 563,
+  "error" : null
+}

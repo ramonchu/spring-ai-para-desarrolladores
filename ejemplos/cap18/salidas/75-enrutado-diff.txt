@@ -1,0 +1,37 @@
+Fecha: 2026-12-27 04:59:23 +0100
+Orden: diff <EnrutadorPeticiones.java del 17> src/main/java/com/ejemplo/catalogo/asistente/EnrutadorPeticiones.java
+Código de salida: 1
+
+8a9,10
+> import org.springframework.beans.factory.annotation.Autowired;
+> import org.springframework.beans.factory.annotation.Value;
+17c19,20
+<  * DocumentosService. Lo que no es de ninguna, a ninguno.
+---
+>  * DocumentosService. Lo que no es de ninguna, a ninguno. El reparto puede
+>  * ir a otro modelo que el de las tareas: asistente.enrutado.modelo.
+41a45
+>     private final String modelo;
+42a47
+>     /** Con el modelo de chat de la configuración, como en el capítulo 14. */
+45a51,59
+>         this(builder, encadenado, peticiones, documentos, "");
+>     }
+> 
+>     /** El reparto con el modelo dado; vacío, con el de chat. */
+>     @Autowired
+>     public EnrutadorPeticiones(ChatClient.Builder builder,
+>             AltaEncadenada encadenado, PeticionesService peticiones,
+>             DocumentosService documentos,
+>             @Value("${asistente.enrutado.modelo}") String modelo) {
+52a67
+>         this.modelo = modelo;
+56a72,75
+>         var opciones = ChatOptions.builder().maxTokens(4000);
+>         if (!modelo.isBlank()) {
+>             opciones.model(modelo);
+>         }
+59c78
+<             .options(ChatOptions.builder().maxTokens(4000))
+---
+>             .options(opciones)

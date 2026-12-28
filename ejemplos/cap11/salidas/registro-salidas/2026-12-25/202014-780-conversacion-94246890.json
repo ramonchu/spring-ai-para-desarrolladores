@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:20:14.780+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:94246890a72a49c3f9dbdd97bbde29918b6b852fb68e29e38a42268db9c5f409",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: manuales/1-teclado.md\nSección: Instalación\n\n# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros que\nviene en la caja. No necesita controladores: Windows, macOS y Linux lo\nreconocen como un teclado estándar en cuanto se enchufa.\n\nAntes de escribir, comprueba la distribución en el sistema operativo. El\nKM-87 lleva la distribución española ISO, con la tecla Ñ y la tecla Intro\nen forma de L invertida. Si al pulsar la Ñ aparece otro carácter, el\nsistema tiene configurada otra distribución.\n\nFuente: politicas/devoluciones.md\nSección: Estado del producto\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus accesorios, sus manuales y\nsu caja original, y sin señales de uso más allá de haberlo probado. Un\nteclado con las teclas cambiadas o un monitor con el pie montado de otra\nforma se aceptan si se devuelven como venían.\n\nLos auriculares solo se aceptan si el precinto de higiene de las\nalmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\nFuente: manuales/1-teclado.md\nSección: Especificaciones\n\n# Teclado mecánico KM-87\n\n## Especificaciones\n\nEl KM-87 es un teclado sin bloque numérico, de 87 teclas, con interruptores\nmecánicos lineales de 45 gramos de fuerza de pulsación y 4 milímetros de\nrecorrido. Cada interruptor está garantizado para 50 millones de\npulsaciones.\n\nLa conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor\ninalámbrico. El cable se puede desenchufar del teclado para guardarlo o\ncambiarlo por otro USB-C.\n\nLa retroiluminación es blanca, con cinco niveles de brillo que se cambian\ncon Fn y las flechas arriba y abajo. Las teclas son de plástico PBT con\nlos caracteres grabados, que no se borran con el uso.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Cuánto cuesta el teclado?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [],\n  \"texto\": \"No lo sé.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 923,
+  "tokensSalida" : 275,
+  "error" : null
+}

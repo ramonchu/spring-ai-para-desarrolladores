@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 08:43:49 +0100
+Orden: ./mvnw -B --no-transfer-progress verify > ../jackson-migrado.log 2>&1
+  grep -E 'Tests run: [0-9]+, F|BUILD' ../jackson-migrado.log | tail -2
+
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

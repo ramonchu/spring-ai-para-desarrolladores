@@ -1,0 +1,36 @@
+Detalle de la evaluación: lo que dio cada caso
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free;
+  identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Juez: RelevancyEvaluator con particle-ai/particle-1:free;
+  identificador fechado: particle-ai/particle-1-20261027
+Juego de casos: ../../documentos/casos.json
+
+ficha-01
+    ficha: {"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+
+ficha-02
+    ficha: {"nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12}
+
+ficha-03
+    ficha: {"nombre":"Silla ergonómica de oficina con reposacabezas","precio":228.69,"iva":"incluido","unidades":8,"garantiaMeses":36}
+
+ficha-04
+    ficha: {"nombre":"Cable USB-C de 2 metros","precio":6.2,"iva":"aparte","unidades":0,"garantiaMeses":12}
+
+ficha-05
+    ficha: {"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+
+ficha-06
+    ficha: {"nombre":"Monitor 32 pulgadas 4K para diseño","precio":1149.0,"iva":"aparte","unidades":6,"garantiaMeses":36}
+
+ficha-07
+    ficha: {"nombre":"Ratón vertical ergonómico","precio":32.9,"iva":"aparte","unidades":120,"garantiaMeses":null}
+
+ficha-08
+    sin ficha, no pasa la validación: precio: tiene que ser mayor que 0
+
+ficha-09
+    ficha: {"nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","unidades":null,"garantiaMeses":24}
+
+ficha-10
+    ficha: {"nombre":"Lámpara LED de escritorio con regulador","precio":18.0,"iva":"aparte","unidades":30,"garantiaMeses":24}

@@ -1,0 +1,25 @@
+Fecha: 2026-12-26 10:54:52 +0100
+Orden: curl -s localhost:8091/preguntas -H 'Content-Type: text/plain' -d '¿Qué productos cuestan menos de 50 euros?' | jq
+asistente-mcp: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18196/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); CATALOGO_URL=http://localhost:8090
+catalogo: arrancado en el puerto 8090
+Respuesta de asistente-mcp: HTTP 500, en 1,4 s
+Peticiones que vio registro.py: 1; al modelo de chat (POST /chat/completions), una por vuelta: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: catalogo_buscarPorNombre, catalogo_buscarProductos, catalogo_consultarProducto, catalogo_listarProductos
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 41 caracteres: «¿Qué productos cuestan menos de 50 euros?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 726 de entrada, 70 de salida (36 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-97b95fb0-d998-42c0-ab78-f410ea9cb803: catalogo_buscarProductos {"precioMaximo":50}
+
+{
+  "timestamp": "2026-12-26T09:54:52.381Z",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/preguntas"
+}

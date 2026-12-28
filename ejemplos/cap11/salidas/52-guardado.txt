@@ -1,0 +1,20 @@
+Fecha: 2026-12-25 20:17:43 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -f - (qué mensaje del usuario guarda la sesión con cada orden), con:
+Código de salida: 0
+
+    SELECT session_id, seq, message_type, length(message_content) AS caracteres,
+           left(replace(message_content, E'\n', ' '), 40) AS principio
+    FROM ai_session_event
+    WHERE session_id IN ('orden-1', 'raton-5') AND message_type = 'USER'
+    ORDER BY session_id, seq;
+
+ session_id | seq | message_type | caracteres |                principio                 
+------------+-----+--------------+------------+------------------------------------------
+ orden-1    |  11 | USER         |       2688 | Responde a la pregunta solo con los frag
+ orden-1    |  13 | USER         |        201 | Ningún fragmento de los manuales y las p
+ raton-5    |  15 | USER         |         31 | ¿Cuánto dura la pila del ratón?
+ raton-5    |  17 | USER         |         32 | ¿Y cómo sé que se está acabando?
+ raton-5    |  19 | USER         |         15 | ¿Y la garantía?
+ raton-5    |  21 | USER         |         15 | ¿Y cuánto pesa?
+(6 rows)
+

@@ -1,0 +1,24 @@
+namespace: catalogo-dev
+resources:
+  - namespace.yaml
+  - ../../k8s
+patches:
+  - target:
+      kind: Ingress
+      name: catalogo
+    patch: |-
+      - op: replace
+        path: /spec/rules/0/host
+        value: catalogo-dev.localtest.me
+  - patch: |-
+      apiVersion: autoscaling/v2
+      kind: HorizontalPodAutoscaler
+      metadata:
+        name: catalogo
+      $patch: delete
+  - patch: |-
+      apiVersion: policy/v1
+      kind: PodDisruptionBudget
+      metadata:
+        name: catalogo
+      $patch: delete

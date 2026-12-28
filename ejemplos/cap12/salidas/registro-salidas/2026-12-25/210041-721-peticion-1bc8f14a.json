@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T21:00:41.721+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:1bc8f14a373b77f323590f4d1d4117706933686eb14e1d5e5b7d55a0ee5c19ea",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto cuesta el producto 42?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a consultarProducto: {\"id\":42}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de consultarProducto: No hay ningún producto con el id 42"
+  } ],
+  "formato" : null,
+  "respuesta" : "Lo siento, no existe ningún producto con el identificador 42 en nuestro catálogo.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 814,
+  "tokensSalida" : 52,
+  "error" : null
+}

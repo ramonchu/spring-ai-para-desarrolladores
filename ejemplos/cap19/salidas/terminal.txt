@@ -1,0 +1,130 @@
+Pasos del capítulo 19 en …, 2026-12-27 05:21
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1; github.com/docker/buildx v0.39.1
+kind v0.33.0; kubectl v1.36.7-dispatcher; Helm v4.3.3+gcd79a89
+Contexto de Docker: colima (unix://~/.colima/default/docker.sock); KUBECONFIG: …/kubeconfig
+catalogo de partida: ejemplos/cap18/catalogo de HEAD (…)
+Peticiones gratuitas que quedan hoy, según https://openrouter.ai/api/v1/key: 72 (el guion pide 30)
+Antes del guion: testcontainers/ryuk:0.14.0 sí; eclipse-temurin@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677 sí; eclipse-temurin@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a sí
+
+El catalogo del capítulo 18
+01-copia                           guardado
+02-clave-antes                     salida 0
+
+La imagen
+03-dockerfile-diff                 salida 1
+04-dockerignore-diff               salida 1
+05-etiquetas-de-hoy                salida 0
+06-bajar-bases                     salida 0
+07-construir                       salida 0
+08-construir-recortada             guardado
+09-tamano                          salida 0
+10-historia                        salida 0
+11-dockerfile-clave-diff           salida 1
+12-construir-clave                 salida 0
+13-construir-clave-recortada       guardado
+14-historia-clave                  salida 0
+15-inspect-imagen-clave            salida 0
+16-borrar-clave                    salida 0
+
+Compose con la clave fuera
+17-compose-diff                    salida 1
+18-propiedades-diff                salida 1
+19-perfil-despliegue               salida 0
+20-construir-con-compose           salida 0
+21-construir-con-compose-recortada guardado
+22-configtree-del-jar              salida 0
+23-secretos                        salida 0
+24-compose-clave                   salida 0
+25-crear-con-la-clave              salida 0
+26-inspect-con-la-clave            salida 0
+27-bajar-con-la-clave              salida 0
+28-levantar                        salida 0
+29-entorno-del-contenedor          salida 0
+30-secretos-montados               salida 0
+31-registro-arranque               salida 0
+32-registro-arranque-recortada     guardado
+33-compose-filas                   salida 0
+34-compose-pregunta                200   6,6 s
+35-compose-alta                    200  22,8 s
+36-compose-confirmar               200   0,0 s
+37-compose-productos               200   0,0 s
+38-estado                          salida 0
+
+Salud y límites
+39-salud                           salida 0
+40-probes-del-jar                  salida 0
+41-proveedor-falso                 salida 0
+42-compose-falso                   salida 0
+43-construir-salud                 salida 0
+44-construir-salud-recortada       guardado
+45-levantar-salud-del-modelo       salida 1
+46-estado-salud-del-modelo         salida 0
+47-salud-del-modelo                salida 0
+48-registro-salud-del-modelo       salida 0
+49-registro-salud-del-modelo-recortada guardado
+50-falso-salud-del-modelo          guardado
+51-construir-sin-salud             salida 0
+52-construir-sin-salud-recortada   guardado
+53-mismas-capas                    salida 0
+54-levantar-sin-salud-del-modelo   salida 0
+55-salud-sin-el-modelo             salida 0
+56-peticion-con-429                500   1,8 s
+57-salud-tras-el-429               salida 0
+58-falso-sin-salud-del-modelo      guardado
+59-no-publicado                    salida 0
+60-show-values-del-jar             salida 0
+61-levantar-con-env                salida 0
+62-env-enmascarado                 salida 0
+63-levantar-con-show-values        salida 0
+64-env-sin-enmascarar              salida 0
+
+Un perfil por modelo y por proveedor
+65-otro-modelo                     salida 0
+66-salud-al-arrancar               guardado
+67-registro-segundo-arranque       salida 0
+68-registro-segundo-arranque-recortada guardado
+69-filas-segundo-arranque          salida 0
+70-compose-replicas                salida 0
+71-parar-catalogo                  salida 0
+72-levantar-dos-replicas           salida 0
+73-registro-dos-replicas           salida 0
+74-embeddings-dos-replicas         salida 0
+75-filas-dos-replicas              salida 0
+76-estado-dos-replicas             salida 0
+77-bajar                           salida 0
+
+En kind
+78-chart-diff                      salida 1
+79-kind-crear                      salida 0
+80-kind-contexto                   salida 0
+81-kind-cargar                     salida 0
+82-secreto-kubernetes              salida 0
+83-helm-install                    salida 0
+84-pods                            salida 0
+85-registro-pod                    salida 0
+86-registro-pod-recortada          guardado
+87-sondas                          salida 0
+88-solo-lectura                    salida 1
+89-reenvio                         salida 0
+90-kind-filas                      salida 0
+91-kind-pregunta                   200   7,4 s
+92-kind-alta                       200   8,5 s
+93-kind-confirmar                  200   0,0 s
+94-kind-productos                  200   0,0 s
+95-salidas-en-tmp                  salida 0
+96-comparacion                     salida 0
+97-kind-borrar                     salida 0
+
+Lo que ha costado
+98-verify                          salida 0
+99-verify-recortada                guardado
+100-clave-despues                  salida 0
+101-coste                          guardado
+  intfloat/multilingual-e5-large: 7 peticiones (7 con HTTP 200); tokens: 18529 de entrada, 0 de salida; usage.cost sumado: 0.00018529
+  nvidia/nemotron-3.5-super-vl:free: 6 peticiones (6 con HTTP 200); tokens: 4504 de entrada, 3033 de salida; usage.cost sumado: 0
+  Diferencia: 0.00018529 dólares
+Pruebas de catalogo: Tests run: 80, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap19/catalogo de HEAD: sin diferencias.

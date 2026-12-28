@@ -1,0 +1,58 @@
+Fecha: 2026-12-25 20:18:52 +0100
+Fichero: salidas/2026-12-25/201842-358-reescritura-21e19782.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-25/201842-358-reescritura-21e19782.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 440 de entrada, 184 de salida; motivo de parada: STOP
+--- user, 1402 caracteres
+Reescribe el último mensaje de esta conversación con un cliente de
+catalogo como una pregunta que se entienda sin la conversación:
+añade lo que haga falta de ella, como el producto del que se habla.
+Responde solo con la pregunta, en español.
+
+Conversación:
+USER: ¿Cuánto dura la pila del ratón?
+ASSISTANT: {
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ],
+  "texto": "Unos 12 meses con un uso de ocho horas al día."
+}
+USER: ¿Y cómo sé que se está acabando?
+ASSISTANT: {
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ],
+  "texto": "Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo."
+}
+USER: ¿Y la garantía?
+ASSISTANT: {
+  "citas": [
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Cuánto dura"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Qué cubre"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Lo que no cubre"
+    }
+  ],
+  "texto": "Todos los productos tienen tres años de garantía desde el día de la entrega. Cubre fallos de fabricación o de funcionamiento con uso normal, y la tienda repara o cambia el producto sin coste. No cubre golpes, caídas, líquidos derramados ni desgaste normal, como la pila del ratón."
+}
+USER: ¿Y cuánto pesa?
+
+Último mensaje: ¿Y cuánto pesa?
+
+--- formato, 0 caracteres
+
+--- respuesta
+¿Cuánto pesa el ratón?

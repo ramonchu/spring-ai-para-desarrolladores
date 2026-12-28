@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:46:20.493+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:d7923e55e6473ea27afda132df3e3eac56cee29573455ac592b0843e4f08ad04",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: El paquete llegó con la caja mojada, ¿qué hago?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Qué hacer si el paquete llegó con la caja mojada y cómo documentar el daño para hacer una reclamación?\n¿Cómo contactar al vendedor o mensajería cuando el paquete llega con la caja húmeda y solicitar un reembolso o reposición?\nPaquete entregado con la caja mojada: ¿qué revisar en el contenido, cómo tomar fotos y cuáles son mis derechos como consumidor?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 123,
+  "tokensSalida" : 533,
+  "error" : null
+}

@@ -1,0 +1,12 @@
+Fecha: 2026-12-24 15:25:37 +0100
+Orden: ./mvnw -q dependency:tree -Dincludes=io.swagger.core.v3 -DoutputFile=arbol.txt; cat arbol.txt; rm arbol.txt
+Código de salida: 0
+Reproducido aparte el 2026-12-24 sobre una copia de ejemplos/cap04/catalogo (el paso no llama a ningún modelo); el guion lo repite como 19a, tras 19-validar-avisos.
+
+com.ejemplo:catalogo:jar:0.0.1-SNAPSHOT
+\- org.springframework.ai:spring-ai-starter-model-openai:jar:2.1.1:compile
+   +- org.springframework.ai:spring-ai-openai:jar:2.1.1:compile
+   |  \- com.openai:openai-java-core:jar:4.101.0:compile
+   |     \- io.swagger.core.v3:swagger-annotations:jar:2.2.31:compile
+   \- org.springframework.ai:spring-ai-client-chat:jar:2.1.1:compile
+      \- io.swagger.core.v3:swagger-annotations-jakarta:jar:2.2.38:compile

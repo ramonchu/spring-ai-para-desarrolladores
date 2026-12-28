@@ -1,0 +1,13 @@
+Recorte de 07-sin-valor-registro.txt: las líneas de nivel ERROR y la excepción, con su pila
+de llamadas hasta catalogo.
+
+2026-12-24T11:01:37.873+01:00 ERROR 7220 --- [catalogo] [nio-8081-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.IllegalStateException: Not all variables were replaced in the template. Missing variable names are: [peso].] with root cause
+
+java.lang.IllegalStateException: Not all variables were replaced in the template. Missing variable names are: [peso].
+	at org.springframework.ai.template.st.StTemplateRenderer.validate(StTemplateRenderer.java:145) ~[spring-ai-template-st-2.1.1.jar:2.1.1]
+	at org.springframework.ai.template.st.StTemplateRenderer.apply(StTemplateRenderer.java:111) ~[spring-ai-template-st-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.prompt.PromptTemplate.render(PromptTemplate.java:122) ~[spring-ai-model-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.client.DefaultChatClientUtils.toChatClientRequest(DefaultChatClientUtils.java:90) ~[spring-ai-client-chat-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultChatClientRequestSpec.call(DefaultChatClient.java:1232) ~[spring-ai-client-chat-2.1.1.jar:2.1.1]
+	at com.ejemplo.catalogo.asistente.AsistenteService.describir(AsistenteService.java:49) ~[classes/:na]
+	…

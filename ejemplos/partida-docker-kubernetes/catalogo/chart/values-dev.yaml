@@ -1,0 +1,6 @@
+ingress:
+  host: catalogo-dev.localtest.me
+autoscaling:
+  enabled: false
+pdb:
+  enabled: false

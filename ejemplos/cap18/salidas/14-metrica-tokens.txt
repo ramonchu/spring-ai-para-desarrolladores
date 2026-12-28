@@ -1,0 +1,51 @@
+Fecha: 2026-12-27 04:51:27 +0100
+Orden: curl -s localhost:8090/actuator/metrics/gen_ai.client.token.usage | jq
+Código de salida: 0
+
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "chat",
+        "embedding"
+      ]
+    },
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free",
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free",
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "gen_ai.token.type",
+      "values": [
+        "output",
+        "input",
+        "total"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 10498.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}

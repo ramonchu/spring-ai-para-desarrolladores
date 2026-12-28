@@ -1,0 +1,5 @@
+Recorte de 09-response-entity-registro.txt: las líneas de FichasService
+(grep -E 'FichasService +:').
+
+2026-12-24T11:47:10.133+01:00  INFO 80025 --- [catalogo] [nio-8081-exec-1] c.e.catalogo.asistente.FichasService     : Extracción: 521 tokens de entrada y 392 de salida; motivo de parada STOP
+2026-12-24T11:47:42.822+01:00  INFO 80025 --- [catalogo] [nio-8081-exec-3] c.e.catalogo.asistente.FichasService     : Extracción: 504 tokens de entrada y 1239 de salida; motivo de parada STOP

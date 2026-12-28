@@ -1,0 +1,24 @@
+Dos ejecuciones enteras del guion del 16 anteriores a la de salidas/,
+guardadas para que se vea cuánto cambia lo que llama a un modelo. Solo
+los informes de la evaluación y el de JuezTest. Las dos, con una versión
+del código anterior a la publicada: después se partió en dos la línea
+del modelo pedido de la cabecera, se cambió el formato del informe de
+JuezTest (líneas de 80 caracteres como mucho, los jueces numerados y
+«Respuesta del modelo») y se reservó de la 04 a la 16 a los intentos de
+RespuestaExactaTest, sin cambiar lo que se mide: por eso la cabecera y
+el informe del juez tienen otro formato y otro número que los de
+salidas/.
+
+1-guion/: la primera ejecución (2026-12-26, 12:03); el informe del juez
+  era la salida 22.
+2-revision/: una repetición entera (2026-12-27, 02:36), copiada tal
+  cual; el informe del juez era la salida 28 (RespuestaExactaTest falló
+  en la quinta, y todo se corrió seis números).
+
+informe-NOMBRE.txt es informes/NOMBRE.txt de cada ejecución.
+
+En 1-guion/ también 02-clave-antes.txt, 45-clave-despues.txt y
+46-coste.txt: las peticiones y la cuenta de la clave de esa ejecución,
+que el texto del capítulo cita.
+
+Ninguno de los ficheros lleva la clave (comprobado con grep -F).

@@ -1,0 +1,49 @@
+Fecha: 2026-12-25 20:19:47 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-7/mensajes -H 'Content-Type: text/plain' -d '¿Y la garantía?'
+Conversación: raton-7, turno 3
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 17,9 s
+Peticiones que vio registro.py: 3
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Mensajes del cuerpo: 1
+    user, 579 caracteres: «Reescribe el último mensaje de esta conversación con un cliente de»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 175 de entrada, 445 de salida (432 de razonamiento); coste: 0
+  Contenido de la respuesta: ¿Cuál es la garantía del ratón?
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,6 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cuál es la garantía del ratón?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 11; coste: 1.1E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 12,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 32 caracteres: «¿Y cómo sé que se está acabando?»
+    assistant, 216 caracteres: «{»
+    user, 3611 caracteres: «Responde a la pregunta solo con los fragmentos de los manuales y las»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1129 de entrada, 1243 de salida (989 de razonamiento); coste: 0
+  Contenido de la respuesta: {\n  "citas": [\n    {\n      "fuente": "politicas/garantia.md",\n      "seccion": "Qué cubre"\n    },\n    {\n      "fuente": "politicas/garantia.md",\n      "seccion": "Lo que no cubre"\n    },\n    {\n      "fuente": "politicas/garantia.md",\n      "seccion": "Cuánto dura"\n    }\n  ],\n  "texto": "La garantía cubre fallos de fabricación o de funcionamiento con uso normal, como una tecla que deja de responder, un píxel muerto, un auricular que deja de sonar o un cable que pierde señal sin daños. Durante la garantía, la tienda repara o cambia el producto sin coste; si no quedan unidades iguales, lo cambia por uno de características iguales o superiores o devuelve el dinero. Dura tres años desde la entrega, según el albarán. No cubre golpes, caídas, líquidos derramados, desgaste normal (almohadillas, pila del ratón), productos abiertos o reparados por terceros, ni cables doblados o pisados hasta romperse."\n}
+
+{
+  "texto": "La garantía cubre fallos de fabricación o de funcionamiento con uso normal, como una tecla que deja de responder, un píxel muerto, un auricular que deja de sonar o un cable que pierde señal sin daños. Durante la garantía, la tienda repara o cambia el producto sin coste; si no quedan unidades iguales, lo cambia por uno de características iguales o superiores o devuelve el dinero. Dura tres años desde la entrega, según el albarán. No cubre golpes, caídas, líquidos derramados, desgaste normal (almohadillas, pila del ratón), productos abiertos o reparados por terceros, ni cables doblados o pisados hasta romperse.",
+  "citas": [
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Qué cubre"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Lo que no cubre"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Cuánto dura"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 07:38:59 +0100
+Orden: curl -s -G localhost:18091/asistente/documentos --data-urlencode 'pregunta=¿El teclado KM-87 funciona por Bluetooth?' | jq
+
+{
+  "texto": "No. El KM-87 solo se conecta por cable y no tiene Bluetooth ni receptor inalámbrico.",
+  "citas": [
+    {
+      "fuente": "manuales/1-teclado.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

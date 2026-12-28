@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:01.618+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:f74dd83b6a61e1762bc4ff8a0c8d7ad9eee4c492fcc2e2e779505f29d6b41f2a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuánto tarda un pedido en llegar a Mallorca?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Tiempo de entrega de pedidos a Mallorca",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 67,
+  "tokensSalida" : 224,
+  "error" : null
+}

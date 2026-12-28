@@ -1,0 +1,25 @@
+Fecha: 2026-12-26 10:56:17 +0100
+Orden: curl -s localhost:8090/asistente/fichas -H 'Content-Type: text/plain' --data-binary @../../documentos/correos/01-webcam.txt | jq
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18196/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200
+Peticiones que vio registro.py: 2; al modelo de chat: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1444 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 558 de entrada, 237 de salida (196 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Webcam Full HD 1080p","precio":45,"iva":"aparte","unidades":60,"garantiaMeses":24}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+{
+  "nombre": "Webcam Full HD 1080p",
+  "precio": 45.0,
+  "iva": "aparte",
+  "unidades": 60,
+  "garantiaMeses": 24
+}

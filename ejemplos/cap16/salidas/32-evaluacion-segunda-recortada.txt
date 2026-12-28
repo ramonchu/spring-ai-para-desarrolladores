@@ -1,0 +1,18 @@
+Recorte de 31-evaluacion-segunda.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso),
+las de cada fallo y el resultado de Maven, cortadas a 240 caracteres
+salvo las de expected: y but was:.
+
+[INFO] Running com.ejemplo.catalogo.asistente.EvaluacionTest
+    tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+    o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34452/test?loggerLevel=OFF)
+[ERROR] Tests run: 50, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 601.9 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.EvaluacionTest
+[ERROR] com.ejemplo.catalogo.asistente.EvaluacionTest.fichas(CasoFicha)[8] -- Time elapsed: 4.146 s <<< ERROR!
+jakarta.validation.ConstraintViolationException: precio: tiene que ser mayor que 0
+[ERROR] Errors: 
+[ERROR]   EvaluacionTest.fichas:166 » ConstraintViolation precio: tiene que ser mayor que 0
+[ERROR] Tests run: 50, Failures: 0, Errors: 1, Skipped: 0
+[ERROR] BUILD FAILURE
+[INFO] Total time:  10:12 min

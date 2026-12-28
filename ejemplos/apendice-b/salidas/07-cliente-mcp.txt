@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 14:23:42 +0100
+Orden: asistente-mcp (cap. 15) con las propiedades de cliente del texto y sin CATALOGO_URL; curl localhost:8081/preguntas
+
+spring.ai.mcp.client.name=asistente-mcp
+spring.ai.mcp.client.streamable-http.connections.catalogo.url=\
+  ${CATALOGO_URL:http://localhost:8080}
+spring.ai.mcp.client.streamable-http.connections.catalogo.protocol=MODERN
+
+{
+  "texto": "Respuesta del proveedor falso.",
+  "herramientas": [
+    "catalogo_buscarPorNombre",
+    "catalogo_buscarProductos",
+    "catalogo_consultarProducto",
+    "catalogo_listarProductos"
+  ]
+}

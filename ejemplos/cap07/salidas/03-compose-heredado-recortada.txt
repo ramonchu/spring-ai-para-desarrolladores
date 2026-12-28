@@ -1,0 +1,68 @@
+Recorte de 02-compose-heredado.txt: el registro de Spring Boot sin la
+fecha, el proceso ni el hilo de cada línea, sin el dibujo de arranque,
+sin las líneas de Maven (salvo BUILD FAILURE), sin las de la pila de
+llamadas que empiezan por «at » y sin los pasos de la construcción de
+la imagen (las líneas que empiezan por #), cortadas a 240 caracteres.
+
+INFO c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 70027 (…/catalogo/target/classes started by … in …/catalogo)
+INFO c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/catalogo/compose.yaml
+INFO o.s.boot.docker.compose.core.DockerCli   : time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+INFO o.s.boot.docker.compose.core.DockerCli   : time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+INFO o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 Pulling 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 pull access denied for catalogo, repository does not exist or may require 'docker login' 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 Building 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 Built 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_frontal Creating 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_bd Creating 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Volume catalogo_datos Creating 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Volume catalogo_datos Created 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_bd Created 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Creating 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_frontal Created 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Created 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Creating 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Created 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Starting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Started 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Waiting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Error dependency db failed to start
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 not started: condition "service_healthy" of service "db" not met 
+INFO o.s.boot.docker.compose.core.DockerCli   : dependency failed to start: container catalogo-db-1 exited (1)
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : docker compose up failed with the following logs:
+db-1  | Error: Database is uninitialized and superuser password is not specified.
+db-1  |        You must specify POSTGRES_PASSWORD to a non-empty value for the
+db-1  |        superuser. For example, "-e POSTGRES_PASSWORD=password" on "docker run".
+db-1  | 
+db-1  |        You may also use "POSTGRES_HOST_AUTH_METHOD=trust" to allow all
+db-1  |        connections without a password. This is *not* recommended.
+db-1  | 
+db-1  |        See PostgreSQL documentation about "trust":
+db-1  |        https://www.postgresql.org/docs/current/auth-trust.html
+ERROR o.s.boot.SpringApplication               : Application run failed
+org.springframework.boot.docker.compose.core.ProcessExitException: 'docker compose --file …/catalogo/compose.yaml --ansi never up --no-color --detach --wait' failed with exit code 1.
+Stdout:
+Stderr:
+time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+ Image catalogo:0.2 Pulling 
+ Image catalogo:0.2 pull access denied for catalogo, repository does not exist or may require 'docker login' 
+ Image catalogo:0.2 Building 
+ Image catalogo:0.2 Built 
+ Network catalogo_frontal Creating 
+ Network catalogo_bd Creating 
+ Volume catalogo_datos Creating 
+ Volume catalogo_datos Created 
+ Network catalogo_bd Created 
+ Container catalogo-db-1 Creating 
+ Network catalogo_frontal Created 
+ Container catalogo-db-1 Created 
+ Container catalogo-catalogo-1 Creating 
+ Container catalogo-catalogo-1 Created 
+ Container catalogo-db-1 Starting 
+ Container catalogo-db-1 Started 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Error dependency db failed to start
+ Container catalogo-catalogo-1 not started: condition "service_healthy" of service "db" not met 
+dependency failed to start: container catalogo-db-1 exited (1)
+[ERROR] BUILD FAILURE

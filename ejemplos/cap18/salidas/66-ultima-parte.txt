@@ -1,0 +1,13 @@
+Fecha: 2026-12-27 04:58:11 +0100
+Orden: de la última petición por partes de registro.jsonl: las partes con razonamiento y con texto, y la que trae el usage (medir.py ultima-parte)
+Código de salida: 0
+
+Petición por partes de las 2026-12-27 04:58:01.217:
+  HTTP 200, 10,5 s en el proveedor
+Líneas data: 201 (200 con JSON y 1 sin él: [DONE])
+Partes con razonamiento (delta.reasoning): 184; con texto (delta.content): 14
+Primera parte con texto a 9,0 s
+La parte con usage: finish_reason stop,
+  delta {"content": "", "role": "assistant"}
+  usage: prompt_tokens 923, completion_tokens 699
+  (644 de razonamiento), total_tokens 1622, cost 0

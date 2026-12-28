@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 04:55:21 +0100
+Orden: curl -s https://openrouter.ai/api/v1/models | jq '.data[] | select(.id == "nvidia/nemotron-3.5-super-vl") | {id, canonical_slug, pricing: (.pricing | {prompt, completion})}'
+Código de salida: 0
+
+{
+  "id": "nvidia/nemotron-3.5-super-vl",
+  "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
+  "pricing": {
+    "prompt": "0.00000015",
+    "completion": "0.00000047"
+  }
+}

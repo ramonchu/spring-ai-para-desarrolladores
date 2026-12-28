@@ -1,0 +1,132 @@
+Fecha: 2026-12-25 21:31:32 +0100
+Orden: { echo 'Da de alta el micrófono de este correo si no existe ya:'; echo; cat ../../documentos/correos/09-microfono.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18303/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 11,8 s
+Peticiones que vio registro.py: 5; al modelo de chat (POST /chat/completions), una por vuelta: 4
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 526 caracteres: «Da de alta el micrófono de este correo si no existe ya:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1187 de entrada, 165 de salida (135 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: buscarPorNombre {"texto":"micrófono"}
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,2 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 526 caracteres: «Da de alta el micrófono de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: buscarPorNombre {"texto":"micrófono"}
+    tool, 61 caracteres, resultado de call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: «[{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1391 de entrada, 104 de salida (48 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 2
+    call-09dc8181-6537-4542-8ef9-a25e3b514d70: buscarPorNombre {"texto":"microfono"}
+    call-c8f2b426-68ac-4f18-8773-fddb81f0f872: buscarPorNombre {"texto":"condensador"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 7
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 526 caracteres: «Da de alta el micrófono de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: buscarPorNombre {"texto":"micrófono"}
+    tool, 61 caracteres, resultado de call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: «[{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]»
+    assistant, 0 caracteres: «»
+      llamada call-09dc8181-6537-4542-8ef9-a25e3b514d70: buscarPorNombre {"texto":"microfono"}
+      llamada call-c8f2b426-68ac-4f18-8773-fddb81f0f872: buscarPorNombre {"texto":"condensador"}
+    tool, 2 caracteres, resultado de call-09dc8181-6537-4542-8ef9-a25e3b514d70: «[]»
+    tool, 2 caracteres, resultado de call-c8f2b426-68ac-4f18-8773-fddb81f0f872: «[]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1517 de entrada, 177 de salida (104 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-7b4b07bb-e937-4566-897e-f4d024a5e9cd: proponerAlta {"ficha":{"nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","garantiaMeses":24,"unidades":10}}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 9
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 526 caracteres: «Da de alta el micrófono de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: buscarPorNombre {"texto":"micrófono"}
+    tool, 61 caracteres, resultado de call-55a8eb6b-aebb-46fc-b719-e6070376a2c5: «[{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]»
+    assistant, 0 caracteres: «»
+      llamada call-09dc8181-6537-4542-8ef9-a25e3b514d70: buscarPorNombre {"texto":"microfono"}
+      llamada call-c8f2b426-68ac-4f18-8773-fddb81f0f872: buscarPorNombre {"texto":"condensador"}
+    tool, 2 caracteres, resultado de call-09dc8181-6537-4542-8ef9-a25e3b514d70: «[]»
+    tool, 2 caracteres, resultado de call-c8f2b426-68ac-4f18-8773-fddb81f0f872: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-7b4b07bb-e937-4566-897e-f4d024a5e9cd: proponerAlta {"ficha":{"nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","garantiaMeses":24,"unidades":10}}
+    tool, 215 caracteres, resultado de call-7b4b07bb-e937-4566-897e-f4d024a5e9cd: «{"id":"0cce120a-bf99-4a05-b6e8-281706921602","nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","unidades":10,"garantiaMeses":24,"solicitante"…» (215 caracteres)
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1805 de entrada, 113 de salida (33 de razonamiento); coste: 0
+  Contenido de la respuesta: He dado de alta el micrófono como propuesta pendiente:\n\n- **Nombre:** Micrófono USB de condensador\n- **Precio:** 56,40 € (IVA aparte)\n- **Garantía:** 24 meses\n- **Unidades mínimas:** 10\n\nQueda a la espera de que alguien lo confirme o rechace.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "He dado de alta el micrófono como propuesta pendiente:\n\n- **Nombre:** Micrófono USB de condensador\n- **Precio:** 56,40 € (IVA aparte)\n- **Garantía:** 24 meses\n- **Unidades mínimas:** 10\n\nQueda a la espera de que alguien lo confirme o rechace.",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "micrófono"
+      },
+      "resultado": [
+        {
+          "id": 4,
+          "nombre": "Auriculares con micrófono",
+          "precio": 59.0
+        }
+      ]
+    },
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "microfono"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "condensador"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "proponerAlta",
+      "argumentos": {
+        "ficha": {
+          "nombre": "Micrófono USB de condensador",
+          "precio": 56.4,
+          "iva": "aparte",
+          "garantiaMeses": 24,
+          "unidades": 10
+        }
+      },
+      "resultado": {
+        "id": "0cce120a-bf99-4a05-b6e8-281706921602",
+        "nombre": "Micrófono USB de condensador",
+        "precio": 56.4,
+        "iva": "aparte",
+        "unidades": 10,
+        "garantiaMeses": 24,
+        "solicitante": "lucia.ferrer",
+        "estado": "pendiente",
+        "productoId": null
+      }
+    }
+  ]
+}

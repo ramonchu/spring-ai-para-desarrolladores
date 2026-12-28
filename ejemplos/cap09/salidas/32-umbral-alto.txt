@@ -1,0 +1,23 @@
+Fecha: 2026-12-24 21:28:18 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=¿Quién paga el envío de un producto en garantía?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18375/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 5,1 s
+Peticiones que vio registro.py: 3
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Quién paga el envío de un producto en garantía?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 13; coste: 1.3E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 98 caracteres: «The user query is outside your knowledge base.»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 67 de entrada, 192 de salida (142 de razonamiento); coste: 0
+  Contenido de la respuesta: Lo siento, no puedo responder a esa consulta. Solo atiendo dudas sobre los productos de nuestro catálogo de periféricos. ¿Te interesa algo sobre teclados, ratones, auriculares u otros accesorios?
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+Lo siento, no puedo responder a esa consulta. Solo atiendo dudas sobre los productos de nuestro catálogo de periféricos. ¿Te interesa algo sobre teclados, ratones, auriculares u otros accesorios?

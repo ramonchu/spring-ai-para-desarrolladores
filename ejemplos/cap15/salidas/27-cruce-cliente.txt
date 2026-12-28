@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:53:52 +0100
+Del registro de asistente-mcp durante 26-cruce.txt: todas
+sus líneas, sin la fecha, el proceso ni el hilo, sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+
+ERROR o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: io.modelcontextprotocol.modern.client.transport.McpHttpStatusException: H
+io.modelcontextprotocol.modern.client.transport.McpHttpStatusException: HTTP 400 from http://localhost:8090/mcp: {"jsonRpcError":{"code":-32601,"message":"Session ID missing"},"cause":null,"localizedMessage":"Session ID missing","message":"
+	Suppressed: java.lang.Exception: #block terminated with an error
+	Suppressed: java.lang.Exception: #block terminated with an error

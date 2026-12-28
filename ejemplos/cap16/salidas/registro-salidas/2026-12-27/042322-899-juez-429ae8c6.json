@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:23:22.899+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:429ae8c6a6235adc7a1ba8f37cf7bcc349320ea92863ba3d2796a4624b84ac0c",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Compara dos respuestas a la misma pregunta con los fragmentos de los manuales que van debajo. Contesta solo con una letra: A si la respuesta A responde mejor a la pregunta con lo que dicen los fragmentos, B si es la respuesta B.\n\nPregunta: ¿El teclado KM-87 funciona por Bluetooth?\n\nRespuesta A: No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor inalámbrico.\n\nRespuesta B: Sí: el KM-87 se conecta por Bluetooth a tres dispositivos y también por cable.\n\nFragmentos:\n# Teclado mecánico KM-87\n\n## Especificaciones\n\nEl KM-87 es un teclado sin bloque numérico, de 87 teclas, con interruptores\nmecánicos lineales de 45 gramos de fuerza de pulsación y 4 milímetros de\nrecorrido. Cada interruptor está garantizado para 50 millones de\npulsaciones.\n\nLa conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor\ninalámbrico. El cable se puede desenchufar del teclado para guardarlo o\ncambiarlo por otro USB-C.\n\nLa retroiluminación es blanca, con cinco niveles de brillo que se cambian\ncon Fn y las flechas arriba y abajo. Las teclas son de plástico PBT con\nlos caracteres grabados, que no se borran con el uso.\n\n# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros que\nviene en la caja. No necesita controladores: Windows, macOS y Linux lo\nreconocen como un teclado estándar en cuanto se enchufa.\n\nAntes de escribir, comprueba la distribución en el sistema operativo. El\nKM-87 lleva la distribución española ISO, con la tecla Ñ y la tecla Intro\nen forma de L invertida. Si al pulsar la Ñ aparece otro carácter, el\nsistema tiene configurada otra distribución.\n\n# Teclado mecánico KM-87\n\n## Problemas frecuentes\n\nSi una tecla escribe dos veces la misma letra, sopla con aire a presión\nbajo la tecla o retírala con el extractor que viene en la caja y límpiala.\nSi sigue repitiendo, el interruptor se puede cambiar sin soldar.\n\nSi ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la\nretroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc\ndurante cinco segundos para volver a la configuración de fábrica.\n\n# Ratón inalámbrico\n\n## Instalación\n\nQuita la tapa de la parte de abajo, pon la pila AA que viene en la caja y\nsaca el receptor USB de su hueco. Enchufa el receptor al ordenador y\nenciende el ratón con el interruptor de abajo: se empareja solo, sin\ninstalar nada.\n\nSi prefieres no ocupar un puerto USB, el ratón también se conecta por\nBluetooth. Mantén pulsado el botón de debajo de la rueda durante tres\nsegundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de\nBluetooth del ordenador.\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "A",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 848,
+  "tokensSalida" : 32,
+  "error" : null
+}

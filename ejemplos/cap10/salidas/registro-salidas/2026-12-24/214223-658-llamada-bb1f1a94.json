@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:42:23.658+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:bb1f1a947a253d765a74444a23fc0bfde8ddba3b2a33bd0dd8258ab799b35600",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Qué resolución tiene el monitor?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuál es la resolución nativa del monitor?\n¿Qué resoluciones de pantalla admite este monitor?\n¿Cómo puedo saber la resolución actual del monitor?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 115,
+  "tokensSalida" : 391,
+  "error" : null
+}

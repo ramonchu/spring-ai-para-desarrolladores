@@ -1,0 +1,7 @@
+Fecha: 2026-12-24 21:00:46 +0100
+De salidas/registro.jsonl, las peticiones de 25-medida.txt: a qué ritmo
+llegaron las del modelo gratuito (fecha de cada línea, con segundos).
+
+Peticiones a modelos :free: 62 (62 con HTTP 200)
+De la primera a la última: 20:42:55 a 21:00:45
+Máximo en 60 segundos seguidos: 8 (el límite es de 20 por minuto)

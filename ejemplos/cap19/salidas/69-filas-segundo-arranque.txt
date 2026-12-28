@@ -1,0 +1,9 @@
+Fecha: 2026-12-27 05:25:00 +0100
+Orden: docker compose exec db psql -U catalogo -c "SELECT count(*) AS filas, count(DISTINCT id) AS identificadores FROM vector_store"
+Código de salida: 0
+
+ filas | identificadores 
+-------+-----------------
+    33 |              33
+(1 row)
+

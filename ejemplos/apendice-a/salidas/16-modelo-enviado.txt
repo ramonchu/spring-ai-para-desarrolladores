@@ -1,0 +1,4 @@
+Fecha: 2026-12-27 08:45:33 +0100
+Orden: cat ../falso.log
+
+POST /v1/chat/completions {"messages":[{"content":"hola","role":"user"}],"model":"modelo-antiguo"}

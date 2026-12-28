@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:28:52.146+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:ae4ec2d2296b89297111747b495d733dfc73b9085086136edb37e091baf03ded",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Cuánto pesan los auriculares?\n\n\tResponse:\n\tPesan 240 gramos.\n\n\tContext:\n\t# Auriculares con micrófono\n\n\t## Especificaciones\n\n\tSon auriculares cerrados de diadema, con altavoces de 40 milímetros y\n\talmohadillas de espuma con memoria que se pueden cambiar. El cable mide 2\n\tmetros y lleva un mando con el volumen y un botón para silenciar el\n\tmicrófono.\n\n\tEl micrófono va en un brazo flexible que se gira hacia arriba cuando no se\n\tusa, y filtra el ruido de fondo para que en una videollamada se oiga la\n\tvoz y no el teclado. Pesan 240 gramos.\n\t# Auriculares con micrófono\n\n\t## Instalación\n\n\tLos auriculares se conectan por USB-A o, con el adaptador que viene en la\n\tcaja, al conector de 3,5 milímetros de un portátil o un teléfono. Por USB\n\ttienen su propia tarjeta de sonido y el sistema los muestra como un\n\tdispositivo nuevo, con su altavoz y su micrófono.\n\n\tDespués de enchufarlos, elige los auriculares como salida y como entrada\n\tde sonido en los ajustes del sistema y también en la aplicación de\n\tvideollamadas, que a veces sigue usando el micrófono del portátil.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 476,
+  "tokensSalida" : 38,
+  "error" : null
+}

@@ -1,0 +1,13 @@
+Fecha: 2026-12-27 05:21:23 +0100
+Orden: docker image inspect catalogo:clave --format '{{json .Config.Env}}' | jq
+Código de salida: 0
+
+[
+  "PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "JAVA_HOME=/opt/java/openjdk",
+  "LANG=en_US.UTF-8",
+  "LANGUAGE=en_US:en",
+  "LC_ALL=en_US.UTF-8",
+  "JAVA_VERSION=jdk-25.0.5.1+2",
+  "OPENROUTER_API_KEY=sk-or-v1-falsa-0000000000000000000000000000000000000000000000000000000000"
+]

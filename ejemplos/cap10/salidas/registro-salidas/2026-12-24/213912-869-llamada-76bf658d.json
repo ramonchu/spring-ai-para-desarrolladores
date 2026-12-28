@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:12.869+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:76bf658dd9ff87c9bc5a554bc6192354d12f3e471ad685b57e79eb0f496b55f8",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Puedo devolver unos auriculares que ya he probado?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "devolución de auriculares ya probados",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 70,
+  "tokensSalida" : 362,
+  "error" : null
+}

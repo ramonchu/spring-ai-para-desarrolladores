@@ -1,0 +1,2 @@
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+ficha: {"nombre":"Funda para portátil de 15 pulgadas","precio":19.9,"iva":"aparte","unidades":150,"garantiaMeses":24}

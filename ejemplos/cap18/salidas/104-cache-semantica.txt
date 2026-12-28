@@ -1,0 +1,13 @@
+Fecha: 2026-12-27 05:03:36 +0100
+Orden: grep -n -B1 -A2 'semantic-cache' spring-ai-bom-2.1.1.pom (el de ~/.m2)
+Código de salida: 0
+
+390-        <groupId>org.springframework.ai</groupId>
+391:        <artifactId>spring-ai-redis-semantic-cache</artifactId>
+392-        <version>${project.version}</version>
+393-      </dependency>
+--
+690-        <groupId>org.springframework.ai</groupId>
+691:        <artifactId>spring-ai-autoconfigure-vector-store-redis-semantic-cache</artifactId>
+692-        <version>${project.version}</version>
+693-      </dependency>

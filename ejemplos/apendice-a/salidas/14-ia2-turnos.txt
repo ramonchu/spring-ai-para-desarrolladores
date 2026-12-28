@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 08:45:12 +0100
+Orden: java -Dslf4j.internal.verbosity=ERROR \
+  -cp "target/classes:$(cat cp.txt)" com.ejemplo.antiguo.Comprobar
+
+Petición, mensajes: 1
+  user: ¿Cómo se limpia el teclado?
+Petición, mensajes: 3
+  user: ¿Cómo se limpia el teclado?
+  assistant: (respuesta)
+  user: ¿Y la garantía?

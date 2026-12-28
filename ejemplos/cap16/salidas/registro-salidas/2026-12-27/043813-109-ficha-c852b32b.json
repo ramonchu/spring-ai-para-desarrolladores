@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:38:13.109+01:00",
+  "etiqueta" : "ficha",
+  "hashPrompt" : "sha256:c852b32b554e6376f08aa5ecaf70e6e916c5105af36aa9426988cd244ec8e3ba",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Extraes la ficha de producto del correo de un distribuidor:\n- nombre: el del producto, tal como lo escribe el correo;\n- precio: el número que da el correo, sin moneda;\n- iva: incluido si el precio lo lleva, aparte si no;\n- unidades: las que tiene en almacén;\n- garantiaMeses: la garantía, en meses.\nSi el correo no dice un dato, ese campo va a null: no lo inventes.\n\nDos ejemplos, de correos que no son los que vas a leer:\n- «Os ofrezco la Alfombrilla XL a 9,90 € más IVA; me quedan 40 y la\n  garantía es de un año» da nombre Alfombrilla XL, precio 9.9, iva\n  aparte, unidades 40 y garantiaMeses 12.\n- «Tenemos el Soporte de portátil plegable; el precio, a consultar» da\n  nombre Soporte de portátil plegable y los otros cuatro campos a null.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: RE: RE: Ratones y teclados\n\nHola, Lucía:\n\nPerfecto. Del teclado no tenemos stock, pero del Ratón vertical\nergonómico os puedo servir 120 unidades a 32,90 € sin IVA. Garantía, la\nlegal.\n\nUn saludo,\nMarta\n\n> El 14/12/2026, Lucía Ferrer escribió:\n> ¿Tenéis también el Teclado inalámbrico compacto? Lo vimos a 41 € en\n> vuestra web. Nos interesarían unas 50 unidades con dos años de\n> garantía.\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"garantiaMeses\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    },\n    \"iva\" : {\n      \"anyOf\" : [ {\n        \"type\" : \"null\"\n      }, {\n        \"type\" : \"string\",\n        \"enum\" : [ \"incluido\", \"aparte\" ]\n      } ]\n    },\n    \"nombre\" : {\n      \"type\" : \"string\"\n    },\n    \"precio\" : {\n      \"type\" : [ \"number\", \"null\" ],\n      \"format\" : \"double\"\n    },\n    \"unidades\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    }\n  },\n  \"required\" : [ \"garantiaMeses\", \"iva\", \"nombre\", \"precio\", \"unidades\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"nombre\": \"Ratón vertical ergonómico\", \"precio\": 32.9, \"iva\": \"aparte\", \"unidades\": 120, \"garantiaMeses\": null}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 723,
+  "tokensSalida" : 1353,
+  "error" : null
+}

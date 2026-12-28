@@ -1,0 +1,13 @@
+Fecha: 2026-12-24 21:23:48 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -At -c "SELECT id, jsonb_pretty(metadata::jsonb) FROM vector_store WHERE metadata->>'fuente' = 'politicas/garantia.md' AND metadata->>'seccion' = 'Cuánto dura'"
+Código de salida: 0
+
+c1bc2320-0a93-4c0f-a348-b18e2c4e6952|{
+    "fuente": "politicas/garantia.md",
+    "source": "garantia.md",
+    "charset": "UTF-8",
+    "seccion": "Cuánto dura",
+    "chunk_index": 0,
+    "total_chunks": 1,
+    "parent_document_id": "6d68a612-d3a7-42b9-9fda-6be17f90ca66"
+}

@@ -1,0 +1,9 @@
+Fecha: 2026-12-27 05:26:26 +0100
+Orden: kubectl -n catalogo exec postgres-0 -- psql -U catalogo -c "SELECT count(*) AS filas, count(DISTINCT id) AS identificadores FROM vector_store"
+Código de salida: 0
+
+ filas | identificadores 
+-------+-----------------
+    33 |              33
+(1 row)
+

@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T20:15:18.308+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:4fa49e3e33e9e6ced9b67323c71f8bd6ed78020ed5462f5865c5cdfe8cddf15e",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Soy Lucía y compré el teclado mecánico. ¿Cómo se limpia?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Hola Lucía. Para limpiar tu teclado mecánico: desconéctalo, sacúdelo suavemente y usa aire comprimido entre las teclas. Si deseas una limpieza profunda, retira las teclas con un extractor, lávalas con agua y jabón, y sécalas completamente. Limpia la base con un paño ligeramente húmedo con alcohol isopropílico. Vuelve a ensamblar solo cuando todo esté totalmente seco."
+  }, {
+    "tipo" : "user",
+    "texto" : "Soy Marcos. ¿Me recuerdas qué producto compré?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Hola Marcos. No tengo acceso a tu historial de compras ni a conversaciones previas, así que no sé qué producto adquiriste. Te recomiendo revisar tu correo de confirmación del pedido o contactar con atención al cliente de la tienda.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 187,
+  "tokensSalida" : 184,
+  "error" : null
+}

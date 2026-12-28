@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-27T04:19:25.740+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:614674d7eef34c6235ed4f2bf24f86ee69b19894de4e8efd49e6ed59785e04b0",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué precio tiene el producto 2?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a consultarProducto: {\"id\":2}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de consultarProducto: {\"id\":2,\"nombre\":\"Monitor 27 pulgadas\",\"precio\":249.0}"
+  } ],
+  "formato" : null,
+  "respuesta" : "El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1124,
+  "tokensSalida" : 63,
+  "error" : null
+}

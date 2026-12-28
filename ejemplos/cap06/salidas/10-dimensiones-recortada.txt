@@ -1,0 +1,8 @@
+Recorte de 09-dimensiones.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Dimensión: 1024
+Primeros valores: [0.013779142, 0.01788013, -0.011880256, -0.0507668]
+Modelo: intfloat/multilingual-e5-large
+Tokens: 7

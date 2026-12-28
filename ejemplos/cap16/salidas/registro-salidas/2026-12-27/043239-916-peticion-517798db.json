@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-27T04:32:39.916+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:517798db59423a13a3fef2ae422d857f169a915dd149d5448160c9f4ef6a2740",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto cuesta el teclado?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"teclado\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: [{\"id\":1,\"nombre\":\"Teclado mecánico\",\"precio\":89.9}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "El teclado mecánico cuesta 89,90 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1158,
+  "tokensSalida" : 55,
+  "error" : null
+}

@@ -1,0 +1,11 @@
+Fecha: 2026-12-25 21:31:32 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT left(id::text, 8) AS id, nombre, precio, iva, unidades, garantia_meses, solicitante, estado, producto_id FROM alta_pendiente ORDER BY creada"
+Código de salida: 0
+
+    id    |            nombre            | precio |  iva   | unidades | garantia_meses | solicitante  |   estado   | producto_id 
+----------+------------------------------+--------+--------+----------+----------------+--------------+------------+-------------
+ ea22a1b3 | Webcam Full HD 1080p         |     45 | aparte |       60 |             24 |              | confirmada |           6
+ 88a07d42 | Hub USB-C de 7 puertos       |   27.3 | aparte |       80 |             12 |              | rechazada  |            
+ 0cce120a | Micrófono USB de condensador |   56.4 | aparte |       10 |             24 | lucia.ferrer | pendiente  |            
+(3 rows)
+

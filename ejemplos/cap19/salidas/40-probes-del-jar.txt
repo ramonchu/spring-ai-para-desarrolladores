@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:22:12 +0100
+Orden: unzip -p spring-boot-health-4.2.1.jar META-INF/spring-configuration-metadata.json | jq -c '.properties[] | select(.name == "management.endpoint.health.probes.enabled" or .name == "management.endpoint.health.show-details") | {name, defaultValue}' (el jar de ~/.m2)
+Código de salida: 0
+
+{"name":"management.endpoint.health.probes.enabled","defaultValue":true}
+{"name":"management.endpoint.health.show-details","defaultValue":"never"}

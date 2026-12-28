@@ -1,0 +1,12 @@
+Recorte de 52-buscar-tras-borrar.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«algo para escribir»
+  topK 5, umbral de similitud 0,00: la búsqueda devuelve 5
+  #  texto                      producto_id    precio  distancia  similitud
+  1  Teclado mecánico                     1   89,90 €     0,1691     0,8309
+  2  Auriculares con micrófono            4   59,00 €     0,1815     0,8185
+  3  Ratón inalámbrico                    3   39,50 €     0,1881     0,8119
+  4  Monitor 27 pulgadas                  2  249,00 €     0,1905     0,8095
+  5  Cable HDMI                           5   14,90 €     0,2336     0,7664

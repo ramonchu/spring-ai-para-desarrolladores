@@ -1,0 +1,14 @@
+Fecha: 2026-12-27 07:39:19 +0100
+Orden: curl -s -X POST localhost:18091/asistente/confirmaciones/20fa0d02-5f5c-3dff-9a17-e29978abc2bb -H 'Content-Type: application/json' -d '{"decision": "confirmar"}' | jq
+
+{
+  "id": "20fa0d02-5f5c-3dff-9a17-e29978abc2bb",
+  "nombre": "Webcam Full HD 1080p",
+  "precio": 45.0,
+  "iva": "aparte",
+  "unidades": 60,
+  "garantiaMeses": 24,
+  "solicitante": "lucia.ferrer",
+  "estado": "confirmada",
+  "productoId": 6
+}

@@ -1,0 +1,76 @@
+Informe de la evaluación, 2026-12-26 12:33
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free; identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Juez: RelevancyEvaluator con particle-ai/particle-1:free;
+  identificador fechado: particle-ai/particle-1-20261027
+Juego de casos: ../../documentos/casos.json
+
+Fichas: cada campo frente a esperadas.json
+caso     correo           nombre   precio   iva      unidades garantiaMeses
+ficha-01 01-webcam.txt    acierto  acierto  acierto  acierto  acierto
+ficha-02 02-hub.txt       acierto  acierto  acierto  acierto  acierto
+ficha-03 03-silla.txt     acierto  acierto  acierto  acierto  acierto
+ficha-04 04-cable.txt     acierto  acierto  acierto  acierto  acierto
+ficha-05 05-altavoz.txt   acierto  nulo     nulo     acierto  nulo
+ficha-06 06-monitor.txt   acierto  acierto  acierto  acierto  acierto
+ficha-07 07-raton.txt     acierto  acierto  acierto  acierto  nulo
+ficha-08 08-soporte.txt   sin ficha: no pasa la validación
+ficha-09 09-microfono.txt acierto  acierto  acierto  nulo     acierto
+ficha-10 10-lampara.txt   acierto  acierto  acierto  acierto  acierto
+fichas: con ficha 9 de 10; enteras 9 de 10
+fichas: acertados 40 de 40; fallados 0 de 40
+fichas: nulos correctos 5 de 5; inventados 0 de 5
+fichas: nombre acertado en 9
+fichas: precio acertado en 8
+fichas: iva acertado en 8
+fichas: unidades acertado en 8
+fichas: garantiaMeses acertado en 7
+
+Preguntas: la frase entre lo recuperado, las citas y el juez
+pregunta-01  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-02  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-03  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-04  frase 2.º citas 1, la esperada  pasa  juez: pasa
+pregunta-05  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-06  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-07  frase 1.º citas 2, la esperada  pasa  juez: pasa
+pregunta-08  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-09  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-10  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-11  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-12  frase 1.º citas 2, la esperada  pasa  juez: pasa
+pregunta-13  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-14  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-15  frase 2.º citas 1, la esperada  pasa  juez: pasa
+pregunta-16  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-17  frase 2.º citas 1, la esperada  pasa  juez: pasa
+pregunta-18  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-19  frase 2.º citas 1, la esperada  pasa  juez: pasa
+pregunta-20  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-21  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-22  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-23  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-24  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-25  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-26  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-27  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-28  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-29  frase 1.º citas 1, la esperada  pasa  juez: pasa
+pregunta-30  frase 1.º citas 1, la esperada  pasa  juez: pasa
+preguntas: con respuesta 30 de 30; frase recuperada 30 de 30
+preguntas: con citas 30 de 30; con una cita no recuperada 0 de 30
+preguntas: con la cita esperada 30 de 30; pasan sin juez 30 de 30
+preguntas: el juez da por buenas 30 de 30 juzgadas; sin veredicto 0
+preguntas: dadas por buenas sin pasar sin juez: ninguna
+
+Herramientas: la llamada esperada, con la regla del 12
+herramienta-01  acierta  buscarPorNombre
+herramienta-02  acierta  consultarProducto
+herramienta-03  acierta  buscarProductos
+herramienta-04  acierta  listarProductos
+herramienta-05  acierta  buscarPorNombre
+herramienta-06  acierta  consultarProducto
+herramienta-07  acierta  buscarProductos
+herramienta-08  acierta  listarProductos
+herramienta-09  acierta  buscarPorNombre
+herramienta-10  acierta  buscarProductos
+herramientas: aciertan 10 de 10; sin llamar a ninguna 0; llamadas pedidas 10

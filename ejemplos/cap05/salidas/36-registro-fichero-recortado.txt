@@ -1,0 +1,32 @@
+Fecha: 2026-12-24 12:33:37 +0100
+Orden: jq 'def corta: if . and length > 60 then .[0:60] + "…" else . end; .mensajes[].texto |= corta | .formato |= corta' salidas/2026-12-24/123300-674-ficha-f3c51735.json
+
+{
+  "fecha": "2026-12-24T12:33:00.674+01:00",
+  "etiqueta": "ficha",
+  "hashPrompt": "sha256:f3c517353e3064c8ce7ea5b23bb58c74bf18f6217b7331f386fb62cb5d530ec3",
+  "modeloPedido": "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido": "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado": "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones": {
+    "temperature": 0.0,
+    "maxTokens": 4000,
+    "seed": 42
+  },
+  "mensajes": [
+    {
+      "tipo": "system",
+      "texto": "Extraes la ficha de producto del correo de un distribuidor:\n…"
+    },
+    {
+      "tipo": "user",
+      "texto": "De: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nP…"
+    }
+  ],
+  "formato": "Your response should be in JSON format.\nDo not include any e…",
+  "respuesta": "{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}",
+  "motivoParada": "STOP",
+  "tokensEntrada": 558,
+  "tokensSalida": 458,
+  "error": null
+}

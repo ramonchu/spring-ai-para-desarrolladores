@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:44:19.765+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:b53c12860f2728511ff3ab23a7497bbf1b081a69c116829e54c6e560e5cc2952",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Cuánto pesan los auriculares?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuál es el peso promedio de los auriculares según su tipo (intraurales, supraurales y circumaurales)?\n¿Cuánto pesan los auriculares inalámbricos de las marcas más populares del mercado?\n¿Cuáles son los auriculares más ligeros disponibles y cuál es su peso exacto en gramos?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 119,
+  "tokensSalida" : 673,
+  "error" : null
+}

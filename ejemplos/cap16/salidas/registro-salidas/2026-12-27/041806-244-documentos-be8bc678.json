@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:18:06.244+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:be8bc678471e9aa821d2df1eb5fdab25d0a2bcda08a6ac3e57a02ea095c5b9b4",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/devoluciones.md\nSección: Estado del producto\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus accesorios, sus manuales y\nsu caja original, y sin señales de uso más allá de haberlo probado. Un\nteclado con las teclas cambiadas o un monitor con el pie montado de otra\nforma se aceptan si se devuelven como venían.\n\nLos auriculares solo se aceptan si el precinto de higiene de las\nalmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\nFuente: politicas/alta-proveedores.md\nSección: Muestra antes del primer pedido\n\n# Alta de proveedores\n\n## Muestra antes del primer pedido\n\nAntes del primer pedido pedimos una unidad de muestra de cada producto.\nLa probamos durante al menos una semana con el uso que le daría un\ncliente: un teclado se usa para escribir a diario y unos auriculares, en\nvideollamadas.\n\nSi la muestra no pasa la prueba, el producto no se da de alta y se le\nexplica al proveedor por qué. La muestra no se devuelve, salvo que el\nproveedor lo pida y pague el envío.\n\nFuente: politicas/devoluciones.md\nSección: Plazo para devolver\n\n# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en los 30 días naturales siguientes a\nla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\nalbarán de entrega.\n\nFuente: politicas/devoluciones.md\nSección: Reembolso\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n50 €, el reembolso no descuenta el envío de ida.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Puedo devolver unos auriculares que ya he probado?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Estado del producto\"\n    }\n  ],\n  \"texto\": \"Solo se aceptan si el precinto de higiene de las almohadillas sigue intacto, salvo que la devolución sea por un fallo.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 878,
+  "tokensSalida" : 961,
+  "error" : null
+}

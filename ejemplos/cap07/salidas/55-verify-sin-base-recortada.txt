@@ -1,0 +1,20 @@
+Recorte de 54-verify-sin-base.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso),
+la causa de los errores de contexto y el resultado de Maven, cortadas a
+240 caracteres.
+
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.097 s <<< FAILURE! -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+[ERROR] Tests run: 4, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 0.017 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap05Test
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+[ERROR] Tests run: 6, Failures: 0, Errors: 6, Skipped: 0, Time elapsed: 0.198 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.Cap05Test
+[ERROR] Tests run: 17, Failures: 0, Errors: 12, Skipped: 0
+[ERROR] BUILD FAILURE
+[INFO] Total time:  2.526 s

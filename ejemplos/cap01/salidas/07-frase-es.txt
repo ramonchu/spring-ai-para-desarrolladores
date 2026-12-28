@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:05:53 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/frase-es.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: ninguno (los del modelo)
+HTTP: 200, en 3,6 s
+
+{
+  "id": "gen-1798103149-Sf52czTniEtIVuTq4BRB",
+  "object": "chat.completion",
+  "created": 1798103149,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "el teclado mecánico cuesta 89,90 euros.",
+        "refusal": null,
+        "reasoning": "El usuario quiere que repita exactamente la frase: \"el teclado mecánico cuesta 89,90 euros.\"\n\nDebo repetirla tal cual, sin cambios, sin comillas adicionales (a menos que las pida, pero dice \"tal cual\"), sin explicaciones extra. Solo la frase exacta.\n\nLa frase es: el teclado mecánico cuesta 89,90 euros.\n\nLa repetiré exactamente.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario quiere que repita exactamente la frase: \"el teclado mecánico cuesta 89,90 euros.\"\n\nDebo repetirla tal cual, sin cambios, sin comillas adicionales (a menos que las pida, pero dice \"tal cual\"), sin explicaciones extra. Solo la frase exacta.\n\nLa frase es: el teclado mecánico cuesta 89,90 euros.\n\nLa repetiré exactamente.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 36,
+    "completion_tokens": 107,
+    "total_tokens": 143,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 90,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

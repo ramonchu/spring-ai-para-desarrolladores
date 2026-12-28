@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:59:46.086+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:e1521ce47b5705f909f8e3a649f3ded039fcd305c173b83a8e2750ec2f7f6253",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto cuesta el teclado?"
+  } ],
+  "formato" : null,
+  "respuesta" : "",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 728,
+  "tokensSalida" : 94,
+  "error" : null
+}

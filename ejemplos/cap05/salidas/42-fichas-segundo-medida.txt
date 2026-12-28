@@ -1,0 +1,29 @@
+Fecha: 2026-12-24 12:35:42 +0100
+Lote: 41-fichas-segundo.jsonl
+Modelo pedido: particle-ai/particle-1:free; identificador fechado: particle-ai/particle-1-20261027
+Comparación: nombre carácter a carácter; precio redondeado al céntimo;
+iva, unidades y garantiaMeses, el mismo valor.
+
+correo           nombre    precio    iva       unidades  garantiaMeses
+01-webcam.txt    acierto   acierto   acierto   acierto   acierto
+02-hub.txt       acierto   acierto   acierto   acierto   acierto
+03-silla.txt     sin ficha: HTTP 500
+04-cable.txt     acierto   acierto   acierto   acierto   acierto
+05-altavoz.txt   acierto   nulo      nulo      acierto   nulo
+06-monitor.txt   sin ficha: HTTP 500
+07-raton.txt     acierto   acierto   acierto   acierto   nulo
+08-soporte.txt   sin ficha: HTTP 500
+09-microfono.txt sin ficha: HTTP 500
+10-lampara.txt   acierto   acierto   acierto   acierto   acierto
+
+Fichas que llegaron: 6 de 10; campos contados: 30.
+Acertados: 26 de 26; fallados: 0 de 26.
+Nulos correctos: 4 de 4; inventados: 0 de 4.
+Fichas enteras: 6 de 10.
+Peticiones al modelo que vio registro.py: 36 para 10 correos.
+
+Lo que no es acierto ni nulo correcto:
+- 03-silla.txt, sin ficha: HTTP 500, Internal Server Error
+- 06-monitor.txt, sin ficha: HTTP 500, Internal Server Error
+- 08-soporte.txt, sin ficha: HTTP 500, Internal Server Error
+- 09-microfono.txt, sin ficha: HTTP 500, Internal Server Error

@@ -1,0 +1,21 @@
+Fecha: 2026-12-27 04:48:12 +0100
+Orden: diff <pasos/EnmascararDatosAdvisor-despues.java> <pasos/EnmascararDatosAdvisor.java>
+Código de salida: 1
+
+13a14
+> import org.springframework.core.Ordered;
+17,19c18,21
+<  * usuario y de sistema por una marca, justo antes de la llamada al modelo:
+<  * lo que llega al proveedor va enmascarado. Va cerca del modelo, detrás
+<  * de RegistroSalidasAdvisor (LOWEST_PRECEDENCE - 1000). No toca los
+---
+>  * usuario y de sistema por una marca, antes de que la llamada siga por la
+>  * cadena: el modelo, el proveedor, el registro de salidas y el registro de
+>  * SimpleLoggerAdvisor reciben el texto enmascarado. Va casi el primero de
+>  * la cadena, antes que la memoria y que ToolCallingAdvisor. No toca los
+25,26c27,28
+<     /** Junto al modelo, detrás de RegistroSalidasAdvisor. */
+<     public static final int ORDEN = RegistroSalidasAdvisor.ORDEN + 100;
+---
+>     /** Antes que la memoria (HIGHEST_PRECEDENCE + 200) y que el resto. */
+>     public static final int ORDEN = Ordered.HIGHEST_PRECEDENCE + 100;

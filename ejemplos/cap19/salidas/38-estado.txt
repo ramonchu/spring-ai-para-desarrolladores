@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 05:22:12 +0100
+Orden: docker compose ps
+Código de salida: 0
+
+NAME                  IMAGE                                                                                                  COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+catalogo-catalogo-1   catalogo:0.5                                                                                           "java -jar catalogo-…"   catalogo   47 seconds ago   Up 41 seconds (healthy)   127.0.0.1:18090->8080/tcp
+catalogo-db-1         pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d   "docker-entrypoint.s…"   db         47 seconds ago   Up 46 seconds (healthy)   5432/tcp

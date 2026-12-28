@@ -1,0 +1,15 @@
+Recorte de 40-buscar-fabrica-producto.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Expresión de filtro: producto_id == 1
+  EQ Key[key=producto_id] Value[value=1]
+«¿Cómo vuelvo a la configuración de fábrica?»
+  topK 5: la búsqueda devuelve 3
+  #   distancia  fuente · seccion
+  1      0,1890  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  2      0,2166  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,2312  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»

@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 05:25:17 +0100
+Orden: docker compose -f compose.yaml -f compose-dos-replicas.yaml ps -a
+Código de salida: 0
+
+NAME                  IMAGE                                                                                                  COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+catalogo-catalogo-1   catalogo:0.5                                                                                           "java -jar catalogo-…"   catalogo   16 seconds ago   Up 16 seconds (healthy)   8080/tcp
+catalogo-catalogo-2   catalogo:0.5                                                                                           "java -jar catalogo-…"   catalogo   16 seconds ago   Up 16 seconds (healthy)   8080/tcp
+catalogo-db-1         pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d   "docker-entrypoint.s…"   db         3 minutes ago    Up 3 minutes (healthy)    5432/tcp

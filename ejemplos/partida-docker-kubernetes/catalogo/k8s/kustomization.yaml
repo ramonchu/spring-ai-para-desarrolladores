@@ -1,0 +1,12 @@
+resources:
+  - serviceaccount.yaml
+  - postgres.yaml
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+  - pdb.yaml
+  - hpa.yaml
+configMapGenerator:
+  - name: catalogo-config
+    files:
+      - application.properties

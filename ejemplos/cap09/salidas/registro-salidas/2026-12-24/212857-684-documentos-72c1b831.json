@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T21:28:57.684+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:72c1b831294c482be6c4ab8c2fd7c89caee43dadaa01a24e63f0687766b5c1e3",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/envios.md\nSección: Precio del envío\n\n# Envíos\n\n## Precio del envío\n\nEl envío es gratis en los pedidos de 50 € o más, IVA incluido. En los de\nmenos, cuesta 4,90 €, sea cual sea el peso o el número de productos.\n\nUn pedido que se divide en varios paquetes porque algún producto sale de\notro almacén se cobra una sola vez.\n\nFuente: politicas/envios.md\nSección: Plazos de entrega\n\n# Envíos\n\n## Plazos de entrega\n\nLos pedidos hechos antes de las 14:00 de un día laborable salen ese mismo\ndía del almacén; los de después, al día laborable siguiente. En la\npenínsula se entregan en 24 o 48 horas laborables desde la salida.\n\nA Baleares, el plazo es de tres a cinco días laborables. A Canarias,\nCeuta y Melilla la tienda no envía por ahora, porque los trámites de\naduana alargan la entrega más de lo que podemos garantizar.\n\nFuente: politicas/devoluciones.md\nSección: Reembolso\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n50 €, el reembolso no descuenta el envío de ida.\n\nFuente: politicas/devoluciones.md\nSección: Plazo para devolver\n\n# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en los 30 días naturales siguientes a\nla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\nalbarán de entrega.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Cuánto cuesta el envío de un pedido de 30 euros?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/envios.md\",\n      \"seccion\": \"Precio del envío\"\n    }\n  ],\n  \"texto\": \"4,90 €\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 852,
+  "tokensSalida" : 511,
+  "error" : null
+}

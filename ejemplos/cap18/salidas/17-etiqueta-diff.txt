@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 04:51:27 +0100
+Orden: diff <DocumentosController.java del 17> src/main/java/com/ejemplo/catalogo/asistente/DocumentosController.java
+Código de salida: 1
+
+9a10
+> import io.micrometer.core.instrument.Metrics;
+23a25,27
+>         // Cuántas veces se hace cada pregunta: un contador por pregunta.
+>         Metrics.counter("asistente.preguntas", "pregunta", pregunta)
+>             .increment();

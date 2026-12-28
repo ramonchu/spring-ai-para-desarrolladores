@@ -1,0 +1,72 @@
+Fecha: 2026-12-27 04:55:21 +0100
+Orden: de cada caso de .herramientas de casos.json, curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain;charset=UTF-8' -H 'X-Usuario: lucia.ferrer' -d '<peticion>' (la familia herramientas del juego de casos, con el enrutado del 14)
+
+caso            HTTP  tiempo  enrutado  acierta  CuentaAdvisor
+herramienta-01  200    5,4 s  consulta  sí       3 llamadas, 2576 + 330 tokens
+                pedidas: buscarPorNombre (esperada: buscarPorNombre)
+herramienta-02  200    5,3 s  consulta  sí       3 llamadas, 2539 + 284 tokens
+                pedidas: consultarProducto (esperada: consultarProducto)
+herramienta-03  200    8,3 s  consulta  sí       3 llamadas, 2588 + 351 tokens
+                pedidas: buscarProductos (esperada: buscarProductos)
+herramienta-04  200    5,3 s  consulta  sí       3 llamadas, 2614 + 307 tokens
+                pedidas: listarProductos (esperada: listarProductos)
+herramienta-05  200    5,2 s  consulta  sí       3 llamadas, 2550 + 298 tokens
+                pedidas: buscarPorNombre (esperada: buscarPorNombre)
+herramienta-06  200    4,3 s  consulta  sí       3 llamadas, 2533 + 250 tokens
+                pedidas: consultarProducto (esperada: consultarProducto)
+herramienta-07  200   29,9 s  consulta  sí       3 llamadas, 2571 + 318 tokens
+                pedidas: buscarProductos (esperada: buscarProductos)
+herramienta-08  200    9,7 s  consulta  sí       3 llamadas, 2695 + 476 tokens
+                pedidas: listarProductos (esperada: listarProductos)
+herramienta-09  200    5,1 s  consulta  sí       3 llamadas, 2580 + 310 tokens
+                pedidas: buscarPorNombre (esperada: buscarPorNombre)
+herramienta-10  200    6,2 s  consulta  sí       3 llamadas, 2635 + 438 tokens
+                pedidas: buscarProductos (esperada: buscarProductos)
+Aciertan (enrutado a consulta y la herramienta esperada entre las
+pedidas): 10 de 10
+CuentaAdvisor, sumado: 30 llamadas, 25881 tokens de entrada y 3362 de salida
+
+Peticiones que vio registro.py: 31
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,9 s · enrutado · tokens: 387 de entrada, 166 de salida (139 de razonamiento)
+  GET /api/v1/models, HTTP 200
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,3 s · herramientas, vuelta con 0 resultados · tokens: 1031 de entrada, 89 de salida (59 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,3 s · herramientas, vuelta con 1 resultado · tokens: 1158 de entrada, 75 de salida (58 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 3,0 s · enrutado · tokens: 386 de entrada, 166 de salida (140 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,0 s · herramientas, vuelta con 0 resultados · tokens: 1030 de entrada, 54 de salida (27 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,2 s · herramientas, vuelta con 1 resultado · tokens: 1123 de entrada, 64 de salida (38 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 3,1 s · enrutado · tokens: 387 de entrada, 173 de salida (133 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,7 s · herramientas, vuelta con 0 resultados · tokens: 1031 de entrada, 79 de salida (47 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 3,4 s · herramientas, vuelta con 1 resultado · tokens: 1170 de entrada, 99 de salida (45 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,3 s · enrutado · tokens: 383 de entrada, 164 de salida (128 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,5 s · herramientas, vuelta con 0 resultados · tokens: 1027 de entrada, 50 de salida (33 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 1 resultado · tokens: 1204 de entrada, 93 de salida (25 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,2 s · enrutado · tokens: 383 de entrada, 154 de salida (131 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,7 s · herramientas, vuelta con 0 resultados · tokens: 1027 de entrada, 73 de salida (44 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,3 s · herramientas, vuelta con 1 resultado · tokens: 1140 de entrada, 71 de salida (42 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,8 s · enrutado · tokens: 386 de entrada, 164 de salida (138 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,6 s · herramientas, vuelta con 0 resultados · tokens: 1030 de entrada, 51 de salida (24 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 0,9 s · herramientas, vuelta con 1 resultado · tokens: 1117 de entrada, 35 de salida (21 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,3 s · enrutado · tokens: 388 de entrada, 167 de salida (139 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,7 s · herramientas, vuelta con 0 resultados · tokens: 1032 de entrada, 82 de salida (50 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 1 resultado · tokens: 1151 de entrada, 69 de salida (41 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,6 s · enrutado · tokens: 390 de entrada, 207 de salida (177 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,6 s · herramientas, vuelta con 0 resultados · tokens: 1034 de entrada, 110 de salida (93 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 5,0 s · herramientas, vuelta con 1 resultado · tokens: 1271 de entrada, 159 de salida (124 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,3 s · enrutado · tokens: 390 de entrada, 171 de salida (141 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,3 s · herramientas, vuelta con 0 resultados · tokens: 1034 de entrada, 82 de salida (52 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,5 s · herramientas, vuelta con 1 resultado · tokens: 1156 de entrada, 57 de salida (37 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 3,0 s · enrutado · tokens: 390 de entrada, 206 de salida (163 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 0 resultados · tokens: 1034 de entrada, 94 de salida (62 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,8 s · herramientas, vuelta con 1 resultado · tokens: 1211 de entrada, 138 de salida (72 de razonamiento)
+
+Respuestas de catalogo, una por caso (jq -c):
+herramienta-01: {"partes":[{"categoria":"consulta","texto":"¿Cuánto cuesta el teclado?","resultado":{"texto":"El teclado mecánico cuesta 89,90 euros.","llamadas":[{"herramienta":"buscarPorNombre","argumentos":{"texto":"teclado"},"resultado":[{"id":1,"nombre":"Teclado mecánico","precio":89.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2576,"tokensSalida":330}}
+herramienta-02: {"partes":[{"categoria":"consulta","texto":"¿Qué precio tiene el producto 2?","resultado":{"texto":"El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.","llamadas":[{"herramienta":"consultarProducto","argumentos":{"id":2},"resultado":{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0}}]}}],"coste":{"llamadas":3,"tokensEntrada":2539,"tokensSalida":284}}
+herramienta-03: {"partes":[{"categoria":"consulta","texto":"¿Qué puedo comprar con 50 euros?","resultado":{"texto":"Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?","llamadas":[{"herramienta":"buscarProductos","argumentos":{"precioMaximo":50},"resultado":[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2588,"tokensSalida":351}}
+herramienta-04: {"partes":[{"categoria":"consulta","texto":"¿Qué productos vendéis?","resultado":{"texto":"Vendemos teclado mecánico (89,90 €), monitor 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).","llamadas":[{"herramienta":"listarProductos","argumentos":{},"resultado":[{"id":1,"nombre":"Teclado mecánico","precio":89.9},{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0},{"id":5,"nombre":"Cable HDMI","precio":14.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2614,"tokensSalida":307}}
+herramienta-05: {"partes":[{"categoria":"consulta","texto":"¿Tenéis ratones?","resultado":{"texto":"Sí, tenemos un ratón inalámbrico a 39,50 €. ¿Te interesa más información?","llamadas":[{"herramienta":"buscarPorNombre","argumentos":{"texto":"ratón"},"resultado":[{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2550,"tokensSalida":298}}
+herramienta-06: {"partes":[{"categoria":"consulta","texto":"Dime el nombre del producto 5.","resultado":{"texto":"El producto 5 se llama **Cable HDMI**.","llamadas":[{"herramienta":"consultarProducto","argumentos":{"id":5},"resultado":{"id":5,"nombre":"Cable HDMI","precio":14.9}}]}}],"coste":{"llamadas":3,"tokensEntrada":2533,"tokensSalida":250}}
+herramienta-07: {"partes":[{"categoria":"consulta","texto":"¿Hay algo por menos de 20 euros?","resultado":{"texto":"Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.","llamadas":[{"herramienta":"buscarProductos","argumentos":{"precioMaximo":20},"resultado":[{"id":5,"nombre":"Cable HDMI","precio":14.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2571,"tokensSalida":318}}
+herramienta-08: {"partes":[{"categoria":"consulta","texto":"¿Qué productos cuestan más de 100 euros?","resultado":{"texto":"Solo hay un producto que cuesta más de 100 euros:\n\n- **Monitor 27 pulgadas** – 249,00 €","llamadas":[{"herramienta":"listarProductos","argumentos":{},"resultado":[{"id":1,"nombre":"Teclado mecánico","precio":89.9},{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0},{"id":5,"nombre":"Cable HDMI","precio":14.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2695,"tokensSalida":476}}
+herramienta-09: {"partes":[{"categoria":"consulta","texto":"¿Cuánto cuestan los auriculares con micro?","resultado":{"texto":"Los auriculares con micrófono cuestan 59,00 €.","llamadas":[{"herramienta":"buscarPorNombre","argumentos":{"texto":"auriculares"},"resultado":[{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2580,"tokensSalida":310}}
+herramienta-10: {"partes":[{"categoria":"consulta","texto":"Tengo 60 euros, ¿qué me puedo llevar?","resultado":{"texto":"Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\n¿Te interesa alguno en concreto?","llamadas":[{"herramienta":"buscarProductos","argumentos":{"precioMaximo":60},"resultado":[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2635,"tokensSalida":438}}

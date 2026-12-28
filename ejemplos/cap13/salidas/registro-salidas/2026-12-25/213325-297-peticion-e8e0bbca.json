@@ -1,0 +1,38 @@
+{
+  "fecha" : "2026-12-25T21:33:25.297+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:e8e0bbca889827676ab501026c4039790d7c07a75d45ad8a5b0579824fc2e111",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta la lámpara de este correo si no existe ya:\n\nDe: Toni Vidal <toni@mobiliario-oficina-vidal.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Lámparas\n\nHola, Lucía:\n\nLa Lámpara LED de escritorio con regulador sale a 18 € la unidad, IVA no\nincluido. Tengo 30 unidades y llevan 24 meses de garantía.\n\nEl envío son 6 € por pedido, sea cual sea el tamaño.\n\nSaludos,\nToni\n"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"lámpara led de escritorio con regulador\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: []"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a proponerAlta: {\"ficha\":{\"nombre\":\"Lámpara LED de escritorio con regulador\",\"precio\":18,\"iva\":\"aparte\",\"garantiaMeses\":24,\"unidades\":30}}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de proponerAlta: {\"id\":\"60103801-1f62-481b-872d-68320fb0750a\",\"nombre\":\"Lámpara LED de escritorio con regulador\",\"precio\":18.0,\"iva\":\"aparte\",\"unidades\":30,\"garantiaMeses\":24,\"solicitante\":\"lucia.ferrer\",\"estado\":\"pendiente\",\"productoId\":null}"
+  } ],
+  "formato" : null,
+  "respuesta" : "No existe ese producto en el catálogo. He dado de alta la propuesta: **Lámpara LED de escritorio con regulador**, 18 €, IVA aparte, 30 unidades, 24 meses de garantía. Queda pendiente de confirmación.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1590,
+  "tokensSalida" : 102,
+  "error" : null
+}

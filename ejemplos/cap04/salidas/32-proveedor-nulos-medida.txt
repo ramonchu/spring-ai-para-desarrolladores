@@ -1,0 +1,28 @@
+Fecha: 2026-12-24 11:57:36 +0100
+Lote: 31-proveedor-nulos.jsonl (salida estructurada del proveedor con el esquema de FichaProducto con null, StructuredOutputValidationAdvisor y Bean Validation)
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free; identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Comparación: nombre carácter a carácter; precio redondeado al céntimo;
+iva, unidades y garantiaMeses, el mismo valor.
+
+correo           nombre    precio    iva       unidades  garantiaMeses
+01-webcam.txt    acierto   acierto   acierto   acierto   acierto
+02-hub.txt       acierto   fallo     acierto   acierto   acierto
+03-silla.txt     acierto   acierto   acierto   acierto   acierto
+04-cable.txt     acierto   acierto   acierto   acierto   acierto
+05-altavoz.txt   acierto   nulo      nulo      acierto   nulo
+06-monitor.txt   acierto   fallo     acierto   acierto   acierto
+07-raton.txt     acierto   acierto   acierto   acierto   nulo
+08-soporte.txt   sin ficha: HTTP 422
+09-microfono.txt acierto   acierto   acierto   nulo      acierto
+10-lampara.txt   acierto   acierto   acierto   acierto   acierto
+
+Fichas que llegaron: 9 de 10; campos contados: 45.
+Acertados: 38 de 40; fallados: 2 de 40.
+Nulos correctos: 5 de 5; inventados: 0 de 5.
+Fichas enteras: 7 de 10.
+Peticiones al modelo que vio registro.py: 10 para 10 correos.
+
+Lo que no es acierto ni nulo correcto:
+- 02-hub.txt, precio: se esperaba 27.3 y la ficha da 27.0
+- 06-monitor.txt, precio: se esperaba 1149.0 y la ficha da 1.149
+- 08-soporte.txt, sin ficha: HTTP 422, La ficha no pasa la validación (precio: tiene que ser mayor que 0)

@@ -1,0 +1,8 @@
+catalogo desplegado en el Namespace {{ .Release.Namespace }}.
+
+Necesita un Secret llamado {{ .Values.secretName }} con la clave
+"password" en ese mismo Namespace; el chart no lo crea.
+
+Comprueba la aplicación con:
+
+  curl http://{{ .Values.ingress.host }}/info

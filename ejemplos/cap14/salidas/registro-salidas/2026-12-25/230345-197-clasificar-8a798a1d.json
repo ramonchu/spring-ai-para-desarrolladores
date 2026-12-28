@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:03:45.197+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:8a798a1d6d4c3603694d53e7542dcfdaf07872de8123e672625b6d8cbe36bd86",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Pau Serra <pau.serra@sonido-balear.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Altavoces Bluetooth\n\nHola, Lucía:\n\nTenemos disponible el Altavoz Bluetooth portátil resistente al agua que\nvimos en la feria, con 200 unidades en stock.\n\nEl precio depende del volumen del pedido: dime cuántas te interesarían y\nte preparo una tarifa a medida.\n\nUn abrazo,\nPau Serra\nSonido Balear\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": true}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 332,
+  "tokensSalida" : 229,
+  "error" : null
+}

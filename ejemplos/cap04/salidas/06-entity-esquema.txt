@@ -1,0 +1,74 @@
+Recorte de 05-entity-registro.txt: la línea de la petición de
+SimpleLoggerAdvisor, con el contexto que lleva el formato y el esquema
+JSON que BeanOutputConverter añade al mensaje del usuario.
+
+2026-12-24T11:46:53.044+01:00 DEBUG 79709 --- [catalogo] [nio-8081-exec-1] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='De: Jorge Pons <jorge.pons@llevant-distribuciones.example>
+Para: Lucía Ferrer <compras@tienda.example>
+Asunto: Oferta webcam
+
+Hola, Lucía:
+
+Como hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.
+El precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en
+almacén para envío inmediato. La garantía es de dos años.
+
+Si te encaja, me dices y os la reservo.
+
+Un saludo,
+Jorge Pons
+Distribuciones Llevant
+', parts=[TextPart[text=De: Jorge Pons <jorge.pons@llevant-distribuciones.example>
+Para: Lucía Ferrer <compras@tienda.example>
+Asunto: Oferta webcam
+
+Hola, Lucía:
+
+Como hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.
+El precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en
+almacén para envío inmediato. La garantía es de dos años.
+
+Si te encaja, me dices y os la reservo.
+
+Un saludo,
+Jorge Pons
+Distribuciones Llevant
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@11a0319d}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : "integer",
+      "format" : "int32"
+    },
+    "iva" : {
+      "type" : "string",
+      "enum" : [ "incluido", "aparte" ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : "number",
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : "integer",
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+}]

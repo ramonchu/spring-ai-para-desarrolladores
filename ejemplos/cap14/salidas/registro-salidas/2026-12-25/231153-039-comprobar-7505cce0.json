@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:11:53.039+01:00",
+  "etiqueta" : "comprobar",
+  "hashPrompt" : "sha256:7505cce003bce3dc6274aadb5ccf284f2ebf254ab1a93298cf15653a1113910a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Compruebas la ficha de producto que se ha extraído del correo de un\ndistribuidor. La ficha está completa si sus cinco campos tienen un\nvalor: nombre, precio, iva, unidades y garantiaMeses.\n\nEn completa, pon true si ningún campo está a null. En fallos, una frase\npor cada campo que esté a null; vacía si la ficha está completa.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Correo:\n\nDe: Pau Serra <pau.serra@sonido-balear.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Altavoces Bluetooth\n\nHola, Lucía:\n\nTenemos disponible el Altavoz Bluetooth portátil resistente al agua que\nvimos en la feria, con 200 unidades en stock.\n\nEl precio depende del volumen del pedido: dime cuántas te interesarían y\nte preparo una tarifa a medida.\n\nUn abrazo,\nPau Serra\nSonido Balear\n\n\nFicha:\n\n{\"nombre\":\"Altavoz Bluetooth portátil resistente al agua\",\"precio\":null,\"iva\":null,\"unidades\":200,\"garantiaMeses\":null}"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"completa\" : {\n      \"type\" : \"boolean\"\n    },\n    \"fallos\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"string\"\n      }\n    }\n  },\n  \"required\" : [ \"completa\", \"fallos\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"completa\":false,\"fallos\":[\"precio\",\"iva\",\"garantiaMeses\"]}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 448,
+  "tokensSalida" : 646,
+  "error" : null
+}

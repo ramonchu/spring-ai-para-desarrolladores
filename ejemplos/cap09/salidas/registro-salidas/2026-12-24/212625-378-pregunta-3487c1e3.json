@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T21:26:25.378+01:00",
+  "etiqueta" : "pregunta",
+  "hashPrompt" : "sha256:3487c1e3eccb96854e908914e3398d3256c70be49d88318b6a3ec2ac52b73781",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué dice el manual del teclado sobre el KM-87?"
+  } ],
+  "formato" : null,
+  "respuesta" : "No tengo acceso al manual del teclado KM-87. Si me dices qué necesitas (instalación, funciones o solución de problemas), puedo ayudarte con información general.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 61,
+  "tokensSalida" : 173,
+  "error" : null
+}

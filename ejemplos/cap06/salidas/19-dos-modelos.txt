@@ -1,0 +1,10 @@
+Fecha: 2026-12-24 21:17:05 +0100
+Orden: jshell --class-path target/classes, con estas dos líneas:
+  import com.ejemplo.catalogo.asistente.Distancias;
+  Distancias.coseno(new float[1536], new float[1024])
+(1.536, la dimensión de text-embedding-ada-002; 1.024, la del modelo del libro)
+
+Exception java.lang.IllegalArgumentException: Dimensiones distintas: 1536 y 1024
+      at Distancias.comprobar (Distancias.java:52)
+      at Distancias.coseno (Distancias.java:16)
+      at (#2:1)

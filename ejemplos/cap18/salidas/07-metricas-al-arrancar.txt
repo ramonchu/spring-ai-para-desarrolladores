@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 04:51:16 +0100
+Orden: curl -s localhost:8090/actuator/metrics | jq '{nombres: (.names | length), de_spring_ai: [.names[] | select(test("^(gen_ai|spring\\.ai|db\\.vector)"))]}'
+Código de salida: 0
+
+{
+  "nombres": 64,
+  "de_spring_ai": []
+}

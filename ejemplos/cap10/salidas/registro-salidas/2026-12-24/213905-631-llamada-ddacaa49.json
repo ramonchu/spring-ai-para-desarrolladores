@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:05.631+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:ddacaa49e9992f3ac5bbffe2fc52b27c037759f9fdb8dddf8c4773aab6c018c8",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuántos días tengo para devolver un producto?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Plazo de días para devolver un producto",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 359,
+  "error" : null
+}

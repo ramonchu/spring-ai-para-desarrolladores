@@ -1,0 +1,40 @@
+Recorte de 21-nulos-registro.txt: el esquema JSON que escribe
+StructuredOutputValidationAdvisor al construirse (DEBUG), y sus líneas y
+las de FichasService durante la petición.
+
+2026-12-24T11:54:44.447+01:00 DEBUG 25372 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+
+2026-12-24T11:54:53.325+01:00 DEBUG 25372 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T11:54:53.329+01:00 DEBUG 25372 --- [catalogo] [nio-8081-exec-1] .c.c.a.StructuredOutputValidationAdvisor : JSON validation succeeded
+2026-12-24T11:54:53.361+01:00  INFO 25372 --- [catalogo] [nio-8081-exec-1] c.e.catalogo.asistente.FichasService     : Extracción: 541 tokens de entrada y 441 de salida; motivo de parada STOP

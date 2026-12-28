@@ -1,0 +1,37 @@
+# catalogo con su asistente en kind: la imagen construida con el
+# Dockerfile del capítulo 19, pgvector en lugar de PostgreSQL y la clave
+# de la API en el Secret catalogo-db, junto a la contraseña.
+image:
+  repository: catalogo
+  tag: "0.5"
+
+postgres:
+  image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+
+secretKeys:
+  - OPENROUTER_API_KEY
+
+env:
+  - name: MODELO_CHAT
+    value: nvidia/nemotron-3.5-super-vl:free
+  - name: MODELO_EMBEDDINGS
+    value: intfloat/multilingual-e5-large
+
+# El perfil despliegue y, como el sistema de ficheros es de solo
+# lectura, el registro de salidas en /tmp (un emptyDir).
+config: |
+  spring.profiles.active=despliegue
+  spring.datasource.url=jdbc:postgresql://postgres:5432/catalogo
+  spring.datasource.username=catalogo
+  spring.config.import=optional:configtree:/run/secrets/catalogo/
+  spring.lifecycle.timeout-per-shutdown-phase=20s
+  asistente.registro-salidas.carpeta=/tmp/salidas
+
+ingress:
+  host: catalogo-kind.localtest.me
+
+autoscaling:
+  enabled: false
+
+pdb:
+  enabled: false

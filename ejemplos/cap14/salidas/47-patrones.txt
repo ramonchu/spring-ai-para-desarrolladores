@@ -1,0 +1,19 @@
+Fecha: 2026-12-25 23:12:43 +0100
+De salidas/registro.jsonl, por cada paso: las peticiones al modelo de
+chat (Chat) y las que dieron HTTP 200, sus tokens de entrada y de salida,
+las de embeddings (Embed.), los segundos de la primera petición a la
+última respuesta y cuántas iban a la vez como mucho.
+
+Paso                   Chat HTTP 200  Entrada  Salida Embed.  Segundos A la vez
+bucle del 13 (mixta)      4        4     6488    1005      0      17,5        1
+encadenado                2        2      907     690      0      11,9        1
+ingesta                   0        0        0       0      1       2,2        1
+enrutado (mixta)          4        4     3264    4910      1      72,1        1
+enrutado (consulta)       3        3     2565     296      0       5,4        1
+enrutado (otra)           1        1      386     233      0       3,1        1
+enrutado sin otra         2        2     1405     490      0       6,9        1
+serie                    19       19     8362    8346      0     109,9        1
+paralelo                 19       19     8362    7683      0      23,6       10
+sin-semaforo             19       19     8362    7970      0      18,7       10
+comprobar                24       24    12949   21706      0      97,7       10
+comprobar-todos           6        6     3048    2931      0      40,0        1

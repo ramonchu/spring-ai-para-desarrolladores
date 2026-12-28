@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-27T05:03:26.275+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:8086967d277c7c8eda77a7c643afbb1b4a7c1b2a25558d17c90d011b1de7ec91",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto cuestan los auriculares con micro?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"auriculares\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: [{\"id\":4,\"nombre\":\"Auriculares con micrófono\",\"precio\":59.0}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Los auriculares con micrófono cuestan 59,00 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1172,
+  "tokensSalida" : 51,
+  "error" : null
+}

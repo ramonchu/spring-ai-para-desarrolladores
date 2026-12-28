@@ -1,0 +1,18 @@
+Fecha: 2026-12-24 21:20:29 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -v pregunta="$(cat pregunta.txt)" -f - < busqueda.sql
+Código de salida: 0
+
+ producto_id |          content          | distancia 
+-------------+---------------------------+-----------
+ 1           | Teclado mecánico          |    0.1691
+ 4           | Auriculares con micrófono |    0.1815
+ 3           | Ratón inalámbrico         |    0.1881
+ 2           | Monitor 27 pulgadas       |    0.1905
+ 5           | Cable HDMI                |    0.2336
+(5 rows)
+
+ producto_id |     content      | distancia 
+-------------+------------------+-----------
+ 1           | Teclado mecánico |    0.1691
+(1 row)
+

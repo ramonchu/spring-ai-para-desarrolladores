@@ -1,0 +1,75 @@
+Fecha: 2026-12-24 21:26:46 +0100
+Fichero: salidas/2026-12-24/212637-319-documentos-e2843d9e.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/212637-319-documentos-e2843d9e.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 689 de entrada, 543 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 2420 caracteres
+¿Qué dice el manual del teclado sobre el KM-87?
+
+Context information is below, surrounded by ---------------------
+
+---------------------
+# Teclado mecánico KM-87
+
+## Especificaciones
+
+El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interruptores
+mecánicos lineales de 45 gramos de fuerza de pulsación y 4 milímetros de
+recorrido. Cada interruptor está garantizado para 50 millones de
+pulsaciones.
+
+La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor
+inalámbrico. El cable se puede desenchufar del teclado para guardarlo o
+cambiarlo por otro USB-C.
+
+La retroiluminación es blanca, con cinco niveles de brillo que se cambian
+con Fn y las flechas arriba y abajo. Las teclas son de plástico PBT con
+los caracteres grabados, que no se borran con el uso.
+# Teclado mecánico KM-87
+
+## Instalación
+
+El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros que
+viene en la caja. No necesita controladores: Windows, macOS y Linux lo
+reconocen como un teclado estándar en cuanto se enchufa.
+
+Antes de escribir, comprueba la distribución en el sistema operativo. El
+KM-87 lleva la distribución española ISO, con la tecla Ñ y la tecla Intro
+en forma de L invertida. Si al pulsar la Ñ aparece otro carácter, el
+sistema tiene configurada otra distribución.
+# Teclado mecánico KM-87
+
+## Problemas frecuentes
+
+Si una tecla escribe dos veces la misma letra, sopla con aire a presión
+bajo la tecla o retírala con el extractor que viene en la caja y límpiala.
+Si sigue repitiendo, el interruptor se puede cambiar sin soldar.
+
+Si ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la
+retroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc
+durante cinco segundos para volver a la configuración de fábrica.
+# Devoluciones
+
+## Estado del producto
+
+El producto tiene que volver completo, con sus accesorios, sus manuales y
+su caja original, y sin señales de uso más allá de haberlo probado. Un
+teclado con las teclas cambiadas o un monitor con el pie montado de otra
+forma se aceptan si se devuelven como venían.
+
+Los auriculares solo se aceptan si el precinto de higiene de las
+almohadillas sigue intacto, salvo que la devolución sea por un fallo.
+---------------------
+
+Given the context and provided history information and not prior knowledge,
+reply to the user comment. If the answer is not in the context, inform
+the user that you can't answer the question.
+
+--- formato, 0 caracteres
+
+--- respuesta
+El KM-87 es un teclado mecánico de 87 teclas sin bloque numérico, con interruptores lineales de 45 g y retroiluminación blanca de cinco niveles. Se conecta solo por cable USB-C desenchufable, no necesita controladores y usa distribución española ISO con Ñ. Si una tecla falla, se puede limpiar o cambiar el interruptor sin soldar, y restablecer de fábrica manteniendo Fn + Esc durante cinco segundos.

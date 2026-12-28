@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 05:21:24 +0100
+Orden: cat compose-clave-en-el-entorno.yaml
+Código de salida: 0
+
+# La clave en environment: en lugar de en un secreto (error provocado 1):
+# docker compose -f compose.yaml -f compose-clave-en-el-entorno.yaml create
+services:
+  catalogo:
+    environment:
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}

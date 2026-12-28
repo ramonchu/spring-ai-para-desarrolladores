@@ -1,0 +1,93 @@
+Fecha: 2026-12-27 05:03:35 +0100
+Orden: de cada caso de .herramientas de casos.json, curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain;charset=UTF-8' -H 'X-Usuario: lucia.ferrer' -d '<peticion>' (el enrutado con particle-ai/particle-1:free)
+
+caso            HTTP  tiempo  enrutado  acierta  CuentaAdvisor
+herramienta-01  200   13,2 s  consulta  sí       3 llamadas, 2662 + 227 tokens
+                pedidas: buscarPorNombre (esperada: buscarPorNombre)
+herramienta-02  200    6,2 s  consulta  sí       3 llamadas, 2625 + 208 tokens
+                pedidas: consultarProducto (esperada: consultarProducto)
+herramienta-03  200    6,4 s  consulta  sí       3 llamadas, 2678 + 271 tokens
+                pedidas: buscarProductos (esperada: buscarProductos)
+herramienta-04  200   10,8 s  consulta  sí       3 llamadas, 2699 + 227 tokens
+                pedidas: listarProductos (esperada: listarProductos)
+herramienta-05  200    6,7 s  consulta  sí       3 llamadas, 2671 + 257 tokens
+                pedidas: buscarPorNombre (esperada: buscarPorNombre)
+herramienta-06  200   13,7 s  consulta  sí       3 llamadas, 2618 + 179 tokens
+                pedidas: consultarProducto (esperada: consultarProducto)
+herramienta-07  200   13,3 s  consulta  sí       3 llamadas, 2648 + 224 tokens
+                pedidas: buscarProductos (esperada: buscarProductos)
+herramienta-08  200   12,5 s  consulta  sí       3 llamadas, 2782 + 274 tokens
+                pedidas: listarProductos (esperada: listarProductos)
+herramienta-09  200    5,9 s  consulta  sí       3 llamadas, 2682 + 244 tokens
+                pedidas: buscarPorNombre (esperada: buscarPorNombre)
+herramienta-10  200    8,2 s  consulta  sí       3 llamadas, 2706 + 260 tokens
+                pedidas: buscarProductos (esperada: buscarProductos)
+Aciertan (enrutado a consulta y la herramienta esperada entre las
+pedidas): 10 de 10
+CuentaAdvisor, sumado: 30 llamadas, 26771 tokens de entrada y 2371 de salida
+
+Peticiones que vio registro.py: 52
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 5,6 s · enrutado · tokens: 473 de entrada, 83 de salida (55 de razonamiento)
+  GET /api/v1/models, HTTP 200
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,2 s · herramientas, vuelta con 0 resultados · tokens: 1031 de entrada, 89 de salida (59 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,6 s · herramientas, vuelta con 1 resultado · tokens: 1158 de entrada, 55 de salida (38 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 2,9 s · enrutado · tokens: 471 de entrada, 90 de salida (64 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 0 resultados · tokens: 1030 de entrada, 55 de salida (28 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,8 s · herramientas, vuelta con 1 resultado · tokens: 1124 de entrada, 63 de salida (37 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 2,1 s · enrutado · tokens: 473 de entrada, 89 de salida (61 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,6 s · herramientas, vuelta con 0 resultados · tokens: 1031 de entrada, 83 de salida (51 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,6 s · herramientas, vuelta con 1 resultado · tokens: 1174 de entrada, 99 de salida (45 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,5 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 2,0 s · enrutado · tokens: 468 de entrada, 84 de salida (61 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,3 s · herramientas, vuelta con 0 resultados · tokens: 1027 de entrada, 50 de salida (33 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,7 s · herramientas, vuelta con 1 resultado · tokens: 1204 de entrada, 93 de salida (24 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 1,4 s · enrutado · tokens: 468 de entrada, 58 de salida (35 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,8 s · herramientas, vuelta con 0 resultados · tokens: 1027 de entrada, 109 de salida (80 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,1 s · herramientas, vuelta con 1 resultado · tokens: 1176 de entrada, 90 de salida (51 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,3 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,3 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 1,7 s · enrutado · tokens: 471 de entrada, 93 de salida (67 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,1 s · herramientas, vuelta con 0 resultados · tokens: 1030 de entrada, 51 de salida (24 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,1 s · herramientas, vuelta con 1 resultado · tokens: 1117 de entrada, 35 de salida (21 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 2,7 s · enrutado · tokens: 472 de entrada, 80 de salida (53 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 0 resultados · tokens: 1032 de entrada, 75 de salida (43 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 1 resultado · tokens: 1144 de entrada, 69 de salida (41 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,6 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,3 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,5 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 2,0 s · enrutado · tokens: 474 de entrada, 84 de salida (55 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 2,1 s · herramientas, vuelta con 0 resultados · tokens: 1034 de entrada, 113 de salida (96 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,4 s · herramientas, vuelta con 1 resultado · tokens: 1274 de entrada, 77 de salida (46 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 2,7 s · enrutado · tokens: 476 de entrada, 95 de salida (64 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,9 s · herramientas, vuelta con 0 resultados · tokens: 1034 de entrada, 98 de salida (68 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,3 s · herramientas, vuelta con 1 resultado · tokens: 1172 de entrada, 51 de salida (31 de razonamiento)
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,4 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 429 en 0,3 s · enrutado · tokens: 0 de entrada, 0 de salida (0 de razonamiento) · Provider returned error
+  POST /chat/completions · particle-ai/particle-1:free · HTTP 200 en 1,8 s · enrutado · tokens: 475 de entrada, 89 de salida (59 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,9 s · herramientas, vuelta con 0 resultados · tokens: 1034 de entrada, 80 de salida (48 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 1,7 s · herramientas, vuelta con 1 resultado · tokens: 1197 de entrada, 91 de salida (25 de razonamiento)
+
+Respuestas de catalogo, una por caso (jq -c):
+herramienta-01: {"partes":[{"categoria":"consulta","texto":"¿Cuánto cuesta el teclado?","resultado":{"texto":"El teclado mecánico cuesta 89,90 €.","llamadas":[{"herramienta":"buscarPorNombre","argumentos":{"texto":"teclado"},"resultado":[{"id":1,"nombre":"Teclado mecánico","precio":89.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2662,"tokensSalida":227}}
+herramienta-02: {"partes":[{"categoria":"consulta","texto":"¿Qué precio tiene el producto 2?","resultado":{"texto":"El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.","llamadas":[{"herramienta":"consultarProducto","argumentos":{"id":2},"resultado":{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0}}]}}],"coste":{"llamadas":3,"tokensEntrada":2625,"tokensSalida":208}}
+herramienta-03: {"partes":[{"categoria":"consulta","texto":"¿Qué puedo comprar con 50 euros?","resultado":{"texto":"Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?","llamadas":[{"herramienta":"buscarProductos","argumentos":{"precioMaximo":50},"resultado":[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2678,"tokensSalida":271}}
+herramienta-04: {"partes":[{"categoria":"consulta","texto":"¿Qué productos vendéis?","resultado":{"texto":"Vendemos teclado mecánico (89,90 €), monitor de 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).","llamadas":[{"herramienta":"listarProductos","argumentos":{},"resultado":[{"id":1,"nombre":"Teclado mecánico","precio":89.9},{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0},{"id":5,"nombre":"Cable HDMI","precio":14.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2699,"tokensSalida":227}}
+herramienta-05: {"partes":[{"categoria":"consulta","texto":"¿Tenéis ratones?","resultado":{"texto":"Sí, tenemos ratones. Por ejemplo, el **Ratón inalámbrico** a 39,50 €. ¿Te interesa más información sobre él?","llamadas":[{"herramienta":"buscarPorNombre","argumentos":{"texto":"ratón"},"resultado":[{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2671,"tokensSalida":257}}
+herramienta-06: {"partes":[{"categoria":"consulta","texto":"Dime el nombre del producto 5.","resultado":{"texto":"El producto 5 se llama **Cable HDMI**.","llamadas":[{"herramienta":"consultarProducto","argumentos":{"id":5},"resultado":{"id":5,"nombre":"Cable HDMI","precio":14.9}}]}}],"coste":{"llamadas":3,"tokensEntrada":2618,"tokensSalida":179}}
+herramienta-07: {"partes":[{"categoria":"consulta","texto":"¿Hay algo por menos de 20 euros?","resultado":{"texto":"Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.","llamadas":[{"herramienta":"buscarProductos","argumentos":{"precioMaximo":20},"resultado":[{"id":5,"nombre":"Cable HDMI","precio":14.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2648,"tokensSalida":224}}
+herramienta-08: {"partes":[{"categoria":"consulta","texto":"¿Qué productos cuestan más de 100 euros?","resultado":{"texto":"Solo el **Monitor 27 pulgadas** cuesta más de 100 euros: 249,00 €.","llamadas":[{"herramienta":"listarProductos","argumentos":{},"resultado":[{"id":1,"nombre":"Teclado mecánico","precio":89.9},{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0},{"id":5,"nombre":"Cable HDMI","precio":14.9}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2782,"tokensSalida":274}}
+herramienta-09: {"partes":[{"categoria":"consulta","texto":"¿Cuánto cuestan los auriculares con micro?","resultado":{"texto":"Los auriculares con micrófono cuestan 59,00 €.","llamadas":[{"herramienta":"buscarPorNombre","argumentos":{"texto":"auriculares"},"resultado":[{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2682,"tokensSalida":244}}
+herramienta-10: {"partes":[{"categoria":"consulta","texto":"Tengo 60 euros, ¿qué me puedo llevar?","resultado":{"texto":"Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\n¿Te interesa alguno en concreto?","llamadas":[{"herramienta":"buscarProductos","argumentos":{"precioMaximo":60},"resultado":[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}]}]}}],"coste":{"llamadas":3,"tokensEntrada":2706,"tokensSalida":260}}

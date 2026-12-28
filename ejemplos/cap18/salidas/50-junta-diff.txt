@@ -1,0 +1,70 @@
+Fecha: 2026-12-27 04:57:14 +0100
+Orden: diff <RegistroSalidasAdvisor.java del 17> src/main/java/com/ejemplo/catalogo/asistente/RegistroSalidasAdvisor.java
+Código de salida: 1
+
+29a30,31
+> import org.springframework.ai.chat.client.advisor.api.StreamAdvisor;
+> import org.springframework.ai.chat.client.advisor.api.StreamAdvisorChain;
+32a35
+> import org.springframework.ai.chat.metadata.ChatGenerationMetadata;
+34a38
+> import org.springframework.ai.chat.model.Generation;
+38a43
+> import reactor.core.publisher.Flux;
+48c53,54
+<  * como texto del mensaje.
+---
+>  * como texto del mensaje. Una llamada por partes se guarda con el texto de
+>  * todas juntas.
+50c56
+< public class RegistroSalidasAdvisor implements CallAdvisor {
+---
+> public class RegistroSalidasAdvisor implements CallAdvisor, StreamAdvisor {
+102a109,151
+>     /**
+>      * Junta todas las partes en una lista, guarda la llamada entera y
+>      * devuelve las partes.
+>      */
+>     @Override
+>     public Flux<ChatClientResponse> adviseStream(ChatClientRequest llamada,
+>             StreamAdvisorChain cadena) {
+>         ZonedDateTime fecha =
+>             ZonedDateTime.now(reloj).truncatedTo(ChronoUnit.MILLIS);
+>         return cadena.nextStream(llamada)
+>             .collectList()
+>             .flatMapMany(partes -> {
+>                 guardar(fecha, llamada, juntas(partes), null);
+>                 return Flux.fromIterable(partes);
+>             });
+>     }
+> 
+>     /** El texto de todas las partes, con los datos de la última. */
+>     private static ChatResponse juntas(List<ChatClientResponse> partes) {
+>         StringBuilder texto = new StringBuilder();
+>         ChatResponse ultima = null;
+>         for (ChatClientResponse parte : partes) {
+>             ChatResponse r = parte.chatResponse();
+>             if (r == null) {
+>                 continue;
+>             }
+>             ultima = r;
+>             if (r.getResult() != null
+>                     && r.getResult().getOutput().getText() != null) {
+>                 texto.append(r.getResult().getOutput().getText());
+>             }
+>         }
+>         if (ultima == null) {
+>             return null;
+>         }
+>         ChatGenerationMetadata metadatos = ultima.getResult() == null
+>             ? ChatGenerationMetadata.builder().build()
+>             : ultima.getResult().getMetadata();
+>         return new ChatResponse(List.of(new Generation(
+>             new AssistantMessage(texto.toString()), metadatos)),
+>             ultima.getMetadata());
+>     }
+> 
+115c164
+<             ChatResponse respuesta, RuntimeException error) {
+---
+>             ChatResponse respuesta, Throwable error) {

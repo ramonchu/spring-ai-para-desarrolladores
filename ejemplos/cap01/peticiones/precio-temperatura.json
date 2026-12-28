@@ -1,0 +1,14 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Atiendes la tienda catalogo. Da siempre el precio en euros."
+    },
+    {
+      "role": "user",
+      "content": "¿Cuánto cuesta el teclado mecánico? Responde en una frase."
+    }
+  ],
+  "temperature": 0.7
+}

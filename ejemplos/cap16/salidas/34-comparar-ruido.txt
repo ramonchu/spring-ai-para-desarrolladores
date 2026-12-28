@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 04:33:42 +0100
+Orden: diff informes/linea-base.txt informes/segunda.txt
+Código de salida: 1
+
+1c1
+< Informe de la evaluación, 2026-12-27 04:20
+---
+> Informe de la evaluación, 2026-12-27 04:33

@@ -1,0 +1,47 @@
+Pasos del capítulo 2 en …, 2026-12-24 10:41
+Modelo del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+catalogo, de Docker y Kubernetes: …
+
+catalogo en Spring Boot 4.2
+01-copia                           guardado
+02-maven-antes                     salida 0
+03-wrapper                         salida 0
+04-maven-despues                   salida 0
+05-versiones-fijadas               salida 0
+06-versiones-de-4.2.1              salida 0
+07-verify-4.2.1                    salida 0
+08-productos                       salida 0
+09-arranque-4.2.1                  guardado
+
+El starter y sus propiedades
+10-verify-con-starter              salida 1
+11-verify-con-starter-recortada    guardado
+12-metadatos                       salida 0
+13-verify-con-propiedades          salida 0
+
+La primera llamada
+14-primera                         200   6,7 s  Un teclado mecánico es un teclado que ut
+15-arranque                        guardado
+16-sin-chat-model                  500   0,4 s  {"timestamp":"2026-12-24T09:41:47.645Z",
+17-sin-chat-model-registro         guardado
+18-sin-clave                       500   0,5 s  {"timestamp":"2026-12-24T09:41:53.623Z",
+19-sin-clave-registro              guardado
+20-sin-clave-pila                  guardado
+21-sin-v1                          500   0,8 s  {"timestamp":"2026-12-24T09:42:01.235Z",
+22-sin-v1-registro                 guardado
+23-sin-v1-pila                     guardado
+
+Lo que se ha autoconfigurado
+24-debug                           guardado
+25-debug-openai                    guardado
+
+Preguntar por el catálogo
+26-perifericos                     200  24,0 s  Una **tienda de periféricos** vende disp
+27-precio-teclado                  200  18,9 s  El precio de un teclado mecánico varía m
+28-producto-1                      salida 0
+
+Uso de la clave: el mismo antes y después (0.000026489 $): coste 0 €.
+Pruebas: Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+ejemplos/cap02/catalogo no está en HEAD: haz commit y lanza
+./ejecutar.sh comparar para compararlo con lo que ha quedado en ….

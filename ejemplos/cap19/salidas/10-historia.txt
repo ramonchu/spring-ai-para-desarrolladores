@@ -1,0 +1,34 @@
+Fecha: 2026-12-27 05:21:22 +0100
+Orden: docker history catalogo:0.5
+Código de salida: 0
+
+IMAGE          CREATED       CREATED BY                                      SIZE      COMMENT
+e4fc7124c9c9   3 hours ago   ENTRYPOINT ["java" "-jar" "catalogo-0.0.1-SN…   0B        buildkit.dockerfile.v0
+<missing>      3 hours ago   EXPOSE [8080/tcp]                               0B        buildkit.dockerfile.v0
+<missing>      3 hours ago   USER 1001                                       0B        buildkit.dockerfile.v0
+<missing>      3 hours ago   COPY /src/extraido/application/ ./ # buildkit   180kB     buildkit.dockerfile.v0
+<missing>      4 hours ago   COPY /src/extraido/snapshot-dependencies/ ./…   4.1kB     buildkit.dockerfile.v0
+<missing>      4 hours ago   COPY /src/extraido/spring-boot-loader/ ./ # …   4.1kB     buildkit.dockerfile.v0
+<missing>      4 hours ago   COPY /src/extraido/dependencies/ ./ # buildk…   148MB     buildkit.dockerfile.v0
+<missing>      4 hours ago   RUN |1 SOURCE_DATE_EPOCH= /bin/sh -c mkdir s…   12.3kB    buildkit.dockerfile.v0
+<missing>      4 hours ago   COPY politicas documentos/politicas # buildk…   36.9kB    buildkit.dockerfile.v0
+<missing>      4 hours ago   COPY manuales documentos/manuales # buildkit    41kB      buildkit.dockerfile.v0
+<missing>      3 days ago    WORKDIR /app                                    8.19kB    buildkit.dockerfile.v0
+<missing>      3 days ago    RUN |1 SOURCE_DATE_EPOCH= /bin/sh -c groupad…   57.3kB    buildkit.dockerfile.v0
+<missing>      3 days ago    ARG SOURCE_DATE_EPOCH                           0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENTRYPOINT ["/__cacert_entrypoint.sh"]          0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   COPY --chmod=755 entrypoint.sh /__cacert_ent…   12.3kB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;     echo "Verifying…   4.1kB     buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;     ARCH="$(dpkg --…   200MB     buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV JAVA_VERSION=jdk-25.0.5.1+2                 0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   RUN /bin/sh -c set -eux;     apt-get update;…   40.9MB    buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV LANG=en_US.UTF-8 LANGUAGE=en_US:en LC_AL…   0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV PATH=/opt/java/openjdk/bin:/usr/local/sb…   0B        buildkit.dockerfile.v0
+<missing>      3 weeks ago   ENV JAVA_HOME=/opt/java/openjdk                 0B        buildkit.dockerfile.v0
+<missing>      4 weeks ago   umoci raw add-layer --image /home/buildd/roc…   12.3kB    Add rock control metadata
+<missing>      4 weeks ago   umoci config --image /home/buildd/rockcraft-…   0B        Set annotations
+<missing>      4 weeks ago   umoci config --image /home/buildd/rockcraft-…   0B        Set labels
+<missing>      4 weeks ago   umoci config --image /home/buildd/rockcraft-…   0B        Set default PATH for bare-based rock
+<missing>      4 weeks ago   umoci config --image /home/buildd/rockcraft-…   0B        Set default commands
+<missing>      4 weeks ago   umoci config --image /home/buildd/rockcraft-…   0B        Set entrypoint
+<missing>      4 weeks ago   umoci raw add-layer --image /home/buildd/roc…   136MB     

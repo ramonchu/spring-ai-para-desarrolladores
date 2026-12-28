@@ -1,0 +1,5 @@
+Recorte de lo que escribió catalogo (./mvnw spring-boot:run) en el
+paso anterior: la excepción de la línea ERROR y la causa raíz.
+
+Excepción: Request processing failed: com.openai.errors.BadRequestException: 400: nvidia/nemotron-3.5-super-v1:free is not a valid model ID
+Causa raíz: com.openai.errors.BadRequestException: 400: nvidia/nemotron-3.5-super-v1:free is not a valid model ID

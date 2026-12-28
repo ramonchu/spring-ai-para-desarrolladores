@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 13:53:56 +0100
+Orden: sed -n '/renamed was found/,/use the new keys/p' ../migrador.log
+
+The use of configuration keys that have been renamed was found in the environment:
+
+Property source 'Config resource 'class path resource [application.properties]' via location 'optional:classpath:/'':
+	Key: spring.ai.openai.chat.options.model
+		Line: 7
+		Replacement: spring.ai.openai.chat.model
+
+
+Each configuration key has been temporarily mapped to its replacement for your convenience. To silence this warning, please update your configuration to use the new keys.

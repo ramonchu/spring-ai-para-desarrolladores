@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:30:25.262+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:54fbc60086bfcd8470f968686abbff43f612b81ba1d7c2cf07ed3807cdd75bfb",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/envios.md\nSección: Plazos de entrega\n\n# Envíos\n\n## Plazos de entrega\n\nLos pedidos hechos antes de las 14:00 de un día laborable salen ese mismo\ndía del almacén; los de después, al día laborable siguiente. En la\npenínsula se entregan en 24 o 48 horas laborables desde la salida.\n\nA Baleares, el plazo es de tres a cinco días laborables. A Canarias,\nCeuta y Melilla la tienda no envía por ahora, porque los trámites de\naduana alargan la entrega más de lo que podemos garantizar.\n\nFuente: politicas/devoluciones.md\nSección: Cambios\n\n# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, dilo al pedir la\ndevolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos,\nte devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Enviáis a Canarias?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/envios.md\",\n      \"seccion\": \"Plazos de entrega\"\n    }\n  ],\n  \"texto\": \"No, a Canarias la tienda no envía por ahora.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 647,
+  "tokensSalida" : 548,
+  "error" : null
+}

@@ -1,0 +1,6 @@
+Recorte de 25-verify-modelo.txt: las líneas de Surefire y el resultado de Maven.
+
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.95 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

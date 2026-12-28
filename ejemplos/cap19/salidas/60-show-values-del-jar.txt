@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:24:40 +0100
+Orden: unzip -p spring-boot-actuator-autoconfigure-4.2.1.jar META-INF/spring-configuration-metadata.json | jq -c '.properties[] | select(.name | test("^management\\.endpoint\\.(env|configprops)\\.show-values$")) | {name, defaultValue}' (el jar de ~/.m2)
+Código de salida: 0
+
+{"name":"management.endpoint.configprops.show-values","defaultValue":"never"}
+{"name":"management.endpoint.env.show-values","defaultValue":"never"}

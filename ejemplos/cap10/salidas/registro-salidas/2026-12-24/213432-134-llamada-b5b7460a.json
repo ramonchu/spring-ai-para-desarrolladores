@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:34:32.134+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:b5b7460a82b65f3cd35584201b4452e86e46c0fcf5f5759fc0b69887e19515fd",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿El teclado KM-87 funciona por Bluetooth?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "teclado KM-87 conectividad Bluetooth",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 452,
+  "error" : null
+}

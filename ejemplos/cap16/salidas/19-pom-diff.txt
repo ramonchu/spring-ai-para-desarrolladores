@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 04:09:58 +0100
+Orden: diff <pom.xml del 15> pom.xml
+Código de salida: 1
+
+19c19
+< 		<groups>!modelo</groups>
+---
+> 		<groups>!modelo &amp; !evaluacion</groups>

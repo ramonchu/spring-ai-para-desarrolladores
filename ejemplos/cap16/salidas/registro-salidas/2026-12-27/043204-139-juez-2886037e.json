@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:32:04.139+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:2886037e3f5f01b94dd060a4738039e78f18d818b59e89a7be6b52e4c8502b93",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Puedo cambiar un producto por otro en vez del dinero?\n\n\tResponse:\n\tSí. Si prefieres otro producto en lugar del dinero, dilo al pedir la devolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos, te devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n\n\tContext:\n\t# Devoluciones\n\n\t## Cambios\n\n\tSi prefieres otro producto en lugar del dinero, dilo al pedir la\n\tdevolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos,\n\tte devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n\t# Devoluciones\n\n\t## Estado del producto\n\n\tEl producto tiene que volver completo, con sus accesorios, sus manuales y\n\tsu caja original, y sin señales de uso más allá de haberlo probado. Un\n\tteclado con las teclas cambiadas o un monitor con el pie montado de otra\n\tforma se aceptan si se devuelven como venían.\n\n\tLos auriculares solo se aceptan si el precinto de higiene de las\n\talmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\t# Devoluciones\n\n\t## Cómo devolver\n\n\tPide la devolución en devoluciones@tienda.example con el número de pedido\n\ty los productos que devuelves. Te mandamos una etiqueta de envío para\n\tpegarla en la caja y la dirección del punto de recogida más cercano.\n\n\tSi devuelves por un fallo o porque te enviamos otro producto, la\n\tdevolución es gratis. Si devuelves porque has cambiado de opinión, se\n\tdescuentan 4,90 € del reembolso por el envío de vuelta.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 664,
+  "tokensSalida" : 80,
+  "error" : null
+}

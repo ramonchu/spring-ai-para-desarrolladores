@@ -1,0 +1,97 @@
+Pasos del capítulo 4 en …, 2026-12-24 11:46
+Modelo del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+catalogo de partida: ejemplos/cap03/catalogo de HEAD (…)
+
+El catalogo del capítulo 3
+01-copia                           guardado
+
+Por qué la prosa no basta
+02-prosa-webcam                    200   5,8 s  { "nombre": "Webcam Full HD 1080p", "pre
+03-prosa-hub                       200  15,0 s  { "nombre": "Hub USB-C de 7 puertos", "p
+
+Del texto a un record
+04-entity                          200   4,6 s  {"nombre":"Webcam Full HD 1080p","precio
+05-entity-registro                 guardado
+06-entity-esquema                  guardado
+07-response-entity                 200   7,2 s  {"nombre":"Webcam Full HD 1080p","precio
+08-response-entity-altavoz         200  32,6 s  {"nombre":"Altavoz Bluetooth portátil re
+09-response-entity-registro        guardado
+10-response-entity-uso             guardado
+11-verify-1                        salida 0
+12-verify-1-recortada              guardado
+
+La salida estructurada del proveedor
+  01-webcam.txt      200  10,0 s  {"nombre":"Webcam Full HD 1080p","precio
+  02-hub.txt         200   8,1 s  {"nombre":"Hub USB-C de 7 puertos","prec
+  03-silla.txt       200  27,9 s  {"nombre":"Silla ergonómica de oficina c
+  04-cable.txt       200  32,2 s  {"nombre":"Cable USB-C de 2 metros","pre
+  05-altavoz.txt     200   7,1 s  {"nombre":"Altavoz Bluetooth portátil re
+  06-monitor.txt     200  20,3 s  {"nombre":"Monitor 32 pulgadas 4K para d
+  07-raton.txt       200  32,9 s  {"nombre":"Teclado inalámbrico compacto"
+  08-soporte.txt     200  10,9 s  {"nombre":"Soporte para móvil de alumini
+  09-microfono.txt   200   8,8 s  {"nombre":"Micrófono USB de condensador"
+  10-lampara.txt     200   9,2 s  {"nombre":"Lámpara LED de escritorio con
+13-proveedor                       guardado
+14-proveedor-medida                guardado
+  Acertados: 37 de 42; fallados: 5 de 42.
+  Nulos correctos: 0 de 8; inventados: 8 de 8.
+  Fichas enteras: 5 de 10.
+  Peticiones al modelo que vio registro.py: 10 para 10 correos.
+15-proveedor-cuerpo                guardado
+16-corto                           502  10,0 s  {"detail":"Unexpected end-of-input in pr
+
+Validar en el borde
+17-validar-altavoz                 200 216,4 s  {"nombre":"Altavoz Bluetooth portátil re
+18-validar-registro                guardado
+19-validar-avisos                  guardado
+20-nulos-altavoz                   200   7,4 s  {"nombre":"Altavoz Bluetooth portátil re
+21-nulos-registro                  guardado
+22-nulos-esquema                   guardado
+23-verify                          salida 0
+24-verify-recortada                guardado
+25-verify-modelo                   salida 0
+26-verify-modelo-recortada         guardado
+
+Lo que el correo no dice
+  01-webcam.txt      200  19,8 s  {"nombre":"Webcam Full HD 1080p","precio
+  02-hub.txt         200  16,1 s  {"nombre":"Hub USB-C de 7 puertos","prec
+  03-silla.txt       200  10,8 s  {"nombre":"Silla ergonómica de oficina c
+  04-cable.txt       200  17,8 s  {"nombre":"Cable USB-C de 2 metros","pre
+  05-altavoz.txt     200   6,6 s  {"nombre":"Altavoz Bluetooth portátil re
+  06-monitor.txt     200  12,6 s  {"nombre":"Monitor 32 pulgadas 4K para d
+  07-raton.txt       200  14,5 s  {"nombre":"Ratón vertical ergonómico","p
+  08-soporte.txt     422   7,9 s  {"status":422,"title":"La ficha no pasa 
+  09-microfono.txt   200  12,6 s  {"nombre":"Micrófono USB de condensador"
+  10-lampara.txt     200   5,4 s  {"nombre":"Lámpara LED de escritorio con
+27-fichas                          guardado
+28-fichas-medida                   guardado
+  Acertados: 40 de 40; fallados: 0 de 40.
+  Nulos correctos: 5 de 5; inventados: 0 de 5.
+  Fichas enteras: 9 de 10.
+  Peticiones al modelo que vio registro.py: 10 para 10 correos.
+29-fichas-registro                 guardado
+30-fichas-avisos                   guardado
+  01-webcam.txt      200  12,2 s  {"nombre":"Webcam Full HD 1080p","precio
+  02-hub.txt         200  15,5 s  {"nombre":"Hub USB-C de 7 puertos","prec
+  03-silla.txt       200  11,8 s  {"nombre":"Silla ergonómica de oficina c
+  04-cable.txt       200  12,0 s  {"nombre":"Cable USB-C de 2 metros","pre
+  05-altavoz.txt     200  10,0 s  {"nombre":"Altavoz Bluetooth portátil re
+  06-monitor.txt     200  33,6 s  {"nombre":"Monitor 32 pulgadas 4K para d
+  07-raton.txt       200  32,3 s  {"nombre":"Ratón vertical ergonómico","p
+  08-soporte.txt     422  10,4 s  {"status":422,"title":"La ficha no pasa 
+  09-microfono.txt   200   7,9 s  {"nombre":"Micrófono USB de condensador"
+  10-lampara.txt     200  10,7 s  {"nombre":"Lámpara LED de escritorio con
+31-proveedor-nulos                 guardado
+32-proveedor-nulos-medida          guardado
+  Acertados: 38 de 40; fallados: 2 de 40.
+  Nulos correctos: 5 de 5; inventados: 0 de 5.
+  Fichas enteras: 7 de 10.
+  Peticiones al modelo que vio registro.py: 10 para 10 correos.
+
+Uso de la clave: el mismo antes y después (0.000026489 $): coste 0 €.
+Peticiones que vio registro.py: 43
+Pruebas por defecto: Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+Pruebas con -Dgroups=modelo: Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+ejemplos/cap04/catalogo no está en HEAD: haz commit y lanza
+./ejecutar.sh comparar para compararlo con lo que ha quedado en ….

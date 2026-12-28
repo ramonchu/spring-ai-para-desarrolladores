@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 08:45:06 +0100
+Orden: ./mvnw -B --no-transfer-progress clean compile dependency:build-classpath   -Dmdep.outputFile=cp.txt > ../ia2.log
+  grep -E 'WARNING|ERROR|BUILD' ../ia2.log
+
+[INFO] BUILD SUCCESS

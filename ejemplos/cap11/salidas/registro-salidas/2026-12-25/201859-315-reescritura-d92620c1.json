@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-25T20:18:59.315+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:d92620c1064d048ee800346eeea31e21041927244aaf8fcbeee79d416d6a6b5c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Cuánto dura la pila del ratón?\n\nÚltimo mensaje: ¿Cuánto dura la pila del ratón?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto dura la pila del ratón del catálogo?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 105,
+  "tokensSalida" : 499,
+  "error" : null
+}

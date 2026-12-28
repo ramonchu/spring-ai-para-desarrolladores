@@ -1,0 +1,48 @@
+Fecha: 2026-12-24 21:22:17 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=vectores "-Dspring-boot.run.arguments=../../documentos/manuales/1-teclado.md" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; como al final del 7: el manual del teclado entero, sin preguntas)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,9 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «\n\n# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-87 se conecta con el cable USB-C a U…» (1579 caracteres)
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 402; coste: 0.00000402
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 4 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Guardado 1-teclado.md como un Document: 1577 caracteres
+  id 0662a621-3ff1-4af7-bc97-13010e348b66
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.504 s
+[INFO] Finished at: 2026-12-24T21:22:17+01:00
+[INFO] ------------------------------------------------------------------------

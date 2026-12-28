@@ -1,0 +1,68 @@
+Fecha: 2026-12-25 20:18:52 +0100
+De salidas/registro.jsonl: sin memoria, con memoria, con el RAG y con la pregunta reescrita.
+Por turno, cada petición al proveedor, con los mensajes que llevaba
+(las de chat) y los tokens de su usage (prompt_tokens de entrada;
+completion_tokens de salida, con los de razonamiento entre
+paréntesis). Reescritura es la llamada de CompressionQueryTransformer;
+respuesta, la de la pregunta.
+
+Conversación raton-1
+Turno Llamada       Mensajes  Entrada  Salida  (razonamiento)
+1     «¿Cuánto dura la pila del ratón?»
+      respuesta            2       58     250  (208)
+2     «¿Y cómo sé que se está acabando?»
+      respuesta            2       56     377  (308)
+3     «¿Y la garantía?»
+      respuesta            2       52     247  (207)
+4     «¿Y cuánto pesa?»
+      respuesta            2       54     108  (84)
+Tokens de entrada de chat, sumados: 220
+
+Conversación raton-2
+Turno Llamada       Mensajes  Entrada  Salida  (razonamiento)
+1     «¿Cuánto dura la pila del ratón?»
+      respuesta            2       58     238  (208)
+2     «¿Y cómo sé que se está acabando?»
+      respuesta            4      109     196  (160)
+3     «¿Y la garantía?»
+      respuesta            6      162     150  (110)
+4     «¿Y cuánto pesa?»
+      respuesta            8      221     151  (119)
+Tokens de entrada de chat, sumados: 550
+
+Conversación raton-5
+Turno Llamada       Mensajes  Entrada  Salida  (razonamiento)
+1     «¿Cuánto dura la pila del ratón?»
+      embeddings           -       13       -
+      respuesta            2     1075     425  (365)
+2     «¿Y cómo sé que se está acabando?»
+      embeddings           -       12       -
+      respuesta            4      425     140  (106)
+3     «¿Y la garantía?»
+      embeddings           -        7       -
+      respuesta            6     1089    1308  (1053)
+4     «¿Y cuánto pesa?»
+      embeddings           -        7       -
+      respuesta            8     1015     364  (337)
+Tokens de entrada de chat, sumados: 3604
+
+Conversación raton-6
+Turno Llamada       Mensajes  Entrada  Salida  (razonamiento)
+1     «¿Cuánto dura la pila del ratón?»
+      reescritura          1      105     451  (434)
+      embeddings           -       15       -
+      respuesta            2     1075     496  (435)
+2     «¿Y cómo sé que se está acabando?»
+      reescritura          1      179     218  (201)
+      embeddings           -       16       -
+      respuesta            4     1157     476  (409)
+3     «¿Y la garantía?»
+      reescritura          1      253     297  (284)
+      embeddings           -       11       -
+      respuesta            6     1213    1076  (904)
+4     «¿Y cuánto pesa?»
+      reescritura          1      440     184  (172)
+      embeddings           -       11       -
+      respuesta            8     1293     417  (361)
+Tokens de entrada de chat, sumados: 5715
+

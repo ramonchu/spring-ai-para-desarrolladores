@@ -1,0 +1,1398 @@
+Fecha: 2026-12-24 21:17:24 +0100
+Orden: ./mvnw verify (sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL; el estado en que el capítulo deja catalogo)
+Código de salida: 0
+Modelo: sin modelo: ./mvnw verify sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] Copying 7 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+21:17:13.497 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ejemplo.catalogo.CatalogoApplicationTests]: CatalogoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:17:13.565 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.CatalogoApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:17:13.744+01:00  INFO 69506 --- [catalogo] [           main] c.e.catalogo.CatalogoApplicationTests    : Starting CatalogoApplicationTests using Java 25.0.5.1 with PID 69506 (started by … in …/catalogo)
+2026-12-24T21:17:13.745+01:00  INFO 69506 --- [catalogo] [           main] c.e.catalogo.CatalogoApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:17:14.140+01:00  INFO 69506 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:17:14.202+01:00  INFO 69506 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 1 JDBC repository interface.
+2026-12-24T21:17:14.548+01:00  INFO 69506 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T21:17:14.627+01:00  INFO 69506 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:catalogo user=SA
+2026-12-24T21:17:14.628+01:00  INFO 69506 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T21:17:14.633+01:00  INFO 69506 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:catalogo (H2 2.5)
+2026-12-24T21:17:14.659+01:00  WARN 69506 --- [catalogo] [           main] o.f.c.internal.database.base.Database    : Using H2 2.5.252 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-12-24T21:17:14.671+01:00  INFO 69506 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-12-24T21:17:14.673+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.007s)
+2026-12-24T21:17:14.676+01:00  INFO 69506 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-12-24T21:17:14.693+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-12-24T21:17:14.696+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - esquema"
+2026-12-24T21:17:14.703+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "2 - datos"
+2026-12-24T21:17:14.707+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "3 - auriculares"
+2026-12-24T21:17:14.710+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "4 - cable hdmi"
+2026-12-24T21:17:14.713+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 4 migrations to schema "PUBLIC", now at version v4 (execution time 00:00.005s)
+2026-12-24T21:17:15.227+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:15.788+01:00  INFO 69506 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:17:15.823+01:00  INFO 69506 --- [catalogo] [           main] c.e.catalogo.CatalogoApplicationTests    : Started CatalogoApplicationTests in 2.191 seconds (process running for 2.762)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.830 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+2026-12-24T21:17:16.278+01:00  INFO 69506 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap04Test]: Cap04Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:17:16.286+01:00  INFO 69506 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap04Test
+2026-12-24T21:17:16.293+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:16.303+01:00  INFO 69506 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:17:16.303+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:17:16.304+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:17:16.332+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:17:16.336+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:17:16.337+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2026-12-24T21:17:16.337+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:17:16.338+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2026-12-24T21:17:16.338+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:17:16.338+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2026-12-24T21:17:16.357+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:17:16.363+01:00  INFO 69506 --- [catalogo] [           main] c.e.catalogo.asistente.FichasService     : Extracción: 0 tokens de entrada y 0 de salida; motivo de parada STOP
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:17:16.423+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:16.427+01:00  INFO 69506 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:17:16.427+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:17:16.427+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:17:16.430+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:17:16.430+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:17:16.431+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:17:16.431+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:17:16.431+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:17:16.431+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:17:16.431+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:17:16.432+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = tools.jackson.core.exc.UnexpectedEndOfInputException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 502
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"detail":"Unexpected end-of-input: was expecting closing quote for a string value","status":502,"title":"La respuesta del modelo no es una ficha"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:17:16.446+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:16.449+01:00  INFO 69506 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:17:16.449+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:17:16.449+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:17:16.452+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:17:16.452+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:17:16.458+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T21:17:16.458+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:17:16.458+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T21:17:16.458+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:17:16.459+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T21:17:16.459+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = tools.jackson.databind.exc.InvalidFormatException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 502
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"detail":"Cannot deserialize value of type `java.lang.Double` from String \"89,90 €\": not a valid `Double` value","status":502,"title":"La respuesta del modelo no es una ficha"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:17:16.470+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:16.473+01:00  INFO 69506 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:17:16.473+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:17:16.473+01:00  INFO 69506 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:17:16.475+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:17:16.476+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:17:16.476+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation succeeded
+2026-12-24T21:17:16.476+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:17:16.477+01:00  INFO 69506 --- [catalogo] [           main] c.e.catalogo.asistente.FichasService     : Extracción: 0 tokens de entrada y 0 de salida; motivo de parada STOP
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = jakarta.validation.ConstraintViolationException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 422
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"status":422,"title":"La ficha no pasa la validación","errores":["garantiaMeses: tiene que ser mayor que 0"]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.209 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+2026-12-24T21:17:16.487+01:00  INFO 69506 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap03Test]: Cap03Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:17:16.488+01:00  INFO 69506 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap03Test
+2026-12-24T21:17:16.550+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+', parts=[TextPart[text=Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@e920c931}, context={registro-salidas.etiqueta=descripcion}]
+2026-12-24T21:17:16.551+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Descripción fija de ModeloFalso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Descripción fija de ModeloFalso.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Descripción fija de ModeloFalso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Descripción fija de ModeloFalso.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap05Test
+2026-12-24T21:17:16.553+01:00  INFO 69506 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap05Test]: Cap05Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:17:16.554+01:00  INFO 69506 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap05Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:17:16.588+01:00  INFO 69506 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap05Test   : Starting Cap05Test using Java 25.0.5.1 with PID 69506 (started by … in …/catalogo)
+2026-12-24T21:17:16.588+01:00  INFO 69506 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap05Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:17:16.667+01:00  INFO 69506 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:17:16.671+01:00  INFO 69506 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 1 JDBC repository interface.
+2026-12-24T21:17:16.724+01:00  INFO 69506 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-24T21:17:16.725+01:00  INFO 69506 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:catalogo user=SA
+2026-12-24T21:17:16.725+01:00  INFO 69506 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-24T21:17:16.726+01:00  INFO 69506 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:catalogo (H2 2.5)
+2026-12-24T21:17:16.727+01:00  WARN 69506 --- [catalogo] [           main] o.f.c.internal.database.base.Database    : Using H2 2.5.252 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-12-24T21:17:16.730+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.001s)
+2026-12-24T21:17:16.731+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": 4
+2026-12-24T21:17:16.732+01:00  INFO 69506 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24T21:17:16.760+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:16.837+01:00  INFO 69506 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:17:16.844+01:00  INFO 69506 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap05Test   : Started Cap05Test in 0.266 seconds (process running for 3.783)
+2026-12-24T21:17:16.853+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:17:18.455+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:17:22.855+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:17:22.858+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:17:22.860+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:17:22.861+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:17:22.862+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:17:22.862+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:17:22.864+01:00 DEBUG 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:17:22.864+01:00  WARN 69506 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:17:22.864+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:17:22.874+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:17:22.881+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Tenéis webcams?', parts=[TextPart[text=¿Tenéis webcams?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:17:23.462+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "falso-1",
+    "model" : "modelo-de-prueba",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 0,
+      "completionTokens" : 0,
+      "totalTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 0,
+        "prompt_tokens" : 0,
+        "total_tokens" : 0,
+        "valid" : true
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:17:23.466+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:17:23.875+01:00 DEBUG 69506 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "falso-1",
+    "model" : "modelo-de-prueba",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 0,
+      "completionTokens" : 0,
+      "totalTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 0,
+        "prompt_tokens" : 0,
+        "total_tokens" : 0,
+        "valid" : true
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.326 s -- in com.ejemplo.catalogo.asistente.Cap05Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+[INFO] Building jar: …/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+[INFO] Replacing main artifact …/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  12.005 s
+[INFO] Finished at: 2026-12-24T21:17:24+01:00
+[INFO] ------------------------------------------------------------------------

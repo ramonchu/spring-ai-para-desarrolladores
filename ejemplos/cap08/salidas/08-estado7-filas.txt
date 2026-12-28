@@ -1,0 +1,14 @@
+Fecha: 2026-12-24 21:22:18 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT id, metadata, left(replace(content, E'\n', ' '), 30) AS texto FROM vector_store ORDER BY metadata->>'producto_id', 1"
+Código de salida: 0
+
+                  id                  |                                 metadata                                  |             texto              
+--------------------------------------+---------------------------------------------------------------------------+--------------------------------
+ 4239d3c3-957b-4844-93fc-2af0ccb8634d | {"nombre": "Teclado mecánico", "precio": 89.9, "producto_id": 1}          | Teclado mecánico
+ 498ebb68-7a76-4d90-a0c5-1b8b1edf0284 | {"nombre": "Monitor 27 pulgadas", "precio": 249.0, "producto_id": 2}      | Monitor 27 pulgadas
+ 1905ac8c-472b-42b7-bbd6-ef6cd36d9859 | {"nombre": "Ratón inalámbrico", "precio": 39.5, "producto_id": 3}         | Ratón inalámbrico
+ 89a8c449-dd5c-4b55-b62d-5e3396a2e9dc | {"nombre": "Auriculares con micrófono", "precio": 59.0, "producto_id": 4} | Auriculares con micrófono
+ d25e2689-f473-4397-b040-0235f5a38213 | {"nombre": "Cable HDMI", "precio": 14.9, "producto_id": 5}                | Cable HDMI
+ 0662a621-3ff1-4af7-bc97-13010e348b66 | {}                                                                        | # Teclado mecánico KM-87  ## I
+(6 rows)
+

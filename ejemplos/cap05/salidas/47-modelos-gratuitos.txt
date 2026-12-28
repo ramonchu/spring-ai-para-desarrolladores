@@ -1,0 +1,18 @@
+Fecha: 2026-12-24 12:36:43 +0100
+Orden: curl -s https://openrouter.ai/api/v1/models | jq -r '.data[] | select(.id | endswith(":free")) | [.id, .canonical_slug, (.expiration_date // "-")] | @tsv'
+(la lista se leyó al empezar el guion)
+
+prime-intellect/intellect-4:free	prime-intellect/intellect-4-20261218	-
+~recursive/flint-latest:free	~recursive/flint-latest	-
+recursive/flint-v1.1:free	recursive/flint-v1.1-20261202	-
+scaledown/toolcall:free	scaledown/toolcall-20261201	-
+liquid/lfm-3-1.7b:free	liquid/lfm-3-1.7b-20261106	-
+particle-ai/particle-1:free	particle-ai/particle-1-20261027	-
+nvidia/nemotron-3.5-super-vl:free	nvidia/nemotron-3.5-super-vl-20261015	-
+~z-ai/glm-latest:free	~z-ai/glm-latest	-
+z-ai/glm-5.3:free	z-ai/glm-5.3-20260816	-
+nvidia/nemotron-3.5-lightning:free	nvidia/nemotron-3.5-lightning-20260807	-
+nvidia/nemotron-3-ultra-550b-a55b:free	nvidia/nemotron-3-ultra-550b-a55b-20260604	-
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free	nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428	-
+google/gemma-4-26b-a4b-it:free	google/gemma-4-26b-a4b-it-20260403	-
+google/gemma-4-31b-it:free	google/gemma-4-31b-it-20260402	-

@@ -1,0 +1,41 @@
+Fecha: 2026-12-25 20:18:22 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-6/mensajes -H 'Content-Type: text/plain' -d '¿Y cómo sé que se está acabando?'
+Conversación: raton-6, turno 2
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 10,4 s
+Peticiones que vio registro.py: 3
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Mensajes del cuerpo: 1
+    user, 564 caracteres: «Reescribe el último mensaje de esta conversación con un cliente de»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 179 de entrada, 218 de salida (201 de razonamiento); coste: 0
+  Contenido de la respuesta: ¿Cómo sé que la pila del ratón se está acabando?
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cómo sé que la pila del ratón se está acabando?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 16; coste: 1.6E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 5,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 31 caracteres: «¿Cuánto dura la pila del ratón?»
+    assistant, 168 caracteres: «{»
+    user, 3597 caracteres: «Responde a la pregunta solo con los fragmentos de los manuales y las»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1157 de entrada, 476 de salida (409 de razonamiento); coste: 0
+  Contenido de la respuesta: {\n  "citas": [\n    {\n      "fuente": "manuales/3-raton.md",\n      "seccion": "Especificaciones"\n    }\n  ],\n  "texto": "Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo."\n}
+
+{
+  "texto": "Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo.",
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+Fecha: 2026-12-25 23:01:38 +0100
+Orden: curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' -d '¿Qué tiempo hará mañana en Palma?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18619/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 3,2 s
+Peticiones que vio registro.py: 1; al modelo de chat (POST /chat/completions), una por vuelta: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,1 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 484 caracteres: «Repartes una petición que llega al asistente de catalogo, una tienda de»
+    user, 957 caracteres: «¿Qué tiempo hará mañana en Palma?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 386 de entrada, 233 de salida (194 de razonamiento); coste: 0
+  Contenido de la respuesta: {\n  "tareas": [\n    {\n      "categoria": "otra",\n      "texto": "¿Qué tiempo hará mañana en Palma?"\n    }\n  ]\n}
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "partes": [
+    {
+      "categoria": "otra",
+      "texto": "¿Qué tiempo hará mañana en Palma?",
+      "resultado": "El asistente de catalogo no atiende esta petición."
+    }
+  ],
+  "coste": {
+    "llamadas": 1,
+    "tokensEntrada": 386,
+    "tokensSalida": 233
+  }
+}

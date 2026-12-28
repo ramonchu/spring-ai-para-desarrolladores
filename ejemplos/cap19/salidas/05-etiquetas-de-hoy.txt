@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 05:21:17 +0100
+Orden: docker buildx imagetools inspect eclipse-temurin:25-jdk; docker buildx imagetools inspect eclipse-temurin:25-jre (las tres primeras líneas de cada una: a qué huella apunta hoy la etiqueta)
+Código de salida: 0
+
+Name:      docker.io/library/eclipse-temurin:25-jdk
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+
+Name:      docker.io/library/eclipse-temurin:25-jre
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+

@@ -1,0 +1,5 @@
+Recorte de lo que escribió catalogo (./mvnw spring-boot:run) en el
+paso anterior: la excepción de la línea ERROR y la causa raíz.
+
+Excepción: Request processing failed: com.openai.errors.UnauthorizedException: 401: La clave no vale para el proveedor falso
+Causa raíz: com.openai.errors.UnauthorizedException: 401: La clave no vale para el proveedor falso

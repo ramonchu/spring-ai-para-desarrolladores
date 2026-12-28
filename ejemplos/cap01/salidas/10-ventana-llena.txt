@@ -1,0 +1,17 @@
+Fecha: 2026-12-24 10:05:56 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions con un cuerpo generado: jq -n '{model: "nvidia/nemotron-3.5-super-vl:free", max_tokens: 50, messages: [{role: "user", content: ("El teclado mecánico cuesta 89,90 euros. " * 110000)}]}' (4510146 bytes)
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: max_tokens 50
+HTTP: 400, en 0,7 s
+
+{
+  "error": {
+    "message": "This endpoint's maximum context length is 1000000 tokens. However, you requested about 1127550 tokens (1127500 of text input, 50 in the output). Please reduce the length of the input, or use the context-compression plugin to compress your prompt automatically.",
+    "code": 400,
+    "metadata": {
+      "provider_name": null
+    }
+  }
+}

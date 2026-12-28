@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:01:00.289+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:51502707548632df0344e3763a2d66dbc133091e4f7cad3c23172654786890f6",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Comprueba si la webcam de este correo ya está en el catálogo"
+  } ],
+  "formato" : null,
+  "respuesta" : "Necesito el nombre de la webcam o el contenido del correo para buscarla en el catálogo. ¿Me lo puedes indicar?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1037,
+  "tokensSalida" : 195,
+  "error" : null
+}

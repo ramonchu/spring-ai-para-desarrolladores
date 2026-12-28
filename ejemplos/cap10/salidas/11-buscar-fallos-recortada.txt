@@ -1,0 +1,82 @@
+Recorte de 10-buscar-fallos.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿El teclado KM-87 funciona por Bluetooth?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1082  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1281  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,1580  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,1821  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  5      0,1876  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»
+«¿El KM-78 tiene Bluetooth?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1366  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1695  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,2014  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,2025  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+  5      0,2052  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+«¿Cómo vuelvo el teclado a la configuración de fábrica?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1614  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  2      0,1711  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  3      0,1816  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  4      0,1944  manuales/3-raton.md · Problemas frecuentes
+     «Si el puntero va a saltos, limpia el sensor de la parte de abajo y no …»
+  5      0,1949  politicas/alta-proveedores.md · Muestra antes del primer pedido
+     «Antes del primer pedido pedimos una unidad de muestra de cada producto…»
+«¿El cable HDMI sirve para 4K a 120 hercios?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1235  manuales/5-cable-hdmi.md · Problemas frecuentes
+     «Si no hay imagen, desenchufa el cable de los dos lados, vuelve a enchu…»
+  2      0,1275  manuales/5-cable-hdmi.md · Especificaciones
+     «El cable mide 2 metros y cumple la norma HDMI 2.1, con un ancho de ban…»
+  3      0,1764  manuales/5-cable-hdmi.md · Instalación
+     «Enchufa un extremo a la salida HDMI del ordenador o de la consola y el…»
+  4      0,1785  manuales/2-monitor.md · Problemas frecuentes
+     «Si la pantalla dice «Sin señal», comprueba que el cable está bien enca…»
+  5      0,1954  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+«¿La garantía cubre que se me caiga el monitor al suelo?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1310  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  2      0,1317  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+  3      0,1652  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  4      0,1655  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  5      0,1732  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+«¿Cuánto tarda la reparación de un producto en garantía?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1319  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+  2      0,1347  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  3      0,1374  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,1444  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  5      0,1493  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»

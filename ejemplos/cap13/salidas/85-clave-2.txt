@@ -1,0 +1,113 @@
+Fecha: 2026-12-25 21:33:49 +0100
+Orden: { echo 'Da de alta la lámpara de este correo si no existe ya:'; echo; cat ../../documentos/correos/10-lampara.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18303/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 6,8 s
+Peticiones que vio registro.py: 4; al modelo de chat (POST /chat/completions), una por vuelta: 4
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 387 caracteres: «Da de alta la lámpara de este correo si no existe ya:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1145 de entrada, 150 de salida (120 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: buscarPorNombre {"texto":"lámpara"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 387 caracteres: «Da de alta la lámpara de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: buscarPorNombre {"texto":"lámpara"}
+    tool, 2 caracteres, resultado de call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: «[]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1312 de entrada, 43 de salida (12 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-d64eeb46-1159-40f1-af8d-1d0518df3417: buscarPorNombre {"texto":"LED de escritorio"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 6
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 387 caracteres: «Da de alta la lámpara de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: buscarPorNombre {"texto":"lámpara"}
+    tool, 2 caracteres, resultado de call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-d64eeb46-1159-40f1-af8d-1d0518df3417: buscarPorNombre {"texto":"LED de escritorio"}
+    tool, 2 caracteres, resultado de call-d64eeb46-1159-40f1-af8d-1d0518df3417: «[]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1372 de entrada, 131 de salida (57 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-ecd1eace-ca49-4f4c-b46c-a2c138ea860e: proponerAlta {"ficha":{"nombre":"Lámpara LED de escritorio con regulador","precio":18,"iva":"aparte","garantiaMeses":24,"unidades":30}}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 8
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 387 caracteres: «Da de alta la lámpara de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: buscarPorNombre {"texto":"lámpara"}
+    tool, 2 caracteres, resultado de call-3edaf3d1-e3fd-4b1f-b8f4-7791450db7d5: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-d64eeb46-1159-40f1-af8d-1d0518df3417: buscarPorNombre {"texto":"LED de escritorio"}
+    tool, 2 caracteres, resultado de call-d64eeb46-1159-40f1-af8d-1d0518df3417: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-ecd1eace-ca49-4f4c-b46c-a2c138ea860e: proponerAlta {"ficha":{"nombre":"Lámpara LED de escritorio con regulador","precio":18,"iva":"aparte","garantiaMeses":24,"unidades":30}}
+    tool, 226 caracteres, resultado de call-ecd1eace-ca49-4f4c-b46c-a2c138ea860e: «{"id":"14ee8162-d9e8-326b-8f4c-2926c2f41c32","nombre":"Lámpara LED de escritorio con regulador","precio":18.0,"iva":"aparte","unidades":30,"garantiaMeses":24,"s…» (226 caracteres)
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1618 de entrada, 89 de salida (19 de razonamiento); coste: 0
+  Contenido de la respuesta: He dado de alta la lámpara como propuesta pendiente (ID: 14ee8162-d9e8-326b-8f4c-2926c2f41c32). No existía previamente en el catálogo. Queda a la espera de confirmación.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "He dado de alta la lámpara como propuesta pendiente (ID: 14ee8162-d9e8-326b-8f4c-2926c2f41c32). No existía previamente en el catálogo. Queda a la espera de confirmación.",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "lámpara"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "LED de escritorio"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "proponerAlta",
+      "argumentos": {
+        "ficha": {
+          "nombre": "Lámpara LED de escritorio con regulador",
+          "precio": 18,
+          "iva": "aparte",
+          "garantiaMeses": 24,
+          "unidades": 30
+        }
+      },
+      "resultado": {
+        "id": "14ee8162-d9e8-326b-8f4c-2926c2f41c32",
+        "nombre": "Lámpara LED de escritorio con regulador",
+        "precio": 18.0,
+        "iva": "aparte",
+        "unidades": 30,
+        "garantiaMeses": 24,
+        "solicitante": "lucia.ferrer",
+        "estado": "pendiente",
+        "productoId": null
+      }
+    }
+  ]
+}

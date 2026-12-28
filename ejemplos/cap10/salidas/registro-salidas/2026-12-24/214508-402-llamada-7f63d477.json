@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:45:08.402+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:7f63d4778897f3dd1fafb67a339a39fcb7f80c0ee14cf8751c857c29e0f37fda",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿La garantía cubre que se me caiga el monitor al suelo?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cubre la garantía los daños accidentales por caídas del monitor?\nSi se me rompe la pantalla al caer al suelo, ¿está incluido en la garantía?\n¿Incluye la garantía del monitor roturas por golpes o caídas accidentales?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 124,
+  "tokensSalida" : 313,
+  "error" : null
+}

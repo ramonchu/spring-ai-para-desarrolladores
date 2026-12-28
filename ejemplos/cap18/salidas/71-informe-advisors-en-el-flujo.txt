@@ -1,0 +1,9 @@
+Fecha: 2026-12-27 04:59:23 +0100
+Fichero: target/cap18/advisors-en-el-flujo.txt, el que escribe Cap18Test en
+68-cap18.txt, copiado a informes/advisors-en-el-flujo.txt
+
+Mensajes del segundo turno al modelo: 4
+Con 00000000T: 0
+Con [DNI]: 1
+Salidas del registro con la etiqueta por-partes: 2
+Con la respuesta entera: 2

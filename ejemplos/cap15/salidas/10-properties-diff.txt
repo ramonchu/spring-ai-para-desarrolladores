@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:53:28 +0100
+Orden: diff <application.properties del 14> src/main/resources/application.properties
+Código de salida: 1
+
+33a34,37
+> 
+> server.address=127.0.0.1
+> spring.ai.mcp.server.name=catalogo
+> spring.ai.mcp.server.protocol=MODERN

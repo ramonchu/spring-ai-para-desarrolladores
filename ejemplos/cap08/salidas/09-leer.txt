@@ -1,0 +1,56 @@
+Fecha: 2026-12-24 21:22:23 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; IngestaDemo sin argumentos: los Document de TextReader)
+Código de salida: 0
+Peticiones que vio registro.py: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 18 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 10 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+TextReader: 9 Document
+  manuales/1-teclado.md           1577 caracteres  producto_id 1
+  manuales/2-monitor.md           1430 caracteres  producto_id 2
+  manuales/3-raton.md             1493 caracteres  producto_id 3
+  manuales/4-auriculares.md       1417 caracteres  producto_id 4
+  manuales/5-cable-hdmi.md        1254 caracteres  producto_id 5
+  politicas/alta-proveedores.md   1785 caracteres
+  politicas/devoluciones.md       1555 caracteres
+  politicas/envios.md             1572 caracteres
+  politicas/garantia.md           2127 caracteres
+Metadatos de manuales/1-teclado.md:
+  charset      UTF-8
+  fuente       manuales/1-teclado.md
+  producto_id  1
+  source       1-teclado.md
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.295 s
+[INFO] Finished at: 2026-12-24T21:22:23+01:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,16 @@
+Fecha: 2026-12-27 05:19:04 +0100
+Orden: git show HEAD:ejemplos/partida-docker-kubernetes/catalogo/.github/workflows/catalogo.yaml | sed -n '/^jobs:/,/^  imagen:/p' (sin la última línea)
+Código de salida: 0
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6
+        with:
+          distribution: temurin
+          java-version: "25"
+          cache: maven
+      - run: ./mvnw verify
+

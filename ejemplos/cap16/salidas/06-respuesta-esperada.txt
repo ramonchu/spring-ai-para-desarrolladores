@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 04:08:33 +0100
+Orden: cat src/test/resources/respuesta-esperada.txt
+Código de salida: 0
+
+Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.

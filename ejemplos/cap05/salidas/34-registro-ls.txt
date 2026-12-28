@@ -1,0 +1,7 @@
+Fecha: 2026-12-24 12:33:37 +0100
+Orden: ls -R salidas
+
+2026-12-24
+
+salidas/2026-12-24:
+123300-674-ficha-f3c51735.json

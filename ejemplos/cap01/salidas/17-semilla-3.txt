@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:06:29 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio-semilla.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: temperature 0, seed 42
+HTTP: 200, en 5,4 s
+
+{
+  "id": "gen-1798103184-phbJbSUOH7dmwCusTWvE",
+  "object": "chat.completion",
+  "created": 1798103184,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Lo siento, no dispongo del catálogo de productos; indíqueme el modelo del teclado mecánico para consultarle su precio en euros.",
+        "refusal": null,
+        "reasoning": "El usuario pregunta por el precio de un teclado mecánico y pide que responda en una frase. También indica que debo atender la tienda catálogo y dar siempre el precio en euros.\n\nSin embargo, no tengo información específica sobre un catálogo de productos ni precios reales, ya que soy un modelo de lenguaje sin acceso a bases de datos de tiendas específicas o inventarios en tiempo real. No puedo inventar un precio específico sin saber qué teclado mecánico se refiere (marca, modelo, características).\n\nDebo ser honesto y decir que no dispongo de esa información, o pedir más detalles. Pero el usuario pide una respuesta en una frase. Puedo decir algo como: \"No dispongo de información sobre el precio del teclado mecánico en nuestro catálogo; indíqueme el modelo para consultarlo en euros.\"\n\nO si asumo un rol de tienda catálogo genérica, podría decir que no tengo el catálogo actualizado. Lo mejor es no inventar precios.\n\nRespuesta en una frase, en español, mencionando euros (aunque sea para decir que no lo sé o pedir el modelo).\n\nOpción: \"Lo siento, no dispongo del catálogo de precios; indíqueme el modelo del teclado mecánico para consultarle su precio en euros.\"\n\nEso cumple: una frase, en español, menciona euros, no inventa precio.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario pregunta por el precio de un teclado mecánico y pide que responda en una frase. También indica que debo atender la tienda catálogo y dar siempre el precio en euros.\n\nSin embargo, no tengo información específica sobre un catálogo de productos ni precios reales, ya que soy un modelo de lenguaje sin acceso a bases de datos de tiendas específicas o inventarios en tiempo real. No puedo inventar un precio específico sin saber qué teclado mecánico se refiere (marca, modelo, características).\n\nDebo ser honesto y decir que no dispongo de esa información, o pedir más detalles. Pero el usuario pide una respuesta en una frase. Puedo decir algo como: \"No dispongo de información sobre el precio del teclado mecánico en nuestro catálogo; indíqueme el modelo para consultarlo en euros.\"\n\nO si asumo un rol de tienda catálogo genérica, podría decir que no tengo el catálogo actualizado. Lo mejor es no inventar precios.\n\nRespuesta en una frase, en español, mencionando euros (aunque sea para decir que no lo sé o pedir el modelo).\n\nOpción: \"Lo siento, no dispongo del catálogo de precios; indíqueme el modelo del teclado mecánico para consultarle su precio en euros.\"\n\nEso cumple: una frase, en español, menciona euros, no inventa precio.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 316,
+    "total_tokens": 365,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 283,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

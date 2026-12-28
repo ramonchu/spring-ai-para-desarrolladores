@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T21:01:33.830+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:e0da3259f9ac15ab44de72dff09e25a108ece54dba2a7f767b490916225dcc4a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Tengo 60 euros, ¿qué me puedo llevar?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarProductos: {\"precioMaximo\":60}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarProductos: [{\"id\":5,\"nombre\":\"Cable HDMI\",\"precio\":14.9},{\"id\":3,\"nombre\":\"Ratón inalámbrico\",\"precio\":39.5},{\"id\":4,\"nombre\":\"Auriculares con micrófono\",\"precio\":59.0}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\nTambién puedes combinar el cable HDMI con el ratón inalámbrico (54,40 € en total).",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 814,
+  "tokensSalida" : 155,
+  "error" : null
+}

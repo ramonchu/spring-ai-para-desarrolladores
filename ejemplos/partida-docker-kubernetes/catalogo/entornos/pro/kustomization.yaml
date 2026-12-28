@@ -1,0 +1,12 @@
+namespace: catalogo-pro
+resources:
+  - namespace.yaml
+  - ../../k8s
+patches:
+  - target:
+      kind: Ingress
+      name: catalogo
+    patch: |-
+      - op: replace
+        path: /spec/rules/0/host
+        value: catalogo-pro.localtest.me

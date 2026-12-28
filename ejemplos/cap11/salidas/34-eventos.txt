@@ -1,0 +1,31 @@
+Fecha: 2026-12-25 20:15:50 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -f - (los eventos de raton-4 y cuántos tiene cada conversación), con:
+Código de salida: 0
+
+    SELECT seq, message_type, length(message_content) AS caracteres,
+           left(replace(message_content, E'\n', ' '), 50) AS principio
+    FROM ai_session_event
+    WHERE session_id = 'raton-4'
+    ORDER BY seq;
+    SELECT session_id, count(*) AS eventos
+    FROM ai_session_event
+    GROUP BY session_id
+    ORDER BY session_id;
+
+ seq | message_type | caracteres |                     principio                      
+-----+--------------+------------+----------------------------------------------------
+   1 | USER         |         31 | ¿Cuánto dura la pila del ratón?
+   2 | ASSISTANT    |         85 | Depende del modelo del ratón. ¿Podrías decirme cuá
+   3 | USER         |         32 | ¿Y cómo sé que se está acabando?
+   4 | ASSISTANT    |        187 | Por lo general, notarás:  * Luz LED parpadeante o 
+   5 | USER         |         15 | ¿Y la garantía?
+   6 | ASSISTANT    |        170 | La garantía varía según la marca y el modelo. Te r
+   7 | USER         |         15 | ¿Y cuánto pesa?
+   8 | ASSISTANT    |        106 | El peso varía según el modelo del ratón.   ¿Podría
+(8 rows)
+
+ session_id | eventos 
+------------+---------
+ raton-4    |       8
+(1 row)
+

@@ -1,0 +1,5 @@
+Fecha: 2026-12-24 10:42:59 +0100
+Orden: curl -s localhost:8081/productos/1
+Código de salida: 0
+
+{"id":1,"nombre":"Teclado mecánico","precio":89.9}

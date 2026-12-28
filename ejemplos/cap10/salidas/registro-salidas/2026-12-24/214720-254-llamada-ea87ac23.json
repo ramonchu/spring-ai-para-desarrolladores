@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:47:20.254+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:ea87ac23829ab5b63c9f3b3dc9035287d85b853ad5cd298cf2d4434329200ce5",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Cuándo me devolvéis el dinero de una devolución?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuál es el plazo máximo para recibir el reembolso tras una devolución?\n¿Cuánto tarda en aparecer el dinero de una devolución en mi tarjeta o cuenta bancaria?\n¿Cómo puedo consultar el estado de mi reembolso y saber cuándo me devolverán el dinero?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 122,
+  "tokensSalida" : 636,
+  "error" : null
+}

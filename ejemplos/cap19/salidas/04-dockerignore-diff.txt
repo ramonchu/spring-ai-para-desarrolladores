@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:21:15 +0100
+Orden: diff <.dockerignore del 18> .dockerignore
+Código de salida: 1
+
+3a4
+> chart/

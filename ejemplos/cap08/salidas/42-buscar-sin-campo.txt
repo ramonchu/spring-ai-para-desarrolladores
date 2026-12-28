@@ -1,0 +1,73 @@
+Fecha: 2026-12-24 21:24:15 +0100
+Orden: ASISTENTE_VECTORES_FILTRO="documento == 'politicas/garantia.md'" ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=--logging.level.org.springframework.jdbc.core.JdbcTemplate=DEBUG buscar '¿Cuántos meses de garantía?'" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; un campo que no existe, con el SQL de JdbcTemplate)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,2 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «¿Cuántos meses de garantía?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 10; coste: 1E-7
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+2026-12-24T21:24:13.732+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2026-12-24T21:24:13.733+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT 1 FROM information_schema.tables WHERE table_schema = ? AND table_name = ?]
+2026-12-24T21:24:13.749+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2026-12-24T21:24:13.749+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT column_name, data_type FROM information_schema.columns WHERE table_schema = ? AND table_name = ?]
+2026-12-24T21:24:13.759+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2026-12-24T21:24:13.759+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT
+	a.atttypmod
+FROM
+	pg_attribute a
+JOIN
+	pg_class c ON a.attrelid = c.oid
+JOIN
+	pg_namespace n ON c.relnamespace = n.oid
+WHERE
+	n.nspname = ?
+	AND c.relname = ?
+	AND a.attname = ?
+	AND a.attnum > 0
+	AND NOT a.attisdropped
+]
+Expresión de filtro: documento == 'politicas/garantia.md'
+  EQ Key[key=documento] Value[value=politicas/garantia.md]
+2026-12-24T21:24:15.669+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2026-12-24T21:24:15.669+01:00 DEBUG 78246 --- [catalogo] [           main] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT *, embedding <=> ? AS distance FROM public.vector_store WHERE embedding <=> ? < ?  AND metadata::jsonb @@ '$."documento" == "politicas/garantia.md"'::jsonpath  ORDER BY distance LIMIT ? ]
+«¿Cuántos meses de garantía?»
+  topK 5: la búsqueda devuelve 0
+  #   distancia  fuente · seccion
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.934 s
+[INFO] Finished at: 2026-12-24T21:24:15+01:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,83 @@
+Pasos del capítulo 16 en …, 2026-12-27 04:08
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+Juez: particle-ai/particle-1:free (particle-ai/particle-1-20261027)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1)
+catalogo de partida: ejemplos/cap15/catalogo de HEAD (…)
+Peticiones gratuitas que quedan hoy, según https://openrouter.ai/api/v1/key: 436 (el guion pide 300)
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: sí
+
+El catalogo del capítulo 15
+01-copia                           guardado
+02-clave-antes                     salida 0
+
+Lo que se comprueba sin juez
+03-documentos-diff                 salida 1
+04-respuesta-exacta-1              salida 0
+05-respuesta-exacta-1-recortada    guardado
+06-respuesta-esperada              salida 0
+07-respuesta-exacta-2              salida 0
+08-respuesta-exacta-2-recortada    guardado
+09-respuesta-exacta-3              salida 0
+10-respuesta-exacta-3-recortada    guardado
+11-respuesta-exacta-4              salida 1
+12-respuesta-exacta-4-recortada    guardado
+
+Un juego de casos
+17-casos                           salida 0
+18-casos-primeros                  salida 0
+19-pom-diff                        salida 1
+20-verify                          salida 0
+21-verify-recortada                guardado
+22-evaluacion                      salida 1
+23-evaluacion-recortada            guardado
+24-informe-evaluacion              guardado
+
+El modelo como juez
+25-prompts-del-jar                 salida 0
+26-veredicto-del-jar               salida 0
+27-firmas-del-jar                  salida 0
+28-juez                            salida 0
+29-juez-recortada                  guardado
+30-informe-juez                    guardado
+
+Comparar ejecuciones
+31-evaluacion-segunda              salida 1
+32-evaluacion-segunda-recortada    guardado
+33-informe-evaluacion-segunda      guardado
+34-comparar-ruido                  salida 1
+35-respuestas-ruido                salida 0
+36-prompt-diff                     salida 1
+37-verify-sin-garantia             salida 0
+38-verify-sin-garantia-recortada   guardado
+39-evaluacion-sin-garantia         salida 1
+40-evaluacion-sin-garantia-recortada guardado
+41-informe-evaluacion-sin-garantia guardado
+42-comparar-sin-garantia           salida 1
+
+Qué corre y cuándo
+43-workflow-pruebas                salida 0
+44-ci-pruebas                      salida 0
+45-ci-pruebas-recortada            guardado
+46-ci-evaluacion                   salida 1
+47-ci-evaluacion-recortada         guardado
+
+Lo que decides
+48-prompt-ejemplos-diff            salida 1
+49-evaluacion-con-ejemplos         salida 1
+50-evaluacion-con-ejemplos-recortada guardado
+51-informe-evaluacion-con-ejemplos guardado
+52-comparar-con-ejemplos           salida 0
+
+Lo que ha costado
+Salidas de RegistroSalidasAdvisor: 228, copiadas a salidas/registro-salidas/
+53-clave-despues                   salida 0
+54-coste                           guardado
+  intfloat/multilingual-e5-large: 72 peticiones (72 con HTTP 200); tokens: 26849 de entrada, 0 de salida; usage.cost sumado: 0.00026849
+  nvidia/nemotron-3.5-super-vl:free: 150 peticiones (150 con HTTP 200); tokens: 133401 de entrada, 72785 de salida; usage.cost sumado: 0
+  particle-ai/particle-1:free: 224 peticiones (78 con HTTP 200, 146 con HTTP 429); tokens: 57952 de entrada, 6698 de salida; usage.cost sumado: 0
+  Diferencia: 0.00026849 dólares
+Pruebas de catalogo: Tests run: 65, Failures: 0, Errors: 0, Skipped: 0
+Evaluación, línea base: Tests run: 50, Failures: 0, Errors: 1, Skipped: 0 (22-evaluacion.txt)
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap16/catalogo y ejemplos/documentos/casos.json de HEAD: sin diferencias.

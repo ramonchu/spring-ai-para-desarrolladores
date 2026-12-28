@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:11:52.809+01:00",
+  "etiqueta" : "ficha",
+  "hashPrompt" : "sha256:6117a1549d23689ea8d726cca37d9b3fee7428f98c5404d53d15c1137ba546d9",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Extraes la ficha de producto del correo de un distribuidor:\n- nombre: el del producto, tal como lo escribe el correo;\n- precio: el número que da el correo, sin moneda;\n- iva: incluido si el precio lo lleva, aparte si no;\n- unidades: las que tiene en almacén;\n- garantiaMeses: la garantía, en meses.\nSi el correo no dice un dato, ese campo va a null: no lo inventes.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Carlos Bonet <carlos.bonet.audio@correo.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Micrófonos USB\n\nHola, Lucía:\n\nSoy Carlos Bonet; trabajo por mi cuenta y distribuyo material de audio.\nMe pasó tu contacto Pau, de Sonido Balear.\n\nTengo el Micrófono USB de condensador a 56,40 € (IVA aparte), con dos\naños de garantía. El pedido mínimo es de 10 unidades.\n\nPara la ficha de proveedor: mi DNI es el 00000000T y facturo desde\nManacor.\n\nGracias,\nCarlos\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"garantiaMeses\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    },\n    \"iva\" : {\n      \"anyOf\" : [ {\n        \"type\" : \"null\"\n      }, {\n        \"type\" : \"string\",\n        \"enum\" : [ \"incluido\", \"aparte\" ]\n      } ]\n    },\n    \"nombre\" : {\n      \"type\" : \"string\"\n    },\n    \"precio\" : {\n      \"type\" : [ \"number\", \"null\" ],\n      \"format\" : \"double\"\n    },\n    \"unidades\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    }\n  },\n  \"required\" : [ \"garantiaMeses\", \"iva\", \"nombre\", \"precio\", \"unidades\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"nombre\":\"Micrófono USB de condensador\",\"precio\":56.4,\"iva\":\"aparte\",\"unidades\":null,\"garantiaMeses\":24}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 573,
+  "tokensSalida" : 904,
+  "error" : null
+}

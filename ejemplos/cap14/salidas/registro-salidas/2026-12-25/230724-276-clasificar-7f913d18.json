@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:07:24.276+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:7f913d18ffee40b6e0561a1ba9d1270e92178ca04420d297e845d9356e6f4c20",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Toni Vidal <toni@mobiliario-oficina-vidal.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Lámparas\n\nHola, Lucía:\n\nLa Lámpara LED de escritorio con regulador sale a 18 € la unidad, IVA no\nincluido. Tengo 30 unidades y llevan 24 meses de garantía.\n\nEl envío son 6 € por pedido, sea cual sea el tamaño.\n\nSaludos,\nToni\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": true}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 322,
+  "tokensSalida" : 247,
+  "error" : null
+}

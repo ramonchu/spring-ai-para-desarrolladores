@@ -1,0 +1,19 @@
+Fecha: 2026-12-24 21:16:25 +0100
+Orden: curl -s https://openrouter.ai/api/v1/models/intfloat/multilingual-e5-large/endpoints | jq '.data.endpoints[] | {name, provider_name, context_length, pricing: .pricing.prompt}'; y la fila de DeepInfra de la tabla de openrouter.ai/docs/guides/privacy/provider-logging, que la página lee de https://openrouter.ai/api/frontend/v1/public/catalog/all-providers
+
+{
+  "name": "DeepInfra | intfloat/multilingual-e5-large-20251117",
+  "provider_name": "DeepInfra",
+  "context_length": 512,
+  "pricing": "0.00000001"
+}
+
+{
+  "name": "DeepInfra",
+  "dataPolicy": {
+    "training": false,
+    "retainsPrompts": false,
+    "canPublish": false,
+    "privacyPolicyURL": "https://deepinfra.com/privacy"
+  }
+}

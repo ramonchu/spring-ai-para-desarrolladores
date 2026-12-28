@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:43:11.797+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:3f2239436f46da2997a8195855592e5c9493c3029b8ac44a8f6d8df408bde059",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Cuánto dura la pila del ratón?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto dura la batería de un ratón inalámbrico con una sola carga?\n¿Cuál es la duración promedio de la pila en un ratón de ordenador y qué factores afectan su autonomía?\n¿Cada cuánto tiempo es necesario reemplazar la pila de un ratón inalámbrico?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 120,
+  "tokensSalida" : 455,
+  "error" : null
+}

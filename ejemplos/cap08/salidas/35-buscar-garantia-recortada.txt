@@ -1,0 +1,17 @@
+Recorte de 34-buscar-garantia.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿Cuántos meses de garantía?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1384  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  2      0,1387  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+  3      0,1420  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+  4      0,1541  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  5      0,1572  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»

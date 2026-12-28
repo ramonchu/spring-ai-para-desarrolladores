@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:37:22.990+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:61692a1ad3da9e808acc6ff9e7afcb59a90e309f035d3f609326b8f2870dd45c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Se pueden conectar los auriculares al móvil?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Conectar auriculares al móvil",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 380,
+  "error" : null
+}

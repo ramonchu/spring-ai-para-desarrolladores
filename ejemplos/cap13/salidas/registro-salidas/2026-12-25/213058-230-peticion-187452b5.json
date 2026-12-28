@@ -1,0 +1,38 @@
+{
+  "fecha" : "2026-12-25T21:30:58.230+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:187452b5283489a0d4f817c115848dae800116410c15a44dad40d7842367932f",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta la webcam de este correo si no existe ya:\n\nDe: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Oferta webcam\n\nHola, Lucía:\n\nComo hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.\nEl precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en\nalmacén para envío inmediato. La garantía es de dos años.\n\nSi te encaja, me dices y os la reservo.\n\nUn saludo,\nJorge Pons\nDistribuciones Llevant\n"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"webcam\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: []"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a proponerAlta: {\"ficha\":{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de proponerAlta: {\"id\":\"ea22a1b3-436a-454f-ab54-ef55eecb5697\",\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45.0,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24,\"solicitante\":null,\"estado\":\"pendiente\",\"productoId\":null}"
+  } ],
+  "formato" : null,
+  "respuesta" : "He dado de alta la webcam en el catálogo como propuesta pendiente:\n\n- **Nombre:** Webcam Full HD 1080p\n- **Precio:** 45 € (IVA aparte)\n- **Unidades:** 60\n- **Garantía:** 24 meses\n\nQueda a la espera de que alguien del equipo confirme o rechace el alta.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1632,
+  "tokensSalida" : 107,
+  "error" : null
+}

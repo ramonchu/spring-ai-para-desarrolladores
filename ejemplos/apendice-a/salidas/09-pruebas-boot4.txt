@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 08:44:18 +0100
+Orden: ./mvnw -B --no-transfer-progress test -Dtest='Producto*Test' > ../boot4.log 2>&1
+  grep -E 'Tests run: [0-9]+, F|BUILD' ../boot4.log | tail -2
+
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

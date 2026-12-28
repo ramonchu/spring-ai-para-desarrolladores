@@ -1,0 +1,13 @@
+Recorte de 29-fichas-registro.txt: los avisos de StructuredOutputValidationAdvisor y las líneas de FichasService
+(grep -E 'StructuredOutputValidationAdvisor +: JSON validation failed|FichasService +:').
+
+2026-12-24T11:55:46.037+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-1] c.e.catalogo.asistente.FichasService     : Extracción: 558 tokens de entrada y 432 de salida; motivo de parada STOP
+2026-12-24T11:56:02.282+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-3] c.e.catalogo.asistente.FichasService     : Extracción: 540 tokens de entrada y 570 de salida; motivo de parada STOP
+2026-12-24T11:56:13.157+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-5] c.e.catalogo.asistente.FichasService     : Extracción: 535 tokens de entrada y 577 de salida; motivo de parada STOP
+2026-12-24T11:56:31.068+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-7] c.e.catalogo.asistente.FichasService     : Extracción: 539 tokens de entrada y 1071 de salida; motivo de parada STOP
+2026-12-24T11:56:37.716+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-9] c.e.catalogo.asistente.FichasService     : Extracción: 541 tokens de entrada y 284 de salida; motivo de parada STOP
+2026-12-24T11:56:50.387+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-1] c.e.catalogo.asistente.FichasService     : Extracción: 562 tokens de entrada y 686 de salida; motivo de parada STOP
+2026-12-24T11:57:05.002+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-3] c.e.catalogo.asistente.FichasService     : Extracción: 593 tokens de entrada y 697 de salida; motivo de parada STOP
+2026-12-24T11:57:12.960+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-5] c.e.catalogo.asistente.FichasService     : Extracción: 508 tokens de entrada y 424 de salida; motivo de parada STOP
+2026-12-24T11:57:25.670+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-7] c.e.catalogo.asistente.FichasService     : Extracción: 573 tokens de entrada y 487 de salida; motivo de parada STOP
+2026-12-24T11:57:31.118+01:00  INFO 43299 --- [catalogo] [nio-8081-exec-9] c.e.catalogo.asistente.FichasService     : Extracción: 531 tokens de entrada y 227 de salida; motivo de parada STOP

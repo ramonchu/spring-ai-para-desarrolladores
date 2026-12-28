@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 05:25:00 +0100
+Orden: docker compose up -d (PUERTO=18090, PROVEEDOR_URL=http://host.docker.internal:18549/api/v1; otra vez con compose.yaml solo, la clave de OPENROUTER_API_KEY y el mismo volumen: el contenedor se rehace) y, cada medio segundo,
+curl -s -o /dev/null -w '%{http_code}' localhost:18090/actuator/health, /actuator/health/readiness
+y /actuator/health/liveness: una línea cada vez que cambia alguno (000: sin conexión), con los
+segundos desde docker compose up -d, hasta que los tres dan 200 o pasan 240 s
+
+ Container catalogo-db-1 Running 
+ Container catalogo-catalogo-1 Recreate 
+ Container catalogo-catalogo-1 Recreated 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-1 Starting 
+ Container catalogo-catalogo-1 Started 
+
+0,6 s  /actuator/health 000 · /readiness 000 · /liveness 000
+4,6 s  /actuator/health 503 · /readiness 503 · /liveness 200
+6,9 s  /actuator/health 200 · /readiness 200 · /liveness 200

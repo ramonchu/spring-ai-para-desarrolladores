@@ -1,0 +1,30 @@
+Recorte de 31-buscar-secciones.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿Hay que instalar controladores para usar el teclado?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1632  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  2      0,1836  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  3      0,1913  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  4      0,1926  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  5      0,1939  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+«¿El teclado KM-87 funciona por Bluetooth?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1082  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1281  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,1580  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,1821  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  5      0,1876  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»

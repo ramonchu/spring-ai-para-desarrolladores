@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:35:55.747+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:07278b7ee6dcd9737b7cf3869873c66c4662396e605de942c84aaf194f4f5c01",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuánto dura la pila del ratón?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "duración de la pila del ratón",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 403,
+  "error" : null
+}

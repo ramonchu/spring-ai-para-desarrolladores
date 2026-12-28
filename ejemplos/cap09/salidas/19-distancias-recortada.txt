@@ -1,0 +1,94 @@
+Recorte de 18-distancias.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿Qué dice el manual del teclado sobre el KM-87?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1125  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1214  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,1574  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,1986  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  5      0,2108  manuales/2-monitor.md · Instalación
+     «Monta el pie antes de sacar la pantalla de la caja: encaja la base en …»
+  6      0,2144  manuales/2-monitor.md · Problemas frecuentes
+     «Si la pantalla dice «Sin señal», comprueba que el cable está bien enca…»
+«¿El teclado KM-87 funciona por Bluetooth?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1082  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1281  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,1580  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,1821  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  5      0,1876  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»
+  6      0,1884  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿Quién paga el envío de un producto en garantía?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1395  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  2      0,1575  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+  3      0,1596  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,1631  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  5      0,1647  politicas/envios.md · Paquetes dañados
+     «Antes de firmar la entrega, mira el estado de la caja. Si está abollad…»
+  6      0,1665  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+«¿Cuánto cuesta el envío de un pedido de 30 euros?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1360  politicas/envios.md · Precio del envío
+     «El envío es gratis en los pedidos de 50 € o más, IVA incluido. En los …»
+  2      0,1651  politicas/envios.md · Plazos de entrega
+     «Los pedidos hechos antes de las 14:00 de un día laborable salen ese mi…»
+  3      0,1652  politicas/devoluciones.md · Reembolso
+     «Devolvemos el dinero en los 14 días siguientes a recibir el producto e…»
+  4      0,1673  politicas/devoluciones.md · Plazo para devolver
+     «Puedes devolver cualquier producto en los 30 días naturales siguientes…»
+  5      0,1710  politicas/envios.md · Seguimiento del pedido
+     «Cuando el pedido sale del almacén te llega un correo con el número de …»
+  6      0,1746  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+«¿Cuál es el horario de atención al cliente?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,2035  politicas/envios.md · Plazos de entrega
+     «Los pedidos hechos antes de las 14:00 de un día laborable salen ese mi…»
+  2      0,2076  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  3      0,2108  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,2114  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+  5      0,2126  politicas/devoluciones.md · Reembolso
+     «Devolvemos el dinero en los 14 días siguientes a recibir el producto e…»
+  6      0,2129  politicas/envios.md · Seguimiento del pedido
+     «Cuando el pedido sale del almacén te llega un correo con el número de …»
+«¿El KM-78 tiene Bluetooth?»
+  topK 6: la búsqueda devuelve 6
+  #   distancia  fuente · seccion
+  1      0,1366  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,1695  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,2014  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,2025  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+  5      0,2052  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  6      0,2094  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»

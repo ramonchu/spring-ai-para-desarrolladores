@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:19:04.433+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:85b667df9563d716d234446c340846ff98d3e2960f0f1cde528bc8f3abc476f0",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/alta-proveedores.md\nSección: Condiciones que pedimos\n\n# Alta de proveedores\n\n## Condiciones que pedimos\n\nLa garantía mínima es de 24 meses, la misma que exige la política de\ngarantía. El proveedor tiene que aceptar las devoluciones de producto\ndefectuoso durante toda la garantía, con los portes a su cargo.\n\nPagamos las facturas a 60 días desde la fecha de recepción de la\nmercancía, por transferencia. No trabajamos con pagos por adelantado\nsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n2.000 €.\n\nFuente: politicas/devoluciones.md\nSección: Reembolso\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n50 €, el reembolso no descuenta el envío de ida.\n\nFuente: politicas/garantia.md\nSección: Garantía de los proveedores\n\n# Garantía\n\n## Garantía de los proveedores\n\nLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\nal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\ncuenta, sin repercutirlo en el precio.\n\nFuente: politicas/alta-proveedores.md\nSección: Datos del proveedor\n\n# Alta de proveedores\n\n## Datos del proveedor\n\nPara dar de alta a un proveedor necesitamos su razón social, su número\nde identificación fiscal, una dirección de correo para los pedidos y otra\npara las facturas, y la cuenta bancaria en la que cobrará. La cuenta se\nconfirma por teléfono antes del primer pago.\n\nLos datos de las personas de contacto se guardan solo mientras dure la\nrelación con el proveedor y se usan solo para los pedidos.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿A cuántos días pagáis las facturas a los proveedores?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/alta-proveedores.md\",\n      \"seccion\": \"Condiciones que pedimos\"\n    }\n  ],\n  \"texto\": \"Pagamos las facturas a 60 días desde la fecha de recepción de la mercancía, por transferencia.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 895,
+  "tokensSalida" : 313,
+  "error" : null
+}

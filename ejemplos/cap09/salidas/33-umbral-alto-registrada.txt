@@ -1,0 +1,17 @@
+Fecha: 2026-12-24 21:28:19 +0100
+Fichero: salidas/2026-12-24/212815-110-documentos-76e3264b.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/212815-110-documentos-76e3264b.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 67 de entrada, 192 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 98 caracteres
+The user query is outside your knowledge base.
+Politely inform the user that you can't answer it.
+
+--- formato, 0 caracteres
+
+--- respuesta
+Lo siento, no puedo responder a esa consulta. Solo atiendo dudas sobre los productos de nuestro catálogo de periféricos. ¿Te interesa algo sobre teclados, ratones, auriculares u otros accesorios?

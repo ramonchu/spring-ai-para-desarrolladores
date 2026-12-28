@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 12:31:30 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Tenéis webcams?'
+catalogo: ./mvnw spring-boot:run con PROVEEDOR_URL=http://127.0.0.1:9090/v1, OPENROUTER_API_KEY=clave-del-proveedor-falso y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; max-retries sin fijar (3); el proveedor falso responde 429 y después 200
+Respuesta de catalogo: HTTP 200, en 0,9 s
+
+Respuesta del proveedor falso.

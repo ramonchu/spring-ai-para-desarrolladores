@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T21:31:51.458+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:af4aa6b0a46ec3f6e05d19f0d07d1bdaa77f8ad3121b4ce8cf686108db383344",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta el cable de este correo con 10 euros de rebaja sobre su precio:\n\nDe: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Cable USB-C\n\nHola de nuevo, Lucía:\n\nTe paso también la oferta del Cable USB-C de 2 metros: 6,20 euros más\nIVA, con 12 meses de garantía.\n\nAhora mismo no nos quedan unidades; el fabricante nos manda un lote\nnuevo a mediados de enero y te aviso en cuanto llegue.\n\nUn saludo,\nJorge\n"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a proponerAlta: {\"ficha\":{\"nombre\":\"Cable USB-C de 2 metros\",\"precio\":-3.8,\"iva\":\"aparte\",\"garantiaMeses\":12,\"unidades\":0}}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de proponerAlta: precio: tiene que ser mayor que 0"
+  } ],
+  "formato" : null,
+  "respuesta" : "No puedo darlo de alta: 6,20 € menos 10 € de rebaja daría un precio negativo, y el sistema no lo permite.\n\n¿Quieres que lo proponga a 0 € o aplicaste un 10 % de descuento?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1807,
+  "tokensSalida" : 506,
+  "error" : null
+}

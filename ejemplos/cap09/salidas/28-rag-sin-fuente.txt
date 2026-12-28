@@ -1,0 +1,22 @@
+Fecha: 2026-12-24 21:28:08 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=¿Cuál es el horario de atención al cliente?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18375/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 7,0 s
+Peticiones que vio registro.py: 2
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,7 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cuál es el horario de atención al cliente?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 12; coste: 1.2E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 5,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 98 caracteres: «The user query is outside your knowledge base.»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 67 de entrada, 345 de salida (300 de razonamiento); coste: 0
+  Contenido de la respuesta: Lo siento, pero no puedo responder a esa consulta. Mi conocimiento se limita a los productos del catálogo de periféricos. ¿Puedo ayudarte con algún teclado, ratón o accesorio?
+
+Lo siento, pero no puedo responder a esa consulta. Mi conocimiento se limita a los productos del catálogo de periféricos. ¿Puedo ayudarte con algún teclado, ratón o accesorio?

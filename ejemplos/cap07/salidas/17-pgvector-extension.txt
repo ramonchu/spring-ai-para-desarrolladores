@@ -1,0 +1,9 @@
+Fecha: 2026-12-24 21:18:43 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT name, default_version, installed_version FROM pg_available_extensions WHERE name = 'vector'"
+Código de salida: 0
+
+  name  | default_version | installed_version 
+--------+-----------------+-------------------
+ vector | 1.0.0           | 
+(1 row)
+

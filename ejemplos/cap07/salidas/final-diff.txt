@@ -1,0 +1,5 @@
+Fecha: 2026-12-24 21:21:56 +0100
+Orden: diff -r --exclude=target <ejemplos/cap07/catalogo de HEAD> …/catalogo
+Árbol comparado: b279b1cde8c658198065509cb9df38e2d0bcbbac (git rev-parse HEAD:ejemplos/cap07/catalogo)
+
+Sin diferencias.

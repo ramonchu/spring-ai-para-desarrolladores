@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:15:43.287+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:4b16a803a455fdc5fc6b416b0cd4afa31d979f6d7bbe273a4178e8d96c3ea789",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: manuales/5-cable-hdmi.md\nSección: Problemas frecuentes\n\n# Cable HDMI\n\n## Problemas frecuentes\n\nSi no hay imagen, desenchufa el cable de los dos lados, vuelve a enchufarlo\ncon los dos aparatos encendidos y elige la entrada correcta en la\npantalla. Si un televisor solo da 4K a 60 hercios, comprueba que la\nentrada que usas es HDMI 2.1: muchos televisores solo la tienen en una de\nsus entradas.\n\nSi la imagen se corta o aparecen puntos de colores, el cable puede estar\ndoblado en exceso cerca del conector. No hagas curvas cerradas junto a la\nclavija ni lo pises con la silla.\n\nFuente: manuales/5-cable-hdmi.md\nSección: Especificaciones\n\n# Cable HDMI\n\n## Especificaciones\n\nEl cable mide 2 metros y cumple la norma HDMI 2.1, con un ancho de banda\nde 48 gigabits por segundo. Lleva imagen 4K a 120 hercios u 8K a 60\nhercios, y sonido multicanal, entre ellos el del canal de retorno de\naudio mejorado de los televisores.\n\nLos conectores son HDMI de tamaño estándar (tipo A) en los dos extremos.\nPara un portátil con mini HDMI, micro HDMI o USB-C hace falta un\nadaptador, que no viene incluido.\n\nFuente: manuales/5-cable-hdmi.md\nSección: Instalación\n\n# Cable HDMI\n\n## Instalación\n\nEnchufa un extremo a la salida HDMI del ordenador o de la consola y el\notro a la entrada HDMI del monitor o del televisor. Los dos extremos son\niguales y el cable funciona en los dos sentidos. Si la pantalla tiene\nvarias entradas, elige con su mando o su menú la que has usado.\n\nFuente: manuales/2-monitor.md\nSección: Problemas frecuentes\n\n# Monitor 27 pulgadas\n\n## Problemas frecuentes\n\nSi la pantalla dice «Sin señal», comprueba que el cable está bien\nencajado en los dos extremos y elige la entrada a mano en el menú, con el\nbotón de la parte de atrás. Algunos portátiles necesitan que se active la\npantalla externa desde el sistema.\n\nSi la imagen parpadea, cambia el cable: un cable HDMI antiguo o muy largo\nno siempre aguanta 2560 por 1440 a 75 hercios. Si los colores se ven\napagados, restablece el modo de imagen a «Estándar» en el menú.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿El cable HDMI sirve para 4K a 120 hercios?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/5-cable-hdmi.md\",\n      \"seccion\": \"Especificaciones\"\n    }\n  ],\n  \"texto\": \"Sí, el cable HDMI cumple la norma HDMI 2.1 y lleva imagen 4K a 120 hercios.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1037,
+  "tokensSalida" : 484,
+  "error" : null
+}

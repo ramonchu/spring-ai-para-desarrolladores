@@ -1,0 +1,28 @@
+Fecha: 2026-12-25 20:19:57 +0100
+De salidas/registro.jsonl: con un recorte de la vista de dos eventos.
+Por turno, cada petición al proveedor, con los mensajes que llevaba
+(las de chat) y los tokens de su usage (prompt_tokens de entrada;
+completion_tokens de salida, con los de razonamiento entre
+paréntesis). Reescritura es la llamada de CompressionQueryTransformer;
+respuesta, la de la pregunta.
+
+Conversación raton-7
+Turno Llamada       Mensajes  Entrada  Salida  (razonamiento)
+1     «¿Cuánto dura la pila del ratón?»
+      reescritura          1      105     499  (482)
+      embeddings           -       15       -
+      respuesta            2     1075     777  (716)
+2     «¿Y cómo sé que se está acabando?»
+      reescritura          1      179     222  (205)
+      embeddings           -       16       -
+      respuesta            4     1157     498  (431)
+3     «¿Y la garantía?»
+      reescritura          1      175     445  (432)
+      embeddings           -       11       -
+      respuesta            4     1129    1243  (989)
+4     «¿Y cuánto pesa?»
+      reescritura          1      362     505  (491)
+      embeddings           -       12       -
+      respuesta            4      613     147  (113)
+Tokens de entrada de chat, sumados: 4795
+

@@ -1,0 +1,4 @@
+Fecha: 2026-12-27 04:38:44 +0100
+Orden: diff <(grep '^ficha' informes/linea-base.txt) <(grep '^ficha' informes/con-ejemplos.txt)
+Código de salida: 0
+

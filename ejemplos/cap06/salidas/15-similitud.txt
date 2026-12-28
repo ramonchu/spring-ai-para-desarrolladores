@@ -1,0 +1,103 @@
+Fecha: 2026-12-24 21:16:59 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=similitud (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18732/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; SimilitudDemo con la tabla de distancias)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 15
+    «Teclado mecánico»
+    «Monitor 27 pulgadas»
+    «Ratón inalámbrico»
+    «Auriculares con micrófono»
+    «Cable HDMI»
+    «algo para escribir»
+    «ver películas»
+    «llamadas por internet»
+    «conectar el portátil a la tele»
+    «mover el cursor sin cables»
+    «something to write with»
+    «algo para escrivir»
+    «¿Qué dice el manual del teclado sobre el KM-87?»
+    «¿Qué dice el manual del teclado sobre el KM-78?»
+    «Teclado mecánico KM-87»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 15 vectores de dimensión 1024; tokens: 123; coste: 0.00000123
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] Copying 7 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 15 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 7 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Modelo: intfloat/multilingual-e5-large
+Una petición con 15 textos y 123 tokens
+Dimensión: 1024; norma de «Teclado mecánico»: 1,0000
+
+Productos:
+  1 Teclado mecánico
+  2 Monitor 27 pulgadas
+  3 Ratón inalámbrico
+  4 Auriculares con micrófono
+  5 Cable HDMI
+
+Distancia coseno de cada pregunta a cada producto (* la menor):
+                                1       2       3       4       5
+algo para escribir              0,1691* 0,1905  0,1881  0,1815  0,2336
+ver películas                   0,2055  0,1867* 0,2083  0,1987  0,2050
+llamadas por internet           0,1949  0,1994  0,1719* 0,1742  0,2104
+conectar el portátil a la tele  0,1879  0,1587* 0,1680  0,1873  0,1618
+mover el cursor sin cables      0,1973  0,1807  0,1479* 0,1851  0,1806
+
+Los productos, del más cercano al más lejano:
+                                coseno      producto interno  L2
+algo para escribir              1 4 3 2 5   1 4 3 2 5         1 4 3 2 5
+ver películas                   2 4 5 1 3   2 4 5 1 3         2 4 5 1 3
+llamadas por internet           3 4 1 2 5   3 4 1 2 5         3 4 1 2 5
+conectar el portátil a la tele  2 5 3 4 1   2 5 3 4 1         2 5 3 4 1
+mover el cursor sin cables      3 5 2 4 1   3 5 2 4 1         3 5 2 4 1
+
+«algo para escribir» y «Teclado mecánico»:
+  coseno 0,1691, producto interno 0,8309, L2 0,5815
+
+La misma pregunta en inglés y con una errata:
+                         1       2       3       4       5
+algo para escribir       0,1691* 0,1905  0,1881  0,1815  0,2336
+something to write with  0,1936  0,2127  0,2090  0,1897* 0,2086
+algo para escrivir       0,1769* 0,1992  0,1887  0,1900  0,2352
+
+Las dos referencias, frente al título del manual del teclado
+(«Teclado mecánico KM-87»), y entre ellas:
+¿Qué dice el manual del teclado sobre el KM-87?  0,1178
+¿Qué dice el manual del teclado sobre el KM-78?  0,1358
+KM-87 y KM-78                                    0,0298
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.896 s
+[INFO] Finished at: 2026-12-24T21:16:59+01:00
+[INFO] ------------------------------------------------------------------------

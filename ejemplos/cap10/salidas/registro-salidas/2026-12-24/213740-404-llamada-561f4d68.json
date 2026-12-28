@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:37:40.404+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:561f4d68741d47b3f1ec9317b67ee440978050107ea0bca07cff1eed849c575e",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿El cable HDMI sirve para 4K a 120 hercios?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Cable HDMI compatible con 4K a 120 Hz",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 72,
+  "tokensSalida" : 327,
+  "error" : null
+}

@@ -1,0 +1,13 @@
+Recorte de 09-encadenado.txt: lo que escribe BandejaProveedores,
+sin las líneas de Maven (salvo BUILD FAILURE) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Bandeja de distribuidores en serie: 1 correo
+
+Correo           Camino           Llamadas  Entrada  Salida  Segundos
+01-webcam.txt    alta pendiente          2      907     690      12,2
+Total                                    2      907     690      12,2
+Suma de los segundos de cada correo: 12,2
+
+Lo que dejó cada correo:
+01-webcam.txt    alta 20fa0d02, pendiente, Webcam Full HD 1080p

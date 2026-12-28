@@ -1,0 +1,50 @@
+Fecha: 2026-12-27 05:26:43 +0100
+Orden: lo mismo de la secuencia en Compose y en kind (medir.py comparar)
+Código de salida: 0
+
+Filas del almacén tras la ingesta:
+  Compose: 33
+  kind:    33
+  igual
+GET /asistente/documentos: código HTTP:
+  Compose: 200
+  kind:    200
+  igual
+La pregunta: citas:
+  Compose: manuales/1-teclado.md § Especificaciones
+  kind:    manuales/1-teclado.md § Especificaciones
+  igual
+POST /asistente/peticiones: código HTTP:
+  Compose: 200
+  kind:    200
+  igual
+El alta: tareas del enrutado:
+  Compose: alta
+  kind:    alta
+  igual
+El alta: camino:
+  Compose: alta_pendiente
+  kind:    alta_pendiente
+  igual
+El alta: ficha (nombre, precio):
+  Compose: Webcam Full HD 1080p, 45.0
+  kind:    Webcam Full HD 1080p, 45.0
+  igual
+La confirmación: código HTTP:
+  Compose: 200
+  kind:    200
+  igual
+La confirmación: estado:
+  Compose: confirmada
+  kind:    confirmada
+  igual
+GET /productos: productos:
+  Compose: 6
+  kind:    6
+  igual
+GET /productos: los nuevos:
+  Compose: Webcam Full HD 1080p
+  kind:    Webcam Full HD 1080p
+  igual
+
+Iguales: 11 de 11

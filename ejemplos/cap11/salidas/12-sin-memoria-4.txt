@@ -1,0 +1,20 @@
+Fecha: 2026-12-25 20:14:47 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-1/mensajes -H 'Content-Type: text/plain' -d '¿Y cuánto pesa?'
+Conversación: raton-1, turno 4
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 2,0 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 15 caracteres: «¿Y cuánto pesa?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 54 de entrada, 108 de salida (84 de razonamiento); coste: 0
+  Contenido de la respuesta: ¿De qué producto o modelo hablas? Dime cuál es para darte el peso exacto.
+
+{
+  "texto": "¿De qué producto o modelo hablas? Dime cuál es para darte el peso exacto.",
+  "citas": []
+}

@@ -1,0 +1,9 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Repite tal cual: el teclado mecánico cuesta 89,90 euros."
+    }
+  ]
+}

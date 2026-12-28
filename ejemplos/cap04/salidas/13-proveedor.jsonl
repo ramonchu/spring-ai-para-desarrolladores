@@ -1,0 +1,10 @@
+{"correo":"01-webcam.txt","http":200,"segundos":"10,0","peticiones":[200],"cuerpo":"{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45.0,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}"}
+{"correo":"02-hub.txt","http":200,"segundos":"8,1","peticiones":[200],"cuerpo":"{\"nombre\":\"Hub USB-C de 7 puertos\",\"precio\":27.0,\"iva\":\"aparte\",\"unidades\":80,\"garantiaMeses\":12}"}
+{"correo":"03-silla.txt","http":200,"segundos":"27,9","peticiones":[200],"cuerpo":"{\"nombre\":\"Silla ergonómica de oficina con reposacabezas\",\"precio\":228.69,\"iva\":\"incluido\",\"unidades\":8,\"garantiaMeses\":36}"}
+{"correo":"04-cable.txt","http":200,"segundos":"32,2","peticiones":[200],"cuerpo":"{\"nombre\":\"Cable USB-C de 2 metros\",\"precio\":6.2,\"iva\":\"aparte\",\"unidades\":0,\"garantiaMeses\":12}"}
+{"correo":"05-altavoz.txt","http":200,"segundos":"7,1","peticiones":[200],"cuerpo":"{\"nombre\":\"Altavoz Bluetooth portátil resistente al agua\",\"precio\":200.0,\"iva\":\"incluido\",\"unidades\":200,\"garantiaMeses\":200}"}
+{"correo":"06-monitor.txt","http":200,"segundos":"20,3","peticiones":[200],"cuerpo":"{\"nombre\":\"Monitor 32 pulgadas 4K para diseño\",\"precio\":1149.0,\"iva\":\"aparte\",\"unidades\":6,\"garantiaMeses\":36}"}
+{"correo":"07-raton.txt","http":200,"segundos":"32,9","peticiones":[200],"cuerpo":"{\"nombre\":\"Teclado inalámbrico compacto\",\"precio\":41.0,\"iva\":\"incluido\",\"unidades\":50,\"garantiaMeses\":24}"}
+{"correo":"08-soporte.txt","http":200,"segundos":"10,9","peticiones":[200],"cuerpo":"{\"nombre\":\"Soporte para móvil de aluminio\",\"precio\":0.0,\"iva\":\"incluido\",\"unidades\":20,\"garantiaMeses\":0}"}
+{"correo":"09-microfono.txt","http":200,"segundos":"8,8","peticiones":[200],"cuerpo":"{\"nombre\":\"Micrófono USB de condensador\",\"precio\":56.4,\"iva\":\"aparte\",\"unidades\":10,\"garantiaMeses\":24}"}
+{"correo":"10-lampara.txt","http":200,"segundos":"9,2","peticiones":[200],"cuerpo":"{\"nombre\":\"Lámpara LED de escritorio con regulador\",\"precio\":18.0,\"iva\":\"aparte\",\"unidades\":30,\"garantiaMeses\":24}"}

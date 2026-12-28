@@ -1,0 +1,63 @@
+Recorte de 24-debug.txt: del informe de condiciones, los bloques
+de las autoconfiguraciones de OpenAI (las que empiezan por OpenAi), en las
+coincidencias positivas y en las negativas.
+
+Positive matches:
+-----------------
+
+   OpenAiAudioSpeechAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.audio.speech=openai) matched (OnPropertyCondition)
+
+   OpenAiAudioSpeechAutoConfiguration#openAiSdkAudioSpeechModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiAudioSpeechModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiAudioTranscriptionAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.audio.transcription=openai) matched (OnPropertyCondition)
+
+   OpenAiAudioTranscriptionAutoConfiguration#openAiSdkAudioTranscriptionModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiAudioTranscriptionModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiChatAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.chat=openai) matched (OnPropertyCondition)
+
+   OpenAiChatAutoConfiguration#openAiChatModel matched:
+      - @ConditionalOnProperty (spring.ai.openai.chat.api=chat-completions) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiChatModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiConnectionDetailsConfiguration#openAiConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.model.openai.autoconfigure.OpenAiConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiDecisionAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.decision=openai) matched (OnPropertyCondition)
+
+   OpenAiDecisionAutoConfiguration#openAiDecisionModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiDecisionModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiEmbeddingAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.embedding=openai) matched (OnPropertyCondition)
+
+   OpenAiEmbeddingAutoConfiguration#openAiEmbeddingModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiEmbeddingModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiImageAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.image=openai) matched (OnPropertyCondition)
+
+   OpenAiImageAutoConfiguration#openAiImageModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiImageModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiModerationAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.moderation=openai) matched (OnPropertyCondition)
+
+   OpenAiModerationAutoConfiguration#openAiSdkModerationModel matched:
+      - @ConditionalOnMissingBean (types: org.springframework.ai.openai.OpenAiModerationModel; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   OpenAiResponsesChatAutoConfiguration matched:
+      - @ConditionalOnProperty (spring.ai.model.chat=openai) matched (OnPropertyCondition)
+
+Negative matches:
+-----------------
+
+   OpenAiResponsesChatAutoConfiguration#openAiResponsesChatModel:
+      Did not match:
+         - @ConditionalOnProperty (spring.ai.openai.chat.api=responses) did not find property 'spring.ai.openai.chat.api' (OnPropertyCondition)
+

@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:11:17.760+01:00",
+  "etiqueta" : "ficha",
+  "hashPrompt" : "sha256:0b2ffdcc017b29232b3706425422417c9f9a81d18a4f433f29dc168e14bfefa2",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Extraes la ficha de producto del correo de un distribuidor:\n- nombre: el del producto, tal como lo escribe el correo;\n- precio: el número que da el correo, sin moneda;\n- iva: incluido si el precio lo lleva, aparte si no;\n- unidades: las que tiene en almacén;\n- garantiaMeses: la garantía, en meses.\nSi el correo no dice un dato, ese campo va a null: no lo inventes.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Elena Mas <emas@pantallas-mediterraneo.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Promoción de enero: monitor 4K\n\nEstimada Lucía:\n\nLe recuerdo que el Monitor 32 pulgadas 4K para diseño tiene una tarifa de\n1.390,00 €, pero durante enero se lo dejamos en 1.149,00 € más IVA por\nunidad. Disponemos de 6 unidades y la garantía del fabricante es de 3\naños.\n\nAtentamente,\nElena Mas\nPantallas del Mediterráneo\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"garantiaMeses\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    },\n    \"iva\" : {\n      \"anyOf\" : [ {\n        \"type\" : \"null\"\n      }, {\n        \"type\" : \"string\",\n        \"enum\" : [ \"incluido\", \"aparte\" ]\n      } ]\n    },\n    \"nombre\" : {\n      \"type\" : \"string\"\n    },\n    \"precio\" : {\n      \"type\" : [ \"number\", \"null\" ],\n      \"format\" : \"double\"\n    },\n    \"unidades\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    }\n  },\n  \"required\" : [ \"garantiaMeses\", \"iva\", \"nombre\", \"precio\", \"unidades\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"nombre\": \"Monitor 32 pulgadas 4K para diseño\", \"precio\": 1149, \"iva\": \"aparte\", \"unidades\": 6, \"garantiaMeses\": 36}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 562,
+  "tokensSalida" : 760,
+  "error" : null
+}

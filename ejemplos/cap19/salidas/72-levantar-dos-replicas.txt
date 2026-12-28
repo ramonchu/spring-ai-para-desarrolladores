@@ -1,0 +1,25 @@
+Fecha: 2026-12-27 05:25:17 +0100
+Orden: docker compose -f compose.yaml -f compose-dos-replicas.yaml up -d --wait (PUERTO=18090, PROVEEDOR_URL=http://host.docker.internal:18549/api/v1: registro.py, que reenvía a https://openrouter.ai/api/v1; con compose-dos-replicas.yaml: dos contenedores de catalogo a la vez)
+Código de salida: 0
+Duración (date +%s, antes y después): 16 s
+Peticiones que vio registro.py: 2
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 3,4 s · embeddings de 33 textos · tokens: 3701 de entrada
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 2,2 s · embeddings de 33 textos · tokens: 3701 de entrada
+
+ Container catalogo-db-1 Running 
+ Container catalogo-catalogo-1 Creating 
+ Container catalogo-catalogo-2 Creating 
+ Container catalogo-catalogo-1 Created 
+ Container catalogo-catalogo-2 Created 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-1 Starting 
+ Container catalogo-catalogo-1 Started 
+ Container catalogo-catalogo-2 Starting 
+ Container catalogo-catalogo-2 Started 
+ Container catalogo-catalogo-2 Waiting 
+ Container catalogo-catalogo-1 Waiting 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-2 Healthy 
+ Container catalogo-catalogo-1 Healthy 

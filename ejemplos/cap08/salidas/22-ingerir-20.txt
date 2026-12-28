@@ -1,0 +1,274 @@
+Fecha: 2026-12-24 21:23:29 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=--asistente.ingesta.tamano-fragmento=20 ingerir" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; la ingesta con tamano-fragmento 20)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 2,3 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 228
+    «\n\n# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-»
+    «\n\n87 se conecta con el cable USB-C a USB-A de 1,8 metros que»
+    «\n\nviene en la caja. No necesita controladores: Windows, macOS y Linux lo\nre»
+    «\n\nconocen como un teclado estándar en cuanto se enchufa.\n\nAntes de»
+    «\n\nescribir, comprueba la distribución en el sistema operativo. El\nKM-87 llev»
+    «\n\na la distribución española ISO, con la tecla Ñ y la tecla Intro»
+    «\n\nen forma de L invertida. Si al pulsar la Ñ aparece otro carácter»
+    «\n\n, el\nsistema tiene configurada otra distribución.»
+    «\n\n# Teclado mecánico KM-87\n\n## Especificaciones\n\nEl KM-87 es»
+    «\n\nun teclado sin bloque numérico, de 87 teclas, con interruptores\nm»
+    «\n\necánicos lineales de 45 gramos de fuerza de pulsación y 4 mil»
+    «\n\nímetros de\nrecorrido. Cada interruptor está garantizado para 50 millones de»
+    «\n\npulsaciones.\n\nLa conexión es solo por cable: el KM-87 no tiene Bluetooth ni»
+    «\n\nreceptor\ninalámbrico. El cable se puede desenchufar del teclado para guard»
+    «\n\narlo o\ncambiarlo por otro USB-C.\n\nLa retroiluminación es blanca»
+    «\n\n, con cinco niveles de brillo que se cambian\ncon Fn y las flechas ar»
+    «\n\nriba y abajo. Las teclas son de plástico PBT con\nlos caracteres grab»
+    «\n\nados, que no se borran con el uso.»
+    «\n\n# Teclado mecánico KM-87\n\n## Problemas frecuentes\n\nSi una tecla»
+    «\n\nescribe dos veces la misma letra, sopla con aire a presión\nbajo la te»
+    «\n\ncla o retírala con el extractor que viene en la caja y límpiala»
+    «\n\n.\nSi sigue repitiendo, el interruptor se puede cambiar sin soldar.\n\nSi ninguna te»
+    «\n\ncla responde, prueba otro puerto USB y otro cable USB-C. Si la\nretroil»
+    «\n\numinación se enciende pero no escribe, mantén pulsadas Fn y Esc\ndur»
+    «\n\nante cinco segundos para volver a la configuración de fábrica.»
+    «\n\n# Monitor 27 pulgadas\n\n## Instalación\n\nMonta el pie antes de sac»
+    «\n\nar la pantalla de la caja: encaja la base en el\nbrazo y»
+    «\n\napriétala con el tornillo de mano. El monitor también admite un\nsoporte»
+    «\n\nde pared o un brazo con el anclaje VESA de 100 por 100 mil»
+    «\n\nímetros.\n\nConecta el monitor al ordenador con el cable HDMI o con el DisplayPort»
+    «\n\nque\nvienen en la caja, y el cable de corriente al adaptador extern»
+    «\n\no. Al\nencenderlo, el monitor busca la señal en todas las entradas y»
+    «\n\nse queda en\nla primera que la tiene.»
+    «\n\n# Monitor 27 pulgadas\n\n## Especificaciones\n\nLa pantalla es de 27 pul»
+    «\n\ngadas, con panel IPS y resolución de 2560 por 1440\npí»
+    «\n\nxeles a 75 hercios. El brillo llega a 350 candelas»
+    «\n\npor metro cuadrado y\ncubre el 99 % del espacio de color sRGB,»
+    «\n\nsuficiente para fotografía y\nprogramación.\n\nTiene dos entradas HDMI 2.0»
+    «\n\n, una DisplayPort 1.4 y una salida de\nauriculares. No tiene alt»
+    «\n\navoces. El pie permite subir y bajar la pantalla\n11 centímetros,»
+    «\n\ninclinarla y girarla en vertical.»
+    «\n\n# Monitor 27 pulgadas\n\n## Problemas frecuentes\n\nSi la pantalla dice «Sin»
+    «\n\nseñal», comprueba que el cable está bien\nencajado en los dos extremos»
+    «\n\ny elige la entrada a mano en el menú, con el\nbotón de la parte»
+    «\n\nde atrás. Algunos portátiles necesitan que se active la\npantalla»
+    «\n\nexterna desde el sistema.\n\nSi la imagen parpadea, cambia el cable: un»
+    «\n\ncable HDMI antiguo o muy largo\nno siempre aguanta 2560 por 1440»
+    «\n\na 75 hercios. Si los colores se ven\napagados, restable»
+    «\n\nce el modo de imagen a «Estándar» en el menú.»
+    «\n\n# Ratón inalámbrico\n\n## Instalación\n\nQuita la tapa de»
+    «\n\nla parte de abajo, pon la pila AA que viene en la caja y\ns»
+    «\n\naca el receptor USB de su hueco. Enchufa el receptor al ordenador y»
+    «\n\nenciende el ratón con el interruptor de abajo: se empareja solo, sin»
+    «\n\ninstalar nada.\n\nSi prefieres no ocupar un puerto USB, el ratón también se»
+    «\n\nconecta por\nBluetooth. Mantén pulsado el botón de debajo de la rued»
+    «\n\na durante tres\nsegundos, hasta que la luz parpadee en azul, y»
+    «\n\nbúscalo en los ajustes de\nBluetooth del ordenador.»
+    «\n\n# Ratón inalámbrico\n\n## Especificaciones\n\nEl ratón funciona con una»
+    «\n\nsola pila AA, que dura unos 12 meses con un uso\nde ocho horas»
+    «\n\nal día. Cuando le queda poca carga, la luz de arriba se pone\nro»
+    «\n\nja durante unos segundos al encenderlo.\n\nEl sensor óptico tiene tres sensibilidades,»
+    «\n\n800, 1.200 y 1.600 puntos por\npulgada, que»
+    «\n\nse cambian con el botón de debajo de la rueda. Los botones»
+    «\n\nson silenciosos y el ratón pesa 85 gramos con la pila p»
+    «\n\nuesta. Es\nsimétrico y sirve para zurdos.\n\nEl receptor USB trab»
+    «\n\naja en la banda de 2,4 gigahercios y llega hasta 10»
+    «\n\nmetros sin obstáculos.»
+    «\n\n# Ratón inalámbrico\n\n## Problemas frecuentes\n\nSi el puntero va»
+    «\n\na saltos, limpia el sensor de la parte de abajo y no\nuses el rat»
+    «\n\nón sobre cristal o superficies brillantes. Si el receptor está\ndetrás de la»
+    «\n\ntorre del ordenador, acércalo con un alargador USB.\n\nSi el ratón»
+    «\n\nno responde al volver de una pausa, muévelo o pulsa un botón»
+    «\n\n:\nse duerme a los diez minutos sin uso para ahorrar pila. Si sigue»
+    «\n\nsin\nresponder, cambia la pila y vuelve a enchufar el receptor.»
+    «\n\n# Auriculares con micrófono\n\n## Instalación\n\nLos auriculares se conect»
+    «\n\nan por USB-A o, con el adaptador que viene en la\ncaja, al con»
+    «\n\nector de 3,5 milímetros de un portátil o un teléfono. Por»
+    «\n\nUSB\ntienen su propia tarjeta de sonido y el sistema los muestra como un\ndis»
+    «\n\npositivo nuevo, con su altavoz y su micrófono.\n\nDespués de enchuf»
+    «\n\narlos, elige los auriculares como salida y como entrada\nde sonido en los»
+    «\n\najustes del sistema y también en la aplicación de\nvideollamadas, que a veces sigue»
+    «\n\nusando el micrófono del portátil.»
+    «\n\n# Auriculares con micrófono\n\n## Especificaciones\n\nSon auriculares cerrados»
+    «\n\nde diadema, con altavoces de 40 milímetros y\nalmoh»
+    «\n\nadillas de espuma con memoria que se pueden cambiar. El cable mide 2\nmetros»
+    «\n\ny lleva un mando con el volumen y un botón para silenciar el»
+    «\n\nmicrófono.\n\nEl micrófono va en un brazo flexible que se gira hacia ar»
+    «\n\nriba cuando no se\nusa, y filtra el ruido de fondo para que en una vide»
+    «\n\nollamada se oiga la\nvoz y no el teclado. Pesan 240»
+    «\n\ngramos.»
+    «\n\n# Auriculares con micrófono\n\n## Problemas frecuentes\n\nSi en la videoll»
+    «\n\namada no te oyen, comprueba que el botón de silencio del\nmando»
+    «\n\nno está activado (la luz roja del mando lo indica) y que la\nap»
+    «\n\nlicación usa los auriculares como micrófono.\n\nSi los demás oyen eco,»
+    «\n\nbaja el volumen o separa el micrófono de los\naltavoces: el»
+    «\n\neco aparece cuando el micrófono capta lo que suena por los\nauriculares»
+    «\n\n. Si el sonido se corta, prueba otro puerto USB, mejor uno del\nordenador»
+    «\n\nque uno de un concentrador.»
+    «\n\n# Cable HDMI\n\n## Instalación\n\nEnchufa un extremo a la salida HDMI»
+    «\n\ndel ordenador o de la consola y el\notro a la entrada HDMI del monitor o»
+    «\n\ndel televisor. Los dos extremos son\niguales y el cable funciona en los dos sent»
+    «\n\nidos. Si la pantalla tiene\nvarias entradas, elige con su mando o su»
+    «\n\nmenú la que has usado.»
+    «\n\n# Cable HDMI\n\n## Especificaciones\n\nEl cable mide 2 metros y cumple la»
+    «\n\nnorma HDMI 2.1, con un ancho de banda\nde 48 gigab»
+    «\n\nits por segundo. Lleva imagen 4K a 120 hercios u 8»
+    «\n\nK a 60\nhercios, y sonido multicanal, entre ellos el del»
+    «\n\ncanal de retorno de\naudio mejorado de los televisores.\n\nLos conectores son HDMI de tamaño»
+    «\n\nestándar (tipo A) en los dos extremos.\nPara un portátil con mini»
+    «\n\nHDMI, micro HDMI o USB-C hace falta un\nadaptador, que no viene incluido.»
+    «\n\n# Cable HDMI\n\n## Problemas frecuentes\n\nSi no hay imagen, desenchufa el»
+    «\n\ncable de los dos lados, vuelve a enchufarlo\ncon los dos aparatos enc»
+    «\n\nendidos y elige la entrada correcta en la\npantalla. Si un televisor»
+    «\n\nsolo da 4K a 60 hercios, comprueba que la\nentrada que us»
+    «\n\nas es HDMI 2.1: muchos televisores solo la tienen en una de\nsus entr»
+    «\n\nadas.\n\nSi la imagen se corta o aparecen puntos de colores, el cable puede estar»
+    «\n\ndoblado en exceso cerca del conector. No hagas curvas cerradas junto»
+    «\n\na la\nclavija ni lo pises con la silla.»
+    «\n\n# Alta de proveedores\n\n## Qué tiene que traer una oferta\n\nCada oferta de un»
+    «\n\nproveedor tiene que decir, por cada producto, su\nnombre, el precio por unidad sin I»
+    «\n\nVA, las unidades disponibles y los\nmeses de garantía. Una oferta a la que le»
+    «\n\nfalte alguno de esos datos no\nse da de alta: se contesta al proveedor»
+    «\n\npidiendo lo que falta.\n\nLos precios se aceptan con el IVA incluido si la»
+    «\n\noferta lo dice\nclaramente; la persona de compras los pasa a precio sin IVA»
+    «\n\nantes de\ndarlos de alta.»
+    «\n\n# Alta de proveedores\n\n## Condiciones que pedimos\n\nLa garantía mínima es»
+    «\n\nde 24 meses, la misma que exige la política de\ngarantía. El prove»
+    «\n\nedor tiene que aceptar las devoluciones de producto\ndefectuoso durante toda la garant»
+    «\n\nía, con los portes a su cargo.\n\nPagamos las facturas a 60 días desde»
+    «\n\nla fecha de recepción de la\nmercancía, por transferencia. No trabajamos con»
+    «\n\npagos por adelantado\nsalvo en el primer pedido de un proveedor nuevo, y»
+    «\n\nnunca por encima de\n2.000 €.»
+    «\n\n# Alta de proveedores\n\n## Muestra antes del primer pedido\n\nAntes del primer pedido ped»
+    «\n\nimos una unidad de muestra de cada producto.\nLa probamos durante al menos una semana con el uso»
+    «\n\nque le daría un\ncliente: un teclado se usa para escribir a diario y»
+    «\n\nunos auriculares, en\nvideollamadas.\n\nSi la muestra no pasa la prueba,»
+    «\n\nel producto no se da de alta y se le\nexplica al proveedor por qué. La»
+    «\n\nmuestra no se devuelve, salvo que el\nproveedor lo pida y pague el env»
+    «\n\n# Alta de proveedores\n\n## Datos del proveedor\n\nPara dar de alta a un proveedor»
+    «\n\nnecesitamos su razón social, su número\nde identificación fiscal, una dirección de correo»
+    «\n\npara los pedidos y otra\npara las facturas, y la cuenta bancaria en la que»
+    «\n\ncobrará. La cuenta se\nconfirma por teléfono antes del primer pago.\n\nLos datos»
+    «\n\nde las personas de contacto se guardan solo mientras dure la\nrelación con el proveedor»
+    «\n\ny se usan solo para los pedidos.»
+    «\n\n# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en»
+    «\n\nlos 30 días naturales siguientes a\nla entrega, sin dar ningún motivo. El plazo»
+    «\n\ncuenta desde la fecha del\nalbarán de entrega.»
+    «\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus acc»
+    «\n\nesorios, sus manuales y\nsu caja original, y sin señales de uso más»
+    «\n\nallá de haberlo probado. Un\nteclado con las teclas cambiadas o un»
+    «\n\nmonitor con el pie montado de otra\nforma se aceptan si se devuelven como ven»
+    «\n\nían.\n\nLos auriculares solo se aceptan si el precinto de higiene de las»
+    «\n\nalmohadillas sigue intacto, salvo que la devolución sea por un fallo»
+    «\n\n# Devoluciones\n\n## Cómo devolver\n\nPide la devolución en devoluciones»
+    «\n\n@tienda.example con el número de pedido\ny los productos que devuelves. Te mand»
+    «\n\namos una etiqueta de envío para\npegarla en la caja y la dirección del»
+    «\n\npunto de recogida más cercano.\n\nSi devuelves por un fallo o porque te»
+    «\n\nenviamos otro producto, la\ndevolución es gratis. Si devuelves porque has cambi»
+    «\n\nado de opinión, se\ndescuentan 4,90 € del reembolso»
+    «\n\npor el envío de vuelta.»
+    «\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los»
+    «\n\n14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago»
+    «\n\ncon el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al dev»
+    «\n\nolver una parte queda por debajo de\n50 €, el reembolso no descuenta»
+    «\n\nel envío de ida.»
+    «\n\n# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, d»
+    «\n\nilo al pedir la\ndevolución. Si el nuevo cuesta más, pagas la diferencia»
+    «\n\n; si cuesta menos,\nte devolvemos lo que sobra. El cambio no paga»
+    «\n\nenvío en ningún sentido.»
+    «\n\n# Envíos\n\n## Plazos de entrega\n\nLos pedidos hechos antes de las»
+    «\n\n14:00 de un día laborable salen ese mismo\ndía del almacén»
+    «\n\n; los de después, al día laborable siguiente. En la\npenínsula se entreg»
+    «\n\nan en 24 o 48 horas laborables desde la salida.\n\nA Baleares, el pl»
+    «\n\nazo es de tres a cinco días laborables. A Canarias,\nCeuta y Melilla la»
+    «\n\ntienda no envía por ahora, porque los trámites de\naduana alarg»
+    «\n\nan la entrega más de lo que podemos garantizar.»
+    «\n\n# Envíos\n\n## Precio del envío\n\nEl envío es gratis en los ped»
+    «\n\nidos de 50 € o más, IVA incluido. En los de\nmenos,»
+    «\n\ncuesta 4,90 €, sea cual sea el peso o el número de productos.\n\nUn»
+    «\n\npedido que se divide en varios paquetes porque algún producto sale de\notro almacén»
+    «\n\nse cobra una sola vez.»
+    «\n\n# Envíos\n\n## Seguimiento del pedido\n\nCuando el pedido sale del almac»
+    «\n\nén te llega un correo con el número de\nseguimiento y el enlace para ver»
+    «\n\npor dónde va. Si en dos días laborables\nel seguimiento no se ha movido»
+    «\n\n, escribe a envios@tienda.example con el\nnúmero de pedido.\n\nEl rep»
+    «\n\nartidor hace dos intentos de entrega. Si los dos fallan, el paquete\nqueda»
+    «\n\nsiete días en un punto de recogida cercano y después vuelve a la\nti»
+    «\n\nenda, que devuelve el importe del pedido sin el precio del envío.»
+    «\n\n# Envíos\n\n## Paquetes dañados\n\nAntes de firmar la entrega»
+    «\n\n, mira el estado de la caja. Si está abollada,\nmojada o»
+    «\n\nabierta, firma indicando «caja dañada» o rechaza el pa»
+    «\n\nquete.\n\nSi el daño aparece al abrirlo, avísanos en las 48 horas»
+    «\n\nsiguientes a la\nentrega con fotos de la caja y del producto. Pasado ese pl»
+    «\n\nazo lo\ntratamos como una devolución o como una garantía, no como un da»
+    «\n\nño del\ntransporte.»
+    «\n\n# Garantía\n\n## Qué cubre\n\nLa garantía cubre cualquier fallo de fabric»
+    «\n\nación o de funcionamiento que\naparezca con un uso normal del producto: una tecla»
+    «\n\nque deja de responder,\nun píxel muerto en el centro de la pantalla, un»
+    «\n\nauricular que deja de\nsonar o un cable que pierde la señal sin haber su»
+    «\n\nfrido daños.\n\nDurante la garantía, la tienda repara el producto o lo»
+    «\n\ncambia por otro\nigual, sin coste para el cliente. Si ya no quedan»
+    «\n\nunidades del mismo\nmodelo, lo cambia por uno de características iguales o superiores o,»
+    «\n\nsi\nel cliente lo prefiere, le devuelve el dinero.»
+    «\n\n# Garantía\n\n## Cuánto dura\n\nTodos los productos tienen tres años de garant»
+    «\n\nía desde el día de la\nentrega, también los que se compran rebajados.»
+    «\n\nLa fecha que cuenta es la\ndel albarán de entrega, no la del pedido.\n\nUn»
+    «\n\nproducto reparado o cambiado dentro de la garantía no empieza una\ngarantía»
+    «\n\nnueva: sigue con la del producto original, y si a esta le quedan\nmenos de»
+    «\n\nseis meses, se amplía hasta completar seis meses desde la\nreparación.»
+    «\n\n# Garantía\n\n## Cómo se tramita\n\nEscribe a garantia@tienda»
+    «\n\n.example con el número de pedido, una\ndescripción del fallo y, si se puede»
+    «\n\n, una foto o un vídeo corto en el que\nse vea. En dos días labor»
+    «\n\nables te contestamos con una de estas dos\nsalidas: una solución que puedes aplicar»
+    «\n\ntú mismo o una etiqueta de envío\npara mandarnos el producto.\n\nEl envío»
+    «\n\ndel producto en garantía corre a cargo de la tienda, en los dos\nsentidos.»
+    «\n\nLa reparación o el cambio tardan como mucho quince días desde\nque el producto llega»
+    «\n\nal taller.»
+    «\n\n# Garantía\n\n## Lo que no cubre\n\nLa garantía no cubre los gol»
+    «\n\npes, las caídas, los líquidos derramados ni\nel desg»
+    «\n\naste normal de las piezas que se gastan con el uso, como las\nalmohad»
+    «\n\nillas de los auriculares o la pila del ratón. Tampoco cubre un»
+    «\n\nproducto abierto o reparado por alguien que no sea la tienda.\n\nUn cable dobl»
+    «\n\nado o pisado hasta romperse no es un fallo de fabricación,\naunque deje»
+    «\n\nde funcionar dentro de los tres años.»
+    «\n\n# Garantía\n\n## Garantía de los proveedores\n\nLa tienda solo da de»
+    «\n\nalta productos cuyo proveedor ofrece una garantía de\nal menos 24 meses. El tercer»
+    «\n\naño de garantía lo cubre la tienda por su\ncuenta, sin repercut»
+    «\n\nirlo en el precio.»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 228 vectores de dimensión 1024; tokens: 4165; coste: 0.00004165
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Ingeridos 9 documentos en 228 fragmentos
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.488 s
+[INFO] Finished at: 2026-12-24T21:23:29+01:00
+[INFO] ------------------------------------------------------------------------

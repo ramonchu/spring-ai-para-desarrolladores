@@ -1,0 +1,17 @@
+Recorte de 25-buscar-20.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿Cómo vuelvo el teclado a la configuración de fábrica?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1269  manuales/1-teclado.md · Problemas frecuentes
+     «ante cinco segundos para volver a la configuración de fábrica.»
+  2      0,1692  manuales/1-teclado.md · Especificaciones
+     «receptor inalámbrico. El cable se puede desenchufar del teclado para g…»
+  3      0,1727  manuales/1-teclado.md · Especificaciones
+     «riba y abajo. Las teclas son de plástico PBT con los caracteres grab»
+  4      0,1739  manuales/1-teclado.md · Instalación
+     «El teclado KM-»
+  5      0,1744  manuales/1-teclado.md · Instalación
+     «conocen como un teclado estándar en cuanto se enchufa. Antes de»

@@ -1,0 +1,8 @@
+Fecha: 2026-12-27 05:21:22 +0100
+Orden: diff Dockerfile Dockerfile-clave
+Código de salida: 1
+
+17a18,20
+> # Para que la aplicación encuentre la clave: así no (error provocado 1).
+> ARG OPENROUTER_API_KEY
+> ENV OPENROUTER_API_KEY=${OPENROUTER_API_KEY}

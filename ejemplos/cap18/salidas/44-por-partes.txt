@@ -1,0 +1,43 @@
+Fecha: 2026-12-27 04:56:55 +0100
+Orden: curl -N -s -G localhost:8090/asistente/conversaciones/partes-1/stream --data-urlencode 'mensaje=¿El teclado KM-87 funciona por Bluetooth?'
+(con partes.py delante: los segundos desde que se lanzó curl, en cada línea que saca)
+Peticiones que vio registro.py: 4
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 4,4 s · reescritura · tokens: 105 de entrada, 324 de salida (310 de razonamiento)
+  GET /api/v1/models, HTTP 200
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 0,5 s · embeddings de 1 texto · tokens: 12 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 7,9 s, por partes, la primera con texto a 7,7 s · respuesta con fragmentos · tokens: 923 de entrada, 660 de salida (615 de razonamiento)
+
+  13,41 s | data: No. La conexión
+  13,41 s | 
+  13,41 s | data:  es solo por cable
+  13,41 s | 
+  13,41 s | data: : el KM-
+  13,41 s | 
+  13,41 s | data: 87 no tiene
+  13,41 s | 
+  13,50 s | data:  Bluetooth ni receptor in
+  13,50 s | 
+  13,50 s | data: alámbrico
+  13,50 s | 
+  13,50 s | data: .
+  13,50 s | data: 
+  13,50 s | data: Fuente:
+  13,50 s | 
+  13,50 s | data:  manuales/1
+  13,50 s | 
+  13,59 s | data: -teclado.md
+  13,59 s | 
+  13,59 s | data: 
+  13,59 s | data: Sección:
+  13,59 s | 
+  13,59 s | data:  Especificaciones
+  13,59 s | 
+
+Eventos con texto: 11
+Primera parte con texto a 13,41 s; última a 13,59 s
+La orden acabó a 13,62 s, con el código 0
+Texto de todos los eventos juntos:
+No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor inalámbrico.
+
+Fuente: manuales/1-teclado.md
+Sección: Especificaciones

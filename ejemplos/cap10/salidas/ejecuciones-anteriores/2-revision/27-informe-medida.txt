@@ -1,0 +1,151 @@
+Fecha: 2026-12-24 21:00:46 +0100
+Fichero: target/medida-recuperacion.txt, el que escribe InformeRecuperacion al acabar
+Cap10RecuperacionTest en 25-medida.txt
+
+Medida de la recuperación, 2026-12-24 21:00
+Puesto del primer fragmento recuperado con la frase de cada pregunta
+(topK 5; «-»: no sale entre los 5 primeros)
+
+        vectores       texto     híbrida reescritura   expansión      tokens
+01             1           1           1           1           1           1
+02             1           1           1           1           1           1
+03             1           1           1           1           1           2
+04             2           1           1           1           1           1
+05             1           1           1           1           1           1
+06             1           1           1           1           1           1
+07             1           2           1           1           1           1
+08             1           1           1           1           1           1
+09             1           1           1           1           1           1
+10             1           1           1           1           1           1
+11             1           1           1           1           1           1
+12             1           1           1           1           1           1
+13             1           1           1           1           1           1
+14             1           1           1           1           1           1
+15             2           1           2           1           2           1
+16             1           1           1           1           1           1
+17             2           1           2           1           2           2
+18             1           1           1           2           1           1
+19             2           2           2           4           2           1
+20             1           1           1           1           1           1
+21             1           1           1           1           1           1
+22             1           1           1           1           1           1
+23             1           -           -           1           4           1
+24             1           1           1           1           1           1
+25             1           3           1           1           1           1
+26             1           2           1           1           1           1
+27             1           3           1           1           1           1
+28             1           1           1           1           1           1
+29             1           1           1           1           1           1
+30             1           1           1           1           1           1
+
+1.º     26 de 30    24 de 30    26 de 30    28 de 30    26 de 30    28 de 30
+1-5     30 de 30    29 de 30    29 de 30    30 de 30    30 de 30    30 de 30
+
+vectores: VectorStoreDocumentRetriever, sin umbral; cada búsqueda, una petición al modelo de embeddings
+    30 búsquedas
+texto: RecuperadorTextoCompleto, sin modelo
+    30 búsquedas
+híbrida: RecuperadorHibrido: RRF de 10 candidatos por vectores y 10 por texto completo
+    30 búsquedas
+reescritura: RewriteQueryTransformer y la búsqueda híbrida con la pregunta reescrita
+    30 llamadas al modelo de chat
+    30 búsquedas
+expansión: MultiQueryExpander, la búsqueda híbrida de cada consulta y ConcatenationDocumentJoiner;
+    se miden los 5 primeros de lo que junta
+    30 llamadas al modelo de chat
+    120 búsquedas híbridas
+    220 fragmentos juntados
+tokens: los vectores sobre los documentos troceados solo por TokenTextSplitter,
+    130 tokens de jtokkit, sin secciones: 36 fragmentos
+    30 búsquedas
+
+01  ¿El teclado KM-87 funciona por Bluetooth?
+      reescrita: teclado KM-87 conectividad Bluetooth
+      expandida en 4: ¿El teclado KM-87 funciona por Bluetooth? | ¿El teclado KM-87 tiene conectividad Bluetooth o solo funciona con receptor inalámbrico USB? | ¿Cómo conectar el teclado KM-87 mediante Bluetooth a PC, tablet y móvil? | Teclado KM-87 inalámbrico: especificaciones de Bluetooth y compatibilidad con dispositivos
+02  ¿Hay que instalar controladores para usar el teclado?
+      reescrita: instalación de controladores para teclado
+      expandida en 4: ¿Hay que instalar controladores para usar el teclado? | ¿Es necesario instalar controladores para usar un teclado USB estándar en cualquier computadora? | ¿Necesitan los teclados inalámbricos o Bluetooth controladores adicionales para funcionar en Windows o macOS? | ¿Qué teclados requieren instalar software o controladores para activar teclas especiales o funciones avanzadas?
+03  Una tecla del teclado escribe la letra dos veces, ¿qué hago?
+      reescrita: teclado tecla escribe letra dos veces doble escritura solución
+      expandida en 4: Una tecla del teclado escribe la letra dos veces, ¿qué hago? | teclado tecla escribe letra dos veces cómo limpiar interruptor mecánico   | solucionar teclado que duplica letras configurar velocidad de repetición controladores Windows   | por qué una tecla del teclado escribe el doble y cómo restablecer la configuración del teclado
+04  ¿Cómo vuelvo el teclado a la configuración de fábrica?
+      reescrita: Restablecer teclado a configuración de fábrica
+      expandida en 4: ¿Cómo vuelvo el teclado a la configuración de fábrica? | ¿Cómo restablecer el teclado a los valores predeterminados de fábrica? | ¿Cómo reiniciar el teclado a la configuración original mediante combinación de teclas? | ¿Cómo volver a la configuración de fábrica del teclado en Windows o macOS?
+05  ¿Qué resolución tiene el monitor?
+      reescrita: resolución del monitor
+      expandida en 4: ¿Qué resolución tiene el monitor? | ¿Cuál es la resolución nativa de la pantalla del monitor? | ¿Cuál es la resolución máxima que admite el monitor? | ¿Qué resolución de pantalla (ancho × alto en píxeles) tiene este monitor?
+06  ¿Puedo colgar el monitor en la pared?
+      reescrita: Colgar monitor en la pared
+      expandida en 4: ¿Puedo colgar el monitor en la pared? | ¿Mi monitor es compatible con un soporte de pared VESA? | ¿Qué tipo de pared y herramientas necesito para colgar un monitor de forma segura? | ¿A qué altura y ángulo debo instalar un monitor en la pared para evitar lesiones?
+07  La pantalla no encuentra la señal del ordenador, ¿qué hago?
+      reescrita: Monitor no detecta señal de video del ordenador solución
+      expandida en 4: La pantalla no encuentra la señal del ordenador, ¿qué hago? | Monitor no recibe señal del ordenador: revisar cables, puertos y conexiones físicas   | Pantalla sin señal al conectar al PC: configuración de video, controladores y modo de suspensión   | ¿Qué hacer si el monitor no detecta la señal del ordenador al iniciar el sistema?
+08  ¿El monitor tiene altavoces?
+      reescrita: Monitor con altavoces integrados
+      expandida en 4: ¿El monitor tiene altavoces? | ¿El monitor incluye altavoces integrados? | ¿Necesito altavoces externos para escuchar sonido con este monitor? | ¿Cuáles son las especificaciones de audio del monitor y trae parlantes incorporados?
+09  ¿Cuánto dura la pila del ratón?
+      reescrita: duración de la batería del ratón
+      expandida en 4: ¿Cuánto dura la pila del ratón? | ¿Cuánto tiempo dura la batería de un ratón inalámbrico con uso normal? | ¿Cuál es la autonomía promedio de la pila en un ratón inalámbrico y qué factores la afectan? | ¿Cuánto dura la pila de un ratón inalámbrico antes de necesitar recarga o reemplazo?
+10  ¿Puedo usar el ratón sin ocupar un puerto USB?
+      reescrita: usar ratón sin puerto USB
+      expandida en 4: ¿Puedo usar el ratón sin ocupar un puerto USB? | ¿Puedo conectar un ratón al PC por Bluetooth sin usar ningún puerto USB? | ¿Existen ratones inalámbricos que no requieran ocupar un puerto USB para funcionar? | ¿Qué alternativas hay al puerto USB para usar un ratón en la computadora?
+11  ¿Por qué el puntero del ratón se mueve a saltos?
+      reescrita: puntero del ratón se mueve de forma entrecortada o a saltos
+      expandida en 4: ¿Por qué el puntero del ratón se mueve a saltos? | ¿Por qué el puntero del ratón se mueve a saltos por fallos en el sensor, el cable o la conexión inalámbrica? | ¿Qué causa que el cursor del ratón se mueva de forma irregular debido a controladores, ajustes o programas en segundo plano? | ¿Por qué el ratón se mueve a saltos en la computadora y cómo influye la superficie sobre la que se usa?
+12  En las videollamadas no me oyen con los auriculares
+      reescrita: Problema de micrófono con auriculares en videollamadas, no me oyen
+      expandida en 4: En las videollamadas no me oyen con los auriculares | ¿Por qué no me oyen en videollamadas si uso auriculares con micrófono? | Configurar micrófono de auriculares para videollamadas: no se escucha mi voz | Auriculares con micrófono no funcionan en llamadas de video: solución y pruebas
+13  ¿Se pueden conectar los auriculares al móvil?
+      reescrita: Conectar auriculares al móvil
+      expandida en 4: ¿Se pueden conectar los auriculares al móvil? | ¿Cómo conectar auriculares Bluetooth a un teléfono móvil paso a paso? | ¿Qué tipos de auriculares se pueden conectar al móvil por cable o inalámbricamente? | ¿Por qué no se conectan mis auriculares al móvil y cómo solucionar problemas de emparejamiento?
+14  ¿Cuánto pesan los auriculares?
+      reescrita: peso de los auriculares
+      expandida en 4: ¿Cuánto pesan los auriculares? | ¿Cuánto pesan los auriculares inalámbricos de diadema frente a los intrauriculares? | ¿Cuál es el peso promedio de los auriculares para gaming, oficina y deporte? | ¿Qué peso tienen los auriculares plegables diseñados para viajar y transporte diario?
+15  ¿El cable HDMI sirve para 4K a 120 hercios?
+      reescrita: Cable HDMI compatible con 4K a 120 Hz
+      expandida en 4: ¿El cable HDMI sirve para 4K a 120 hercios? | ¿Qué versión de HDMI soporta 4K a 120 Hz y qué ancho de banda requiere el cable? | ¿Qué cable HDMI es compatible con 4K a 120 hercios para consolas y monitores gaming? | ¿Cuál es el cable HDMI adecuado para 4K a 120 Hz, Ultra High Speed o estándar?
+16  ¿Cuántos años de garantía tienen los productos?
+      reescrita: período de garantía de los productos en años
+      expandida en 4: ¿Cuántos años de garantía tienen los productos? | ¿Cuál es el período de garantía de los productos? | ¿Durante cuántos años están cubiertos los productos por la garantía? | ¿Qué duración tiene la garantía que se ofrece con los productos?
+17  ¿La garantía cubre que se me caiga el monitor al suelo?
+      reescrita: Cobertura de garantía por daño por caída del monitor
+      expandida en 4: ¿La garantía cubre que se me caiga el monitor al suelo? | ¿Cubre la garantía daños accidentales por caídas del monitor? | Si se me rompe el monitor al caerse al suelo, ¿está incluido en la garantía? | ¿Qué tipo de daños por golpe o caída incluye la garantía del monitor?
+18  ¿Quién paga el envío de un producto en garantía?
+      reescrita: Pago de envío de producto en garantía
+      expandida en 4: ¿Quién paga el envío de un producto en garantía? | ¿Quién asume los gastos de envío al devolver un producto bajo garantía? | ¿El vendedor o el comprador paga el envío de un producto en garantía? | ¿Cómo funcionan los costos de envío y reembolso en una reclamación de garantía de producto?
+19  ¿Cuánto tarda la reparación de un producto en garantía?
+      reescrita: Tiempo de reparación de producto en garantía
+      expandida en 4: ¿Cuánto tarda la reparación de un producto en garantía? | ¿Cuánto tiempo tarda la reparación de un producto en garantía y cuáles son los pasos del proceso? | ¿Cuál es el plazo máximo establecido por ley para reparar un producto bajo garantía? | ¿Qué factores afectan el tiempo de reparación de un producto en garantía y cómo se puede agilizar?
+20  ¿Cuánto cuesta el envío de un pedido de 30 euros?
+      reescrita: costo envío pedido 30 euros
+      expandida en 4: ¿Cuánto cuesta el envío de un pedido de 30 euros? | ¿Cuál es el precio del envío estándar para un pedido de 30 euros? | ¿Un pedido de 30 euros califica para envío gratis o tiene costo de entrega? | ¿Cuánto se paga por el envío a domicilio de una compra de 30 euros?
+21  ¿Enviáis a Canarias?
+      reescrita: Envíos a Canarias
+      expandida en 4: ¿Enviáis a Canarias? | ¿Cuánto cuesta el envío a Canarias? | ¿Cuánto tarda la entrega de un pedido en Canarias? | ¿Cómo se gestionan los envíos a las Islas Canarias y hay trámites aduaneros?
+22  El paquete llegó con la caja mojada, ¿qué hago?
+      reescrita: Paquete recibido con la caja mojada, ¿qué hacer?
+      expandida en 4: El paquete llegó con la caja mojada, ¿qué hago? | El paquete llegó con la caja mojada, ¿qué pasos debo seguir para documentar el daño y presentar una reclamación? | ¿Quién es responsable cuando un paquete llega con la caja mojada, el vendedor o la mensajería, y cómo solicito un reembolso o envío de reemplazo? | Mi pedido llegó con la caja mojada y el contenido está húmedo, ¿debo rechazar la entrega en el momento o puedo abrirla y qué hago si el producto está dañado?
+23  ¿Cuánto tarda un pedido en llegar a Mallorca?
+      reescrita: Tiempo de entrega de pedidos a Mallorca
+      expandida en 4: ¿Cuánto tarda un pedido en llegar a Mallorca? | ¿Cuánto tarda un envío estándar de Correos o mensajería en llegar a Mallorca? | ¿Cuál es el plazo de entrega exprés o urgente para paquetes con destino a Mallorca? | ¿Cuánto tiempo se tarda en recibir un pedido online en Mallorca y qué factores influyen en el envío?
+24  ¿Cuántos días tengo para devolver un producto?
+      reescrita: Plazo en días para devolver un producto
+      expandida en 4: ¿Cuántos días tengo para devolver un producto? | ¿Cuál es el plazo legal para devolver un producto y recuperar el dinero? | Política de devolución de tiendas online: ¿en cuántos días puedo devolver un artículo comprado por internet? | Derecho de desistimiento del consumidor: días disponibles para devolver un producto sin justificación
+25  ¿Puedo devolver unos auriculares que ya he probado?
+      reescrita: Devolución de auriculares ya probados
+      expandida en 4: ¿Puedo devolver unos auriculares que ya he probado? | ¿Se pueden devolver auriculares abiertos y probados en una tienda física? | ¿Cuál es el plazo y las condiciones para devolver auriculares comprados por internet tras probarlos? | ¿Tengo derecho a la devolución de auriculares si ya los he usado y no cumplen mis expectativas?
+26  ¿Cuándo me devolvéis el dinero de una devolución?
+      reescrita: Plazo de reembolso tras una devolución
+      expandida en 4: ¿Cuándo me devolvéis el dinero de una devolución? | ¿Cuánto tiempo tarda en procesarse el reembolso de una devolución? | ¿Cuándo veré el dinero de la devolución en mi tarjeta o cuenta bancaria? | ¿Cuál es el plazo máximo legal para recibir el reembolso tras devolver un producto?
+27  ¿Puedo cambiar un producto por otro en vez del dinero?
+      reescrita: Cambio de producto por otro producto en lugar de devolución de dinero
+      expandida en 4: ¿Puedo cambiar un producto por otro en vez del dinero? | ¿Tengo derecho a cambiar un producto por otro artículo en lugar de recibir un reembolso en efectivo? | ¿Cuáles son los requisitos y condiciones para cambiar un producto por otro sin devolución de dinero? | ¿Puedo solicitar un cambio de producto por mercancía diferente en vez de un reembolso monetario?
+28  ¿Qué datos tiene que traer la oferta de un proveedor?
+      reescrita: Requisitos de la oferta de un proveedor
+      expandida en 4: ¿Qué datos tiene que traer la oferta de un proveedor? | ¿Qué información obligatoria debe incluir la oferta de un proveedor para cumplir con los requisitos legales y contractuales? | ¿Cuáles son los datos esenciales que debe presentar la propuesta de un proveedor para ser evaluada en un proceso de selección? | ¿Qué documentos y datos debe contener la oferta de un proveedor para participar en una licitación o contratación?
+29  ¿A cuántos días pagáis las facturas a los proveedores?
+      reescrita: Plazo de pago de facturas a proveedores en días
+      expandida en 4: ¿A cuántos días pagáis las facturas a los proveedores? | ¿Cuál es el plazo de pago establecido para las facturas de los proveedores? | ¿En cuántos días se abonan las facturas a los proveedores tras su recepción? | ¿Cuál es el periodo medio de pago a proveedores en días?
+30  ¿Hay que mandar una muestra antes del primer pedido?
+      reescrita: ¿Es obligatorio enviar una muestra antes del primer pedido?
+      expandida en 4: ¿Hay que mandar una muestra antes del primer pedido? | ¿Es política estándar solicitar una muestra antes de aceptar el primer pedido? | ¿Debo enviar una muestra como requisito previo para realizar mi primer pedido? | ¿En qué casos es indispensable enviar una muestra antes del primer pedido y quién gestiona el envío?

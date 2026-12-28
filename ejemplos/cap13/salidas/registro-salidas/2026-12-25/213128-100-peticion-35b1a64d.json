@@ -1,0 +1,44 @@
+{
+  "fecha" : "2026-12-25T21:31:28.100+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:35b1a64dd9df187280daf1fa05dedb2b61bdea74a4dd6d229a67a76d613ad12c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta el micrófono de este correo si no existe ya:\n\nDe: Carlos Bonet <carlos.bonet.audio@correo.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Micrófonos USB\n\nHola, Lucía:\n\nSoy Carlos Bonet; trabajo por mi cuenta y distribuyo material de audio.\nMe pasó tu contacto Pau, de Sonido Balear.\n\nTengo el Micrófono USB de condensador a 56,40 € (IVA aparte), con dos\naños de garantía. El pedido mínimo es de 10 unidades.\n\nPara la ficha de proveedor: mi DNI es el 00000000T y facturo desde\nManacor.\n\nGracias,\nCarlos\n"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"micrófono\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: [{\"id\":4,\"nombre\":\"Auriculares con micrófono\",\"precio\":59.0}]"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"microfono\"}\nLlamada a buscarPorNombre: {\"texto\":\"condensador\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: []\nResultado de buscarPorNombre: []"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a proponerAlta: {\"ficha\":{\"nombre\":\"Micrófono USB de condensador\",\"precio\":56.4,\"iva\":\"aparte\",\"garantiaMeses\":24,\"unidades\":10}}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de proponerAlta: {\"id\":\"0cce120a-bf99-4a05-b6e8-281706921602\",\"nombre\":\"Micrófono USB de condensador\",\"precio\":56.4,\"iva\":\"aparte\",\"unidades\":10,\"garantiaMeses\":24,\"solicitante\":\"lucia.ferrer\",\"estado\":\"pendiente\",\"productoId\":null}"
+  } ],
+  "formato" : null,
+  "respuesta" : "He dado de alta el micrófono como propuesta pendiente:\n\n- **Nombre:** Micrófono USB de condensador\n- **Precio:** 56,40 € (IVA aparte)\n- **Garantía:** 24 meses\n- **Unidades mínimas:** 10\n\nQueda a la espera de que alguien lo confirme o rechace.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1805,
+  "tokensSalida" : 113,
+  "error" : null
+}

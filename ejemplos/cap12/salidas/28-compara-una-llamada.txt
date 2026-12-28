@@ -1,0 +1,53 @@
+Fecha: 2026-12-25 21:00:33 +0100
+Orden: curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -d 'Compara el precio del teclado con el del monitor.'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18410/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 4,2 s
+Peticiones que vio registro.py: 3; al modelo de chat (POST /chat/completions), una por vuelta: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, parallel_tool_calls false, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 49 caracteres: «Compara el precio del teclado con el del monitor.»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 730 de entrada, 100 de salida (45 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 2
+    call-7531073f-8fc1-4e86-9757-c1f7bf363e62: buscarPorNombre {"texto":"teclado"}
+    call-bdd1e260-745b-4827-bd07-c90b7635ea59: buscarPorNombre {"texto":"monitor"}
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, parallel_tool_calls false, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 5
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 49 caracteres: «Compara el precio del teclado con el del monitor.»
+    assistant, 0 caracteres: «»
+      llamada call-7531073f-8fc1-4e86-9757-c1f7bf363e62: buscarPorNombre {"texto":"teclado"}
+      llamada call-bdd1e260-745b-4827-bd07-c90b7635ea59: buscarPorNombre {"texto":"monitor"}
+    tool, 52 caracteres, resultado de call-7531073f-8fc1-4e86-9757-c1f7bf363e62: «[{"id":1,"nombre":"Teclado mecánico","precio":89.9}]»
+    tool, 56 caracteres, resultado de call-bdd1e260-745b-4827-bd07-c90b7635ea59: «[{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0}]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 896 de entrada, 138 de salida (84 de razonamiento); coste: 0
+  Contenido de la respuesta: El teclado mecánico cuesta 89,90 € y el monitor de 27 pulgadas cuesta 249,00 €. El monitor es 159,10 € más caro que el teclado.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "El teclado mecánico cuesta 89,90 € y el monitor de 27 pulgadas cuesta 249,00 €. El monitor es 159,10 € más caro que el teclado.",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "teclado"
+      }
+    },
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "monitor"
+      }
+    }
+  ]
+}

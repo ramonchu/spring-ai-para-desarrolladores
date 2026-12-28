@@ -1,0 +1,16 @@
+Fecha: 2026-12-27 08:44:07 +0100
+Orden: ./mvnw -B --no-transfer-progress test-compile > ../boot3.log
+  grep -E '^\[ERROR\] /|symbol:|BUILD' ../boot3.log | head -12
+
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[7,63] package org.springframework.boot.test.autoconfigure.web.servlet does not exist
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[9,50] package org.springframework.boot.test.mock.mockito does not exist
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[10,48] package org.springframework.boot.test.web.client does not exist
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[14,2] cannot find symbol
+  symbol: class AutoConfigureMockMvc
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[24,5] cannot find symbol
+  symbol:   class TestRestTemplate
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[20,6] cannot find symbol
+  symbol:   class MockBean
+[ERROR] BUILD FAILURE
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[7,63] package org.springframework.boot.test.autoconfigure.web.servlet does not exist
+[ERROR] …/pruebas/src/test/java/com/ejemplo/catalogo/ProductoBoot3Test.java:[9,50] package org.springframework.boot.test.mock.mockito does not exist

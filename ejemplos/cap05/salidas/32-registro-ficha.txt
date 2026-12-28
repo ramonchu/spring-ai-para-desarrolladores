@@ -1,0 +1,80 @@
+Fecha: 2026-12-24 12:33:37 +0100
+Orden: curl -s localhost:8081/asistente/fichas -H 'Content-Type: text/plain' --data-binary @../../documentos/correos/01-webcam.txt | jq
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18568/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); con RegistroSalidasAdvisor
+Respuesta de catalogo: HTTP 200, en 37,1 s
+Peticiones que vio registro.py: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 36,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Extraes la ficha de producto del correo de un distribuidor:
+      - nombre: el del producto, tal como lo escribe el correo;
+      - precio: el número que da el correo, sin moneda;
+      - iva: incluido si el precio lo lleva, aparte si no;
+      - unidades: las que tiene en almacén;
+      - garantiaMeses: la garantía, en meses.
+      Si el correo no dice un dato, ese campo va a null: no lo inventes.
+    user: De: Jorge Pons <jorge.pons@llevant-distribuciones.example>
+      Para: Lucía Ferrer <compras@tienda.example>
+      Asunto: Oferta webcam
+      
+      Hola, Lucía:
+      
+      Como hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.
+      El precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en
+      almacén para envío inmediato. La garantía es de dos años.
+      
+      Si te encaja, me dices y os la reservo.
+      
+      Un saludo,
+      Jorge Pons
+      Distribuciones Llevant
+      
+      Your response should be in JSON format.
+      Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+      Do not include markdown code blocks in your response.
+      Remove the ```json markdown from the output.
+      Here is the JSON Schema instance your output must adhere to:
+      ```{
+        "$schema" : "https://json-schema.org/draft/2020-12/schema",
+        "type" : "object",
+        "properties" : {
+          "garantiaMeses" : {
+            "type" : [ "integer", "null" ],
+            "format" : "int32"
+          },
+          "iva" : {
+            "anyOf" : [ {
+              "type" : "null"
+            }, {
+              "type" : "string",
+              "enum" : [ "incluido", "aparte" ]
+            } ]
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "precio" : {
+            "type" : [ "number", "null" ],
+            "format" : "double"
+          },
+          "unidades" : {
+            "type" : [ "integer", "null" ],
+            "format" : "int32"
+          }
+        },
+        "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+        "additionalProperties" : false
+      }```
+  finish_reason: stop; tokens: 558 de entrada, 458 de salida (417 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Webcam Full HD 1080p","precio":45,"iva":"aparte","unidades":60,"garantiaMeses":24}
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+{
+  "nombre": "Webcam Full HD 1080p",
+  "precio": 45.0,
+  "iva": "aparte",
+  "unidades": 60,
+  "garantiaMeses": 24
+}

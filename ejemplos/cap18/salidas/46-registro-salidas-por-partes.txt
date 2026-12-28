@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 04:57:05 +0100
+Orden: de los ficheros de salidas/ del proyecto con la fecha de modificación desde el inicio del paso, cuántos hay de cada etiqueta (la parte del nombre entre la hora y el hash), con python3
+Código de salida: 0
+
+   1 conversacion
+   2 reescritura

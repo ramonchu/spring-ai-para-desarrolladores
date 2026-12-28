@@ -1,0 +1,23 @@
+Fecha: 2026-12-24 21:27:57 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=¿Qué dice el manual del teclado sobre el KM-87?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18375/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 8,9 s
+Peticiones que vio registro.py: 3
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,6 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Qué dice el manual del teclado sobre el KM-87?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 15; coste: 1.5E-7
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 7,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 2457 caracteres: «Context information is below.»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 703 de entrada, 569 de salida (430 de razonamiento); coste: 0
+  Contenido de la respuesta: El KM-87 es un teclado mecánico de 87 teclas sin bloque numérico, con interruptores lineales de 45 gramos y 4 mm de recorrido, garantizados para 50 millones de pulsaciones. Se conecta solo por cable USB-C desenchufable, sin Bluetooth, y tiene retroiluminación blanca con cinco niveles de brillo. Sus teclas son de PBT con caracteres grabados que no se borran. No necesita controladores y usa distribución española ISO con Ñ. Si deja de escribir aunque se encienda la luz, se restaura de fábrica manteniendo Fn y Esc durante cinco segundos.
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+El KM-87 es un teclado mecánico de 87 teclas sin bloque numérico, con interruptores lineales de 45 gramos y 4 mm de recorrido, garantizados para 50 millones de pulsaciones. Se conecta solo por cable USB-C desenchufable, sin Bluetooth, y tiene retroiluminación blanca con cinco niveles de brillo. Sus teclas son de PBT con caracteres grabados que no se borran. No necesita controladores y usa distribución española ISO con Ñ. Si deja de escribir aunque se encienda la luz, se restaura de fábrica manteniendo Fn y Esc durante cinco segundos.

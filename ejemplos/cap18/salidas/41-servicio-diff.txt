@@ -1,0 +1,26 @@
+Fecha: 2026-12-27 04:56:33 +0100
+Orden: diff <ConversacionService.java del 17> src/main/java/com/ejemplo/catalogo/asistente/ConversacionService.java
+Código de salida: 1
+
+22a23,24
+> import reactor.core.publisher.Flux;
+> 
+78a81,98
+>     }
+> 
+>     /**
+>      * La misma conversación y la misma recuperación, con la respuesta por
+>      * partes: cada elemento del flujo es el texto de una parte, según la
+>      * devuelve el proveedor. Sin entity(): no hay respuesta entera que
+>      * convertir ni citas que comprobar hasta que llega la última parte.
+>      */
+>     public Flux<String> responderPorPartes(String conversacion,
+>             String mensaje) {
+>         return chatClient.prompt()
+>             .user(mensaje)
+>             .options(ChatOptions.builder().maxTokens(4000))
+>             .advisors(SessionAdvisors.session(conversacion))
+>             .advisors(a -> a.param(RegistroSalidasAdvisor.ETIQUETA,
+>                 "por-partes"))
+>             .stream()
+>             .content();

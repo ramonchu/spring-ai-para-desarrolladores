@@ -1,0 +1,33 @@
+Fecha: 2026-12-27 04:09:58 +0100
+Orden: jq '.fichas[0], .preguntas[0], .herramientas[0]' ../../documentos/casos.json
+Código de salida: 0
+
+{
+  "id": "ficha-01",
+  "correo": "01-webcam.txt",
+  "esperada": {
+    "nombre": "Webcam Full HD 1080p",
+    "precio": 45.0,
+    "iva": "aparte",
+    "unidades": 60,
+    "garantiaMeses": 24
+  }
+}
+{
+  "id": "pregunta-01",
+  "pregunta": "¿El teclado KM-87 funciona por Bluetooth?",
+  "documento": "manuales/1-teclado.md",
+  "seccion": "Especificaciones",
+  "frase": "no tiene Bluetooth ni receptor inalámbrico"
+}
+{
+  "id": "herramienta-01",
+  "peticion": "¿Cuánto cuesta el teclado?",
+  "herramienta": "buscarPorNombre",
+  "argumentos": {
+    "texto": [
+      "teclado",
+      "teclado mecánico"
+    ]
+  }
+}

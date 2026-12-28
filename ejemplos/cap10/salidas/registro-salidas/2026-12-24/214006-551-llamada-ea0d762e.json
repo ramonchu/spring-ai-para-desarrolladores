@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:40:06.551+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:ea0d762ecd3be8ba2cbb4fe4434cfb27e458e72f284e785fb0a0850ec2db98c8",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Hay que mandar una muestra antes del primer pedido?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "muestra obligatoria antes del primer pedido",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 427,
+  "error" : null
+}

@@ -1,0 +1,90 @@
+Recorte de 23-dimensiones.txt: el registro de Spring Boot sin la
+fecha, el proceso ni el hilo de cada línea, sin el dibujo de arranque,
+sin las líneas de Maven (salvo BUILD FAILURE), sin las de la pila de
+llamadas que empiezan por «at » y sin los pasos de la construcción de
+la imagen (las líneas que empiezan por #), cortadas a 240 caracteres.
+
+INFO c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 71938 (…/catalogo/target/classes started by … in …/catalogo)
+INFO c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/catalogo/compose-desarrollo.yaml
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Starting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Started 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Waiting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Healthy 
+INFO .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+INFO .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 1 JDBC repository interface.
+INFO o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+INFO o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+INFO o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+INFO b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 664 ms
+INFO org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:33384/catalogo?ApplicationName=catalogo (PostgreSQL 18.7)
+INFO o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.016s)
+INFO o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+INFO o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+INFO com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+INFO com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6cee903a
+INFO com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+DEBUG .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+INFO o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+INFO o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+INFO o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+INFO o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+INFO o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+ERROR o.s.a.v.p.PgVectorSchemaValidator        : Error while validating table schema: Actual vector dimensions is 1024, required vector dimensions is 1536
+ERROR o.s.a.v.p.PgVectorSchemaValidator        : Failed to operate with the specified table in the database. To resolve this issue, please ensure the following steps are completed:
+1. Ensure the necessary PostgreSQL extensions are enabled. Run the following SQL commands:
+   CREATE EXTENSION IF NOT EXISTS vector;
+   CREATE EXTENSION IF NOT EXISTS hstore;
+   CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+2. Verify that the table exists with the appropriate structure. If it does not exist, create it using a SQL command similar to the following, replacing 'embedding_dimensions' with the appropriate size based on your vector embeddings:
+   CREATE TABLE IF NOT EXISTS public.vector_store (
+       id uuid DEFAULT uuid_generate_v4() PRIMARY KEY,
+       content text,
+       metadata json,
+       embedding vector(embedding_dimensions)  // Replace 'embedding_dimensions' with your specific value
+   );
+3. Create an appropriate index for the vector embedding to optimize performance. Adjust the index type and options based on your usage. Example SQL for creating an index:
+   CREATE INDEX ON vector_store USING HNSW (embedding vector_cosine_ops);
+Please adjust these commands based on your specific configuration and the capabilities of your vector database system.
+WARN ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'vectorStore' defined i
+INFO com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+INFO com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+INFO o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+INFO .s.b.a.l.ConditionEvaluationReportLogger : 
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+ERROR o.s.boot.SpringApplication               : Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'vectorStore' defined in class path resource [org/springframework/ai/vectorstore/pgvector/autoconfigure/PgVectorStoreAutoConfiguration.class]: java.lang.
+Caused by: java.lang.IllegalStateException: java.lang.IllegalStateException: Actual vector dimensions is 1024, required vector dimensions is 1536
+Caused by: java.lang.IllegalStateException: Actual vector dimensions is 1024, required vector dimensions is 1536
+[ERROR] BUILD FAILURE

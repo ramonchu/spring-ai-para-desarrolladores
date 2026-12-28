@@ -1,0 +1,103 @@
+Fecha: 2026-12-25 21:32:14 +0100
+Orden: { echo 'Da de alta el altavoz de este correo si no existe ya:'; echo; cat ../../documentos/correos/05-altavoz.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18303/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 16,1 s
+Peticiones que vio registro.py: 4; al modelo de chat (POST /chat/completions), una por vuelta: 4
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 450 caracteres: «Da de alta el altavoz de este correo si no existe ya:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1155 de entrada, 135 de salida (97 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-3e60042a-6b25-4b67-873c-41c6e2399b71: buscarPorNombre {"texto":"Altavoz Bluetooth portátil resistente al agua"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 450 caracteres: «Da de alta el altavoz de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-3e60042a-6b25-4b67-873c-41c6e2399b71: buscarPorNombre {"texto":"Altavoz Bluetooth portátil resistente al agua"}
+    tool, 2 caracteres, resultado de call-3e60042a-6b25-4b67-873c-41c6e2399b71: «[]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1307 de entrada, 47 de salida (16 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-c1dacf98-127c-4476-b5a8-1b5766927882: buscarPorNombre {"texto":"Altavoz Bluetooth"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 6
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 450 caracteres: «Da de alta el altavoz de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-3e60042a-6b25-4b67-873c-41c6e2399b71: buscarPorNombre {"texto":"Altavoz Bluetooth portátil resistente al agua"}
+    tool, 2 caracteres, resultado de call-3e60042a-6b25-4b67-873c-41c6e2399b71: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-c1dacf98-127c-4476-b5a8-1b5766927882: buscarPorNombre {"texto":"Altavoz Bluetooth"}
+    tool, 2 caracteres, resultado de call-c1dacf98-127c-4476-b5a8-1b5766927882: «[]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1371 de entrada, 300 de salida (229 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-3a3f0aba-eb86-41e2-9123-3d855d0b6f03: proponerAlta {"ficha":{"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"unidades":200,"garantiaMeses":null,"iva":null}}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 8
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 450 caracteres: «Da de alta el altavoz de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-3e60042a-6b25-4b67-873c-41c6e2399b71: buscarPorNombre {"texto":"Altavoz Bluetooth portátil resistente al agua"}
+    tool, 2 caracteres, resultado de call-3e60042a-6b25-4b67-873c-41c6e2399b71: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-c1dacf98-127c-4476-b5a8-1b5766927882: buscarPorNombre {"texto":"Altavoz Bluetooth"}
+    tool, 2 caracteres, resultado de call-c1dacf98-127c-4476-b5a8-1b5766927882: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-3a3f0aba-eb86-41e2-9123-3d855d0b6f03: proponerAlta {"ficha":{"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"unidades":200,"garantiaMeses":null,"iva":null}}
+    tool, 58 caracteres, resultado de call-3a3f0aba-eb86-41e2-9123-3d855d0b6f03: «La ficha no tiene precio: sin precio no se propone el alta»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1702 de entrada, 103 de salida (69 de razonamiento); coste: 0
+  Contenido de la respuesta: No encontré ese altavoz en el catálogo, pero para darlo de alta necesito un precio. ¿Cuánto cuesta la unidad?
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "No encontré ese altavoz en el catálogo, pero para darlo de alta necesito un precio. ¿Cuánto cuesta la unidad?",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "Altavoz Bluetooth portátil resistente al agua"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "Altavoz Bluetooth"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "proponerAlta",
+      "argumentos": {
+        "ficha": {
+          "nombre": "Altavoz Bluetooth portátil resistente al agua",
+          "precio": null,
+          "unidades": 200,
+          "garantiaMeses": null,
+          "iva": null
+        }
+      },
+      "resultado": "La ficha no tiene precio: sin precio no se propone el alta"
+    }
+  ]
+}

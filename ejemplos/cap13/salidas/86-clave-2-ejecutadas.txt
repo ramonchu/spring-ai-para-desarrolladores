@@ -1,0 +1,9 @@
+Fecha: 2026-12-25 21:33:49 +0100
+Del registro de catalogo durante 85-clave-2.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-3] Herramienta buscarPorNombre, texto «lámpara»
+INFO [nio-8090-exec-3] Herramienta buscarPorNombre, texto «LED de escritorio»
+INFO [nio-8090-exec-3] Herramienta proponerAlta, FichaProducto[nombre=Lámpara LED de escritorio con regulador, precio=18.0, iva=aparte, unidades=30, garantiaMeses=24]

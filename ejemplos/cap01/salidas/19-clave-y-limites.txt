@@ -1,0 +1,11 @@
+Fecha: 2026-12-24 10:06:29 +0100
+Orden: curl -s https://openrouter.ai/api/v1/key -H "Authorization: Bearer $OPENROUTER_API_KEY" | jq '.data | {is_free_tier, free_model_daily_requests}'
+
+{
+  "is_free_tier": false,
+  "free_model_daily_requests": {
+    "used": 17,
+    "limit": 1000,
+    "remaining": 983
+  }
+}

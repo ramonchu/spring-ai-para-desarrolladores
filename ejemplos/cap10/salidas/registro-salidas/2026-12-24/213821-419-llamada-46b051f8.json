@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:38:21.419+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:46b051f8c406e5f2e036fc7009922eb1a78cdc0dad6255cb739937851f498f15",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuánto tarda la reparación de un producto en garantía?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Tiempo de reparación de producto en garantía",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 70,
+  "tokensSalida" : 354,
+  "error" : null
+}

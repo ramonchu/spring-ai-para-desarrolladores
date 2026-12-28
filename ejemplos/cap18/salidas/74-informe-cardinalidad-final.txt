@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 04:59:23 +0100
+Fichero: target/cap18/cardinalidad.txt, el que escribe Cap18Test en
+68-cap18.txt, copiado a informes/cardinalidad-final.txt
+
+Tras 10 preguntas, las etiquetas con más valores:
+  spring.ai.advisor · spring.ai.advisor.name: 11 valores
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+Tras 20 preguntas, las etiquetas con más valores:
+  spring.ai.advisor · spring.ai.advisor.name: 11 valores
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+Tras 30 preguntas, las etiquetas con más valores:
+  spring.ai.advisor · spring.ai.advisor.name: 11 valores
+  jvm.memory.committed · id: 8 valores
+  jvm.memory.max · id: 8 valores
+Etiquetas con el texto de una pregunta: ninguna

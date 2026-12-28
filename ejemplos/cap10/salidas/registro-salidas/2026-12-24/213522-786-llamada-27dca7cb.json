@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:35:22.786+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:27dca7cbb5798dc002bfe54def8409463a82786263ff0280816f7908292c4238",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Puedo colgar el monitor en la pared?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Colgar monitor en pared",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 537,
+  "error" : null
+}

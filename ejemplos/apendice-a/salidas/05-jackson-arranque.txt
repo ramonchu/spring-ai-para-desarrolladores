@@ -1,0 +1,14 @@
+Fecha: 2026-12-27 08:43:44 +0100
+Orden: sed -n '/APPLICATION FAILED/,/in your configuration/p' ../jackson.log
+
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 1 of constructor in com.ejemplo.catalogo.ExportadorProductos required a bean of type 'com.fasterxml.jackson.databind.ObjectMapper' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.fasterxml.jackson.databind.ObjectMapper' in your configuration.

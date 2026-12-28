@@ -1,0 +1,9 @@
+Recorte de 42-buscar-topk.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«algo para escribir»
+  topK 2, umbral de similitud 0,00: la búsqueda devuelve 2
+  #  texto                      producto_id    precio  distancia  similitud
+  1  Teclado mecánico                     1   89,90 €     0,1691     0,8309
+  2  Auriculares con micrófono            4   59,00 €     0,1815     0,8185

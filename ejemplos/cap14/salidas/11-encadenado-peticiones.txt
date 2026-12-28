@@ -1,0 +1,31 @@
+Fecha: 2026-12-25 23:00:08 +0100
+De salidas/registro.jsonl, lo que vio registro.py durante 09-encadenado.txt.
+
+Peticiones al modelo de chat: 2; de la primera a la última respuesta: 11,9 s
+A la vez, como mucho: 1; en el minuto más cargado empezaron 2
+  +   0,0 s    7,4 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   7,7 s    4,2 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 7,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 974 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 349 de entrada, 436 de salida (427 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1444 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 558 de entrada, 254 de salida (204 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre": "Webcam Full HD 1080p", "precio": 45, "iva": "aparte", "unidades": 60, "garantiaMeses": 24}
+  Llamadas pedidas en la respuesta: 0

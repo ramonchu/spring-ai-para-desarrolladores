@@ -1,0 +1,15 @@
+Fecha: 2026-12-25 21:31:07 +0100
+Orden: curl -s -X POST localhost:8090/asistente/confirmaciones/88a07d42-5355-458a-b3fc-786ecf689cbd -H 'Content-Type: application/json' -d '{"decision": "rechazar"}'
+Respuesta de catalogo: HTTP 200
+
+{
+  "id": "88a07d42-5355-458a-b3fc-786ecf689cbd",
+  "nombre": "Hub USB-C de 7 puertos",
+  "precio": 27.3,
+  "iva": "aparte",
+  "unidades": 80,
+  "garantiaMeses": 12,
+  "solicitante": null,
+  "estado": "rechazada",
+  "productoId": null
+}

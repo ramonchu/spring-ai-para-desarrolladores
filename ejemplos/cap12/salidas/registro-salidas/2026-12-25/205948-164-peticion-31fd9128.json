@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T20:59:48.164+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:31fd9128dfded9218bd5bd42e7a288fb4da7edd3df96e0ec5d891ea241477063",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto cuesta el teclado?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : ""
+  }, {
+    "tipo" : "tool",
+    "texto" : ""
+  } ],
+  "formato" : null,
+  "respuesta" : "El teclado mecánico cuesta 89,90 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 860,
+  "tokensSalida" : 55,
+  "error" : null
+}

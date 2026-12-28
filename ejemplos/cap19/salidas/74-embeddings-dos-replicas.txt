@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:25:17 +0100
+Orden: de salidas/registro.jsonl, desde la línea 8, las peticiones a /embeddings: cuándo llegó cada una a registro.py (inicio, hora de tu máquina) y cuánto tardó
+Código de salida: 0
+
+2026-12-27 05:25:07.362  HTTP 200 en 3416 ms, 33 textos
+2026-12-27 05:25:11.133  HTTP 200 en 2190 ms, 33 textos

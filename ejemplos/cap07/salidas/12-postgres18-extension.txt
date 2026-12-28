@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 21:18:23 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "CREATE EXTENSION vector"
+Código de salida: 1
+
+ERROR:  extension "vector" is not available
+HINT:  The extension must first be installed on the system where PostgreSQL is running.

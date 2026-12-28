@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:25:56 +0100
+Orden: kind load docker-image catalogo:0.5 --name catalogo-cap19
+Código de salida: 0
+Duración (date +%s, antes y después): 12 s
+
+Image: "catalogo:0.5" with ID "sha256:15faa84e8028e2271824965f0770571a7b36baefe7db6530b381bb3c7ce374f2" not yet present on node "catalogo-cap19-control-plane", loading...

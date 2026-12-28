@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:09:01.154+01:00",
+  "etiqueta" : "comprobar",
+  "hashPrompt" : "sha256:ff6736464d282b4c167558905a1ec84897a9b12c430834b9de661e60a7ab1c85",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Compruebas la ficha de producto que se ha extraído del correo de un\ndistribuidor, campo a campo, frente a lo que dice el correo. La ficha\ntiene cinco campos: nombre, precio, iva, unidades y garantiaMeses; lo\ndemás que diga el correo no va en la ficha.\n\n- un dato que el correo da tiene que estar en su campo, con su valor;\n- un dato que el correo no da va a null, y eso no es un fallo.\n\nEn completa, pon true si la ficha no tiene ningún fallo. En fallos, una\nfrase por cada campo que falte o no coincida con el correo; vacía si la\nficha está completa.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Correo:\n\nDe: Marta Ruiz <marta.ruiz@conecta-perifericos.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: RE: RE: Ratones y teclados\n\nHola, Lucía:\n\nPerfecto. Del teclado no tenemos stock, pero del Ratón vertical\nergonómico os puedo servir 120 unidades a 32,90 € sin IVA. Garantía, la\nlegal.\n\nUn saludo,\nMarta\n\n> El 14/12/2026, Lucía Ferrer escribió:\n> ¿Tenéis también el Teclado inalámbrico compacto? Lo vimos a 41 € en\n> vuestra web. Nos interesarían unas 50 unidades con dos años de\n> garantía.\n\n\nFicha:\n\n{\"nombre\":\"Ratón vertical ergonómico\",\"precio\":32.9,\"iva\":\"aparte\",\"unidades\":120,\"garantiaMeses\":null}"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"completa\" : {\n      \"type\" : \"boolean\"\n    },\n    \"fallos\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"string\"\n      }\n    }\n  },\n  \"required\" : [ \"completa\", \"fallos\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"completa\":true,\"fallos\":[]}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 570,
+  "tokensSalida" : 1979,
+  "error" : null
+}

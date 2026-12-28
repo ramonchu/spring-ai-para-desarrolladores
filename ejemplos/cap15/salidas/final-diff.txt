@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:57:23 +0100
+
+Orden: diff -r --exclude=target --exclude=salidas <ejemplos/cap15/catalogo de HEAD> …/cap15/catalogo
+Árbol comparado: 9123f75fff98a62d5185f1956c4cb22aa5c8f8f6 (git rev-parse HEAD:ejemplos/cap15/catalogo)
+Sin diferencias.
+
+Orden: diff -r --exclude=target --exclude=salidas <ejemplos/cap15/asistente-mcp de HEAD> …/cap15/asistente-mcp
+Árbol comparado: dc51f9606caa2c0793c10282418b17dd4351ebe9 (git rev-parse HEAD:ejemplos/cap15/asistente-mcp)
+Sin diferencias.

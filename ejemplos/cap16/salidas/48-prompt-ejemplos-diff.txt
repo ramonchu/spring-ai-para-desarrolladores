@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 04:37:25 +0100
+Orden: diff <prompts/extraer-ficha.st del 15> src/main/resources/prompts/extraer-ficha.st
+Código de salida: 1
+
+7a8,14
+> 
+> Dos ejemplos, de correos que no son los que vas a leer:
+> - «Os ofrezco la Alfombrilla XL a 9,90 € más IVA; me quedan 40 y la
+>   garantía es de un año» da nombre Alfombrilla XL, precio 9.9, iva
+>   aparte, unidades 40 y garantiaMeses 12.
+> - «Tenemos el Soporte de portátil plegable; el precio, a consultar» da
+>   nombre Soporte de portátil plegable y los otros cuatro campos a null.

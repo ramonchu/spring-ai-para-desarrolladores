@@ -1,0 +1,14 @@
+Recorte de 19-sin-clave-registro.txt: la excepción y su pila de llamadas hasta catalogo.
+
+com.openai.errors.UnauthorizedException: 401: Missing Authentication header
+	at com.openai.errors.UnauthorizedException$Builder.build(UnauthorizedException.kt:96) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.core.handlers.ErrorHandler$errorHandler$1.handle(ErrorHandler.kt:56) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.core.handlers.ErrorHandler$errorHandler$1.handle(ErrorHandler.kt:44) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.services.blocking.chat.ChatCompletionServiceImpl$WithRawResponseImpl.create(ChatCompletionServiceImpl.kt:141) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at org.springframework.ai.openai.OpenAiChatModel.lambda$internalCall$1(OpenAiChatModel.java:296) ~[spring-ai-openai-2.1.1.jar:2.1.1]
+	at io.micrometer.observation.Observation.observe(Observation.java:635) ~[micrometer-observation-1.18.1.jar:1.18.1]
+	at org.springframework.ai.openai.OpenAiChatModel.internalCall(OpenAiChatModel.java:289) ~[spring-ai-openai-2.1.1.jar:2.1.1]
+	at org.springframework.ai.openai.OpenAiChatModel.call(OpenAiChatModel.java:262) ~[spring-ai-openai-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.model.ChatModel.call(ChatModel.java:34) ~[spring-ai-model-2.1.1.jar:2.1.1]
+	at com.ejemplo.catalogo.asistente.PreguntaController.preguntar(PreguntaController.java:19) ~[classes/:na]
+	…

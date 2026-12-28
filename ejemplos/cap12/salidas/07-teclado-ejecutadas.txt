@@ -1,0 +1,6 @@
+Fecha: 2026-12-25 20:59:49 +0100
+Del registro de catalogo durante 06-teclado.txt, las líneas de
+HerramientasCatalogo (grep HerramientasCatalogo), con el hilo entre
+corchetes y sin la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-1] Herramienta buscarPorNombre, texto «teclado»

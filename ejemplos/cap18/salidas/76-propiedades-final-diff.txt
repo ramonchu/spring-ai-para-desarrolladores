@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 04:59:23 +0100
+Orden: diff <application.properties de «Qué mide Spring AI»> src/main/resources/application.properties
+Código de salida: 1
+
+42a43,44
+> # El modelo que reparte las peticiones en tareas; vacío, el de chat.
+> asistente.enrutado.modelo=${MODELO_ENRUTADO:}

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:37:29.955+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:27d10924385f43af94940e4e3e96ba142bff892d0440176915f803eee800e620",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuánto pesan los auriculares?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Peso de los auriculares",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 65,
+  "tokensSalida" : 425,
+  "error" : null
+}

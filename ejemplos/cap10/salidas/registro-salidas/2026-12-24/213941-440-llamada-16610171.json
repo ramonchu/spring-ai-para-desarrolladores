@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:41.440+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:16610171275413e89c8c1fbec709b6246f8f2435dd8320e047bd8d56d0a373bd",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Qué datos tiene que traer la oferta de un proveedor?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Datos requeridos en la oferta de un proveedor",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 68,
+  "tokensSalida" : 424,
+  "error" : null
+}

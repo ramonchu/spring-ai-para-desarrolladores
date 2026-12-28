@@ -1,0 +1,17 @@
+Fecha: 2026-12-24 21:26:29 +0100
+Orden: curl -s -G localhost:8090/asistente/pregunta --data-urlencode 'texto=¿Qué dice el manual del teclado sobre el KM-87?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18375/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 3,8 s
+Peticiones que vio registro.py: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 47 caracteres: «¿Qué dice el manual del teclado sobre el KM-87?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 61 de entrada, 173 de salida (133 de razonamiento); coste: 0
+  Contenido de la respuesta: No tengo acceso al manual del teclado KM-87. Si me dices qué necesitas (instalación, funciones o solución de problemas), puedo ayudarte con información general.
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+No tengo acceso al manual del teclado KM-87. Si me dices qué necesitas (instalación, funciones o solución de problemas), puedo ayudarte con información general.

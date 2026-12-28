@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:08:21.486+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:83c2d8234df0db57c53977be0efadf88736a051d5affeee81282a00bbc890ccd",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/devoluciones.md\nSección: Plazo para devolver\n\n# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en los 30 días naturales siguientes a\nla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\nalbarán de entrega.\n\nFuente: politicas/devoluciones.md\nSección: Reembolso\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n50 €, el reembolso no descuenta el envío de ida.\n\nFuente: politicas/devoluciones.md\nSección: Cómo devolver\n\n# Devoluciones\n\n## Cómo devolver\n\nPide la devolución en devoluciones@tienda.example con el número de pedido\ny los productos que devuelves. Te mandamos una etiqueta de envío para\npegarla en la caja y la dirección del punto de recogida más cercano.\n\nSi devuelves por un fallo o porque te enviamos otro producto, la\ndevolución es gratis. Si devuelves porque has cambiado de opinión, se\ndescuentan 4,90 € del reembolso por el envío de vuelta.\n\nFuente: politicas/devoluciones.md\nSección: Estado del producto\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus accesorios, sus manuales y\nsu caja original, y sin señales de uso más allá de haberlo probado. Un\nteclado con las teclas cambiadas o un monitor con el pie montado de otra\nforma se aceptan si se devuelven como venían.\n\nLos auriculares solo se aceptan si el precinto de higiene de las\nalmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Qué tengo que hacer para devolver un producto?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 873,
+  "tokensSalida" : 968,
+  "error" : null
+}

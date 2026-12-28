@@ -1,0 +1,47 @@
+Fecha: 2026-12-27 05:25:00 +0100
+Orden: docker compose logs --no-log-prefix catalogo
+Código de salida: 0
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-27T04:24:54.699Z  INFO 1 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/catalogo-0.0.1-SNAPSHOT.jar started by app in /app)
+2026-12-27T04:24:54.701Z  INFO 1 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : The following 1 profile is active: "despliegue"
+2026-12-27T04:24:55.359Z  INFO 1 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-27T04:24:55.425Z  INFO 1 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 1 JDBC repository interface.
+2026-12-27T04:24:55.993Z  INFO 1 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-27T04:24:56.001Z  INFO 1 --- [catalogo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-27T04:24:56.001Z  INFO 1 --- [catalogo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-27T04:24:56.025Z  INFO 1 --- [catalogo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1287 ms
+2026-12-27T04:24:56.240Z  INFO 1 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-27T04:24:56.341Z  INFO 1 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6acb45c1
+2026-12-27T04:24:56.342Z  INFO 1 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-27T04:24:56.354Z  INFO 1 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://db:5432/catalogo (PostgreSQL 18.7)
+2026-12-27T04:24:56.394Z  INFO 1 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.014s)
+2026-12-27T04:24:56.414Z  INFO 1 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 8
+2026-12-27T04:24:56.417Z  INFO 1 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-27T04:24:57.158Z  INFO 1 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-27T04:24:57.159Z  INFO 1 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:24:57.159Z  INFO 1 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-27T04:24:57.164Z  INFO 1 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:24:57.169Z  INFO 1 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-27T04:24:57.593Z  INFO 1 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern tools: 4
+2026-12-27T04:24:57.622Z  WARN 1 --- [catalogo] [           main] .a.m.a.p.r.SyncModernMcpResourceProvider : No resource methods found in the provided resource objects: [com.ejemplo.catalogo.asistente.ManualesCatalogo@36145b27]
+2026-12-27T04:24:57.660Z  INFO 1 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern resources: 0, resource templates: 1
+2026-12-27T04:24:57.665Z  WARN 1 --- [catalogo] [           main] .s.a.m.a.p.p.SyncModernMcpPromptProvider : No prompt methods found in the provided prompt objects: []
+2026-12-27T04:24:57.665Z  INFO 1 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern prompts: 0
+2026-12-27T04:24:57.674Z  WARN 1 --- [catalogo] [           main] i.m.modern.server.HmacRequestStateCodec  : HmacRequestStateCodec: no key configured, generated a random per-process key. State sealed by this instance cannot be opened by another instance; configure a shared key for multi-instance deployments.
+2026-12-27T04:24:57.926Z  INFO 1 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-27T04:24:57.981Z  INFO 1 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-27T04:24:57.993Z  INFO 1 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 3.55 seconds (process running for 3.777)
+2026-12-27T04:24:58.230Z  INFO 1 --- [catalogo] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27T04:24:58.230Z  INFO 1 --- [catalogo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27T04:24:58.231Z  INFO 1 --- [catalogo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-27T04:25:00.262Z  INFO 1 --- [catalogo] [           main] c.e.c.asistente.IngestaAlArrancar        : Ingesta al arrancar: 9 documentos, 33 fragmentos

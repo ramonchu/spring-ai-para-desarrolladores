@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:19:13.319+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:b7c8ff1f2868b52731062065934e27a1cb011f64607a5f7c90538c90139b98a1",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/alta-proveedores.md\nSección: Muestra antes del primer pedido\n\n# Alta de proveedores\n\n## Muestra antes del primer pedido\n\nAntes del primer pedido pedimos una unidad de muestra de cada producto.\nLa probamos durante al menos una semana con el uso que le daría un\ncliente: un teclado se usa para escribir a diario y unos auriculares, en\nvideollamadas.\n\nSi la muestra no pasa la prueba, el producto no se da de alta y se le\nexplica al proveedor por qué. La muestra no se devuelve, salvo que el\nproveedor lo pida y pague el envío.\n\nFuente: politicas/alta-proveedores.md\nSección: Condiciones que pedimos\n\n# Alta de proveedores\n\n## Condiciones que pedimos\n\nLa garantía mínima es de 24 meses, la misma que exige la política de\ngarantía. El proveedor tiene que aceptar las devoluciones de producto\ndefectuoso durante toda la garantía, con los portes a su cargo.\n\nPagamos las facturas a 60 días desde la fecha de recepción de la\nmercancía, por transferencia. No trabajamos con pagos por adelantado\nsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n2.000 €.\n\nFuente: politicas/envios.md\nSección: Paquetes dañados\n\n# Envíos\n\n## Paquetes dañados\n\nAntes de firmar la entrega, mira el estado de la caja. Si está abollada,\nmojada o abierta, firma indicando «caja dañada» o rechaza el paquete.\n\nSi el daño aparece al abrirlo, avísanos en las 48 horas siguientes a la\nentrega con fotos de la caja y del producto. Pasado ese plazo lo\ntratamos como una devolución o como una garantía, no como un daño del\ntransporte.\n\nFuente: politicas/devoluciones.md\nSección: Reembolso\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n50 €, el reembolso no descuenta el envío de ida.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Hay que mandar una muestra antes del primer pedido?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/alta-proveedores.md\",\n      \"seccion\": \"Muestra antes del primer pedido\"\n    }\n  ],\n  \"texto\": \"Sí. Antes del primer pedido se pide una unidad de muestra de cada producto.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 954,
+  "tokensSalida" : 431,
+  "error" : null
+}

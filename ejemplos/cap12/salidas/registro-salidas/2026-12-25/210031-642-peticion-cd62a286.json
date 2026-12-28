@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T21:00:31.642+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:cd62a286f09809e7b7e3b9e2ec4950b93433f833e7b19ba2457380a1f68dad10",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Compara el precio del teclado con el del monitor."
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"teclado\"}\nLlamada a buscarPorNombre: {\"texto\":\"monitor\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: [{\"id\":1,\"nombre\":\"Teclado mecánico\",\"precio\":89.9}]\nResultado de buscarPorNombre: [{\"id\":2,\"nombre\":\"Monitor 27 pulgadas\",\"precio\":249.0}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "El teclado mecánico cuesta 89,90 € y el monitor de 27 pulgadas cuesta 249,00 €. El monitor es 159,10 € más caro que el teclado.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 896,
+  "tokensSalida" : 138,
+  "error" : null
+}

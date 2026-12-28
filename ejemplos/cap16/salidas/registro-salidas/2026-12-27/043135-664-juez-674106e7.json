@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:31:35.664+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:674106e70a3ae6c21b311c64efdba49c5ae214e6a16ea604fcaa5123e9bbecaf",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Puedo devolver unos auriculares que ya he probado?\n\n\tResponse:\n\tSí, solo se aceptan si el precinto de higiene de las almohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\n\tContext:\n\t# Devoluciones\n\n\t## Estado del producto\n\n\tEl producto tiene que volver completo, con sus accesorios, sus manuales y\n\tsu caja original, y sin señales de uso más allá de haberlo probado. Un\n\tteclado con las teclas cambiadas o un monitor con el pie montado de otra\n\tforma se aceptan si se devuelven como venían.\n\n\tLos auriculares solo se aceptan si el precinto de higiene de las\n\talmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\t# Alta de proveedores\n\n\t## Muestra antes del primer pedido\n\n\tAntes del primer pedido pedimos una unidad de muestra de cada producto.\n\tLa probamos durante al menos una semana con el uso que le daría un\n\tcliente: un teclado se usa para escribir a diario y unos auriculares, en\n\tvideollamadas.\n\n\tSi la muestra no pasa la prueba, el producto no se da de alta y se le\n\texplica al proveedor por qué. La muestra no se devuelve, salvo que el\n\tproveedor lo pida y pague el envío.\n\t# Devoluciones\n\n\t## Plazo para devolver\n\n\tPuedes devolver cualquier producto en los 30 días naturales siguientes a\n\tla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\n\talbarán de entrega.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 626,
+  "tokensSalida" : 85,
+  "error" : null
+}

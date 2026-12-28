@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T21:01:54.678+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:4c545b9cd32a372bf9911c566061158b702fb6958f7223b74ec93ae6bdac5f17",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué puedo comprar con 50 euros?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarProductos: {\"precioMaximo\":50}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarProductos: [{\"id\":5,\"nombre\":\"Cable HDMI\",\"precio\":14.9},{\"id\":3,\"nombre\":\"Ratón inalámbrico\",\"precio\":39.5}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 878,
+  "tokensSalida" : 109,
+  "error" : null
+}

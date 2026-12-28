@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:38:40.407+01:00",
+  "etiqueta" : "ficha",
+  "hashPrompt" : "sha256:7e0f20b73cdc35aef12f9b1295f8457dda089beb2ea1a04bfe6c507cec8c11f5",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Extraes la ficha de producto del correo de un distribuidor:\n- nombre: el del producto, tal como lo escribe el correo;\n- precio: el número que da el correo, sin moneda;\n- iva: incluido si el precio lo lleva, aparte si no;\n- unidades: las que tiene en almacén;\n- garantiaMeses: la garantía, en meses.\nSi el correo no dice un dato, ese campo va a null: no lo inventes.\n\nDos ejemplos, de correos que no son los que vas a leer:\n- «Os ofrezco la Alfombrilla XL a 9,90 € más IVA; me quedan 40 y la\n  garantía es de un año» da nombre Alfombrilla XL, precio 9.9, iva\n  aparte, unidades 40 y garantiaMeses 12.\n- «Tenemos el Soporte de portátil plegable; el precio, a consultar» da\n  nombre Soporte de portátil plegable y los otros cuatro campos a null.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Toni Vidal <toni@mobiliario-oficina-vidal.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Lámparas\n\nHola, Lucía:\n\nLa Lámpara LED de escritorio con regulador sale a 18 € la unidad, IVA no\nincluido. Tengo 30 unidades y llevan 24 meses de garantía.\n\nEl envío son 6 € por pedido, sea cual sea el tamaño.\n\nSaludos,\nToni\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"garantiaMeses\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    },\n    \"iva\" : {\n      \"anyOf\" : [ {\n        \"type\" : \"null\"\n      }, {\n        \"type\" : \"string\",\n        \"enum\" : [ \"incluido\", \"aparte\" ]\n      } ]\n    },\n    \"nombre\" : {\n      \"type\" : \"string\"\n    },\n    \"precio\" : {\n      \"type\" : [ \"number\", \"null\" ],\n      \"format\" : \"double\"\n    },\n    \"unidades\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    }\n  },\n  \"required\" : [ \"garantiaMeses\", \"iva\", \"nombre\", \"precio\", \"unidades\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"nombre\":\"Lámpara LED de escritorio con regulador\",\"precio\":18,\"iva\":\"aparte\",\"unidades\":30,\"garantiaMeses\":24}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 661,
+  "tokensSalida" : 241,
+  "error" : null
+}

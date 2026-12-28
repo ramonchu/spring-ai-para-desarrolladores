@@ -1,0 +1,73 @@
+Fecha: 2026-12-24 10:42:40 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Qué productos vende una tienda de periféricos?'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18748/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 24,0 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 23,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: messages, model
+  finish_reason: stop; tokens: 27 de entrada, 1502 de salida (776 de razonamiento); coste: 0
+
+Una **tienda de periféricos** vende dispositivos y accesorios que se conectan a una computadora (PC de escritorio, laptop, Mac, etc.) para ampliar sus funciones de entrada, salida, almacenamiento o conectividad.
+
+Aquí tienes los principales productos que suelen ofrecer, organizados por categoría:
+
+### 1. Dispositivos de entrada
+* Teclados (mecánicos, membranales, ergonómicos, inalámbricos)
+* Ratones (ópticos, gaming, verticales, trackballs)
+* Tabletas gráficas y lápices ópticos
+* Webcams (cámaras web)
+* Micrófonos (de sobremesa, de solapa, de estudio)
+* Escáneres y lectores de códigos de barras
+* Mandos de juego, joysticks y volantes
+
+### 2. Dispositivos de salida
+* Monitores y pantallas (incluidos pantallas táctiles y ultrawide)
+* Impresoras (tinta, láser, matriciales) y plotters
+* Proyectores
+* Altavoces y barras de sonido para PC
+* Auriculares y headsets (con o sin micrófono)
+
+### 3. Almacenamiento externo
+* Discos duros externos (HDD)
+* Unidades SSD externas
+* Memorias USB (pendrives)
+* Tarjetas de memoria SD, microSD, CFexpress y lectores de tarjetas
+* Grabadoras y lectores de CD/DVD/Blu-ray externos
+
+### 4. Conectividad y redes
+* Routers, módems y switches
+* Cables de red (Ethernet), USB, HDMI, DisplayPort, VGA, etc.
+* Adaptadores y conversores (USB-C a HDMI, USB a Ethernet, etc.)
+* Hubs y bases docking (docking stations)
+* Extensores Wi-Fi y sistemas mesh
+
+### 5. Audio para computadora
+* Tarjetas de sonido externas
+* Micrófonos USB y de condensador
+* Interfaces de audio
+* Auriculares con cancelación de ruido
+
+### 6. Periféricos gaming (jugadores)
+* Teclados mecánicos y ratones gaming con RGB
+* Alfombrillas grandes (mousepads)
+* Headsets con micrófono plegable
+* Mandos, volantes, pedales y mandos de arcade
+
+### 7. Ergonomía y accesorios de escritorio
+* Reposamuñecas y reposabrazos
+* Soportes para laptop y elevadores de monitor
+* Brazos articulados para monitores
+* Bases refrigerantes para laptop
+* Organizadores de cables y clips
+* Mochilas y fundas para laptop
+* Kits de limpieza para pantallas y teclados
+
+### 8. Energía y protección
+* Regletas de enchufes y protectores de voltaje
+* SAI/UPS (sistemas de alimentación ininterrumpida)
+* Cargadores y adaptadores de corriente universales
+
+---
+
+**Nota:** Algunas tiendas de periféricos también venden componentes internos (memoria RAM, discos SSD internos, fuentes de poder) o incluso computadoras completas, pero su giro principal son los dispositivos externos y accesorios que complementan el uso de una computadora.

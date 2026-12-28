@@ -1,0 +1,23 @@
+Fecha: 2026-12-27 05:26:24 +0100
+Orden: helm install catalogo chart -n catalogo -f chart/values-kind.yaml -f <el de PROVEEDOR_URL=http://host.docker.internal:18549/api/v1, del guion> --wait --timeout 10m
+Código de salida: 0
+Duración (date +%s, antes y después): 28 s
+Peticiones que vio registro.py: 1
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 2,1 s · embeddings de 33 textos · tokens: 3701 de entrada
+
+NAME: catalogo
+LAST DEPLOYED: Sun Dec 27 05:25:57 2026
+NAMESPACE: catalogo
+STATUS: deployed
+REVISION: 1
+DESCRIPTION: Install complete
+TEST SUITE: None
+NOTES:
+catalogo desplegado en el Namespace catalogo.
+
+Necesita un Secret llamado catalogo-db con la clave
+"password" en ese mismo Namespace; el chart no lo crea.
+
+Comprueba la aplicación con:
+
+  curl http://catalogo-kind.localtest.me/info

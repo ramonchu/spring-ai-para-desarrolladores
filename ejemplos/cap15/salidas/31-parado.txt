@@ -1,0 +1,23 @@
+Fecha: 2026-12-26 10:54:00 +0100
+Orden: curl -s localhost:8091/preguntas -H 'Content-Type: text/plain' -d '¿Qué productos cuestan menos de 50 euros?' | jq
+asistente-mcp: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18196/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); CATALOGO_URL=http://localhost:8090
+catalogo: parado
+Respuesta de asistente-mcp: HTTP 200, en 3,9 s
+Peticiones que vio registro.py: 2; al modelo de chat (POST /chat/completions), una por vuelta: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 41 caracteres: «¿Qué productos cuestan menos de 50 euros?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 58 de entrada, 246 de salida (171 de razonamiento); coste: 0
+  Contenido de la respuesta: No tengo acceso al catálogo ni a los precios actualizados de la tienda. Te recomiendo filtrar por precio en la web o revisar la sección de ofertas. \n\nPor lo general, artículos como ratones básicos, alfombrillas, cables, hubs USB y algunos teclados de entrada suelen costar menos de 50 €.
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+{
+  "texto": "No tengo acceso al catálogo ni a los precios actualizados de la tienda. Te recomiendo filtrar por precio en la web o revisar la sección de ofertas. \n\nPor lo general, artículos como ratones básicos, alfombrillas, cables, hubs USB y algunos teclados de entrada suelen costar menos de 50 €.",
+  "herramientas": []
+}

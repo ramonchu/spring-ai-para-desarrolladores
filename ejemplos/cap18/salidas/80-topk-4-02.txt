@@ -1,0 +1,16 @@
+Fecha: 2026-12-27 04:59:42 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=¿Hay que instalar controladores para usar el teclado?' | jq
+Respuesta de catalogo: HTTP 200, en 4,8 s (time_total de curl)
+Peticiones que vio registro.py: 2
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 0,9 s · embeddings de 1 texto · tokens: 13 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 3,9 s · respuesta con fragmentos · tokens: 1153 de entrada, 268 de salida (215 de razonamiento)
+
+{
+  "texto": "No, no necesita controladores.",
+  "citas": [
+    {
+      "fuente": "manuales/1-teclado.md",
+      "seccion": "Instalación"
+    }
+  ]
+}

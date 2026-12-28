@@ -1,0 +1,16 @@
+Fecha: 2026-12-24 12:32:32 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Tenéis webcams?'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-v1:free (en https://openrouter.ai/api/v1/models hoy: no); PROVEEDOR_URL=http://127.0.0.1:18568/api/v1 (registro.py)
+Respuesta de catalogo: HTTP 500, en 0,6 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 400, en 0,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-v1:free
+  Identificador fechado: no está en /api/v1/models
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Atiendes dudas sobre los productos de catalogo, una tienda de
+      periféricos. Respondes en español y en pocas frases.
+    user: ¿Tenéis webcams?
+  Error: nvidia/nemotron-3.5-super-v1:free is not a valid model ID
+
+{"timestamp":"2026-12-24T11:32:32.968Z","status":500,"error":"Internal Server Error","path":"/asistente/pregunta"}

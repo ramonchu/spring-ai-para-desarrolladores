@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:35:32.091+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:441dd2f28c5fe9bbf2f156b7335c636a3a0abbf93306871557cf91c7322db49a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\nLa pantalla no encuentra la señal del ordenador, ¿qué hago?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Pantalla no detecta señal de video del ordenador",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 69,
+  "tokensSalida" : 569,
+  "error" : null
+}

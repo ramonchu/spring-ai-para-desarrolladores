@@ -1,0 +1,182 @@
+[
+  {
+    "pregunta": "¿El teclado KM-87 funciona por Bluetooth?",
+    "documento": "manuales/1-teclado.md",
+    "seccion": "Especificaciones",
+    "frase": "no tiene Bluetooth ni receptor inalámbrico"
+  },
+  {
+    "pregunta": "¿Hay que instalar controladores para usar el teclado?",
+    "documento": "manuales/1-teclado.md",
+    "seccion": "Instalación",
+    "frase": "No necesita controladores"
+  },
+  {
+    "pregunta": "Una tecla del teclado escribe la letra dos veces, ¿qué hago?",
+    "documento": "manuales/1-teclado.md",
+    "seccion": "Problemas frecuentes",
+    "frase": "escribe dos veces la misma letra"
+  },
+  {
+    "pregunta": "¿Cómo vuelvo el teclado a la configuración de fábrica?",
+    "documento": "manuales/1-teclado.md",
+    "seccion": "Problemas frecuentes",
+    "frase": "mantén pulsadas Fn y Esc"
+  },
+  {
+    "pregunta": "¿Qué resolución tiene el monitor?",
+    "documento": "manuales/2-monitor.md",
+    "seccion": "Especificaciones",
+    "frase": "resolución de 2560 por 1440"
+  },
+  {
+    "pregunta": "¿Puedo colgar el monitor en la pared?",
+    "documento": "manuales/2-monitor.md",
+    "seccion": "Instalación",
+    "frase": "anclaje VESA de 100 por 100 milímetros"
+  },
+  {
+    "pregunta": "La pantalla no encuentra la señal del ordenador, ¿qué hago?",
+    "documento": "manuales/2-monitor.md",
+    "seccion": "Problemas frecuentes",
+    "frase": "elige la entrada a mano en el menú"
+  },
+  {
+    "pregunta": "¿El monitor tiene altavoces?",
+    "documento": "manuales/2-monitor.md",
+    "seccion": "Especificaciones",
+    "frase": "No tiene altavoces"
+  },
+  {
+    "pregunta": "¿Cuánto dura la pila del ratón?",
+    "documento": "manuales/3-raton.md",
+    "seccion": "Especificaciones",
+    "frase": "dura unos 12 meses"
+  },
+  {
+    "pregunta": "¿Puedo usar el ratón sin ocupar un puerto USB?",
+    "documento": "manuales/3-raton.md",
+    "seccion": "Instalación",
+    "frase": "el ratón también se conecta por Bluetooth"
+  },
+  {
+    "pregunta": "¿Por qué el puntero del ratón se mueve a saltos?",
+    "documento": "manuales/3-raton.md",
+    "seccion": "Problemas frecuentes",
+    "frase": "limpia el sensor de la parte de abajo"
+  },
+  {
+    "pregunta": "En las videollamadas no me oyen con los auriculares",
+    "documento": "manuales/4-auriculares.md",
+    "seccion": "Problemas frecuentes",
+    "frase": "el botón de silencio del mando no está activado"
+  },
+  {
+    "pregunta": "¿Se pueden conectar los auriculares al móvil?",
+    "documento": "manuales/4-auriculares.md",
+    "seccion": "Instalación",
+    "frase": "conector de 3,5 milímetros de un portátil o un teléfono"
+  },
+  {
+    "pregunta": "¿Cuánto pesan los auriculares?",
+    "documento": "manuales/4-auriculares.md",
+    "seccion": "Especificaciones",
+    "frase": "Pesan 240 gramos"
+  },
+  {
+    "pregunta": "¿El cable HDMI sirve para 4K a 120 hercios?",
+    "documento": "manuales/5-cable-hdmi.md",
+    "seccion": "Especificaciones",
+    "frase": "Lleva imagen 4K a 120 hercios"
+  },
+  {
+    "pregunta": "¿Cuántos años de garantía tienen los productos?",
+    "documento": "politicas/garantia.md",
+    "seccion": "Cuánto dura",
+    "frase": "tres años de garantía desde el día de la entrega"
+  },
+  {
+    "pregunta": "¿La garantía cubre que se me caiga el monitor al suelo?",
+    "documento": "politicas/garantia.md",
+    "seccion": "Lo que no cubre",
+    "frase": "no cubre los golpes, las caídas"
+  },
+  {
+    "pregunta": "¿Quién paga el envío de un producto en garantía?",
+    "documento": "politicas/garantia.md",
+    "seccion": "Cómo se tramita",
+    "frase": "El envío del producto en garantía corre a cargo de la tienda"
+  },
+  {
+    "pregunta": "¿Cuánto tarda la reparación de un producto en garantía?",
+    "documento": "politicas/garantia.md",
+    "seccion": "Cómo se tramita",
+    "frase": "tardan como mucho quince días"
+  },
+  {
+    "pregunta": "¿Cuánto cuesta el envío de un pedido de 30 euros?",
+    "documento": "politicas/envios.md",
+    "seccion": "Precio del envío",
+    "frase": "cuesta 4,90 €, sea cual sea el peso"
+  },
+  {
+    "pregunta": "¿Enviáis a Canarias?",
+    "documento": "politicas/envios.md",
+    "seccion": "Plazos de entrega",
+    "frase": "Ceuta y Melilla la tienda no envía"
+  },
+  {
+    "pregunta": "El paquete llegó con la caja mojada, ¿qué hago?",
+    "documento": "politicas/envios.md",
+    "seccion": "Paquetes dañados",
+    "frase": "firma indicando «caja dañada»"
+  },
+  {
+    "pregunta": "¿Cuánto tarda un pedido en llegar a Mallorca?",
+    "documento": "politicas/envios.md",
+    "seccion": "Plazos de entrega",
+    "frase": "A Baleares, el plazo es de tres a cinco días laborables"
+  },
+  {
+    "pregunta": "¿Cuántos días tengo para devolver un producto?",
+    "documento": "politicas/devoluciones.md",
+    "seccion": "Plazo para devolver",
+    "frase": "30 días naturales siguientes a la entrega"
+  },
+  {
+    "pregunta": "¿Puedo devolver unos auriculares que ya he probado?",
+    "documento": "politicas/devoluciones.md",
+    "seccion": "Estado del producto",
+    "frase": "precinto de higiene"
+  },
+  {
+    "pregunta": "¿Cuándo me devolvéis el dinero de una devolución?",
+    "documento": "politicas/devoluciones.md",
+    "seccion": "Reembolso",
+    "frase": "en los 14 días siguientes a recibir el producto"
+  },
+  {
+    "pregunta": "¿Puedo cambiar un producto por otro en vez del dinero?",
+    "documento": "politicas/devoluciones.md",
+    "seccion": "Cambios",
+    "frase": "Si prefieres otro producto en lugar del dinero"
+  },
+  {
+    "pregunta": "¿Qué datos tiene que traer la oferta de un proveedor?",
+    "documento": "politicas/alta-proveedores.md",
+    "seccion": "Qué tiene que traer una oferta",
+    "frase": "el precio por unidad sin IVA, las unidades disponibles"
+  },
+  {
+    "pregunta": "¿A cuántos días pagáis las facturas a los proveedores?",
+    "documento": "politicas/alta-proveedores.md",
+    "seccion": "Condiciones que pedimos",
+    "frase": "Pagamos las facturas a 60 días"
+  },
+  {
+    "pregunta": "¿Hay que mandar una muestra antes del primer pedido?",
+    "documento": "politicas/alta-proveedores.md",
+    "seccion": "Muestra antes del primer pedido",
+    "frase": "una unidad de muestra de cada producto"
+  }
+]

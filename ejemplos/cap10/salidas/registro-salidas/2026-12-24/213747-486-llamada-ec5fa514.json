@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:37:47.486+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:ec5fa514eb694fb45fc2f9ea57d022c6f262808ca04e1378aa6113871374a214",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuántos años de garantía tienen los productos?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "años de garantía de los productos",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 66,
+  "tokensSalida" : 412,
+  "error" : null
+}

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:32:27.988+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:11a286aa5fc0b7d5a32778c7d97ff2a3fb127fe9131c7975582d4184fd448fe5",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿A cuántos días pagáis las facturas a los proveedores?\n\n\tResponse:\n\tPagamos las facturas a 60 días desde la fecha de recepción de la mercancía.\n\n\tContext:\n\t# Alta de proveedores\n\n\t## Condiciones que pedimos\n\n\tLa garantía mínima es de 24 meses, la misma que exige la política de\n\tgarantía. El proveedor tiene que aceptar las devoluciones de producto\n\tdefectuoso durante toda la garantía, con los portes a su cargo.\n\n\tPagamos las facturas a 60 días desde la fecha de recepción de la\n\tmercancía, por transferencia. No trabajamos con pagos por adelantado\n\tsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n\t2.000 €.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\t# Garantía\n\n\t## Garantía de los proveedores\n\n\tLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\n\tal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\n\tcuenta, sin repercutirlo en el precio.\n\t# Alta de proveedores\n\n\t## Datos del proveedor\n\n\tPara dar de alta a un proveedor necesitamos su razón social, su número\n\tde identificación fiscal, una dirección de correo para los pedidos y otra\n\tpara las facturas, y la cuenta bancaria en la que cobrará. La cuenta se\n\tconfirma por teléfono antes del primer pago.\n\n\tLos datos de las personas de contacto se guardan solo mientras dure la\n\trelación con el proveedor y se usan solo para los pedidos.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 621,
+  "tokensSalida" : 53,
+  "error" : null
+}

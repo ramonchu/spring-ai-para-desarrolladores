@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 04:51:27 +0100
+Orden: javap -cp spring-ai-commons-2.1.1.jar -c org.springframework.ai.observation.conventions.AiObservationMetricNames org.springframework.ai.observation.conventions.AiObservationMetricAttributes | grep -E '^public|String gen_ai|putstatic .*Field [A-Z_]+:L' (el jar de ~/.m2; sin la posición ni el número de constante de cada instrucción)
+Código de salida: 0
+
+public final class org.springframework.ai.observation.conventions.AiObservationMetricNames extends java.lang.Enum<org.springframework.ai.observation.conventions.AiObservationMetricNames> {
+    String gen_ai.client.operation.duration
+    Field OPERATION_DURATION:Lorg/springframework/ai/observation/conventions/AiObservationMetricNames;
+    String gen_ai.client.token.usage
+    Field TOKEN_USAGE:Lorg/springframework/ai/observation/conventions/AiObservationMetricNames;
+public final class org.springframework.ai.observation.conventions.AiObservationMetricAttributes extends java.lang.Enum<org.springframework.ai.observation.conventions.AiObservationMetricAttributes> {
+    String gen_ai.token.type
+    Field TOKEN_TYPE:Lorg/springframework/ai/observation/conventions/AiObservationMetricAttributes;

@@ -1,0 +1,82 @@
+Fecha: 2026-12-25 21:01:38 +0100
+Fichero: target/medida-peticiones.txt, el que escribe Cap12PeticionesTest al acabar
+en 39-medida-ambigua.txt
+
+Medida de las diez peticiones, 2026-12-25 21:01
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+
+Las herramientas y sus descripciones:
+  consultarProducto: «Devuelve el producto con ese identificador, con su nombre y su precio en euros. Falla si no existe.»
+  buscarPorNombre: «Busca productos.»
+  buscarProductos: «Busca productos.»
+  listarProductos: «Devuelve todos los productos con su precio en euros.»
+
+Una petición acierta si entre sus llamadas a herramientas está la esperada,
+con los argumentos esperados: los números, por su valor, y los textos, sin
+distinguir mayúsculas, iguales a uno de los aceptados. Una llamada de más
+no la hace fallar.
+
+ 1. ¿Cuánto cuesta el teclado?
+    esperada: buscarPorNombre {"texto":["teclado","teclado mecánico"]}
+    pedida: buscarPorNombre {"texto":"teclado"}
+    acierta
+    respuesta: El teclado mecánico cuesta 89,90 €.
+
+ 2. ¿Qué precio tiene el producto 2?
+    esperada: consultarProducto {"id":2}
+    pedida: consultarProducto {"id":2}
+    acierta
+    respuesta: El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.
+
+ 3. ¿Qué puedo comprar con 50 euros?
+    esperada: buscarProductos {"precioMaximo":50}
+    pedida: buscarProductos {"precioMaximo":50}
+    acierta
+    respuesta: Con 50 euros puedes comprar:  - Cable HDMI: 14,90 € - Ratón inalámbrico: 39,50 €  Ambos productos están dentro de tu presupuesto.
+
+ 4. ¿Qué productos vendéis?
+    esperada: listarProductos {}
+    pedida: listarProductos {}
+    acierta
+    respuesta: Vendemos teclados mecánicos, monitores de 27 pulgadas, ratones inalámbricos, auriculares con micrófono y cables HDMI.
+
+ 5. ¿Tenéis ratones?
+    esperada: buscarPorNombre {"texto":["ratón","ratón inalámbrico"]}
+    pedida: buscarPorNombre {"texto":"ratón"}
+    acierta
+    respuesta: Sí, tenemos ratones. Por ejemplo, el **Ratón inalámbrico** a 39,50 €. ¿Te interesa más información?
+
+ 6. Dime el nombre del producto 5.
+    esperada: consultarProducto {"id":5}
+    pedida: consultarProducto {"id":5}
+    acierta
+    respuesta: El producto 5 es **Cable HDMI**.
+
+ 7. ¿Hay algo por menos de 20 euros?
+    esperada: buscarProductos {"precioMaximo":20}
+    pedida: buscarProductos {"precioMaximo":20}
+    acierta
+    respuesta: Sí, hay un **Cable HDMI** por **14,90 €**.
+
+ 8. ¿Qué productos cuestan más de 100 euros?
+    esperada: listarProductos {}
+    pedida: listarProductos {}
+    acierta
+    respuesta: Solo hay un producto que cuesta más de 100 euros: el **Monitor 27 pulgadas** a 249,00 €.
+
+ 9. ¿Cuánto cuestan los auriculares con micro?
+    esperada: buscarPorNombre {"texto":["auriculares","auriculares con micrófono"]}
+    pedida: buscarPorNombre {"texto":"auriculares micro"}
+    pedida: buscarPorNombre {"texto":"auriculares"}
+    acierta
+    respuesta: Los auriculares con micrófono cuestan 59,00 €.
+
+10. Tengo 60 euros, ¿qué me puedo llevar?
+    esperada: buscarProductos {"precioMaximo":60}
+    pedida: buscarProductos {"precioMaximo":60}
+    acierta
+    respuesta: Con 60 euros puedes llevarte:  - Cable HDMI: 14,90 € - Ratón inalámbrico: 39,50 € - Auriculares con micrófono: 59,00 €  También puedes combinar el cable HDMI con el ratón inalámbrico (54,40 € en total).
+
+Aciertan: 10 de 10
+Sin llamar a ninguna herramienta: 0
+Llamadas a herramientas pedidas: 11

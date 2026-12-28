@@ -1,0 +1,7 @@
+Fecha: 2026-12-24 12:32:23 +0100
+Orden: java src/test/java/com/ejemplo/catalogo/asistente/ProveedorFalso.java 9090 200
+(en segundo plano, desde catalogo, mientras dura el paso anterior)
+Peticiones a chat/completions: 1
+
+Proveedor falso en http://127.0.0.1:9090/v1; responde, por orden: 200 (la última se repite).
+   0,0 s  POST /v1/chat/completions, clave que no vale → 401

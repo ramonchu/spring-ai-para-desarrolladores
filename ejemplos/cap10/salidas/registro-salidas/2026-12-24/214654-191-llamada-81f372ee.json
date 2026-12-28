@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:46:54.191+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:81f372ee11f0fe435331df6f000e78a101d2ca0bb709ec0aafb998ac1986c369",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Cuántos días tengo para devolver un producto?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuál es el plazo legal para devolver un producto?\n¿Cuántos días tengo para devolver un artículo comprado por internet?\n¿Cuál es el plazo máximo establecido en la política de devoluciones para devolver un producto?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 120,
+  "tokensSalida" : 346,
+  "error" : null
+}

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:13:55.048+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:8a60c5e37d474db907468c56cdada38280a678e56b16dfe62da1b260960e3ffe",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\tLa pantalla no encuentra la señal del ordenador, ¿qué hago?\n\n\tResponse:\n\tComprueba que el cable está bien encajado en los dos extremos y elige la entrada a mano en el menú, con el botón de la parte de atrás. Algunos portátiles necesitan que se active la pantalla externa desde el sistema. Enchufa un extremo a la salida HDMI del ordenador o de la consola y el otro a la entrada HDMI del monitor o del televisor. Si la pantalla tiene varias entradas, elige con su mando o su menú la que has usado.\n\n\tContext:\n\t# Monitor 27 pulgadas\n\n\t## Problemas frecuentes\n\n\tSi la pantalla dice «Sin señal», comprueba que el cable está bien\n\tencajado en los dos extremos y elige la entrada a mano en el menú, con el\n\tbotón de la parte de atrás. Algunos portátiles necesitan que se active la\n\tpantalla externa desde el sistema.\n\n\tSi la imagen parpadea, cambia el cable: un cable HDMI antiguo o muy largo\n\tno siempre aguanta 2560 por 1440 a 75 hercios. Si los colores se ven\n\tapagados, restablece el modo de imagen a «Estándar» en el menú.\n\t# Monitor 27 pulgadas\n\n\t## Instalación\n\n\tMonta el pie antes de sacar la pantalla de la caja: encaja la base en el\n\tbrazo y apriétala con el tornillo de mano. El monitor también admite un\n\tsoporte de pared o un brazo con el anclaje VESA de 100 por 100 milímetros.\n\n\tConecta el monitor al ordenador con el cable HDMI o con el DisplayPort que\n\tvienen en la caja, y el cable de corriente al adaptador externo. Al\n\tencenderlo, el monitor busca la señal en todas las entradas y se queda en\n\tla primera que la tiene.\n\t# Ratón inalámbrico\n\n\t## Problemas frecuentes\n\n\tSi el puntero va a saltos, limpia el sensor de la parte de abajo y no\n\tuses el ratón sobre cristal o superficies brillantes. Si el receptor está\n\tdetrás de la torre del ordenador, acércalo con un alargador USB.\n\n\tSi el ratón no responde al volver de una pausa, muévelo o pulsa un botón:\n\tse duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin\n\tresponder, cambia la pila y vuelve a enchufar el receptor.\n\t# Cable HDMI\n\n\t## Instalación\n\n\tEnchufa un extremo a la salida HDMI del ordenador o de la consola y el\n\totro a la entrada HDMI del monitor o del televisor. Los dos extremos son\n\tiguales y el cable funciona en los dos sentidos. Si la pantalla tiene\n\tvarias entradas, elige con su mando o su menú la que has usado.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 845,
+  "tokensSalida" : 71,
+  "error" : null
+}

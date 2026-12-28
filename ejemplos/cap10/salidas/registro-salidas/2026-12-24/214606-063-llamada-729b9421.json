@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:46:06.063+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:729b94211be2ce8dffdc57219df108782bf47219fb8c2231d191c8e33933c8ba",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Enviáis a Canarias?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Realizáis envíos a las Islas Canarias?\n¿Cuánto cuesta el envío a Canarias?\n¿Existen restricciones aduaneras para los envíos a Canarias?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 117,
+  "tokensSalida" : 578,
+  "error" : null
+}

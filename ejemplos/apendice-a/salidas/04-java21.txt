@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 08:43:22 +0100
+Orden: ./mvnw -B --no-transfer-progress clean test-compile -Djava.version=21 > ../java21.log
+  grep -E 'release 21|ERROR.*ScopedValue|BUILD' ../java21.log | head -8
+
+[INFO] Compiling 54 source files with javac [debug parameters release 21] to target/classes
+[ERROR] …/java21/src/main/java/com/ejemplo/catalogo/asistente/Cuenta.java:[14,25] java.lang.ScopedValue is a preview API and is disabled by default.
+[ERROR] …/java21/src/main/java/com/ejemplo/catalogo/asistente/BandejaProveedores.java:[128,25] java.lang.ScopedValue is a preview API and is disabled by default.
+[ERROR] …/java21/src/main/java/com/ejemplo/catalogo/asistente/BandejaProveedores.java:[212,25] java.lang.ScopedValue is a preview API and is disabled by default.
+[ERROR] …/java21/src/main/java/com/ejemplo/catalogo/asistente/Cuenta.java:[14,54] java.lang.ScopedValue is a preview API and is disabled by default.
+[ERROR] …/java21/src/main/java/com/ejemplo/catalogo/asistente/EnrutadorPeticiones.java:[89,48] java.lang.ScopedValue is a preview API and is disabled by default.
+[ERROR] BUILD FAILURE
+[ERROR] …/java21/src/main/java/com/ejemplo/catalogo/asistente/Cuenta.java:[14,25] java.lang.ScopedValue is a preview API and is disabled by default.

@@ -1,0 +1,26 @@
+Una columna de la medida sola, para comprobar que se puede repartir la
+medida entera en días (una cuenta con menos de 10 créditos comprados
+tiene 50 peticiones al día a los modelos gratuitos, y la medida entera
+hace 62 en una ejecución).
+
+Medida del 2026-12-24, 21:51, sobre la copia
+de trabajo que dejó ejemplos/cap10/ejecutar.sh (el catalogo del 10, el
+mismo que ejemplos/cap10/catalogo: final-diff.txt, sin diferencias), con
+la clave del libro y registro.py del 10, que solo deja pasar los
+modelos :free y intfloat/multilingual-e5-large.
+
+columna-texto.txt          la orden y su salida de Maven (las rutas de
+                           la máquina, cambiadas por «…» y «~»)
+columna-texto-informe.txt  target/medida-recuperacion.txt de esa
+                           ejecución: solo la columna texto, 24 y 29 de
+                           30, las cifras de salidas/27
+registro.jsonl             lo que vio registro.py: dos peticiones de pago
+                           al modelo de embeddings, las del @BeforeAll
+                           (la ingesta, 33 textos y 3.701 tokens, y la
+                           tabla de TokenTextSplitter, 36 textos y 3.581
+                           tokens), y ninguna a un gratuito
+
+-Dtest=Cap10RecuperacionTest#soloTextoCompleto con -Dgroups=modelo
+lanza solo ese método: Tests run: 30. Cada ejecución de una columna
+repite el @BeforeAll, dos peticiones de pago (unos 0,00007 dólares).
+Ninguna clave en estos ficheros (comprobado con grep -F).

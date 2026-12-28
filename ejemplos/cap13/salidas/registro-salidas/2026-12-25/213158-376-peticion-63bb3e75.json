@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T21:31:58.376+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:63bb3e75cd95e08605f68d1c61088e807d97ec51e255763d1b98a5ae774d7478",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta el altavoz de este correo si no existe ya:\n\nDe: Pau Serra <pau.serra@sonido-balear.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Altavoces Bluetooth\n\nHola, Lucía:\n\nTenemos disponible el Altavoz Bluetooth portátil resistente al agua que\nvimos en la feria, con 200 unidades en stock.\n\nEl precio depende del volumen del pedido: dime cuántas te interesarían y\nte preparo una tarifa a medida.\n\nUn abrazo,\nPau Serra\nSonido Balear\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Llamada a buscarPorNombre: {\"texto\":\"Altavoz Bluetooth portátil resistente al agua\"}",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 1155,
+  "tokensSalida" : 135,
+  "error" : null
+}

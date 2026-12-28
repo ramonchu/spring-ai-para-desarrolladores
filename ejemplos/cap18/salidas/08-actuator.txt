@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 04:51:16 +0100
+Orden: curl -s localhost:8090/actuator | jq -c '._links | keys'
+Código de salida: 0
+
+["metrics","metrics-requiredMetricName","self"]

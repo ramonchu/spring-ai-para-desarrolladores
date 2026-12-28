@@ -1,0 +1,58 @@
+Fecha: 2026-12-24 21:22:12 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=vectores (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; como al final del 7: un Document por producto)
+Código de salida: 0
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,7 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 5
+    «\n\nTeclado mecánico»
+    «\n\nMonitor 27 pulgadas»
+    «\n\nRatón inalámbrico»
+    «\n\nAuriculares con micrófono»
+    «\n\nCable HDMI»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 5 vectores de dimensión 1024; tokens: 38; coste: 3.8E-7
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 4 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 16 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 10 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Guardados 5 Document en el almacén vectorial:
+  4239d3c3-957b-4844-93fc-2af0ccb8634d  producto_id 1  Teclado mecánico
+  498ebb68-7a76-4d90-a0c5-1b8b1edf0284  producto_id 2  Monitor 27 pulgadas
+  1905ac8c-472b-42b7-bbd6-ef6cd36d9859  producto_id 3  Ratón inalámbrico
+  89a8c449-dd5c-4b55-b62d-5e3396a2e9dc  producto_id 4  Auriculares con micrófono
+  d25e2689-f473-4397-b040-0235f5a38213  producto_id 5  Cable HDMI
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.436 s
+[INFO] Finished at: 2026-12-24T21:22:12+01:00
+[INFO] ------------------------------------------------------------------------

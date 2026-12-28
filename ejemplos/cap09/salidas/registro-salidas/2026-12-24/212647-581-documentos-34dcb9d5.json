@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T21:26:47.581+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:34dcb9d5476c1fa28d238b12af48767978a5617074d4c63fa52c696e66ad26e1",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuál es el horario de atención al cliente?\n\nContext information is below, surrounded by ---------------------\n\n---------------------\n# Envíos\n\n## Plazos de entrega\n\nLos pedidos hechos antes de las 14:00 de un día laborable salen ese mismo\ndía del almacén; los de después, al día laborable siguiente. En la\npenínsula se entregan en 24 o 48 horas laborables desde la salida.\n\nA Baleares, el plazo es de tres a cinco días laborables. A Canarias,\nCeuta y Melilla la tienda no envía por ahora, porque los trámites de\naduana alargan la entrega más de lo que podemos garantizar.\n# Garantía\n\n## Garantía de los proveedores\n\nLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\nal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\ncuenta, sin repercutirlo en el precio.\n# Garantía\n\n## Qué cubre\n\nLa garantía cubre cualquier fallo de fabricación o de funcionamiento que\naparezca con un uso normal del producto: una tecla que deja de responder,\nun píxel muerto en el centro de la pantalla, un auricular que deja de\nsonar o un cable que pierde la señal sin haber sufrido daños.\n\nDurante la garantía, la tienda repara el producto o lo cambia por otro\nigual, sin coste para el cliente. Si ya no quedan unidades del mismo\nmodelo, lo cambia por uno de características iguales o superiores o, si\nel cliente lo prefiere, le devuelve el dinero.\n# Alta de proveedores\n\n## Condiciones que pedimos\n\nLa garantía mínima es de 24 meses, la misma que exige la política de\ngarantía. El proveedor tiene que aceptar las devoluciones de producto\ndefectuoso durante toda la garantía, con los portes a su cargo.\n\nPagamos las facturas a 60 días desde la fecha de recepción de la\nmercancía, por transferencia. No trabajamos con pagos por adelantado\nsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n2.000 €.\n---------------------\n\nGiven the context and provided history information and not prior knowledge,\nreply to the user comment. If the answer is not in the context, inform\nthe user that you can't answer the question.\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "No dispongo de información sobre el horario de atención al cliente en el contexto proporcionado.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 570,
+  "tokensSalida" : 284,
+  "error" : null
+}

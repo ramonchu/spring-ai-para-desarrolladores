@@ -1,0 +1,53 @@
+Fecha: 2026-12-26 10:55:17 +0100
+Orden: cd asistente-mcp && ./mvnw spring-boot:run (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, PROVEEDOR_URL=http://127.0.0.1:18196/api/v1 (registro.py), CATALOGO_URL=http://localhost:8090, SERVER_PORT=8091; con HerramientasLocales y el prefijo catalogo_ de las remotas)
+Resultado: arrancó (Started AsistenteMcpApplication); el registro, hasta ese momento
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25062 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ---------------------< com.ejemplo:asistente-mcp >----------------------
+[INFO] Building asistente-mcp 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ asistente-mcp >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ asistente-mcp ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ asistente-mcp ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 7 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ asistente-mcp ---
+[INFO] skip non existing resourceDirectory …/cap15/asistente-mcp/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ asistente-mcp ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ asistente-mcp <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ asistente-mcp ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-26T10:55:15.956+01:00  INFO 22258 --- [asistente-mcp] [           main] c.e.a.AsistenteMcpApplication            : Starting AsistenteMcpApplication using Java 25.0.5.1 with PID 22258 (…/cap15/asistente-mcp/target/classes started by … in …/cap15/asistente-mcp)
+2026-12-26T10:55:15.957+01:00  INFO 22258 --- [asistente-mcp] [           main] c.e.a.AsistenteMcpApplication            : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T10:55:16.489+01:00  INFO 22258 --- [asistente-mcp] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8091 (http)
+2026-12-26T10:55:16.497+01:00  INFO 22258 --- [asistente-mcp] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26T10:55:16.497+01:00  INFO 22258 --- [asistente-mcp] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-26T10:55:16.520+01:00  INFO 22258 --- [asistente-mcp] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 539 ms
+2026-12-26T10:55:16.988+01:00  WARN 22258 --- [asistente-mcp] [           main] o.s.a.m.a.p.s.SyncMcpSamplingProvider    : No sampling methods found
+2026-12-26T10:55:17.003+01:00  INFO 22258 --- [asistente-mcp] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8091 (http) with context path '/'
+2026-12-26T10:55:17.007+01:00  INFO 22258 --- [asistente-mcp] [           main] c.e.a.AsistenteMcpApplication            : Started AsistenteMcpApplication in 1.211 seconds (process running for 1.374)

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:34:57.173+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:b4fd5262772e62a700f22b0b747d69499b6c4644b328505b8db3645894bf1f68",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cómo vuelvo el teclado a la configuración de fábrica?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Restablecer teclado a configuración de fábrica",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 68,
+  "tokensSalida" : 318,
+  "error" : null
+}

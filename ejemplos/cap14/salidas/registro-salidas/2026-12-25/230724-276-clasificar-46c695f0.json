@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:07:24.276+01:00",
+  "etiqueta" : "clasificar",
+  "hashPrompt" : "sha256:46c695f0f80dc4ad32979987fd40be730d3cdb9c8c641c1abc1dbb14e8553b23",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Lees un correo que llega a la persona de compras de catalogo, una tienda\nde periféricos. En oferta, pon true si el correo ofrece a la tienda un\nproducto para venderlo, con su nombre, y false si no.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Cable USB-C\n\nHola de nuevo, Lucía:\n\nTe paso también la oferta del Cable USB-C de 2 metros: 6,20 euros más\nIVA, con 12 meses de garantía.\n\nAhora mismo no nos quedan unidades; el fabricante nos manda un lote\nnuevo a mediados de enero y te aviso en cuanto llegue.\n\nUn saludo,\nJorge\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"oferta\" : {\n      \"type\" : \"boolean\"\n    }\n  },\n  \"required\" : [ \"oferta\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"oferta\": true}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 330,
+  "tokensSalida" : 424,
+  "error" : null
+}

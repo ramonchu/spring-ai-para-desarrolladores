@@ -1,0 +1,16 @@
+Fecha: 2026-12-25 23:07:43 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT left(id::text, 8) AS id, nombre, precio, iva, unidades, garantia_meses, solicitante, estado, producto_id FROM alta_pendiente ORDER BY creada"
+Código de salida: 0
+
+    id    |                    nombre                     | precio |   iva    | unidades | garantia_meses | solicitante  |   estado   | producto_id 
+----------+-----------------------------------------------+--------+----------+----------+----------------+--------------+------------+-------------
+ 20fa0d02 | Webcam Full HD 1080p                          |     45 | aparte   |       60 |             24 | lucia.ferrer | confirmada |           6
+ 4ff88558 | Hub USB-C de 7 puertos                        |   27.3 | aparte   |       80 |             12 | lucia.ferrer | pendiente  |            
+ a5a6668b | Silla ergonómica de oficina con reposacabezas | 228.69 | incluido |        8 |             36 | lucia.ferrer | pendiente  |            
+ 92c95732 | Cable USB-C de 2 metros                       |    6.2 | aparte   |        0 |             12 | lucia.ferrer | pendiente  |            
+ cebfcca4 | Monitor 32 pulgadas 4K para diseño            |   1149 | aparte   |        6 |             36 | lucia.ferrer | pendiente  |            
+ bcf6c390 | Ratón vertical ergonómico                     |   32.9 | aparte   |      120 |                | lucia.ferrer | pendiente  |            
+ db2ec9cb | Micrófono USB de condensador                  |   56.4 | aparte   |          |             24 | lucia.ferrer | pendiente  |            
+ 14ee8162 | Lámpara LED de escritorio con regulador       |     18 | aparte   |       30 |             24 | lucia.ferrer | pendiente  |            
+(8 rows)
+

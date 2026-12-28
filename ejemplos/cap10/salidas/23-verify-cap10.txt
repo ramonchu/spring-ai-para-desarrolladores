@@ -1,0 +1,2289 @@
+Fecha: 2026-12-24 21:34:09 +0100
+Orden: ./mvnw verify (sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL; TESTCONTAINERS_RYUK_DISABLED=false, TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock y DOCKER_HOST=unix://~/.colima/default/docker.sock; con Cap10Test: el texto completo y la fusión, sin modelo)
+Código de salida: 0
+Duración (date +%s, antes y después): 23 s
+Modelo: sin modelo: ./mvnw verify sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 11 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap10/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 15 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+21:33:49.211 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ejemplo.catalogo.CatalogoApplicationTests]: CatalogoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:33:49.292 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.CatalogoApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:33:49.478+01:00  INFO 86183 --- [catalogo] [           main] c.e.catalogo.CatalogoApplicationTests    : Starting CatalogoApplicationTests using Java 25.0.5.1 with PID 86183 (started by … in …/cap10/catalogo)
+2026-12-24T21:33:49.479+01:00  INFO 86183 --- [catalogo] [           main] c.e.catalogo.CatalogoApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:33:49.894+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:33:49.957+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JDBC repository interface.
+2026-12-24T21:33:50.201+01:00  INFO 86183 --- [catalogo] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-24T21:33:50.202+01:00  INFO 86183 --- [catalogo] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-24T21:33:50.212+01:00  INFO 86183 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-24T21:33:50.516+01:00  INFO 86183 --- [catalogo] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix://~/.colima/default/docker.sock
+2026-12-24T21:33:50.517+01:00  INFO 86183 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-24T21:33:50.526+01:00  INFO 86183 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.2.1
+  API Version: 1.53
+  Operating System: Ubuntu 24.04.4 LTS
+  Total Memory: 7923 MB
+2026-12-24T21:33:50.617+01:00  INFO 86183 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-24T21:33:50.683+01:00  INFO 86183 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 98ad4f0b1f7d07ae56eb0d413ab17282d47bff5c7c6ea40b6e81c554f313f7a7
+2026-12-24T21:33:50.863+01:00  INFO 86183 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.245905S
+2026-12-24T21:33:50.867+01:00  INFO 86183 --- [catalogo] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-24T21:33:50.868+01:00  INFO 86183 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-24T21:33:50.868+01:00  INFO 86183 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-24T21:33:50.890+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:33:50.916+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 01742584011c93d7a519d67909f3273172ef20861859d5c21ff3ac8f1511870b
+2026-12-24T21:33:51.692+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.802101S
+2026-12-24T21:33:51.694+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33425/test?loggerLevel=OFF)
+2026-12-24T21:33:51.944+01:00  INFO 86183 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33425/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:33:51.996+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:33:51.999+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.014s)
+2026-12-24T21:33:52.025+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:33:52.081+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:33:52.092+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:33:52.124+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:33:52.151+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:33:52.172+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:33:52.188+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:33:52.218+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:33:52.232+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.061s)
+2026-12-24T21:33:52.250+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T21:33:52.274+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@236f3885
+2026-12-24T21:33:52.275+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T21:33:52.762+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:33:52.764+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:52.764+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:33:52.778+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:52.792+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:33:52.868+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:53.402+01:00  INFO 86183 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:33:53.443+01:00  INFO 86183 --- [catalogo] [           main] c.e.catalogo.CatalogoApplicationTests    : Started CatalogoApplicationTests in 4.087 seconds (process running for 4.709)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.733 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in com.ejemplo.catalogo.asistente.Cap06Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap07Test
+2026-12-24T21:33:53.903+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap07Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:33:53.919+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap07Test   : Starting Cap07Test using Java 25.0.5.1 with PID 86183 (started by … in …/cap10/catalogo)
+2026-12-24T21:33:53.919+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap07Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:33:54.003+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:33:54.008+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 1 JDBC repository interface.
+2026-12-24T21:33:54.047+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:33:54.111+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 9b8cd5c1bd73c9c32683e7de1a213ffc2c05b4137dee28d4e38af5aa96533d50
+2026-12-24T21:33:54.878+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.831306S
+2026-12-24T21:33:54.880+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33426/test?loggerLevel=OFF)
+2026-12-24T21:33:54.943+01:00  INFO 86183 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33426/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:33:54.956+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:33:54.957+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.004s)
+2026-12-24T21:33:54.965+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:33:54.986+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:33:54.990+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:33:55.005+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:33:55.017+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:33:55.029+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:33:55.040+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:33:55.065+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:33:55.076+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.035s)
+2026-12-24T21:33:55.083+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-24T21:33:55.091+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@38276c53
+2026-12-24T21:33:55.092+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-24T21:33:55.219+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:33:55.220+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:55.220+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:33:55.222+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:55.226+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:33:55.234+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:55.348+01:00  INFO 86183 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:33:55.356+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap07Test   : Started Cap07Test in 1.449 seconds (process running for 6.622)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.595 s -- in com.ejemplo.catalogo.asistente.Cap07Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap10Test
+2026-12-24T21:33:55.489+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap10Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:33:55.499+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap10Test   : Starting Cap10Test using Java 25.0.5.1 with PID 86183 (started by … in …/cap10/catalogo)
+2026-12-24T21:33:55.499+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap10Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:33:55.597+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:33:55.602+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 1 JDBC repository interface.
+2026-12-24T21:33:55.631+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:33:55.676+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 6b88144f00e7a07c376fa51a7ec6ba304f2e196714ecb4f4b0b79520af9c7e6d
+2026-12-24T21:33:56.426+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.794454S
+2026-12-24T21:33:56.427+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33427/test?loggerLevel=OFF)
+2026-12-24T21:33:56.481+01:00  INFO 86183 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33427/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:33:56.494+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:33:56.496+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.004s)
+2026-12-24T21:33:56.505+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:33:56.527+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:33:56.530+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:33:56.544+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:33:56.555+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:33:56.566+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:33:56.576+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:33:56.600+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:33:56.611+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.034s)
+2026-12-24T21:33:56.617+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-24T21:33:56.625+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@194ac4
+2026-12-24T21:33:56.625+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-24T21:33:56.726+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:33:56.727+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:56.727+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:33:56.730+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:56.734+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:33:56.741+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:56.852+01:00  INFO 86183 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:33:56.858+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap10Test   : Started Cap10Test in 1.367 seconds (process running for 8.124)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.447 s -- in com.ejemplo.catalogo.asistente.Cap10Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+2026-12-24T21:33:56.937+01:00  INFO 86183 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap04Test]: Cap04Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:33:56.938+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap04Test
+2026-12-24T21:33:56.943+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:56.953+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:56.953+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:56.954+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-24T21:33:56.981+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:33:56.984+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:33:56.985+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2026-12-24T21:33:56.986+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:33:56.986+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2026-12-24T21:33:56.986+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:33:56.986+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+2026-12-24T21:33:57.003+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "```json\n{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}\n```",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:33:57.008+01:00  INFO 86183 --- [catalogo] [           main] c.e.catalogo.asistente.FichasService     : Extracción: 0 tokens de entrada y 0 de salida; motivo de parada STOP
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:33:57.058+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:57.061+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:57.061+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:57.061+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:33:57.063+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:33:57.064+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:33:57.064+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:33:57.065+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:33:57.065+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:33:57.065+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:33:57.065+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:33:57.066+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = tools.jackson.core.exc.UnexpectedEndOfInputException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 502
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"detail":"Unexpected end-of-input: was expecting closing quote for a string value","status":502,"title":"La respuesta del modelo no es una ficha"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:33:57.078+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:57.081+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:57.081+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:57.082+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:33:57.084+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:33:57.084+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:33:57.090+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T21:33:57.091+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:33:57.091+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T21:33:57.091+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:33:57.091+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T21:33:57.092+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": \"89,90 €\",\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": 24}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = tools.jackson.databind.exc.InvalidFormatException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 502
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"detail":"Cannot deserialize value of type `java.lang.Double` from String \"89,90 €\": not a valid `Double` value","status":502,"title":"La respuesta del modelo no es una ficha"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:33:57.102+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:57.104+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:57.104+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:57.105+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:33:57.107+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:33:57.107+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:33:57.107+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation succeeded
+2026-12-24T21:33:57.108+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"aparte\", \"unidades\": 60, \"garantiaMeses\": -12}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:33:57.109+01:00  INFO 86183 --- [catalogo] [           main] c.e.catalogo.asistente.FichasService     : Extracción: 0 tokens de entrada y 0 de salida; motivo de parada STOP
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /asistente/fichas
+       Parameters = {}
+          Headers = [Content-Type:"text/plain;charset=UTF-8", Content-Length:"42"]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.FichasController
+           Method = com.ejemplo.catalogo.asistente.FichasController#extraer(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = jakarta.validation.ConstraintViolationException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 422
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"status":422,"title":"La ficha no pasa la validación","errores":["garantiaMeses: tiene que ser mayor que 0"]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.180 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap09Test
+2026-12-24T21:33:57.118+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap09Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:33:57.126+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap09Test   : Starting Cap09Test using Java 25.0.5.1 with PID 86183 (started by … in …/cap10/catalogo)
+2026-12-24T21:33:57.126+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap09Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:33:57.207+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:33:57.211+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 1 JDBC repository interface.
+2026-12-24T21:33:57.242+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:33:57.309+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: d2453b03b0ee377ff70c1d672e022c5be41023e20311f27010db553677c10984
+2026-12-24T21:33:58.051+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.809714S
+2026-12-24T21:33:58.053+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33428/test?loggerLevel=OFF)
+2026-12-24T21:33:58.102+01:00  INFO 86183 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33428/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:33:58.115+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:33:58.116+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.004s)
+2026-12-24T21:33:58.125+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:33:58.145+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:33:58.149+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:33:58.163+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:33:58.174+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:33:58.186+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:33:58.196+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:33:58.219+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:33:58.229+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.032s)
+2026-12-24T21:33:58.235+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-24T21:33:58.242+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection org.postgresql.jdbc.PgConnection@75d5f69c
+2026-12-24T21:33:58.242+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-24T21:33:58.369+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:33:58.369+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:58.369+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:33:58.372+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:58.376+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:33:58.382+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:58.492+01:00  INFO 86183 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:33:58.497+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap09Test   : Started Cap09Test in 1.377 seconds (process running for 9.764)
+2026-12-24T21:33:58.517+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:58.517+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:58.517+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:33:58.547+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/7-lampara.md
+Sección: Especificaciones
+
+# Lámpara de prueba
+
+## Especificaciones
+
+Da 400 lúmenes.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Cuántos lúmenes da la lámpara?
+', parts=[TextPart[text=Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/7-lampara.md
+Sección: Especificaciones
+
+# Lámpara de prueba
+
+## Especificaciones
+
+Da 400 lúmenes.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Cuántos lúmenes da la lámpara?
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={rag_document_context=[Document{id='550a5d49-e56a-4a4d-8fb0-24222fb8b70b', text='# Lámpara de prueba
+
+## Especificaciones
+
+Da 400 lúmenes.', media='null', metadata={seccion=Especificaciones, producto_id=7, distance=0.0, fuente=manuales/7-lampara.md}, score=1.0}], spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-24T21:33:58.548+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"Da 400 lúmenes.\", \"citas\": [{\"fuente\":\n \"manuales/7-lampara.md\", \"seccion\": \"Especificaciones\"}]}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"Da 400 lúmenes.\", \"citas\": [{\"fuente\":\n \"manuales/7-lampara.md\", \"seccion\": \"Especificaciones\"}]}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"Da 400 lúmenes.\", \"citas\": [{\"fuente\":\n \"manuales/7-lampara.md\", \"seccion\": \"Especificaciones\"}]}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"Da 400 lúmenes.\", \"citas\": [{\"fuente\":\n \"manuales/7-lampara.md\", \"seccion\": \"Especificaciones\"}]}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /asistente/documentos
+       Parameters = {pregunta=[¿Cuántos lúmenes da la lámpara?]}
+          Headers = []
+             Body = <no character encoding set>
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.DocumentosController
+           Method = com.ejemplo.catalogo.asistente.DocumentosController#responder(String, Integer)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"texto":"Da 400 lúmenes.","citas":[{"fuente":"manuales/7-lampara.md","seccion":"Especificaciones"}]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:33:58.567+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:58.567+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:58.567+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:33:58.573+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Ningún fragmento de los manuales y las políticas de catalogo responde
+a la pregunta. Pon en texto exactamente «No lo sé: los manuales y las
+políticas de catalogo no hablan de eso.» y deja citas vacía.
+', parts=[TextPart[text=Ningún fragmento de los manuales y las políticas de catalogo responde
+a la pregunta. Pon en texto exactamente «No lo sé: los manuales y las
+políticas de catalogo no hablan de eso.» y deja citas vacía.
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={rag_document_context=[], spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-24T21:33:58.573+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"No lo sé.\", \"citas\": []}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /asistente/documentos
+       Parameters = {pregunta=[¿A qué hora abre la tienda?]}
+          Headers = []
+             Body = <no character encoding set>
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.DocumentosController
+           Method = com.ejemplo.catalogo.asistente.DocumentosController#responder(String, Integer)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"texto":"No lo sé.","citas":[]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-24T21:33:58.592+01:00  INFO 86183 --- [catalogo] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-24T21:33:58.592+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-24T21:33:58.592+01:00  INFO 86183 --- [catalogo] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-24T21:33:58.599+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/7-lampara.md
+Sección: Especificaciones
+
+# Lámpara de prueba
+
+## Especificaciones
+
+Da 400 lúmenes.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Cuántos lúmenes da la lámpara?
+', parts=[TextPart[text=Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/7-lampara.md
+Sección: Especificaciones
+
+# Lámpara de prueba
+
+## Especificaciones
+
+Da 400 lúmenes.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Cuántos lúmenes da la lámpara?
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={rag_document_context=[Document{id='06903c52-785d-46db-8118-8124debcfeda', text='# Lámpara de prueba
+
+## Especificaciones
+
+Da 400 lúmenes.', media='null', metadata={seccion=Especificaciones, producto_id=7, distance=0.0, fuente=manuales/7-lampara.md}, score=1.0}], spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-24T21:33:58.600+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"Treinta días.\", \"citas\": [{\"fuente\":\n \"politicas/prueba.md\", \"seccion\": \"Plazo\"}]}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"Treinta días.\", \"citas\": [{\"fuente\":\n \"politicas/prueba.md\", \"seccion\": \"Plazo\"}]}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"texto\": \"Treinta días.\", \"citas\": [{\"fuente\":\n \"politicas/prueba.md\", \"seccion\": \"Plazo\"}]}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"texto\": \"Treinta días.\", \"citas\": [{\"fuente\":\n \"politicas/prueba.md\", \"seccion\": \"Plazo\"}]}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /asistente/documentos
+       Parameters = {pregunta=[¿Cuántos lúmenes da la lámpara?]}
+          Headers = []
+             Body = <no character encoding set>
+    Session Attrs = {}
+
+Handler:
+             Type = com.ejemplo.catalogo.asistente.DocumentosController
+           Method = com.ejemplo.catalogo.asistente.DocumentosController#responder(String, Integer)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.ejemplo.catalogo.asistente.CitaNoRecuperada
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 502
+    Error message = null
+          Headers = [Content-Type:"application/problem+json"]
+     Content type = application/problem+json
+             Body = {"detail":"La respuesta cita politicas/prueba.md · Plazo, que no está entre los fragmentos recuperados","status":502,"title":"La respuesta cita un fragmento no recuperado","cita":{"fuente":"politicas/prueba.md","seccion":"Plazo"}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.493 s -- in com.ejemplo.catalogo.asistente.Cap09Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+2026-12-24T21:33:58.610+01:00  INFO 86183 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap03Test]: Cap03Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:33:58.611+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap03Test
+2026-12-24T21:33:58.628+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+', parts=[TextPart[text=Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@e920c931}, context={registro-salidas.etiqueta=descripcion}]
+2026-12-24T21:33:58.629+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Descripción fija de ModeloFalso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Descripción fija de ModeloFalso.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Descripción fija de ModeloFalso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Descripción fija de ModeloFalso.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap05Test
+2026-12-24T21:33:58.631+01:00  INFO 86183 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap05Test]: Cap05Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:33:58.632+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap05Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:33:58.651+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap05Test   : Starting Cap05Test using Java 25.0.5.1 with PID 86183 (started by … in …/cap10/catalogo)
+2026-12-24T21:33:58.652+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap05Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:33:58.715+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:33:58.719+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 1 JDBC repository interface.
+2026-12-24T21:33:58.752+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:33:58.813+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 0fd95f8f4307aae825790c7f1238416cc621f891b74567c7c7c6fc640c108df7
+2026-12-24T21:33:59.558+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.806175S
+2026-12-24T21:33:59.560+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33429/test?loggerLevel=OFF)
+2026-12-24T21:33:59.609+01:00  INFO 86183 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33429/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:33:59.622+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:33:59.623+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.004s)
+2026-12-24T21:33:59.632+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:33:59.651+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:33:59.654+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:33:59.668+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:33:59.678+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:33:59.688+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:33:59.698+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:33:59.720+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:33:59.730+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.030s)
+2026-12-24T21:33:59.735+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-24T21:33:59.742+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection org.postgresql.jdbc.PgConnection@361101c6
+2026-12-24T21:33:59.743+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-24T21:33:59.855+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:33:59.856+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:59.856+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:33:59.858+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:33:59.862+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:33:59.867+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:33:59.975+01:00  INFO 86183 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:33:59.980+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap05Test   : Started Cap05Test in 1.335 seconds (process running for 11.246)
+2026-12-24T21:33:59.987+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:34:01.604+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:34:05.919+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:34:05.922+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Webcam Full HD 1080p a 45 €, IVA aparte.', parts=[TextPart[text=Webcam Full HD 1080p a 45 €, IVA aparte., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.chat.prompt.DefaultChatOptions@3dfd2361}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:34:05.923+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:34:05.923+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:34:05.924+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 1
+2026-12-24T21:34:05.924+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:34:05.925+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 0
+2026-12-24T21:34:05.925+01:00  WARN 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting closing quote for a string value]
+2026-12-24T21:34:05.925+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : true,
+    "id" : "",
+    "model" : "modelo-falso",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "cacheReadInputTokens" : null,
+      "cacheWriteInputTokens" : null,
+      "completionTokens" : 0,
+      "nativeUsage" : { },
+      "promptTokens" : 0,
+      "totalTokens" : 0
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "messageType" : "ASSISTANT"
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "{\"nombre\": \"Webcam Full HD 1080p\", \"precio\": 45.0,\n \"iva\": \"",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:34:05.934+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:34:05.942+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Tenéis webcams?', parts=[TextPart[text=¿Tenéis webcams?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:34:06.415+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "falso-1",
+    "model" : "modelo-de-prueba",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 0,
+      "completionTokens" : 0,
+      "totalTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 0,
+        "prompt_tokens" : 0,
+        "total_tokens" : 0,
+        "valid" : true
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:34:06.418+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Hola', parts=[TextPart[text=Hola, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@7641fa6b}, context={registro-salidas.etiqueta=pregunta}]
+2026-12-24T21:34:06.858+01:00 DEBUG 86183 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "falso-1",
+    "model" : "modelo-de-prueba",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 0,
+      "completionTokens" : 0,
+      "totalTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 0,
+        "prompt_tokens" : 0,
+        "total_tokens" : 0,
+        "valid" : true
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "falso-1",
+        "reasoningContent" : ""
+      },
+      "parts" : [ {
+        "type" : "text",
+        "text" : "Respuesta del proveedor falso.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ ],
+      "text" : "Respuesta del proveedor falso.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.234 s -- in com.ejemplo.catalogo.asistente.Cap05Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap08Test
+2026-12-24T21:34:06.869+01:00  INFO 86183 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap08Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:34:06.880+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap08Test   : Starting Cap08Test using Java 25.0.5.1 with PID 86183 (started by … in …/cap10/catalogo)
+2026-12-24T21:34:06.880+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap08Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:34:06.953+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:34:06.956+01:00  INFO 86183 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 1 JDBC repository interface.
+2026-12-24T21:34:06.978+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:34:07.047+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: c30f8ee6da25d111fff9ffe2f84ce8f74fdc9132d205690e83d38e8d690e586a
+2026-12-24T21:34:07.921+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.943105S
+2026-12-24T21:34:07.922+01:00  INFO 86183 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33430/test?loggerLevel=OFF)
+2026-12-24T21:34:07.966+01:00  INFO 86183 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33430/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:34:07.979+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:34:07.980+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.003s)
+2026-12-24T21:34:07.988+01:00  INFO 86183 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:34:08.008+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:34:08.011+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:34:08.026+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:34:08.037+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:34:08.048+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:34:08.059+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:34:08.085+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:34:08.096+01:00  INFO 86183 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.035s)
+2026-12-24T21:34:08.102+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-12-24T21:34:08.110+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection org.postgresql.jdbc.PgConnection@ed69a3d
+2026-12-24T21:34:08.110+01:00  INFO 86183 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-12-24T21:34:08.227+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:34:08.228+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:34:08.228+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:34:08.231+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:34:08.235+01:00  INFO 86183 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:34:08.241+01:00 DEBUG 86183 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:34:08.344+01:00  INFO 86183 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:34:08.348+01:00  INFO 86183 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap08Test   : Started Cap08Test in 1.477 seconds (process running for 19.615)
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.566 s -- in com.ejemplo.catalogo.asistente.Cap08Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+[INFO] Building jar: …/cap10/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+[INFO] Replacing main artifact …/cap10/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/cap10/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  22.760 s
+[INFO] Finished at: 2026-12-24T21:34:09+01:00
+[INFO] ------------------------------------------------------------------------

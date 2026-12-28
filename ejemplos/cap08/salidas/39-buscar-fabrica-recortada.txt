@@ -1,0 +1,17 @@
+Recorte de 38-buscar-fabrica.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿Cómo vuelvo a la configuración de fábrica?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1790  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  2      0,1885  politicas/devoluciones.md · Reembolso
+     «Devolvemos el dinero en los 14 días siguientes a recibir el producto e…»
+  3      0,1890  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  4      0,1890  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  5      0,1897  politicas/devoluciones.md · Plazo para devolver
+     «Puedes devolver cualquier producto en los 30 días naturales siguientes…»

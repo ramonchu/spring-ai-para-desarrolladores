@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:56:55.676+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:0a69a550a03cc46ec98c657c89ba10648c3de52ff9fc463abb0e2ae7e1b90621",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿El teclado KM-87 funciona por Bluetooth?\n\nÚltimo mensaje: ¿El teclado KM-87 funciona por Bluetooth?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿El teclado KM-87 del catálogo funciona por Bluetooth?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 105,
+  "tokensSalida" : 477,
+  "error" : null
+}

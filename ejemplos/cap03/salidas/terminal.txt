@@ -1,0 +1,49 @@
+Pasos del capítulo 3 en …, 2026-12-24 11:01
+Modelo del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+catalogo de partida: ejemplos/cap02/catalogo de HEAD (…)
+
+El catalogo del capítulo 2
+01-copia                           guardado
+
+Del ChatModel al ChatClient
+02-debug                           guardado
+03-debug-chatclient                guardado
+04-precio-teclado                  200   3,1 s  No tengo el catálogo de precios a mano. 
+
+Los prompts fuera del código
+05-descripcion                     200   6,9 s  Disfruta de una experiencia de escritura
+06-sin-valor                       500   0,1 s  {"timestamp":"2026-12-24T10:01:37.879Z",
+07-sin-valor-registro              guardado
+08-sin-valor-pila                  guardado
+09-llaves                          500   0,1 s  {"timestamp":"2026-12-24T10:01:42.309Z",
+10-llaves-registro                 guardado
+11-llaves-pila                     guardado
+12-escapadas                       200   9,2 s  Teclado mecánico por 89,90 €. Disponible
+
+Opciones por petición
+13-opciones                        200   4,1 s  {"texto":"Este teclado mecánico ofrece u
+14-cual-manda                      200   7,6 s  {"texto":"Teclado mecánico con respuesta
+15-cual-manda-pregunta             200   1,5 s  
+16-semilla                         200   8,0 s  {"texto":"Este teclado mecánico forma pa
+17-corto                           200   4,6 s  {"texto":"","modelo":"nvidia/nemotron-3.
+
+Advisors: ver lo que sale y lo que vuelve
+18-sin-nivel                       200   5,4 s  {"texto":"Teclado mecánico disponible en
+19-sin-nivel-registro              guardado
+20-con-nivel                       200   4,7 s  {"texto":"Este teclado mecánico ofrece u
+21-con-nivel-registro              guardado
+22-con-nivel-recorte               guardado
+
+Probar sin el modelo
+23-verify                          salida 0
+24-verify-recortada                guardado
+25-verify-modelo                   salida 0
+26-verify-modelo-recortada         guardado
+
+Uso de la clave: el mismo antes y después (0.000026489 $): coste 0 €.
+Peticiones que vio registro.py: 11
+Pruebas por defecto: Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+Pruebas con -Dgroups=modelo: Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+ejemplos/cap03/catalogo no está en HEAD: haz commit y lanza
+./ejecutar.sh comparar para compararlo con lo que ha quedado en ….

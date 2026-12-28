@@ -1,0 +1,53 @@
+Fecha: 2026-12-26 12:38:05 +0100
+De salidas/registro.jsonl, por modelo pedido: las peticiones POST de
+todo el guion, los tokens y la suma de usage.cost de cada respuesta, en
+dólares; las de cada paso que llama a los modelos, y la diferencia de
+usage en https://openrouter.ai/api/v1/key.
+
+intfloat/multilingual-e5-large: 68 peticiones (68 con HTTP 200); tokens: 19421 de entrada, 0 de salida; usage.cost sumado: 0.00019421
+nvidia/nemotron-3.5-super-vl:free: 148 peticiones (148 con HTTP 200); tokens: 131640 de entrada, 68901 de salida; usage.cost sumado: 0
+particle-ai/particle-1:free: 425 peticiones (67 con HTTP 200, 358 con HTTP 429); tokens: 49373 de entrada, 6010 de salida; usage.cost sumado: 0
+
+respuesta-exacta-1 (líneas 1 a 4 de registro.jsonl):
+  intfloat/multilingual-e5-large: 2 peticiones (2 con HTTP 200); tokens: 3714 de entrada, 0 de salida; usage.cost sumado: 0.00003714
+  nvidia/nemotron-3.5-super-vl:free: 1 petición (1 con HTTP 200); tokens: 873 de entrada, 839 de salida; usage.cost sumado: 0
+
+respuesta-exacta-2 (líneas 5 a 8 de registro.jsonl):
+  intfloat/multilingual-e5-large: 2 peticiones (2 con HTTP 200); tokens: 3714 de entrada, 0 de salida; usage.cost sumado: 0.00003714
+  nvidia/nemotron-3.5-super-vl:free: 1 petición (1 con HTTP 200); tokens: 873 de entrada, 1373 de salida; usage.cost sumado: 0
+
+evaluacion (líneas 9 a 291 de registro.jsonl):
+  nvidia/nemotron-3.5-super-vl:free: 60 peticiones (60 con HTTP 200); tokens: 56355 de entrada, 27259 de salida; usage.cost sumado: 0
+  intfloat/multilingual-e5-large: 31 peticiones (31 con HTTP 200); tokens: 4140 de entrada, 0 de salida; usage.cost sumado: 0.0000414
+  particle-ai/particle-1:free: 190 peticiones (22 con HTTP 200, 168 con HTTP 429); tokens: 15336 de entrada, 1436 de salida; usage.cost sumado: 0
+  familia fichas: 10 (10 con HTTP 200)
+  familia preguntas: 30 (30 con HTTP 200)
+  familia herramientas: 20 (20 con HTTP 200)
+  familia juez: 190 (22 con HTTP 200, 168 con HTTP 429)
+  familia embeddings: 31 (31 con HTTP 200)
+
+juez (líneas 292 a 415 de registro.jsonl):
+  intfloat/multilingual-e5-large: 2 peticiones (2 con HTTP 200); tokens: 3713 de entrada, 0 de salida; usage.cost sumado: 0.00003713
+  nvidia/nemotron-3.5-super-vl:free: 6 peticiones (6 con HTTP 200); tokens: 4885 de entrada, 2540 de salida; usage.cost sumado: 0
+  particle-ai/particle-1:free: 115 peticiones (15 con HTTP 200, 100 con HTTP 429); tokens: 12678 de entrada, 2584 de salida; usage.cost sumado: 0
+
+evaluacion-segunda (líneas 416 a 628 de registro.jsonl):
+  nvidia/nemotron-3.5-super-vl:free: 60 peticiones (60 con HTTP 200); tokens: 56334 de entrada, 25963 de salida; usage.cost sumado: 0
+  intfloat/multilingual-e5-large: 31 peticiones (31 con HTTP 200); tokens: 4140 de entrada, 0 de salida; usage.cost sumado: 0.0000414
+  particle-ai/particle-1:free: 120 peticiones (30 con HTTP 200, 90 con HTTP 429); tokens: 21359 de entrada, 1990 de salida; usage.cost sumado: 0
+  familia fichas: 10 (10 con HTTP 200)
+  familia preguntas: 30 (30 con HTTP 200)
+  familia herramientas: 20 (20 con HTTP 200)
+  familia juez: 120 (30 con HTTP 200, 90 con HTTP 429)
+  familia embeddings: 31 (31 con HTTP 200)
+
+evaluacion-sin-garantia (líneas 629 a 640 de registro.jsonl):
+  nvidia/nemotron-3.5-super-vl:free: 10 peticiones (10 con HTTP 200); tokens: 5540 de entrada, 5750 de salida; usage.cost sumado: 0
+  familia fichas: 10 (10 con HTTP 200)
+
+evaluacion-con-ejemplos (líneas 641 a 652 de registro.jsonl):
+  nvidia/nemotron-3.5-super-vl:free: 10 peticiones (10 con HTTP 200); tokens: 6780 de entrada, 5177 de salida; usage.cost sumado: 0
+  familia fichas: 10 (10 con HTTP 200)
+
+usage de la clave: 0.005043709 antes de la primera petición y 0.005237919 al terminar
+Diferencia: 0.00019421 dólares

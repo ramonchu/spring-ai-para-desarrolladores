@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 05:24:40 +0100
+Orden: curl -s localhost:18090/actuator | jq -c '._links | keys'; curl -s -o /dev/null -w '%{http_code}\n' localhost:18090/actuator/env; ... /actuator/configprops
+Código de salida: 0
+
+["health","health-path","metrics","metrics-requiredMetricName","self"]
+/actuator/env: 404
+/actuator/configprops: 404

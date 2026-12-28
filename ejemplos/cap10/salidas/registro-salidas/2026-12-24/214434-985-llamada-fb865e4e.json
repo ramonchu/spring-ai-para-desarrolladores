@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:44:34.985+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:fb865e4e1d2e2980000e044595f87b932928649586bff325f2e6826e649359a2",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿El cable HDMI sirve para 4K a 120 hercios?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Qué versión de HDMI se requiere para 4K a 120 hercios?\n¿Qué tipo de cable HDMI admite resolución 4K a 120 Hz?\n¿Funciona cualquier cable HDMI para 4K a 120 hercios en consolas, PC y televisores?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 126,
+  "tokensSalida" : 580,
+  "error" : null
+}

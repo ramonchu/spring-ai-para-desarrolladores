@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 21:18:22 +0100
+Orden: docker compose -f compose-desarrollo.yaml ps
+Código de salida: 0
+
+NAME                       IMAGE                                                                                 COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+catalogo-desarrollo-db-1   postgres:18@sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579   "docker-entrypoint.s…"   db        9 seconds ago   Up 9 seconds (healthy)   0.0.0.0:33379->5432/tcp, [::]:33379->5432/tcp

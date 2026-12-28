@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 10:41:08 +0100
+Orden: ./mvnw -q help:evaluate -Dexpression=tomcat.version -DforceStdout; echo; ./mvnw -q help:evaluate -Dexpression=jackson-bom.version -DforceStdout; echo (parent 4.2.1, con tomcat.version y jackson-bom.version fijadas)
+Código de salida: 0
+
+11.0.26
+3.1.7

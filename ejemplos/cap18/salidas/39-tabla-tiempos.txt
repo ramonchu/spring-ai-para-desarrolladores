@@ -1,0 +1,21 @@
+Fecha: 2026-12-27 04:56:30 +0100
+Orden: la tabla de tiempos por pieza de los cuatro turnos, con las métricas del paso anterior y la duración de cada petición en registro.jsonl (medir.py tiempos)
+Código de salida: 0
+
+4 turnos; segundos sumados y por turno, y parte de la petición entera
+pieza                                      veces   total  turno   parte
+Petición HTTP entera                           4    61,0   15,2   100 %
+Modelo de chat (gen_ai.client.operation)       8    54,9   13,7    90 %
+Embedding de la pregunta (ídem)                4     5,5    1,4     9 %
+Búsqueda en pgvector, sin el embedding         4     0,1    0,0     0 %
+Lo demás: memoria, plantillas, advisors…             0,5    0,1     1 %
+La búsqueda entera (db.vector.client.operation, query), 5,5 s,
+lleva dentro el embedding de la pregunta.
+spring.ai.chat.client: 8 llamadas del cliente de chat, 80,3 s, más que la
+petición entera: la de la reescritura va dentro de la de la respuesta,
+y su tiempo se cuenta dos veces.
+
+Lo que vio registro.py, por tipo de petición (duración en el proveedor):
+  reescritura                      4 peticiones, 18,8 s, 4,7 s de media
+  embeddings de 1 texto            4 peticiones, 5,4 s, 1,4 s de media
+  respuesta con fragmentos         4 peticiones, 35,7 s, 8,9 s de media

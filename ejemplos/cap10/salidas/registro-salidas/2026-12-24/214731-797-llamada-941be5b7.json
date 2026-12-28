@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:47:31.797+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:941be5b7ba1f7939ea4d5654d0ab07ef9cc261574a8856390ac88e4b4ef7b404",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Puedo cambiar un producto por otro en vez del dinero?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Puedo solicitar el cambio de un producto por otro artículo en lugar de recibir un reembolso en efectivo?\n¿Cuáles son los requisitos y condiciones para cambiar un producto comprado por otro diferente sin que se devuelva el dinero?\n¿Está permitido el intercambio o trueque de un producto por otro en tiendas o entre particulares, sin involucrar dinero?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 122,
+  "tokensSalida" : 814,
+  "error" : null
+}

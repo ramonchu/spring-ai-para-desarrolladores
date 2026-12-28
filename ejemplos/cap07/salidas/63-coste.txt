@@ -1,0 +1,9 @@
+Fecha: 2026-12-24 21:21:56 +0100
+De salidas/registro.jsonl, por modelo pedido: las peticiones a /embeddings
+de todo el guion, los tokens de entrada y la suma de usage.cost de cada
+respuesta, en dólares; y la diferencia de usage en https://openrouter.ai/api/v1/key.
+
+intfloat/multilingual-e5-large: 11 peticiones (11 con HTTP 200); 618 tokens; usage.cost sumado: 0.00000618
+
+usage de la clave: 0.002634399 antes de la primera petición y 0.002640579 al terminar
+Diferencia: 0.00000618 dólares

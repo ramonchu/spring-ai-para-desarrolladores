@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:35.193+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:e13e43d80f2dc56b84c478ed3bada3c45bb918c0edc436f5b946f70424cf0585",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Puedo cambiar un producto por otro en vez del dinero?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Cambio de producto por otro artículo en lugar de devolución de dinero",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 68,
+  "tokensSalida" : 356,
+  "error" : null
+}

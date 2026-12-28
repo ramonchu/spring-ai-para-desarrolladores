@@ -1,0 +1,19 @@
+Fecha: 2026-12-27 08:44:57 +0100
+Orden: ./mvnw -B --no-transfer-progress clean compile -Dspring-ai.version=1.1.8 > ../ia1-118.log
+  sed -n '/COMPILATION/,/BUILD FAILURE/p' ../ia1-118.log
+
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[33,25] org.springframework.ai.chat.client.advisor.PromptChatMemoryAdvisor in org.springframework.ai.chat.client.advisor has been deprecated and marked for removal
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[27,33] cannot find symbol
+  symbol:   method conversationId(java.lang.String)
+  location: class org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor.Builder
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE

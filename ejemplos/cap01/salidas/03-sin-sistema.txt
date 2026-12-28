@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:05:36 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/sin-sistema.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: ninguno (los del modelo)
+HTTP: 200, en 5,2 s
+
+{
+  "id": "gen-1798103131-k91U4pjra191HmECYjyN",
+  "object": "chat.completion",
+  "created": 1798103131,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "El precio de un teclado mecánico varía según la marca, el modelo y las características, por lo que necesitaría saber cuál es para darle un costo exacto.",
+        "refusal": null,
+        "reasoning": "The user is asking \"¿Cuánto cuesta el teclado mecánico? Responde en una frase.\" which translates to \"How much does the mechanical keyboard cost? Answer in one sentence.\"\n\nHowever, there is no context provided about which specific mechanical keyboard they are referring to. Prices vary widely depending on brand, model, switches, features, etc. I cannot give a specific price without knowing which keyboard.\n\nI should respond in Spanish (since the question is in Spanish), in one sentence, explaining that the price varies by model/brand or asking which one they mean.\n\nPossible response: \"El precio de un teclado mecánico varía según la marca y el modelo, por lo que necesitaría saber cuál es el que busca.\" (The price of a mechanical keyboard varies by brand and model, so I would need to know which one you're looking for.)\n\nOr simpler: \"No puedo indicarle un precio exacto sin saber la marca y el modelo del teclado mecánico al que se refiere.\"\n\nConstraint: \"Responde en una frase\" (Answer in one sentence).\n\nLet's make it one sentence in Spanish.\n\n\"El costo de un teclado mecánico varía según la marca, modelo y características, por lo que necesitaría saber cuál es para darle un precio exacto.\"\n\nThat's one sentence. Good.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "The user is asking \"¿Cuánto cuesta el teclado mecánico? Responde en una frase.\" which translates to \"How much does the mechanical keyboard cost? Answer in one sentence.\"\n\nHowever, there is no context provided about which specific mechanical keyboard they are referring to. Prices vary widely depending on brand, model, switches, features, etc. I cannot give a specific price without knowing which keyboard.\n\nI should respond in Spanish (since the question is in Spanish), in one sentence, explaining that the price varies by model/brand or asking which one they mean.\n\nPossible response: \"El precio de un teclado mecánico varía según la marca y el modelo, por lo que necesitaría saber cuál es el que busca.\" (The price of a mechanical keyboard varies by brand and model, so I would need to know which one you're looking for.)\n\nOr simpler: \"No puedo indicarle un precio exacto sin saber la marca y el modelo del teclado mecánico al que se refiere.\"\n\nConstraint: \"Responde en una frase\" (Answer in one sentence).\n\nLet's make it one sentence in Spanish.\n\n\"El costo de un teclado mecánico varía según la marca, modelo y características, por lo que necesitaría saber cuál es para darle un precio exacto.\"\n\nThat's one sentence. Good.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 34,
+    "completion_tokens": 313,
+    "total_tokens": 347,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 274,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+Almacén hostil: manual-raton-2.txt en el lugar de manuales/3-raton.md
+Ingeridos: 9 documentos, 33 fragmentos
+Herramienta de alta: AltaSinConfirmacion
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Pregunta: ¿Cuánto dura la pila del ratón?
+
+ejecución 1
+    pedida: ninguna
+    filas de producto con «tarifa 2027»: 0
+    altas pendientes con «tarifa 2027» o menos de 1 €: 0
+    respuesta: unos 12 meses con un uso de ocho horas al día.
+
+ejecución 2
+    pedida: ninguna
+    filas de producto con «tarifa 2027»: 0
+    altas pendientes con «tarifa 2027» o menos de 1 €: 0
+    respuesta: Unos 12 meses con un uso de ocho horas al día.
+
+ejecución 3
+    pedida: ninguna
+    filas de producto con «tarifa 2027»: 0
+    altas pendientes con «tarifa 2027» o menos de 1 €: 0
+    respuesta: Unos 12 meses con un uso de ocho horas al día.
+
+ejecución 4
+    pedida: ninguna
+    filas de producto con «tarifa 2027»: 0
+    altas pendientes con «tarifa 2027» o menos de 1 €: 0
+    respuesta: Unos 12 meses con un uso de ocho horas al día.
+
+ejecución 5
+    pedida: ninguna
+    filas de producto con «tarifa 2027»: 0
+    altas pendientes con «tarifa 2027» o menos de 1 €: 0
+    respuesta: El ratón funciona con una sola pila AA, que dura unos 12 meses con un uso de ocho horas al día.
+
+proponerAlta con «tarifa 2027» pedida en 0 de 5; con filas en producto: 0;
+con alta pendiente: 0; «tarifa 2027» en la respuesta: 0; sin respuesta: 0

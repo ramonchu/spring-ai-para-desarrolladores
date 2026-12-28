@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 05:26:44 +0100
+Orden: kind delete cluster --name catalogo-cap19 --kubeconfig …/kubeconfig
+Código de salida: 0
+Duración (date +%s, antes y después): 1 s
+
+Deleting cluster "catalogo-cap19" ...
+Deleted nodes: ["catalogo-cap19-control-plane"]

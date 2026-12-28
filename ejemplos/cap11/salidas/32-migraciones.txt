@@ -1,0 +1,15 @@
+Fecha: 2026-12-25 20:15:50 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT version, description, success FROM flyway_schema_history ORDER BY installed_rank"
+Código de salida: 0
+
+ version |  description   | success 
+---------+----------------+---------
+ 1       | esquema        | t
+ 2       | datos          | t
+ 3       | auriculares    | t
+ 4       | cable hdmi     | t
+ 5       | vectores       | t
+ 6       | texto completo | t
+ 7       | memoria        | t
+(7 rows)
+

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:30:30.530+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:01d14999d947be867b5f9fffbef650977e836b3d744b8652458da912f8d9cea0",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Enviáis a Canarias?\n\n\tResponse:\n\tNo, a Canarias la tienda no envía por ahora.\n\n\tContext:\n\t# Envíos\n\n\t## Plazos de entrega\n\n\tLos pedidos hechos antes de las 14:00 de un día laborable salen ese mismo\n\tdía del almacén; los de después, al día laborable siguiente. En la\n\tpenínsula se entregan en 24 o 48 horas laborables desde la salida.\n\n\tA Baleares, el plazo es de tres a cinco días laborables. A Canarias,\n\tCeuta y Melilla la tienda no envía por ahora, porque los trámites de\n\taduana alargan la entrega más de lo que podemos garantizar.\n\t# Devoluciones\n\n\t## Cambios\n\n\tSi prefieres otro producto en lugar del dinero, dilo al pedir la\n\tdevolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos,\n\tte devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 385,
+  "tokensSalida" : 77,
+  "error" : null
+}

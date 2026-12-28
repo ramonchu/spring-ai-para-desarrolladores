@@ -1,0 +1,16 @@
+De 40-verify-citas.txt: las peticiones de Cap09Test, con las líneas
+Parameters, Type (de Resolved Exception), Status y Body de lo que
+escribe MockMvcResultHandlers.print(), en el orden en que corrieron.
+
+---
+       Parameters = {pregunta=[¿Cuántos lúmenes da la lámpara?]}
+             Body = <no character encoding set>
+             Type = null
+           Status = 200
+             Body = {"texto":"Da 400 lúmenes.","citas":[{"fuente":"manuales/7-lampara.md","seccion":"Especificaciones"}]}
+---
+       Parameters = {pregunta=[¿Cuántos lúmenes da la lámpara?]}
+             Body = <no character encoding set>
+             Type = com.ejemplo.catalogo.asistente.CitaNoRecuperada
+           Status = 502
+             Body = {"detail":"La respuesta cita politicas/prueba.md · Plazo, que no está entre los fragmentos recuperados","status":502,"title":"La respuesta cita un fragmento no recuperado","cita":{"fuente":"politicas/prueba.md","seccion":"Plazo"}}

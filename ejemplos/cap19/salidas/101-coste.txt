@@ -1,0 +1,31 @@
+Fecha: 2026-12-27 05:28:29 +0100
+De salidas/registro.jsonl, por modelo pedido: las peticiones POST de
+todo el guion, los tokens y la suma de usage.cost de cada respuesta, en
+dólares; las de cada tramo con nombre, y la diferencia de usage en
+https://openrouter.ai/api/v1/key.
+
+intfloat/multilingual-e5-large: 7 peticiones (7 con HTTP 200); tokens: 18529 de entrada, 0 de salida; usage.cost sumado: 0.00018529
+nvidia/nemotron-3.5-super-vl:free: 6 peticiones (6 con HTTP 200); tokens: 4504 de entrada, 3033 de salida; usage.cost sumado: 0
+
+levantar (líneas 1 a 1 de registro.jsonl):
+  intfloat/multilingual-e5-large: 1 petición (1 con HTTP 200); tokens: 3701 de entrada, 0 de salida; usage.cost sumado: 0.00003701
+
+compose (líneas 2 a 6 de registro.jsonl):
+  intfloat/multilingual-e5-large: 1 petición (1 con HTTP 200); tokens: 12 de entrada, 0 de salida; usage.cost sumado: 0.00000012
+  nvidia/nemotron-3.5-super-vl:free: 3 peticiones (3 con HTTP 200); tokens: 2252 de entrada, 1936 de salida; usage.cost sumado: 0
+
+segundo-arranque (líneas 7 a 7 de registro.jsonl):
+  intfloat/multilingual-e5-large: 1 petición (1 con HTTP 200); tokens: 3701 de entrada, 0 de salida; usage.cost sumado: 0.00003701
+
+dos-replicas (líneas 8 a 9 de registro.jsonl):
+  intfloat/multilingual-e5-large: 2 peticiones (2 con HTTP 200); tokens: 7402 de entrada, 0 de salida; usage.cost sumado: 0.00007402
+
+kind-arranque (líneas 10 a 10 de registro.jsonl):
+  intfloat/multilingual-e5-large: 1 petición (1 con HTTP 200); tokens: 3701 de entrada, 0 de salida; usage.cost sumado: 0.00003701
+
+kind (líneas 11 a 15 de registro.jsonl):
+  intfloat/multilingual-e5-large: 1 petición (1 con HTTP 200); tokens: 12 de entrada, 0 de salida; usage.cost sumado: 0.00000012
+  nvidia/nemotron-3.5-super-vl:free: 3 peticiones (3 con HTTP 200); tokens: 2252 de entrada, 1097 de salida; usage.cost sumado: 0
+
+usage de la clave: 0.008822669 antes de la primera petición y 0.009007959 al terminar
+Diferencia: 0.00018529 dólares

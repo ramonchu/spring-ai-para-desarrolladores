@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:28:19.201+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:914a4df4085b2be1630249ca7ab1c02f2a55d6293f953c540c399fac368f869c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: manuales/4-auriculares.md\nSección: Problemas frecuentes\n\n# Auriculares con micrófono\n\n## Problemas frecuentes\n\nSi en la videollamada no te oyen, comprueba que el botón de silencio del\nmando no está activado (la luz roja del mando lo indica) y que la\naplicación usa los auriculares como micrófono.\n\nSi los demás oyen eco, baja el volumen o separa el micrófono de los\naltavoces: el eco aparece cuando el micrófono capta lo que suena por los\nauriculares. Si el sonido se corta, prueba otro puerto USB, mejor uno del\nordenador que uno de un concentrador.\n\nFuente: manuales/4-auriculares.md\nSección: Instalación\n\n# Auriculares con micrófono\n\n## Instalación\n\nLos auriculares se conectan por USB-A o, con el adaptador que viene en la\ncaja, al conector de 3,5 milímetros de un portátil o un teléfono. Por USB\ntienen su propia tarjeta de sonido y el sistema los muestra como un\ndispositivo nuevo, con su altavoz y su micrófono.\n\nDespués de enchufarlos, elige los auriculares como salida y como entrada\nde sonido en los ajustes del sistema y también en la aplicación de\nvideollamadas, que a veces sigue usando el micrófono del portátil.\n\nFuente: manuales/4-auriculares.md\nSección: Especificaciones\n\n# Auriculares con micrófono\n\n## Especificaciones\n\nSon auriculares cerrados de diadema, con altavoces de 40 milímetros y\nalmohadillas de espuma con memoria que se pueden cambiar. El cable mide 2\nmetros y lleva un mando con el volumen y un botón para silenciar el\nmicrófono.\n\nEl micrófono va en un brazo flexible que se gira hacia arriba cuando no se\nusa, y filtra el ruido de fondo para que en una videollamada se oiga la\nvoz y no el teclado. Pesan 240 gramos.\n\nFuente: politicas/alta-proveedores.md\nSección: Muestra antes del primer pedido\n\n# Alta de proveedores\n\n## Muestra antes del primer pedido\n\nAntes del primer pedido pedimos una unidad de muestra de cada producto.\nLa probamos durante al menos una semana con el uso que le daría un\ncliente: un teclado se usa para escribir a diario y unos auriculares, en\nvideollamadas.\n\nSi la muestra no pasa la prueba, el producto no se da de alta y se le\nexplica al proveedor por qué. La muestra no se devuelve, salvo que el\nproveedor lo pida y pague el envío.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: En las videollamadas no me oyen con los auriculares\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/4-auriculares.md\",\n      \"seccion\": \"Problemas frecuentes\"\n    },\n    {\n      \"fuente\": \"manuales/4-auriculares.md\",\n      \"seccion\": \"Instalación\"\n    }\n  ],\n  \"texto\": \"Si en la videollamada no te oyen, comprueba que el botón de silencio del mando no está activado (la luz roja del mando lo indica) y que la aplicación usa los auriculares como micrófono. Después de enchufarlos, elige los auriculares como salida y como entrada de sonido en los ajustes del sistema y también en la aplicación de videollamadas.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1049,
+  "tokensSalida" : 999,
+  "error" : null
+}

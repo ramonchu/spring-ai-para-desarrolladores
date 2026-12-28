@@ -1,0 +1,131 @@
+Fecha: 2026-12-27 04:55:21 +0100
+Orden: curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:input&tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:total&tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.request.model:nvidia/nemotron-3.5-super-vl:free' | jq
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:input&tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 25881.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 3362.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:total&tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 29243.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+
+/actuator/metrics/gen_ai.client.token.usage?tag=gen_ai.token.type:output&tag=gen_ai.request.model:nvidia/nemotron-3.5-super-vl:free
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "chat"
+      ]
+    },
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "description": "Measures number of input and output tokens used",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 3362.0
+    }
+  ],
+  "name": "gen_ai.client.token.usage"
+}
+

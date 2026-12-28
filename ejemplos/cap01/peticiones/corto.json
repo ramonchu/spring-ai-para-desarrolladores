@@ -1,0 +1,10 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Describe el teclado mecánico de la tienda en cinco frases."
+    }
+  ],
+  "max_tokens": 20
+}

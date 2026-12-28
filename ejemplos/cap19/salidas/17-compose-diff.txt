@@ -1,0 +1,92 @@
+Fecha: 2026-12-27 05:21:23 +0100
+Orden: diff <compose.yaml del 18> compose.yaml
+Código de salida: 1
+
+0a1,2
+> name: catalogo
+> 
+3c5
+<     image: postgres:18
+---
+>     image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+6c8,14
+<       POSTGRES_PASSWORD: ${DB_PASSWORD}
+---
+>       POSTGRES_PASSWORD_FILE: /run/secrets/spring.datasource.password
+>     secrets:
+>       # Del entorno de Compose, no de un fichero: así valen uid y mode.
+>       - source: bd
+>         target: spring.datasource.password
+>         uid: "999"
+>         mode: 0400
+17,18c25,29
+<     build: .
+<     image: catalogo:0.2
+---
+>     build:
+>       context: .
+>       additional_contexts:
+>         documentos: ../../documentos
+>     image: catalogo:0.5
+20c31
+<       - "8080:8080"
+---
+>       - "127.0.0.1:${PUERTO:-8080}:8080"
+21a33
+>       SPRING_PROFILES_ACTIVE: despliegue
+24c36,49
+<       SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
+---
+>       PROVEEDOR_URL: ${PROVEEDOR_URL:-https://openrouter.ai/api/v1}
+>       MODELO_CHAT: ${MODELO_CHAT:-nvidia/nemotron-3.5-super-vl:free}
+>       MODELO_EMBEDDINGS: ${MODELO_EMBEDDINGS:-intfloat/multilingual-e5-large}
+>     secrets:
+>       # Solo para el usuario 1001 de la imagen, y solo de lectura.
+>       - source: OPENROUTER_API_KEY
+>         uid: "1001"
+>         mode: 0400
+>       - source: bd
+>         target: spring.datasource.password
+>         uid: "1001"
+>         mode: 0400
+>     volumes:
+>       - salidas:/app/salidas
+28,29c53,60
+<     volumes:
+<       - ./config-local:/app/config:ro
+---
+>     healthcheck:
+>       # La imagen no trae curl: la petición, con el /dev/tcp de bash.
+>       test: ["CMD", "bash", "-c",
+>         "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /actuator/health HTTP/1.0\\r\\n\\r\\n' >&3 && head -1 <&3 | grep -q ' 200 '"]
+>       interval: 5s
+>       timeout: 3s
+>       retries: 3
+>       start_period: 120s
+31,38d61
+<     develop:
+<       watch:
+<         - path: src
+<           action: rebuild
+<         - path: pom.xml
+<           action: rebuild
+<         - path: config-local
+<           action: restart
+40,47c63,68
+<   adminer:
+<     image: adminer:6
+<     profiles: [herramientas]
+<     ports:
+<       - "8081:8080"
+<     depends_on:
+<       - db
+<     networks: [frontal, bd]
+---
+> secrets:
+>   # Los dos salen de variables de tu terminal, no de ficheros en disco.
+>   OPENROUTER_API_KEY:
+>     environment: OPENROUTER_API_KEY
+>   bd:
+>     environment: DB_PASSWORD
+55a77
+>   salidas:

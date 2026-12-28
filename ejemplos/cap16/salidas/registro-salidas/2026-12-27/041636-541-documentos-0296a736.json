@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:16:36.541+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:0296a73661e9a66049430d9f59f713889e71972ae486d36f2967b7423b2ef699",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/garantia.md\nSección: Cuánto dura\n\n# Garantía\n\n## Cuánto dura\n\nTodos los productos tienen tres años de garantía desde el día de la\nentrega, también los que se compran rebajados. La fecha que cuenta es la\ndel albarán de entrega, no la del pedido.\n\nUn producto reparado o cambiado dentro de la garantía no empieza una\ngarantía nueva: sigue con la del producto original, y si a esta le quedan\nmenos de seis meses, se amplía hasta completar seis meses desde la\nreparación.\n\nFuente: politicas/garantia.md\nSección: Cómo se tramita\n\n# Garantía\n\n## Cómo se tramita\n\nEscribe a garantia@tienda.example con el número de pedido, una\ndescripción del fallo y, si se puede, una foto o un vídeo corto en el que\nse vea. En dos días laborables te contestamos con una de estas dos\nsalidas: una solución que puedes aplicar tú mismo o una etiqueta de envío\npara mandarnos el producto.\n\nEl envío del producto en garantía corre a cargo de la tienda, en los dos\nsentidos. La reparación o el cambio tardan como mucho quince días desde\nque el producto llega al taller.\n\nFuente: politicas/garantia.md\nSección: Qué cubre\n\n# Garantía\n\n## Qué cubre\n\nLa garantía cubre cualquier fallo de fabricación o de funcionamiento que\naparezca con un uso normal del producto: una tecla que deja de responder,\nun píxel muerto en el centro de la pantalla, un auricular que deja de\nsonar o un cable que pierde la señal sin haber sufrido daños.\n\nDurante la garantía, la tienda repara el producto o lo cambia por otro\nigual, sin coste para el cliente. Si ya no quedan unidades del mismo\nmodelo, lo cambia por uno de características iguales o superiores o, si\nel cliente lo prefiere, le devuelve el dinero.\n\nFuente: politicas/garantia.md\nSección: Garantía de los proveedores\n\n# Garantía\n\n## Garantía de los proveedores\n\nLa tienda solo da de alta productos cuyo proveedor ofrece una garantía de\nal menos 24 meses. El tercer año de garantía lo cubre la tienda por su\ncuenta, sin repercutirlo en el precio.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Cuánto tarda la reparación de un producto en garantía?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Cómo se tramita\"\n    }\n  ],\n  \"texto\": \"La reparación o el cambio tardan como mucho quince días desde que el producto llega al taller.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 956,
+  "tokensSalida" : 627,
+  "error" : null
+}

@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 05:26:43 +0100
+Orden: kubectl -n catalogo exec deploy/catalogo -c catalogo -- find /tmp/salidas -name '*.json'
+Código de salida: 0
+
+/tmp/salidas/2026-12-27/042639-882-ficha-435d095c.json
+/tmp/salidas/2026-12-27/042629-126-documentos-26e76784.json
+/tmp/salidas/2026-12-27/042634-507-enrutar-40f13f18.json

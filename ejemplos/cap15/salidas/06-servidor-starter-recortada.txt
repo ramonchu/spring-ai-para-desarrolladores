@@ -1,0 +1,96 @@
+Recorte de 05-servidor-starter.txt: el registro de Spring Boot sin la
+fecha, el proceso ni el hilo de cada línea, sin el dibujo de arranque,
+sin las líneas de Maven (salvo BUILD FAILURE) y sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+
+INFO c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 16652 (…/cap15/catalogo/target/classes started by … in …/cap15/catalogo)
+INFO c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/cap15/catalogo/compose-desarrollo.yaml
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : There are already Docker Compose services running, skipping startup
+INFO .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+INFO .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 62 ms. Found 1 JDBC repository interface.
+INFO o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+INFO o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+INFO o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+INFO b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1076 ms
+INFO org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:33965/catalogo?ApplicationName=catalogo (PostgreSQL 18.7)
+INFO o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+INFO o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.015s)
+INFO o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+INFO o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - memoria"
+INFO o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - altas pendientes"
+INFO o.f.core.internal.command.DbMigrate      : Successfully applied 8 migrations to schema "public", now at version v8 (execution time 00:00.059s)
+INFO com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+INFO com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@424a152f
+INFO com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+DEBUG .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+INFO o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+INFO o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+INFO o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+INFO o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+INFO o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+DEBUG .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "completa" : {
+      "type" : "boolean"
+    },
+    "fallos" : {
+      "type" : "array",
+      "items" : {
+        "type" : "string"
+      }
+    }
+  },
+  "required" : [ "completa", "fallos" ],
+  "additionalProperties" : false
+}
+INFO o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+WARN o.s.a.m.a.p.tool.SyncMcpToolProvider     : No tool methods found in the provided tool objects: []
+INFO o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+INFO o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+INFO o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+INFO o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+INFO o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+INFO o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8090 (http) with context path '/'
+INFO c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 3.642 seconds (process running for 3.842)

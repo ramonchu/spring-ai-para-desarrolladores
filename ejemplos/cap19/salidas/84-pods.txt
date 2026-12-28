@@ -1,0 +1,7 @@
+Fecha: 2026-12-27 05:26:25 +0100
+Orden: kubectl -n catalogo get pods
+Código de salida: 0
+
+NAME                        READY   STATUS    RESTARTS   AGE
+catalogo-7f88766bc5-gqqls   1/1     Running   0          28s
+postgres-0                  1/1     Running   0          28s

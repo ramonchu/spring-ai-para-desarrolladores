@@ -1,0 +1,10 @@
+Recorte de 25-verify-modelo.txt: las líneas de Surefire, el resultado de
+Maven y las de FichasService y StructuredOutputValidationAdvisor.
+
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.84 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.215 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+2026-12-24T11:55:15.319+01:00  INFO 33308 --- [catalogo] [           main] c.e.catalogo.asistente.FichasService     : Extracción: 558 tokens de entrada y 344 de salida; motivo de parada STOP

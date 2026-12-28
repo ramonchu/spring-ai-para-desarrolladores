@@ -1,0 +1,60 @@
+Recorte de registro.jsonl: el response_format del cuerpo de la primera
+petición del lote anterior (01-webcam.txt), como lo envió catalogo; y los
+mensajes, para ver que el esquema ya no va en el del usuario.
+Orden: sed -n 6p salidas/registro.jsonl | jq '.peticion | {messages, response_format}'
+
+{
+  "messages": [
+    {
+      "content": "Extraes la ficha de producto del correo de un distribuidor:\n- nombre: el del producto, tal como lo escribe el correo;\n- precio: el número que da el correo, sin moneda;\n- iva: incluido si el precio lo lleva, aparte si no;\n- unidades: las que tiene en almacén;\n- garantiaMeses: la garantía, en meses.\nSi el correo no dice un dato, ese campo va a null: no lo inventes.\n",
+      "role": "system"
+    },
+    {
+      "content": "De: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Oferta webcam\n\nHola, Lucía:\n\nComo hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.\nEl precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en\nalmacén para envío inmediato. La garantía es de dos años.\n\nSi te encaja, me dices y os la reservo.\n\nUn saludo,\nJorge Pons\nDistribuciones Llevant\n",
+      "role": "user"
+    }
+  ],
+  "response_format": {
+    "json_schema": {
+      "name": "json_schema",
+      "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "garantiaMeses": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "iva": {
+            "type": "string",
+            "enum": [
+              "incluido",
+              "aparte"
+            ]
+          },
+          "nombre": {
+            "type": "string"
+          },
+          "precio": {
+            "type": "number",
+            "format": "double"
+          },
+          "unidades": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "garantiaMeses",
+          "iva",
+          "nombre",
+          "precio",
+          "unidades"
+        ],
+        "additionalProperties": false
+      },
+      "strict": true
+    },
+    "type": "json_schema"
+  }
+}

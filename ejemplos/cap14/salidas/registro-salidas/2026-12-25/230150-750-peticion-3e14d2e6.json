@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:01:50.750+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:3e14d2e633b1f740e48fc19cee052bcf360d0db70a4bde4cc5a2e9a474c7b558",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué tiempo hará mañana en Palma?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Lo siento, solo puedo ayudarte con dudas sobre los productos del catálogo de periféricos. No tengo información del tiempo.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1030,
+  "tokensSalida" : 105,
+  "error" : null
+}

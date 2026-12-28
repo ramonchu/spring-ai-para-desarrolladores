@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-26T10:55:21.425+01:00",
+  "etiqueta" : "pregunta",
+  "hashPrompt" : "sha256:b4aa507bc25d72de60891dd9585effaf023c021a3b0df32b1fc0541df223fd72",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué productos cuestan menos de 50 euros?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a catalogo_buscarProductos: {\"precioMaximo\":50}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de catalogo_buscarProductos: [{\"text\":\"[{\\\"id\\\":5,\\\"nombre\\\":\\\"Cable HDMI\\\",\\\"precio\\\":14.9},{\\\"id\\\":3,\\\"nombre\\\":\\\"Ratón inalámbrico\\\",\\\"precio\\\":39.5}]\"}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Los productos que cuestan menos de 50 euros son:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 998,
+  "tokensSalida" : 122,
+  "error" : null
+}

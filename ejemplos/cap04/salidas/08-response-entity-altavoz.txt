@@ -1,0 +1,76 @@
+Fecha: 2026-12-24 11:47:42 +0100
+Orden: curl -s localhost:8081/asistente/fichas -H 'Content-Type: text/plain' --data-binary @../../documentos/correos/05-altavoz.txt | jq
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18663/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); el mismo
+Respuesta de catalogo: HTTP 200, en 32,6 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 32,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: max_tokens, messages, model, seed, temperature
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Extraes la ficha de producto del correo de un distribuidor:
+      - nombre: el del producto, tal como lo escribe el correo;
+      - precio: el número que da el correo, sin moneda;
+      - iva: incluido si el precio lo lleva, aparte si no;
+      - unidades: las que tiene en almacén;
+      - garantiaMeses: la garantía, en meses.
+      Si el correo no dice un dato, ese campo va a null: no lo inventes.
+    user: De: Pau Serra <pau.serra@sonido-balear.example>
+      Para: Lucía Ferrer <compras@tienda.example>
+      Asunto: Altavoces Bluetooth
+      
+      Hola, Lucía:
+      
+      Tenemos disponible el Altavoz Bluetooth portátil resistente al agua que
+      vimos en la feria, con 200 unidades en stock.
+      
+      El precio depende del volumen del pedido: dime cuántas te interesarían y
+      te preparo una tarifa a medida.
+      
+      Un abrazo,
+      Pau Serra
+      Sonido Balear
+      
+      Your response should be in JSON format.
+      Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+      Do not include markdown code blocks in your response.
+      Remove the ```json markdown from the output.
+      Here is the JSON Schema instance your output must adhere to:
+      ```{
+        "$schema" : "https://json-schema.org/draft/2020-12/schema",
+        "type" : "object",
+        "properties" : {
+          "garantiaMeses" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "iva" : {
+            "type" : "string",
+            "enum" : [ "incluido", "aparte" ]
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "precio" : {
+            "type" : "number",
+            "format" : "double"
+          },
+          "unidades" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        },
+        "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+        "additionalProperties" : false
+      }```
+  finish_reason: stop; tokens: 504 de entrada, 1239 de salida (1198 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+
+{
+  "nombre": "Altavoz Bluetooth portátil resistente al agua",
+  "precio": null,
+  "iva": null,
+  "unidades": 200,
+  "garantiaMeses": null
+}

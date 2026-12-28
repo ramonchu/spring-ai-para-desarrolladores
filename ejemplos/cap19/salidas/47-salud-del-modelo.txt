@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:24:31 +0100
+Orden: curl -s -w '\nHTTP %{http_code}, en %{time_total} s\n' localhost:18090/actuator/health
+Código de salida: 0
+
+{"groups":["liveness","readiness"],"status":"DOWN"}
+HTTP 503, en 1.379665 s

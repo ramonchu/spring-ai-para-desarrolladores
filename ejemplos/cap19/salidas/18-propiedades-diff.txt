@@ -1,0 +1,13 @@
+Fecha: 2026-12-27 05:21:23 +0100
+Orden: diff <application.properties del 18> src/main/resources/application.properties
+Código de salida: 1
+
+46d45
+< server.address=127.0.0.1
+50,51c49,51
+< # Lo que publica Actuator por HTTP: solo /actuator/metrics.
+< management.endpoints.web.exposure.include=metrics
+---
+> # Lo que publica Actuator por HTTP: la salud y las métricas; env y
+> # configprops, no.
+> management.endpoints.web.exposure.include=health,metrics

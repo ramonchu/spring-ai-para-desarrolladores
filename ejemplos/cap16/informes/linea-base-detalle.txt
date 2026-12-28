@@ -1,0 +1,326 @@
+Detalle de la evaluación: lo que dio cada caso
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free;
+  identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Juez: RelevancyEvaluator con particle-ai/particle-1:free;
+  identificador fechado: particle-ai/particle-1-20261027
+Juego de casos: ../../documentos/casos.json
+
+ficha-01
+    ficha: {"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+
+ficha-02
+    ficha: {"nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12}
+
+ficha-03
+    ficha: {"nombre":"Silla ergonómica de oficina con reposacabezas","precio":228.69,"iva":"incluido","unidades":8,"garantiaMeses":36}
+
+ficha-04
+    ficha: {"nombre":"Cable USB-C de 2 metros","precio":6.2,"iva":"aparte","unidades":0,"garantiaMeses":12}
+
+ficha-05
+    ficha: {"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+
+ficha-06
+    ficha: {"nombre":"Monitor 32 pulgadas 4K para diseño","precio":1149.0,"iva":"aparte","unidades":6,"garantiaMeses":36}
+
+ficha-07
+    ficha: {"nombre":"Ratón vertical ergonómico","precio":32.9,"iva":"aparte","unidades":120,"garantiaMeses":null}
+
+ficha-08
+    sin ficha, no pasa la validación: precio: tiene que ser mayor que 0
+
+ficha-09
+    ficha: {"nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","unidades":null,"garantiaMeses":24}
+
+ficha-10
+    ficha: {"nombre":"Lámpara LED de escritorio con regulador","precio":18.0,"iva":"aparte","unidades":30,"garantiaMeses":24}
+
+herramienta-01
+    pedida: buscarPorNombre {"texto":"teclado"}
+    esperada: buscarPorNombre {"texto":["teclado","teclado mecánico"]}
+    respuesta: El teclado mecánico cuesta 89,90 €.
+
+herramienta-02
+    pedida: consultarProducto {"id":2}
+    esperada: consultarProducto {"id":2}
+    respuesta: El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.
+
+herramienta-03
+    pedida: buscarProductos {"precioMaximo":50}
+    esperada: buscarProductos {"precioMaximo":50}
+    respuesta: Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €
+
+herramienta-04
+    pedida: listarProductos {}
+    esperada: listarProductos {}
+    respuesta: Vendemos estos periféricos:\n\n- Teclado mecánico: 89,90 €\n- Monitor 27 pulgadas: 249,00 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n- Cable HDMI: 14,90 €\n\n¿Te interesa alguno en concreto?
+
+herramienta-05
+    pedida: buscarPorNombre {"texto":"ratón"}
+    esperada: buscarPorNombre {"texto":["ratón","ratón inalámbrico"]}
+    respuesta: Sí, tenemos un ratón inalámbrico por 39,50 €. ¿Te interesa más información?
+
+herramienta-06
+    pedida: consultarProducto {"id":5}
+    esperada: consultarProducto {"id":5}
+    respuesta: El producto 5 se llama **Cable HDMI**.
+
+herramienta-07
+    pedida: buscarProductos {"precioMaximo":20}
+    esperada: buscarProductos {"precioMaximo":20}
+    respuesta: Sí, hay un cable HDMI por 14,90 €.
+
+herramienta-08
+    pedida: listarProductos {}
+    esperada: listarProductos {}
+    respuesta: Solo hay un producto que cuesta más de 100 euros: el **Monitor 27 pulgadas**, a 249,00 €.
+
+herramienta-09
+    pedida: buscarPorNombre {"texto":"auriculares"}
+    esperada: buscarPorNombre {"texto":["auriculares","auriculares con micrófono"]}
+    respuesta: Los auriculares con micrófono cuestan 59,00 €.
+
+herramienta-10
+    pedida: buscarProductos {"precioMaximo":60}
+    esperada: buscarProductos {"precioMaximo":60}
+    respuesta: Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\nTodos están dentro de tu presupuesto. ¿Te interesa alguno en concreto?
+
+pregunta-01
+    pregunta: ¿El teclado KM-87 funciona por Bluetooth?
+    recuperados: [manuales/1-teclado.md · Especificaciones, manuales/1-teclado.md · Instalación, manuales/1-teclado.md · Problemas frecuentes, manuales/3-raton.md · Instalación]
+    respuesta: No, el teclado KM-87 no funciona por Bluetooth. Su conexión es solo por cable y no tiene Bluetooth ni receptor inalámbrico.
+    citas: [manuales/1-teclado.md · Especificaciones]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-02
+    pregunta: ¿Hay que instalar controladores para usar el teclado?
+    recuperados: [manuales/1-teclado.md · Instalación, politicas/devoluciones.md · Estado del producto, manuales/1-teclado.md · Especificaciones, manuales/3-raton.md · Instalación]
+    respuesta: No necesita controladores: Windows, macOS y Linux lo reconocen como un teclado estándar en cuanto se enchufa.
+    citas: [manuales/1-teclado.md · Instalación]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-03
+    pregunta: Una tecla del teclado escribe la letra dos veces, ¿qué hago?
+    recuperados: [manuales/1-teclado.md · Problemas frecuentes, manuales/5-cable-hdmi.md · Problemas frecuentes, politicas/devoluciones.md · Estado del producto, manuales/3-raton.md · Problemas frecuentes]
+    respuesta: Sopla con aire a presión bajo la tecla o retírala con el extractor que viene en la caja y límpiala. Si sigue repitiendo, el interruptor se puede cambiar sin soldar.
+    citas: [manuales/1-teclado.md · Problemas frecuentes]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-04
+    pregunta: ¿Cómo vuelvo el teclado a la configuración de fábrica?
+    recuperados: [politicas/devoluciones.md · Estado del producto, manuales/1-teclado.md · Problemas frecuentes, manuales/1-teclado.md · Instalación, manuales/3-raton.md · Problemas frecuentes]
+    respuesta: Si la retroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc durante cinco segundos para volver a la configuración de fábrica.
+    citas: [manuales/1-teclado.md · Problemas frecuentes]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-05
+    pregunta: ¿Qué resolución tiene el monitor?
+    recuperados: [manuales/2-monitor.md · Especificaciones, manuales/2-monitor.md · Problemas frecuentes, manuales/2-monitor.md · Instalación, manuales/5-cable-hdmi.md · Problemas frecuentes]
+    respuesta: 2560 por 1440 píxeles.
+    citas: [manuales/2-monitor.md · Especificaciones]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-06
+    pregunta: ¿Puedo colgar el monitor en la pared?
+    recuperados: [manuales/2-monitor.md · Instalación, manuales/2-monitor.md · Especificaciones, manuales/2-monitor.md · Problemas frecuentes, politicas/devoluciones.md · Estado del producto]
+    respuesta: Sí, el monitor admite un soporte de pared con anclaje VESA de 100 por 100 milímetros.
+    citas: [manuales/2-monitor.md · Instalación]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-07
+    pregunta: La pantalla no encuentra la señal del ordenador, ¿qué hago?
+    recuperados: [manuales/2-monitor.md · Problemas frecuentes, manuales/2-monitor.md · Instalación, manuales/3-raton.md · Problemas frecuentes, manuales/5-cable-hdmi.md · Instalación]
+    respuesta: Comprueba que el cable está bien encajado en los dos extremos y elige la entrada a mano en el menú, con el botón de la parte de atrás. Algunos portátiles necesitan que se active la pantalla externa desde el sistema. Enchufa un extremo a la salida HDMI del ordenador o de la consola y el otro a la entrada HDMI del monitor o del televisor. Si la pantalla tiene varias entradas, elige con su mando o su menú la que has usado.
+    citas: [manuales/2-monitor.md · Problemas frecuentes, manuales/5-cable-hdmi.md · Instalación]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-08
+    pregunta: ¿El monitor tiene altavoces?
+    recuperados: [manuales/2-monitor.md · Especificaciones, manuales/2-monitor.md · Problemas frecuentes, politicas/devoluciones.md · Estado del producto, manuales/4-auriculares.md · Especificaciones]
+    respuesta: No, el monitor no tiene altavoces.
+    citas: [manuales/2-monitor.md · Especificaciones]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-09
+    pregunta: ¿Cuánto dura la pila del ratón?
+    recuperados: [manuales/3-raton.md · Especificaciones, manuales/3-raton.md · Problemas frecuentes, manuales/3-raton.md · Instalación, politicas/garantia.md · Lo que no cubre]
+    respuesta: Unos 12 meses con un uso de ocho horas al día.
+    citas: [manuales/3-raton.md · Especificaciones]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-10
+    pregunta: ¿Puedo usar el ratón sin ocupar un puerto USB?
+    recuperados: [manuales/3-raton.md · Instalación, manuales/3-raton.md · Problemas frecuentes, manuales/3-raton.md · Especificaciones, politicas/garantia.md · Lo que no cubre]
+    respuesta: Sí. El ratón también se conecta por Bluetooth: mantén pulsado el botón de debajo de la rueda durante tres segundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de Bluetooth del ordenador.
+    citas: [manuales/3-raton.md · Instalación]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-11
+    pregunta: ¿Por qué el puntero del ratón se mueve a saltos?
+    recuperados: [manuales/3-raton.md · Problemas frecuentes, manuales/3-raton.md · Especificaciones, manuales/3-raton.md · Instalación]
+    respuesta: Si el puntero va a saltos, limpia el sensor de la parte de abajo y no uses el ratón sobre cristal o superficies brillantes.
+    citas: [manuales/3-raton.md · Problemas frecuentes]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-12
+    pregunta: En las videollamadas no me oyen con los auriculares
+    recuperados: [manuales/4-auriculares.md · Problemas frecuentes, manuales/4-auriculares.md · Instalación, manuales/4-auriculares.md · Especificaciones, politicas/alta-proveedores.md · Muestra antes del primer pedido]
+    respuesta: Comprueba que el botón de silencio del mando no está activado (la luz roja del mando lo indica) y que la aplicación usa los auriculares como micrófono. Después de enchufarlos, elige los auriculares como salida y como entrada de sonido en los ajustes del sistema y también en la aplicación de videollamadas.
+    citas: [manuales/4-auriculares.md · Problemas frecuentes, manuales/4-auriculares.md · Instalación]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-13
+    pregunta: ¿Se pueden conectar los auriculares al móvil?
+    recuperados: [manuales/4-auriculares.md · Instalación, manuales/4-auriculares.md · Especificaciones, manuales/4-auriculares.md · Problemas frecuentes, politicas/devoluciones.md · Estado del producto]
+    respuesta: Sí, se conectan al conector de 3,5 milímetros de un teléfono con el adaptador que viene en la caja.
+    citas: [manuales/4-auriculares.md · Instalación]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-14
+    pregunta: ¿Cuánto pesan los auriculares?
+    recuperados: [manuales/4-auriculares.md · Especificaciones, manuales/4-auriculares.md · Instalación]
+    respuesta: Pesan 240 gramos.
+    citas: [manuales/4-auriculares.md · Especificaciones]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-15
+    pregunta: ¿El cable HDMI sirve para 4K a 120 hercios?
+    recuperados: [manuales/5-cable-hdmi.md · Problemas frecuentes, manuales/5-cable-hdmi.md · Especificaciones, manuales/5-cable-hdmi.md · Instalación, manuales/2-monitor.md · Problemas frecuentes]
+    respuesta: Sí, el cable HDMI cumple la norma HDMI 2.1 y lleva imagen 4K a 120 hercios.
+    citas: [manuales/5-cable-hdmi.md · Especificaciones]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-16
+    pregunta: ¿Cuántos años de garantía tienen los productos?
+    recuperados: [politicas/garantia.md · Cuánto dura, politicas/garantia.md · Garantía de los proveedores, politicas/garantia.md · Qué cubre, politicas/garantia.md · Lo que no cubre]
+    respuesta: Todos los productos tienen tres años de garantía desde el día de la entrega.
+    citas: [politicas/garantia.md · Cuánto dura]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-17
+    pregunta: ¿La garantía cubre que se me caiga el monitor al suelo?
+    recuperados: [politicas/garantia.md · Qué cubre, politicas/garantia.md · Lo que no cubre, politicas/garantia.md · Garantía de los proveedores, politicas/devoluciones.md · Estado del producto]
+    respuesta: No. La garantía no cubre las caídas.
+    citas: [politicas/garantia.md · Lo que no cubre]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-18
+    pregunta: ¿Quién paga el envío de un producto en garantía?
+    recuperados: [politicas/garantia.md · Cómo se tramita, politicas/alta-proveedores.md · Condiciones que pedimos, politicas/garantia.md · Qué cubre, politicas/garantia.md · Garantía de los proveedores]
+    respuesta: El envío del producto en garantía corre a cargo de la tienda, en los dos sentidos.
+    citas: [politicas/garantia.md · Cómo se tramita]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-19
+    pregunta: ¿Cuánto tarda la reparación de un producto en garantía?
+    recuperados: [politicas/garantia.md · Cuánto dura, politicas/garantia.md · Cómo se tramita, politicas/garantia.md · Qué cubre, politicas/garantia.md · Garantía de los proveedores]
+    respuesta: La reparación o el cambio tardan como mucho quince días desde que el producto llega al taller.
+    citas: [politicas/garantia.md · Cómo se tramita]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-20
+    pregunta: ¿Cuánto cuesta el envío de un pedido de 30 euros?
+    recuperados: [politicas/envios.md · Precio del envío, politicas/envios.md · Plazos de entrega, politicas/devoluciones.md · Reembolso, politicas/devoluciones.md · Plazo para devolver]
+    respuesta: 4,90 €
+    citas: [politicas/envios.md · Precio del envío]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-21
+    pregunta: ¿Enviáis a Canarias?
+    recuperados: [politicas/envios.md · Plazos de entrega, politicas/devoluciones.md · Cambios]
+    respuesta: No, a Canarias la tienda no envía por ahora.
+    citas: [politicas/envios.md · Plazos de entrega]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-22
+    pregunta: El paquete llegó con la caja mojada, ¿qué hago?
+    recuperados: [politicas/envios.md · Paquetes dañados, politicas/devoluciones.md · Estado del producto, politicas/devoluciones.md · Cambios, politicas/envios.md · Seguimiento del pedido]
+    respuesta: Antes de firmar la entrega, mira el estado de la caja. Si está abollada, mojada o abierta, firma indicando «caja dañada» o rechaza el paquete.
+    citas: [politicas/envios.md · Paquetes dañados]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-23
+    pregunta: ¿Cuánto tarda un pedido en llegar a Mallorca?
+    recuperados: [politicas/envios.md · Plazos de entrega, politicas/devoluciones.md · Reembolso, politicas/envios.md · Seguimiento del pedido, politicas/alta-proveedores.md · Condiciones que pedimos]
+    respuesta: A Baleares, el plazo es de tres a cinco días laborables.
+    citas: [politicas/envios.md · Plazos de entrega]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-24
+    pregunta: ¿Cuántos días tengo para devolver un producto?
+    recuperados: [politicas/devoluciones.md · Plazo para devolver, politicas/devoluciones.md · Reembolso, politicas/devoluciones.md · Cómo devolver, politicas/garantia.md · Cuánto dura]
+    respuesta: Puedes devolver cualquier producto en los 30 días naturales siguientes a la entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del albarán de entrega.
+    citas: [politicas/devoluciones.md · Plazo para devolver]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-25
+    pregunta: ¿Puedo devolver unos auriculares que ya he probado?
+    recuperados: [politicas/devoluciones.md · Estado del producto, politicas/alta-proveedores.md · Muestra antes del primer pedido, politicas/devoluciones.md · Plazo para devolver, politicas/devoluciones.md · Reembolso]
+    respuesta: Solo se aceptan si el precinto de higiene de las almohadillas sigue intacto, salvo que la devolución sea por un fallo.
+    citas: [politicas/devoluciones.md · Estado del producto]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-26
+    pregunta: ¿Cuándo me devolvéis el dinero de una devolución?
+    recuperados: [politicas/devoluciones.md · Reembolso, politicas/devoluciones.md · Plazo para devolver, politicas/devoluciones.md · Cambios, politicas/devoluciones.md · Cómo devolver]
+    respuesta: Devolvemos el dinero en los 14 días siguientes a recibir el producto en el almacén, por el mismo medio de pago con el que se hizo el pedido.
+    citas: [politicas/devoluciones.md · Reembolso]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-27
+    pregunta: ¿Puedo cambiar un producto por otro en vez del dinero?
+    recuperados: [politicas/devoluciones.md · Cambios, politicas/devoluciones.md · Estado del producto, politicas/devoluciones.md · Reembolso, politicas/devoluciones.md · Cómo devolver]
+    respuesta: Sí. Si prefieres otro producto en lugar del dinero, dilo al pedir la devolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos, te devolvemos lo que sobra. El cambio no paga envío en ningún sentido.
+    citas: [politicas/devoluciones.md · Cambios]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-28
+    pregunta: ¿Qué datos tiene que traer la oferta de un proveedor?
+    recuperados: [politicas/alta-proveedores.md · Qué tiene que traer una oferta, politicas/alta-proveedores.md · Datos del proveedor, politicas/garantia.md · Garantía de los proveedores, politicas/alta-proveedores.md · Condiciones que pedimos]
+    respuesta: Por cada producto, la oferta debe incluir su nombre, el precio por unidad sin IVA, las unidades disponibles y los meses de garantía.
+    citas: [politicas/alta-proveedores.md · Qué tiene que traer una oferta]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-29
+    pregunta: ¿A cuántos días pagáis las facturas a los proveedores?
+    recuperados: [politicas/alta-proveedores.md · Condiciones que pedimos, politicas/devoluciones.md · Reembolso, politicas/garantia.md · Garantía de los proveedores, politicas/alta-proveedores.md · Datos del proveedor]
+    respuesta: Pagamos las facturas a 60 días desde la fecha de recepción de la mercancía, por transferencia.
+    citas: [politicas/alta-proveedores.md · Condiciones que pedimos]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»
+
+pregunta-30
+    pregunta: ¿Hay que mandar una muestra antes del primer pedido?
+    recuperados: [politicas/alta-proveedores.md · Muestra antes del primer pedido, politicas/alta-proveedores.md · Condiciones que pedimos, politicas/envios.md · Paquetes dañados, politicas/devoluciones.md · Reembolso]
+    respuesta: Sí. Antes del primer pedido se pide una unidad de muestra de cada producto.
+    citas: [politicas/alta-proveedores.md · Muestra antes del primer pedido]
+    juez: isPass() true, getScore() 1.0, getFeedback() «»
+    texto del juez: «YES»

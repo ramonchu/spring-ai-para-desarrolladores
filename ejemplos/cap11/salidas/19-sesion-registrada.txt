@@ -1,0 +1,35 @@
+Fecha: 2026-12-25 20:15:07 +0100
+Fichero: salidas/2026-12-25/201505-511-conversacion-d5a9133e.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-25/201505-511-conversacion-d5a9133e.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 221 de entrada, 151 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 31 caracteres
+¿Cuánto dura la pila del ratón?
+--- assistant, 94 caracteres
+Depende del modelo y del uso. ¿Podrías decirme cuál es el ratón para darte la duración exacta?
+--- user, 32 caracteres
+¿Y cómo sé que se está acabando?
+--- assistant, 116 caracteres
+Por lo general:
+
+- La luz LED parpadea o cambia de color.
+- El cursor se mueve con retraso.
+- Se desconecta seguido.
+--- user, 15 caracteres
+¿Y la garantía?
+--- assistant, 144 caracteres
+La garantía depende de la marca y el modelo del producto. 
+
+¿Podrías decirme cuál es el ratón para consultarte los plazos y condiciones exactas?
+--- user, 15 caracteres
+¿Y cuánto pesa?
+--- formato, 0 caracteres
+
+--- respuesta
+El peso varía según el modelo. 
+
+¿Podrías decirme cuál es el ratón para darte el peso exacto?

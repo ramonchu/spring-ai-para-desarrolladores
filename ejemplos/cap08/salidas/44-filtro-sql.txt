@@ -1,0 +1,14 @@
+Fecha: 2026-12-24 21:24:15 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -f - < filtro.sql
+Código de salida: 0
+
+ con_fuente 
+------------
+          5
+(1 row)
+
+ con_documento 
+---------------
+             0
+(1 row)
+

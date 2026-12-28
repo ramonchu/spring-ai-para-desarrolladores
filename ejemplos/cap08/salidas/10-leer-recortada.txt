@@ -1,0 +1,19 @@
+Recorte de 09-leer.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+TextReader: 9 Document
+  manuales/1-teclado.md           1577 caracteres  producto_id 1
+  manuales/2-monitor.md           1430 caracteres  producto_id 2
+  manuales/3-raton.md             1493 caracteres  producto_id 3
+  manuales/4-auriculares.md       1417 caracteres  producto_id 4
+  manuales/5-cable-hdmi.md        1254 caracteres  producto_id 5
+  politicas/alta-proveedores.md   1785 caracteres
+  politicas/devoluciones.md       1555 caracteres
+  politicas/envios.md             1572 caracteres
+  politicas/garantia.md           2127 caracteres
+Metadatos de manuales/1-teclado.md:
+  charset      UTF-8
+  fuente       manuales/1-teclado.md
+  producto_id  1
+  source       1-teclado.md

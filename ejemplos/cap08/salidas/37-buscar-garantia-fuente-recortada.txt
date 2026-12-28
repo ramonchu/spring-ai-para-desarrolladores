@@ -1,0 +1,19 @@
+Recorte de 36-buscar-garantia-fuente.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Expresión de filtro: fuente == 'politicas/garantia.md'
+  EQ Key[key=fuente] Value[value=politicas/garantia.md]
+«¿Cuántos meses de garantía?»
+  topK 5: la búsqueda devuelve 5
+  #   distancia  fuente · seccion
+  1      0,1384  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  2      0,1420  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+  3      0,1541  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,1572  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  5      0,1616  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»

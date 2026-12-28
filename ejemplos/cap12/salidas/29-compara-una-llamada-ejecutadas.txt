@@ -1,0 +1,7 @@
+Fecha: 2026-12-25 21:00:33 +0100
+Del registro de catalogo durante 28-compara-una-llamada.txt, las líneas de
+HerramientasCatalogo (grep HerramientasCatalogo), con el hilo entre
+corchetes y sin la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-1] Herramienta buscarPorNombre, texto «teclado»
+INFO [nio-8090-exec-1] Herramienta buscarPorNombre, texto «monitor»

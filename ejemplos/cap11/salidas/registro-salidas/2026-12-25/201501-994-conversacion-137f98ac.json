@@ -1,0 +1,38 @@
+{
+  "fecha" : "2026-12-25T20:15:01.994+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:137f98ace23979a6aa068420881088120aef6b1586ab0f1560608e3976f06e8d",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto dura la pila del ratón?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Depende del modelo y del uso. ¿Podrías decirme cuál es el ratón para darte la duración exacta?"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cómo sé que se está acabando?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Por lo general:\n\n- La luz LED parpadea o cambia de color.\n- El cursor se mueve con retraso.\n- Se desconecta seguido."
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y la garantía?"
+  } ],
+  "formato" : null,
+  "respuesta" : "La garantía depende de la marca y el modelo del producto. \n\n¿Podrías decirme cuál es el ratón para consultarte los plazos y condiciones exactas?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 162,
+  "tokensSalida" : 150,
+  "error" : null
+}

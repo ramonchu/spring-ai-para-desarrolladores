@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:14:34.262+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:7f0e96e8b5008b52cda39d5b8f2023abfaa0f5d855a56bea336abb032f3230ec",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cómo sé que se está acabando?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Por lo general, verás un LED parpadeante en rojo, un aviso de batería baja en tu computadora o que el dispositivo responde con retraso. \n\nSi me dices qué periférico es (ratón, teclado, auriculares, impresora…), te digo exactamente qué señales buscar.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 56,
+  "tokensSalida" : 377,
+  "error" : null
+}

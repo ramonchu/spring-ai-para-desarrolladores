@@ -1,0 +1,155 @@
+Fecha: 2026-12-24 21:32:04 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=recuperar hibrido '¿El teclado KM-87 funciona por Bluetooth?' '¿El KM-78 tiene Bluetooth?' '¿Cómo vuelvo el teclado a la configuración de fábrica?' '¿El cable HDMI sirve para 4K a 120 hercios?' '¿La garantía cubre que se me caiga el monitor al suelo?' '¿Cuánto tarda la reparación de un producto en garantía?'" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18439/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; RecuperadorHibrido: vectores y texto completo, 10 candidatos de cada uno)
+Código de salida: 0
+Peticiones que vio registro.py: 6
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 0,8 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿El teclado KM-87 funciona por Bluetooth?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 12; coste: 1.2E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 7,5 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿El KM-78 tiene Bluetooth?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 10; coste: 1E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1,6 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cómo vuelvo el teclado a la configuración de fábrica?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 15; coste: 1.5E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿El cable HDMI sirve para 4K a 120 hercios?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 15; coste: 1.5E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿La garantía cubre que se me caiga el monitor al suelo?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 17; coste: 1.7E-7
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 200, en 1 s
+  Modelo pedido: intfloat/multilingual-e5-large
+  Identificador fechado: intfloat/multilingual-e5-large-20251117
+  Textos del cuerpo: 1
+    «¿Cuánto tarda la reparación de un producto en garantía?»
+  Respuesta: modelo intfloat/multilingual-e5-large, origen DeepInfra; 1 vector de dimensión 1024; tokens: 15; coste: 1.5E-7
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 11 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 28 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap10/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 14 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+«¿El teclado KM-87 funciona por Bluetooth?»
+  hibrido, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0328  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,0323  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,0317  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  4      0,0308  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  5      0,0305  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿El KM-78 tiene Bluetooth?»
+  hibrido, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0328  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+  2      0,0315  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+  3      0,0161  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  4      0,0159  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  5      0,0156  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+«¿Cómo vuelvo el teclado a la configuración de fábrica?»
+  hibrido, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0325  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+  2      0,0320  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+  3      0,0318  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+  4      0,0301  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  5      0,0299  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+«¿El cable HDMI sirve para 4K a 120 hercios?»
+  hibrido, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0325  manuales/5-cable-hdmi.md · Problemas frecuentes
+     «Si no hay imagen, desenchufa el cable de los dos lados, vuelve a enchu…»
+  2      0,0325  manuales/5-cable-hdmi.md · Especificaciones
+     «El cable mide 2 metros y cumple la norma HDMI 2.1, con un ancho de ban…»
+  3      0,0315  manuales/5-cable-hdmi.md · Instalación
+     «Enchufa un extremo a la salida HDMI del ordenador o de la consola y el…»
+  4      0,0315  manuales/2-monitor.md · Problemas frecuentes
+     «Si la pantalla dice «Sin señal», comprueba que el cable está bien enca…»
+  5      0,0305  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+«¿La garantía cubre que se me caiga el monitor al suelo?»
+  hibrido, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0325  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  2      0,0325  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+  3      0,0317  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+  4      0,0305  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+  5      0,0299  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿Cuánto tarda la reparación de un producto en garantía?»
+  hibrido, topK 5: devuelve 5
+  #  puntuación  fuente · seccion
+  1      0,0328  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+  2      0,0323  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+  3      0,0315  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+  4      0,0313  politicas/garantia.md · Lo que no cubre
+     «La garantía no cubre los golpes, las caídas, los líquidos derramados n…»
+  5      0,0310  politicas/garantia.md · Garantía de los proveedores
+     «La tienda solo da de alta productos cuyo proveedor ofrece una garantía…»
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  17.970 s
+[INFO] Finished at: 2026-12-24T21:32:04+01:00
+[INFO] ------------------------------------------------------------------------

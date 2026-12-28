@@ -1,0 +1,50 @@
+Fecha: 2026-12-24 11:46:47 +0100
+Orden: curl -s localhost:8081/asistente/fichas -H 'Content-Type: text/plain' --data-binary @../../documentos/correos/02-hub.txt
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18663/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); el mismo
+Respuesta de catalogo: HTTP 200, en 15,0 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 15 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: max_tokens, messages, model, seed, temperature
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Extraes la ficha de producto del correo de un distribuidor:
+      - nombre: el del producto, tal como lo escribe el correo;
+      - precio: el número que da el correo, sin moneda;
+      - iva: incluido si el precio lo lleva, aparte si no;
+      - unidades: las que tiene en almacén;
+      - garantiaMeses: la garantía, en meses.
+      Si el correo no dice un dato, ese campo va a null: no lo inventes.
+      Responde solo con un objeto JSON con esos cinco campos.
+    user: De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>
+      Para: Lucía Ferrer <compras@tienda.example>
+      Asunto: RE: Hubs USB
+      
+      Buenas tardes, Lucía:
+      
+      Le escribo por el Hub USB-C de 7 puertos que nos preguntó. Precio:
+      27,30 EUR sin impuestos. Tenemos 80 unidades en almacén y garantía de
+      un año.
+      
+      Quedo a la espera de su pedido.
+      
+      Marta Ruiz
+      Departamento comercial
+      Conecta Periféricos
+  finish_reason: stop; tokens: 244 de entrada, 732 de salida (675 de razonamiento); coste: 0
+  Contenido de la respuesta: {
+      "nombre": "Hub USB-C de 7 puertos",
+      "precio": 27.3,
+      "iva": "aparte",
+      "unidades": 80,
+      "garantiaMeses": 12
+    }
+
+{
+  "nombre": "Hub USB-C de 7 puertos",
+  "precio": 27.3,
+  "iva": "aparte",
+  "unidades": 80,
+  "garantiaMeses": 12
+}

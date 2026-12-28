@@ -1,0 +1,77 @@
+Fecha: 2026-12-26 10:56:05 +0100
+Orden: cd asistente-mcp && ./mvnw verify (sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL; TESTCONTAINERS_RYUK_DISABLED=false, TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock y DOCKER_HOST=unix://~/.colima/default/docker.sock; asistente-mcp)
+Código de salida: 0
+Duración (date +%s, antes y después): 5 s
+Modelo: sin modelo: ./mvnw verify sin OPENROUTER_API_KEY, MODELO_CHAT, MODELO_EMBEDDINGS ni PROVEEDOR_URL
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25062 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ---------------------< com.ejemplo:asistente-mcp >----------------------
+[INFO] Building asistente-mcp 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ asistente-mcp ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ asistente-mcp ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ asistente-mcp ---
+[INFO] skip non existing resourceDirectory …/cap15/asistente-mcp/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ asistente-mcp ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ asistente-mcp ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.asistentemcp.AsistenteMcpApplicationTests
+10:56:02.730 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ejemplo.asistentemcp.AsistenteMcpApplicationTests]: AsistenteMcpApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:56:02.802 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.asistentemcp.AsistenteMcpApplication for test class com.ejemplo.asistentemcp.AsistenteMcpApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-26T10:56:02.999+01:00  INFO 23642 --- [asistente-mcp] [           main] c.e.a.AsistenteMcpApplicationTests       : Starting AsistenteMcpApplicationTests using Java 25.0.5.1 with PID 23642 (started by … in …/cap15/asistente-mcp)
+2026-12-26T10:56:03.000+01:00  INFO 23642 --- [asistente-mcp] [           main] c.e.a.AsistenteMcpApplicationTests       : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T10:56:04.046+01:00  WARN 23642 --- [asistente-mcp] [           main] o.s.a.m.a.p.s.SyncMcpSamplingProvider    : No sampling methods found
+2026-12-26T10:56:04.055+01:00  INFO 23642 --- [asistente-mcp] [           main] c.e.a.AsistenteMcpApplicationTests       : Started AsistenteMcpApplicationTests in 1.175 seconds (process running for 1.721)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.783 s -- in com.ejemplo.asistentemcp.AsistenteMcpApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ asistente-mcp ---
+[INFO] Building jar: …/cap15/asistente-mcp/target/asistente-mcp-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ asistente-mcp ---
+[INFO] Replacing main artifact …/cap15/asistente-mcp/target/asistente-mcp-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/cap15/asistente-mcp/target/asistente-mcp-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.369 s
+[INFO] Finished at: 2026-12-26T10:56:05+01:00
+[INFO] ------------------------------------------------------------------------

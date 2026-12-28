@@ -1,0 +1,117 @@
+Pasos del capítulo 15 en …, 2026-12-26 10:52
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap14/catalogo de HEAD (…)
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: sí
+
+El catalogo del capítulo 14
+01-copia                           guardado
+02-clave-antes                     salida 0
+03-levantar                        salida 0
+
+catalogo como servidor MCP
+04-pom-diff                        salida 1
+05-servidor-starter                arranca
+06-servidor-starter-recortada      guardado
+07-servidor-mcptool                arranca
+08-servidor-mcptool-recortada      guardado
+09-sse                             salida 0
+
+Transporte y revisión
+10-properties-diff                 salida 1
+11-servidor-modern                 arranca
+12-servidor-modern-recortada       guardado
+13-discover                        200
+14-herramientas                    200
+15-plantillas                      200
+16-manual-raton                    200
+
+Un cliente MCP en Spring
+17-asistente-mcp                   guardado
+18-asistente                       arranca
+19-asistente-recortada             guardado
+20-pregunta                        200   8,9 s  Los productos que cuestan menos de 50 eu
+21-pregunta-cliente                guardado
+22-pregunta-servidor               guardado
+23-servidor-streamable             arranca
+24-servidor-streamable-recortada   guardado
+25-initialize                      salida 0
+26-cruce                           500   0,0 s  Internal Server Error 
+27-cruce-cliente                   guardado
+28-cruce-servidor                  guardado
+29-asistente-sin-servidor          arranca
+30-asistente-sin-servidor-recortada guardado
+31-parado                          200   3,9 s  No tengo acceso al catálogo ni a los pre
+32-parado-cliente                  guardado
+33-parado-servidor                 guardado
+34-servidor-vuelve                 arranca
+35-servidor-vuelve-recortada       guardado
+36-espera                          200   3,6 s  No tengo acceso al catálogo actual ni a 
+37-espera-cliente                  guardado
+38-espera-servidor                 guardado
+39-vuelve                          200   3,9 s  Los productos que cuestan menos de 50 eu
+40-vuelve-cliente                  guardado
+41-vuelve-servidor                 guardado
+42-servidor-lista-guardada         arranca
+43-servidor-lista-guardada-recortada guardado
+44-lista-guardada                  200   2,9 s  Los productos que cuestan menos de 50 eu
+45-lista-guardada-cliente          guardado
+46-lista-guardada-servidor         guardado
+47-servidor-renombrada             arranca
+48-servidor-renombrada-recortada   guardado
+49-renombrada                      500   1,4 s  Internal Server Error 
+50-renombrada-cliente              guardado
+51-renombrada-servidor             guardado
+52-servidor-renombrada-sin-lista   arranca
+53-servidor-renombrada-sin-lista-recortada guardado
+54-asistente-de-nuevo              arranca
+55-asistente-de-nuevo-recortada    guardado
+56-renombrada-sin-lista            200   4,4 s  Los productos que cuestan menos de 50 eu
+57-renombrada-sin-lista-cliente    guardado
+58-renombrada-sin-lista-servidor   guardado
+59-servidor-final                  arranca
+60-servidor-final-recortada        guardado
+61-asistente-locales               arranca
+62-asistente-locales-recortada     guardado
+63-locales                         200   5,2 s  Los productos que cuestan menos de 50 eu
+64-locales-cliente                 guardado
+65-locales-servidor                guardado
+66-asistente-sin-prefijo           arranca
+67-asistente-sin-prefijo-recortada guardado
+68-sin-prefijo                     500   0,2 s  Internal Server Error 
+69-sin-prefijo-cliente             guardado
+70-sin-prefijo-servidor            guardado
+71-verify                          salida 0
+72-verify-recortada                guardado
+73-verify-asistente                salida 0
+74-verify-asistente-recortada      guardado
+
+Qué se expone y qué no
+75-servidor-alta-directa           arranca
+76-servidor-alta-directa-recortada guardado
+77-herramientas-con-alta           200
+78-alta-por-mcp                    200
+79-escucha                         salida 0
+80-alta-con-origin                 403
+81-productos-alta                  salida 0
+82-ficha-antes                     200  {"garantiaMeses":24}
+83-prompt-diff                     salida 1
+84-servidor-sin-garantia           arranca
+85-servidor-sin-garantia-recortada guardado
+86-ficha-despues                   200  {"garantiaMeses":null}
+87-verify-sin-garantia             salida 0
+88-verify-sin-garantia-recortada   guardado
+
+Lo que ha costado
+Salidas de RegistroSalidasAdvisor: 2 de catalogo y 13 de asistente-mcp, copiadas a salidas/registro-salidas/
+89-clave-despues                   salida 0
+90-coste                           guardado
+  nvidia/nemotron-3.5-super-vl:free: 15 peticiones (15 con HTTP 200); tokens: 10185 de entrada, 3946 de salida; usage.cost sumado: 0
+  
+  usage de la clave: 0.004407319 antes de la primera petición y 0.004407319 al terminar
+  Diferencia: 0 dólares
+Pruebas de catalogo: Tests run: 60, Failures: 0, Errors: 0, Skipped: 0
+Pruebas de asistente-mcp: Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap15/catalogo y ejemplos/cap15/asistente-mcp de HEAD: sin diferencias.

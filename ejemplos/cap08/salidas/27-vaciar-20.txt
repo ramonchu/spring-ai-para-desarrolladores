@@ -1,0 +1,5 @@
+Fecha: 2026-12-24 21:23:35 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "TRUNCATE vector_store"
+Código de salida: 0
+
+TRUNCATE TABLE

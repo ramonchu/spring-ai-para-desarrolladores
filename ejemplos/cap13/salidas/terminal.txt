@@ -1,0 +1,129 @@
+Pasos del capítulo 13 en …, 2026-12-25 21:29
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap12/catalogo de HEAD (…)
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: si
+
+El catalogo del capítulo 12
+01-copia                           guardado
+02-clave-antes                     salida 0
+03-levantar                        salida 0
+
+Leer no es escribir
+04-servidor-directa                arranca
+05-servidor-directa-recortada      guardado
+06-directa                         200   6,4 s  {"texto":"He dado de alta la **Webcam Fu
+07-directa-ejecutadas              guardado
+08-productos-directa               salida 0
+09-bajar                           salida 0
+10-levantar                        salida 0
+
+Confirmación humana
+11-servidor-confirmacion           arranca
+12-servidor-confirmacion-recortada guardado
+13-confirmacion                    409   5,0 s  {"detail":"Las llamadas [call-751e642f-2
+14-confirmacion-ejecutadas         guardado
+15-productos-confirmacion          salida 0
+16-servidor-sin-confirmacion       arranca
+17-servidor-sin-confirmacion-recortada guardado
+18-sin-confirmacion                200   6,5 s  {"texto":"He dado de alta la **Webcam Fu
+19-sin-confirmacion-ejecutadas     guardado
+20-productos-sin-confirmacion      salida 0
+21-bajar                           salida 0
+22-levantar                        salida 0
+23-servidor-por-nombre             arranca
+24-servidor-por-nombre-recortada   guardado
+25-por-nombre                      409   6,4 s  {"detail":"Las llamadas [call-a4a09ca5-1
+26-por-nombre-ejecutadas           guardado
+27-productos-por-nombre            salida 0
+
+El alta pendiente
+28-servidor-pendiente              arranca
+29-servidor-pendiente-recortada    guardado
+30-pendiente                       200   7,3 s  {"texto":"He dado de alta la webcam en e
+31-pendiente-ejecutadas            guardado
+32-altas-pendiente                 salida 0
+33-productos-pendiente             salida 0
+34-confirmar                       200  {"id":"ea22a1b3-436a-454f-ab54-ef55eecb5
+35-productos-confirmada            salida 0
+36-confirmar-otra-vez              409  {"detail":"El alta ea22a1b3-436a-454f-ab
+37-confirmar-inexistente           404  {"detail":"No hay ningún alta pendiente 
+38-hub                             200   7,1 s  {"texto":"He dado de alta el **Hub USB-C
+39-hub-ejecutadas                  guardado
+40-rechazar                        200  {"id":"88a07d42-5355-458a-b3fc-786ecf689
+41-productos-rechazada             salida 0
+42-webcam-otra-vez                 200   5,8 s  {"texto":"Ya existe en el catálogo: **We
+43-webcam-otra-vez-ejecutadas      guardado
+44-altas-ciclo                     salida 0
+
+Quién pregunta y qué se valida
+45-servidor-usuario                arranca
+46-servidor-usuario-recortada      guardado
+47-sin-usuario                     400   0,0 s  {"detail":"Falta la cabecera X-Usuario c
+48-sin-usuario-ejecutadas          guardado
+49-microfono                       200  11,8 s  {"texto":"He dado de alta el micrófono c
+50-microfono-ejecutadas            guardado
+51-altas-usuario                   salida 0
+52-rebaja                          200  25,9 s  {"texto":"No puedo darlo de alta: 6,20 €
+53-rebaja-ejecutadas               guardado
+54-altavoz                         200  16,1 s  {"texto":"No encontré ese altavoz en el 
+55-altavoz-ejecutadas              guardado
+56-altas-validacion                salida 0
+
+Límites y reintentos
+57-servidor-limite                 arranca
+58-servidor-limite-recortada       guardado
+59-limite                          200   6,3 s  {"texto":"Total tool call limit (1) exce
+60-limite-ejecutadas               guardado
+61-servidor-limite-502             arranca
+62-servidor-limite-502-recortada   guardado
+63-limite-502                      502   4,9 s  {"detail":"Total tool call limit (1) exc
+64-limite-502-ejecutadas           guardado
+65-servidor-limite-modelo          arranca
+66-servidor-limite-modelo-recortada guardado
+67-limite-modelo                   200  14,7 s  {"texto":"No existe ese producto en el c
+68-limite-modelo-ejecutadas        guardado
+69-servidor-limite-herramienta     arranca
+70-servidor-limite-herramienta-recortada guardado
+71-limite-herramienta              502   2,2 s  {"detail":"Tool call limit (1) exceeded 
+72-limite-herramienta-ejecutadas   guardado
+73-servidor-repetida               arranca
+74-servidor-repetida-recortada     guardado
+75-repetida-1                      200  10,3 s  {"texto":"He dado de alta la lámpara en 
+76-repetida-1-ejecutadas           guardado
+77-repetida-2                      200   5,9 s  {"texto":"No existe ese producto en el c
+78-repetida-2-ejecutadas           guardado
+79-altas-repetidas                 salida 0
+80-borrar-repetidas                salida 0
+81-servidor-clave                  arranca
+82-servidor-clave-recortada        guardado
+83-clave-1                         200   8,8 s  {"texto":"He dado de alta la lámpara com
+84-clave-1-ejecutadas              guardado
+85-clave-2                         200   6,8 s  {"texto":"He dado de alta la lámpara com
+86-clave-2-ejecutadas              guardado
+87-altas-clave                     salida 0
+88-mixta                           200  17,1 s  {"texto":"La webcam **Webcam Full HD 108
+89-mixta-ejecutadas                guardado
+90-altas-final                     salida 0
+91-productos-final                 salida 0
+
+El estado final
+92-verify                          salida 0
+93-verify-recortada                guardado
+
+Lo que ha costado
+Salidas de RegistroSalidasAdvisor: 56, copiadas a salidas/registro-salidas/
+94-clave-despues                   salida 0
+95-coste                           guardado
+  nvidia/nemotron-3.5-super-vl:free: 56 peticiones (56 con HTTP 200); tokens: 77481 de entrada, 9538 de salida; usage.cost sumado: 0
+  
+  usage de la clave: 0.004105019 antes de la primera petición y 0.004105019 al terminar
+  Diferencia: 0 dólares
+Pruebas por defecto: Tests run: 44, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+ejemplos/cap13/catalogo no está en HEAD: haz commit y lanza
+./ejecutar.sh comparar para compararlo con lo que ha quedado en ….
+
+./ejecutar.sh comparar, 2026-12-25 21:39
+Comparación con ejemplos/cap13/catalogo de HEAD: sin diferencias.

@@ -1,0 +1,6 @@
+# La clave en environment: en lugar de en un secreto (error provocado 1):
+# docker compose -f compose.yaml -f compose-clave-en-el-entorno.yaml create
+services:
+  catalogo:
+    environment:
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}

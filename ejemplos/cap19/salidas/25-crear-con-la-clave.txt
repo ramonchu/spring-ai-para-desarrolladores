@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 05:21:25 +0100
+Orden: OPENROUTER_API_KEY=sk-or-v1-falsa-0000000000000000000000000000000000000000000000000000000000 docker compose -f compose.yaml -f compose-clave-en-el-entorno.yaml create catalogo (la clave falsa)
+Código de salida: 0
+Duración (date +%s, antes y después): 0 s
+
+ Network catalogo_bd Creating 
+ Volume catalogo_salidas Creating 
+ Volume catalogo_datos Creating 
+ Network catalogo_frontal Creating 
+ Volume catalogo_datos Created 
+ Volume catalogo_salidas Created 
+ Network catalogo_bd Created 
+ Container catalogo-db-1 Creating 
+ Network catalogo_frontal Created 
+ Container catalogo-db-1 Created 
+ Container catalogo-catalogo-1 Creating 
+ Container catalogo-catalogo-1 Created 

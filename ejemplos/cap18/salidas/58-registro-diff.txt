@@ -1,0 +1,64 @@
+Fecha: 2026-12-27 04:57:44 +0100
+Orden: diff <RegistroSalidasAdvisor.java que junta el flujo> src/main/java/com/ejemplo/catalogo/asistente/RegistroSalidasAdvisor.java
+Código de salida: 1
+
+25a26
+> import org.springframework.ai.chat.client.ChatClientMessageAggregator;
+35d35
+< import org.springframework.ai.chat.metadata.ChatGenerationMetadata;
+38d37
+< import org.springframework.ai.chat.model.Generation;
+53,54c52,54
+<  * como texto del mensaje. Una llamada por partes se guarda con el texto de
+<  * todas juntas.
+---
+>  * como texto del mensaje. Una llamada por partes se guarda cuando llega la
+>  * última, con el texto de todas juntas, sin retener ninguna: cada parte
+>  * sigue hacia quien la pidió en cuanto llega.
+70a71,72
+>     private static final ChatClientMessageAggregator AGREGADOR =
+>         new ChatClientMessageAggregator();
+110,111c112,113
+<      * Junta todas las partes en una lista, guarda la llamada entera y
+<      * devuelve las partes.
+---
+>      * Las partes pasan según llegan; el agregador junta una copia y, al
+>      * llegar la última, la guarda como una llamada entera.
+118,149c120,123
+<         return cadena.nextStream(llamada)
+<             .collectList()
+<             .flatMapMany(partes -> {
+<                 guardar(fecha, llamada, juntas(partes), null);
+<                 return Flux.fromIterable(partes);
+<             });
+<     }
+< 
+<     /** El texto de todas las partes, con los datos de la última. */
+<     private static ChatResponse juntas(List<ChatClientResponse> partes) {
+<         StringBuilder texto = new StringBuilder();
+<         ChatResponse ultima = null;
+<         for (ChatClientResponse parte : partes) {
+<             ChatResponse r = parte.chatResponse();
+<             if (r == null) {
+<                 continue;
+<             }
+<             ultima = r;
+<             if (r.getResult() != null
+<                     && r.getResult().getOutput().getText() != null) {
+<                 texto.append(r.getResult().getOutput().getText());
+<             }
+<         }
+<         if (ultima == null) {
+<             return null;
+<         }
+<         ChatGenerationMetadata metadatos = ultima.getResult() == null
+<             ? ChatGenerationMetadata.builder().build()
+<             : ultima.getResult().getMetadata();
+<         return new ChatResponse(List.of(new Generation(
+<             new AssistantMessage(texto.toString()), metadatos)),
+<             ultima.getMetadata());
+---
+>         return AGREGADOR.aggregateChatClientResponse(
+>                 cadena.nextStream(llamada),
+>                 entera -> guardar(fecha, llamada, entera.chatResponse(), null))
+>             .doOnError(e -> guardar(fecha, llamada, null, e));

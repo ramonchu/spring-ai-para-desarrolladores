@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 04:48:12 +0100
+Fichero: target/cap17/correo-del-distribuidor.txt, el que escribe Cap17Test al acabar en
+31-correo-enmascarado-despues.txt, copiado a informes/correo-enmascarado-despues.txt
+
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+ficha: {"nombre":"Funda para portátil de 15 pulgadas","precio":19.9,"iva":"aparte","unidades":150,"garantiaMeses":24}

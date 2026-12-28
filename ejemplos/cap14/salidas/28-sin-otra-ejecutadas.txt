@@ -1,0 +1,6 @@
+Fecha: 2026-12-25 23:01:52 +0100
+Del registro de catalogo durante 27-sin-otra.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+

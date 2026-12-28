@@ -1,0 +1,11 @@
+Fecha: 2026-12-27 05:24:40 +0100
+Orden: curl -s localhost:18090/asistente/peticiones -H 'Content-Type: text/plain;charset=UTF-8' -H 'X-Usuario: lucia.ferrer' -d '¿Cuánto cuesta el teclado?' | jq (con el proveedor falso)
+Respuesta de catalogo: HTTP 500, en 1,8 s (time_total de curl)
+Peticiones que vio registro.py: 0
+
+{
+  "timestamp": "2026-12-27T04:24:40.658Z",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/asistente/peticiones"
+}

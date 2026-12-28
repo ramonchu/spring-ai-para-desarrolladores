@@ -1,0 +1,18 @@
+Fecha: 2026-12-25 21:00:50 +0100
+Orden: curl -s https://openrouter.ai/api/v1/models | jq -r '.data[] | select(.id | endswith(":free")) | "\(.id) \(.supported_parameters | index("tools") != null)"'
+Código de salida: 0
+
+prime-intellect/intellect-4:free true
+~recursive/flint-latest:free true
+recursive/flint-v1.1:free true
+scaledown/toolcall:free true
+liquid/lfm-3-1.7b:free true
+particle-ai/particle-1:free true
+nvidia/nemotron-3.5-super-vl:free true
+~z-ai/glm-latest:free true
+z-ai/glm-5.3:free true
+nvidia/nemotron-3.5-lightning:free true
+nvidia/nemotron-3-ultra-550b-a55b:free true
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free true
+google/gemma-4-26b-a4b-it:free true
+google/gemma-4-31b-it:free true

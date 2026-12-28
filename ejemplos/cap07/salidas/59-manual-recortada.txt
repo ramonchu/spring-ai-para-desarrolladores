@@ -1,0 +1,22 @@
+Recorte de 58-manual.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Guardado 1-teclado.md como un Document: 1577 caracteres
+  id 455456bf-1590-4023-924d-b34cacc8ea3c
+«¿Hay que instalar controladores para usar el teclado?»
+  topK 5, umbral de similitud 0,00: la búsqueda devuelve 5
+  #  texto                      producto_id    precio  distancia  similitud
+  1  «# Teclado mecánico KM-87»                           0,1787     0,8213
+  2  Teclado mecánico                     1   89,90 €     0,2037     0,7963
+  3  Monitor 27 pulgadas                  2  249,00 €     0,2154     0,7846
+  4  Ratón inalámbrico                    3   39,50 €     0,2180     0,7820
+  5  Auriculares con micrófono            4   59,00 €     0,2257     0,7743
+«¿El teclado KM-87 funciona por Bluetooth?»
+  topK 5, umbral de similitud 0,00: la búsqueda devuelve 5
+  #  texto                      producto_id    precio  distancia  similitud
+  1  «# Teclado mecánico KM-87»                           0,1265     0,8735
+  2  Ratón inalámbrico                    3   39,50 €     0,1927     0,8073
+  3  Teclado mecánico                     1   89,90 €     0,1958     0,8042
+  4  Monitor 27 pulgadas                  2  249,00 €     0,2037     0,7963
+  5  Auriculares con micrófono            4   59,00 €     0,2106     0,7894

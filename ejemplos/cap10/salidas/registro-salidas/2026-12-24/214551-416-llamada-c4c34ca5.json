@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:45:51.416+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:c4c34ca553f8252e3f50415082d3289520459cd5499079a657bb3d4638130e52",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Cuánto cuesta el envío de un pedido de 30 euros?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto cuesta el envío estándar de un pedido de 30 euros?\n¿Un pedido de 30 euros califica para envío gratuito o cuál es el coste de entrega?\n¿Cuál es la tarifa de envío para una compra de 30 euros, incluyendo opciones exprés y normales?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 126,
+  "tokensSalida" : 739,
+  "error" : null
+}

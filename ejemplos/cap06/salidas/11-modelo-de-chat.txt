@@ -1,0 +1,88 @@
+Fecha: 2026-12-24 21:16:39 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=similitud (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18732/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; el modelo de chat del libro puesto como modelo de embeddings)
+Código de salida: 1
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/embeddings, HTTP 400, en 0,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: encoding_format base64
+  Textos del cuerpo: 1
+    «Teclado mecánico»
+  Error: Model nvidia/nemotron-3.5-super-vl does not exist
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] Copying 7 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+2026-12-24T21:16:39.938+01:00 ERROR 68618 --- [catalogo] [           main] o.s.boot.SpringApplication               : Application run failed
+
+com.openai.errors.BadRequestException: 400: Model nvidia/nemotron-3.5-super-vl does not exist
+	at com.openai.errors.BadRequestException$Builder.build(BadRequestException.kt:96) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.core.handlers.ErrorHandler$errorHandler$1.handle(ErrorHandler.kt:55) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.core.handlers.ErrorHandler$errorHandler$1.handle(ErrorHandler.kt:44) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.services.blocking.EmbeddingServiceImpl$WithRawResponseImpl.create(EmbeddingServiceImpl.kt:80) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at com.openai.services.blocking.EmbeddingServiceImpl.create(EmbeddingServiceImpl.kt:44) ~[openai-java-core-4.101.0.jar:4.101.0]
+	at org.springframework.ai.openai.OpenAiEmbeddingModel.lambda$call$3(OpenAiEmbeddingModel.java:251) ~[spring-ai-openai-2.1.1.jar:2.1.1]
+	at io.micrometer.observation.Observation.observe(Observation.java:635) ~[micrometer-observation-1.18.1.jar:1.18.1]
+	at org.springframework.ai.openai.OpenAiEmbeddingModel.call(OpenAiEmbeddingModel.java:249) ~[spring-ai-openai-2.1.1.jar:2.1.1]
+	at org.springframework.ai.embedding.EmbeddingModel.embed(EmbeddingModel.java:85) ~[spring-ai-model-2.1.1.jar:2.1.1]
+	at org.springframework.ai.embedding.EmbeddingModel.embed(EmbeddingModel.java:51) ~[spring-ai-model-2.1.1.jar:2.1.1]
+	at com.ejemplo.catalogo.asistente.SimilitudDemo.run(SimilitudDemo.java:24) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$1(SpringApplication.java:782) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:71) ~[spring-core-7.1.1.jar:7.1.1]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:49) ~[spring-core-7.1.1.jar:7.1.1]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:75) ~[spring-core-7.1.1.jar:7.1.1]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:790) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:781) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$0(SpringApplication.java:766) ~[spring-boot-4.2.1.jar:4.2.1]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:571) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:766) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:317) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1355) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1344) ~[spring-boot-4.2.1.jar:4.2.1]
+	at com.ejemplo.catalogo.CatalogoApplication.main(CatalogoApplication.java:10) ~[classes/:na]
+
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.898 s
+[INFO] Finished at: 2026-12-24T21:16:39+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.2.1:run (default-cli) on project catalogo: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

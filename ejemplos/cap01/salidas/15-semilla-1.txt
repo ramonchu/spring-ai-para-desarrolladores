@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:06:17 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio-semilla.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: temperature 0, seed 42
+HTTP: 200, en 2,6 s
+
+{
+  "id": "gen-1798103175-Bbvio1h2vcxrqlnj7m8q",
+  "object": "chat.completion",
+  "created": 1798103175,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Lo siento, no dispongo de información sobre el precio del teclado mecánico en nuestro catálogo.",
+        "refusal": null,
+        "reasoning": "El usuario pregunta por el precio de un teclado mecánico, en una frase, y quiere el precio en euros. Sin embargo, no tengo acceso a un catálogo real ni a precios específicos de productos, ya que soy un modelo de lenguaje y no tengo información en tiempo real sobre inventarios o precios de tiendas específicas. Debo ser honesto y decir que no tengo esa información, pero hacerlo en una frase y mencionando que los precios se dan en euros (aunque no sé el precio concreto).\n\nRespuesta en una frase, en español, indicando que no dispongo de esa información.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario pregunta por el precio de un teclado mecánico, en una frase, y quiere el precio en euros. Sin embargo, no tengo acceso a un catálogo real ni a precios específicos de productos, ya que soy un modelo de lenguaje y no tengo información en tiempo real sobre inventarios o precios de tiendas específicas. Debo ser honesto y decir que no tengo esa información, pero hacerlo en una frase y mencionando que los precios se dan en euros (aunque no sé el precio concreto).\n\nRespuesta en una frase, en español, indicando que no dispongo de esa información.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 144,
+    "total_tokens": 193,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 121,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

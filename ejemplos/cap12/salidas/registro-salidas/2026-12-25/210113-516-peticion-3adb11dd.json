@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T21:01:13.516+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:3adb11ddf39badca4e2f7da32d98389f322da515cbcd931664390e671b7f0a74",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Tenéis ratones?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"ratón\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: [{\"id\":3,\"nombre\":\"Ratón inalámbrico\",\"precio\":39.5}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Sí, tenemos ratones. Por ejemplo, el **Ratón inalámbrico** a 39,50 €. ¿Te interesa más información?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 795,
+  "tokensSalida" : 80,
+  "error" : null
+}

@@ -1,0 +1,12 @@
+Fecha: 2026-12-24 21:16:25 +0100
+Orden: curl -s 'https://openrouter.ai/api/v1/models?output_modalities=embeddings' | jq '.data[] | select(.id == "intfloat/multilingual-e5-large") | {id, canonical_slug, context_length, pricing}' (la lista se leyó al empezar el guion)
+
+{
+  "id": "intfloat/multilingual-e5-large",
+  "canonical_slug": "intfloat/multilingual-e5-large-20251117",
+  "context_length": 512,
+  "pricing": {
+    "prompt": "0.00000001",
+    "completion": "0"
+  }
+}

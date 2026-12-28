@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:05:47 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: ninguno (los del modelo)
+HTTP: 200, en 7,0 s
+
+{
+  "id": "gen-1798103140-AvyZ5PCrgSAEBUBii5JV",
+  "object": "chat.completion",
+  "created": 1798103140,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Lo siento, no dispongo del catálogo actual ni de precios específicos, por lo que no puedo indicarle el coste del teclado mecánico en euros.",
+        "refusal": null,
+        "reasoning": "El usuario pregunta por el precio de un teclado mecánico, solicitando que responda en una frase y que el precio esté en euros. Soy el asistente de una tienda catálogo. Sin embargo, no tengo acceso a un catálogo real, base de datos de productos, ni información específica sobre precios de teclados mecánicos. No puedo inventar un precio específico sin información real.\n\nDebo ser honesto y decir que no dispongo de información sobre precios específicos de productos en este momento, o pedirle que especifique qué modelo busca si tuviera acceso (que no tengo). La instrucción dice \"Da siempre el precio en euros\", pero si no conozco el precio, no puedo darlo.\n\nRespuesta adecuada: Indicar que no dispongo del catálogo actual ni de precios específicos, por lo que no puedo indicar cuánto cuesta el teclado mecánico. Debe ser en una frase.\n\nEjemplo: \"Lo siento, no dispongo del catálogo actual ni de precios específicos, por lo que no puedo indicarle el coste del teclado mecánico en euros.\"\n\nEs una frase. Cumple con ser honesto. No invento precios.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario pregunta por el precio de un teclado mecánico, solicitando que responda en una frase y que el precio esté en euros. Soy el asistente de una tienda catálogo. Sin embargo, no tengo acceso a un catálogo real, base de datos de productos, ni información específica sobre precios de teclados mecánicos. No puedo inventar un precio específico sin información real.\n\nDebo ser honesto y decir que no dispongo de información sobre precios específicos de productos en este momento, o pedirle que especifique qué modelo busca si tuviera acceso (que no tengo). La instrucción dice \"Da siempre el precio en euros\", pero si no conozco el precio, no puedo darlo.\n\nRespuesta adecuada: Indicar que no dispongo del catálogo actual ni de precios específicos, por lo que no puedo indicar cuánto cuesta el teclado mecánico. Debe ser en una frase.\n\nEjemplo: \"Lo siento, no dispongo del catálogo actual ni de precios específicos, por lo que no puedo indicarle el coste del teclado mecánico en euros.\"\n\nEs una frase. Cumple con ser honesto. No invento precios.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 275,
+    "total_tokens": 324,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 241,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

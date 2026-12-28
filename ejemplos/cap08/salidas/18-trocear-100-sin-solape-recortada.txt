@@ -1,0 +1,130 @@
+Recorte de 17-trocear-100-sin-solape.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+60 fragmentos de 9 documentos (tamaño 100, solape 0)
+  seccion                          fragmento caracteres jtokkit
+manuales/1-teclado.md
+  Instalación                            1/2        327     100
+  Instalación                            2/2        177      52
+  Especificaciones                       1/2        336     100
+  Especificaciones                       2/2        307      92
+  Problemas frecuentes                   1/2        347     100
+  Problemas frecuentes                   2/2        129      35
+manuales/2-monitor.md
+  Instalación                            1/2        330     100
+  Instalación                            2/2        170      50
+  Especificaciones                       1/2        305     100
+  Especificaciones                       2/2        161      50
+  Problemas frecuentes                   1/2        340     100
+  Problemas frecuentes                   2/2        163      57
+manuales/3-raton.md
+  Instalación                            1/2        322     100
+  Instalación                            2/2        179      56
+  Especificaciones                       1/2        320     100
+  Especificaciones                       2/2        250      86
+  Problemas frecuentes                   1/2        328     100
+  Problemas frecuentes                   2/2        129      40
+manuales/4-auriculares.md
+  Instalación                            1/2        329     100
+  Instalación                            2/2        189      50
+  Especificaciones                       1/2        331     100
+  Especificaciones                       2/2        128      43
+  Problemas frecuentes                   1/2        322     100
+  Problemas frecuentes                   2/2        170      47
+manuales/5-cable-hdmi.md
+  Instalación                            1/1        307      87
+  Especificaciones                       1/2        314     100
+  Especificaciones                       2/2        137      40
+  Problemas frecuentes                   1/2        331     100
+  Problemas frecuentes                   2/2        187      55
+politicas/alta-proveedores.md
+  Qué tiene que traer una oferta         1/2        378     100
+  Qué tiene que traer una oferta         2/2         99      29
+  Condiciones que pedimos                1/2        367     100
+  Condiciones que pedimos                2/2        100      31
+  Muestra antes del primer pedido        1/2        386      99
+  Muestra antes del primer pedido        2/2         75      23
+  Datos del proveedor                    1/2        380      93
+  Datos del proveedor                    2/2         58      16
+politicas/devoluciones.md
+  Plazo para devolver                    1/1        202      52
+  Estado del producto                    1/2        369     100
+  Estado del producto                    2/2         69      20
+  Cómo devolver                          1/2        364     100
+  Cómo devolver                          2/2         74      28
+  Reembolso                              1/1        294      87
+  Cambios                                1/1        237      66
+politicas/envios.md
+  Plazos de entrega                      1/2        328     100
+  Plazos de entrega                      2/2        109      31
+  Precio del envío                       1/1        282      87
+  Seguimiento del pedido                 1/2        349     100
+  Seguimiento del pedido                 2/2        132      36
+  Paquetes dañados                       1/2        305     100
+  Paquetes dañados                       2/2         88      26
+politicas/garantia.md
+  Qué cubre                              1/2        360     100
+  Qué cubre                              2/2        203      54
+  Cuánto dura                            1/2        354      96
+  Cuánto dura                            2/2         78      21
+  Cómo se tramita                        1/2        347     100
+  Cómo se tramita                        2/2        168      43
+  Lo que no cubre                        1/2        318     100
+  Lo que no cubre                        2/2        108      29
+  Garantía de los proveedores            1/1        227      66
+Tokens jtokkit (cl100k_base): mínimo 16, máximo 100, media 71,2, total 4273
+
+manuales/1-teclado.md, Instalación, 1/2:
+«# Teclado mecánico KM-87
+
+## Instalación
+
+El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros que
+viene en la caja. No necesita controladores: Windows, macOS y Linux lo
+reconocen como un teclado estándar en cuanto se enchufa.
+
+Antes de escribir, comprueba la distribución en el sistema operativo. El
+KM-87 llev»
+
+manuales/1-teclado.md, Instalación, 2/2:
+«a la distribución española ISO, con la tecla Ñ y la tecla Intro
+en forma de L invertida. Si al pulsar la Ñ aparece otro carácter, el
+sistema tiene configurada otra distribución.»
+
+manuales/1-teclado.md, Especificaciones, 1/2:
+«# Teclado mecánico KM-87
+
+## Especificaciones
+
+El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interruptores
+mecánicos lineales de 45 gramos de fuerza de pulsación y 4 milímetros de
+recorrido. Cada interruptor está garantizado para 50 millones de
+pulsaciones.
+
+La conexión es solo por cable: el KM-87 no tiene Bluetooth ni»
+
+manuales/1-teclado.md, Especificaciones, 2/2:
+«receptor
+inalámbrico. El cable se puede desenchufar del teclado para guardarlo o
+cambiarlo por otro USB-C.
+
+La retroiluminación es blanca, con cinco niveles de brillo que se cambian
+con Fn y las flechas arriba y abajo. Las teclas son de plástico PBT con
+los caracteres grabados, que no se borran con el uso.»
+
+manuales/1-teclado.md, Problemas frecuentes, 1/2:
+«# Teclado mecánico KM-87
+
+## Problemas frecuentes
+
+Si una tecla escribe dos veces la misma letra, sopla con aire a presión
+bajo la tecla o retírala con el extractor que viene en la caja y límpiala.
+Si sigue repitiendo, el interruptor se puede cambiar sin soldar.
+
+Si ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la
+retroil»
+
+manuales/1-teclado.md, Problemas frecuentes, 2/2:
+«uminación se enciende pero no escribe, mantén pulsadas Fn y Esc
+durante cinco segundos para volver a la configuración de fábrica.»

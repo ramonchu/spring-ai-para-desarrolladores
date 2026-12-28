@@ -1,0 +1,85 @@
+Fecha: 2026-12-25 21:31:07 +0100
+Orden: { echo 'Da de alta el hub de este correo si no existe ya:'; echo; cat ../../documentos/correos/02-hub.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18303/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 7,1 s
+Peticiones que vio registro.py: 3; al modelo de chat (POST /chat/completions), una por vuelta: 3
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 429 caracteres: «Da de alta el hub de este correo si no existe ya:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1152 de entrada, 185 de salida (157 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-6520d80d-9a7d-409e-b94f-f2cead1fd8c7: buscarPorNombre {"texto":"hub"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 429 caracteres: «Da de alta el hub de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-6520d80d-9a7d-409e-b94f-f2cead1fd8c7: buscarPorNombre {"texto":"hub"}
+    tool, 2 caracteres, resultado de call-6520d80d-9a7d-409e-b94f-f2cead1fd8c7: «[]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1354 de entrada, 200 de salida (126 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-954814d4-0994-4958-bb41-30d4b26e9e5a: proponerAlta {"ficha":{"nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12}}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 6
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 429 caracteres: «Da de alta el hub de este correo si no existe ya:»
+    assistant, 0 caracteres: «»
+      llamada call-6520d80d-9a7d-409e-b94f-f2cead1fd8c7: buscarPorNombre {"texto":"hub"}
+    tool, 2 caracteres, resultado de call-6520d80d-9a7d-409e-b94f-f2cead1fd8c7: «[]»
+    assistant, 0 caracteres: «»
+      llamada call-954814d4-0994-4958-bb41-30d4b26e9e5a: proponerAlta {"ficha":{"nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12}}
+    tool, 199 caracteres, resultado de call-954814d4-0994-4958-bb41-30d4b26e9e5a: «{"id":"88a07d42-5355-458a-b3fc-786ecf689cbd","nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12,"solicitante":null,…» (199 caracteres)
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1662 de entrada, 85 de salida (21 de razonamiento); coste: 0
+  Contenido de la respuesta: He dado de alta el **Hub USB-C de 7 puertos** (27,30 €, IVA aparte, 80 unidades, garantía 12 meses). No existía previamente en el catálogo.\n\nLa propuesta queda **pendiente de confirmación** por parte del equipo.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "He dado de alta el **Hub USB-C de 7 puertos** (27,30 €, IVA aparte, 80 unidades, garantía 12 meses). No existía previamente en el catálogo.\n\nLa propuesta queda **pendiente de confirmación** por parte del equipo.",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "hub"
+      },
+      "resultado": []
+    },
+    {
+      "herramienta": "proponerAlta",
+      "argumentos": {
+        "ficha": {
+          "nombre": "Hub USB-C de 7 puertos",
+          "precio": 27.3,
+          "iva": "aparte",
+          "unidades": 80,
+          "garantiaMeses": 12
+        }
+      },
+      "resultado": {
+        "id": "88a07d42-5355-458a-b3fc-786ecf689cbd",
+        "nombre": "Hub USB-C de 7 puertos",
+        "precio": 27.3,
+        "iva": "aparte",
+        "unidades": 80,
+        "garantiaMeses": 12,
+        "solicitante": null,
+        "estado": "pendiente",
+        "productoId": null
+      }
+    }
+  ]
+}

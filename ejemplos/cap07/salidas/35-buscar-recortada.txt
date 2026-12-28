@@ -1,0 +1,12 @@
+Recorte de 34-buscar.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«algo para escribir»
+  topK 5, umbral de similitud 0,00: la búsqueda devuelve 5
+  #  texto                      producto_id    precio  distancia  similitud
+  1  Teclado mecánico                     1   89,90 €     0,1995     0,8005
+  2  Auriculares con micrófono            4   59,00 €     0,2058     0,7942
+  3  Monitor 27 pulgadas                  2  249,00 €     0,2141     0,7859
+  4  Ratón inalámbrico                    3   39,50 €     0,2193     0,7807
+  5  Cable HDMI                           5   14,90 €     0,2241     0,7759

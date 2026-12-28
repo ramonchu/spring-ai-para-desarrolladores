@@ -1,0 +1,11 @@
+Fecha: 2026-12-24 10:06:30 +0100
+Orden: curl -s https://openrouter.ai/api/v1/models | jq '.data[] | select(.id == "~recursive/flint-latest:free") | {id, canonical_slug, alias_target}'
+
+{
+  "id": "~recursive/flint-latest:free",
+  "canonical_slug": "~recursive/flint-latest",
+  "alias_target": {
+    "slug": "recursive/flint-v1.1",
+    "name": "Recursive: Flint 1.1"
+  }
+}

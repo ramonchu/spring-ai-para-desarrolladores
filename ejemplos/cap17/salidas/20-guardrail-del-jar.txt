@@ -1,0 +1,27 @@
+Fecha: 2026-12-27 04:46:18 +0100
+Orden: javap -cp spring-ai-client-chat-2.1.1.jar:spring-ai-model-2.1.1.jar GuardrailRefusalException y GuardrailRefusal; en DefaultChatClient$DefaultCallResponseSpec, los métodos que miran GuardrailRefusal.isRefusal (el jar de ~/.m2)
+Código de salida: 0
+
+Compiled from "GuardrailRefusalException.java"
+public class org.springframework.ai.chat.client.GuardrailRefusalException extends org.springframework.ai.chat.client.ContentFilteredException {
+  public org.springframework.ai.chat.client.GuardrailRefusalException(org.springframework.ai.chat.client.ChatClientResponse);
+  public java.lang.String getRefusal();
+}
+Compiled from "GuardrailRefusal.java"
+public final class org.springframework.ai.chat.model.GuardrailRefusal {
+  public static final java.lang.String FINISH_REASON = "guardrailRefusal";
+  public static org.springframework.ai.chat.model.Generation generation(java.lang.String);
+  public static boolean isRefusal(org.springframework.ai.chat.model.ChatResponse);
+  public static boolean isRefusal(org.springframework.ai.chat.model.Generation);
+  public static java.lang.String text(org.springframework.ai.chat.model.ChatResponse);
+  static {};
+}
+
+  protected <T> org.springframework.ai.chat.client.ResponseEntity<org.springframework.ai.chat.model.ChatResponse, T> doResponseEntity(org.springframework.ai.converter.StructuredOutputConverter<T>, org.springframework.ai.chat.client.advisor.api.BaseAdvisorChain);
+invokestatic  #126                // Method org/springframework/ai/chat/model/GuardrailRefusal.isRefusal:(Lorg/springframework/ai/chat/model/ChatResponse;)Z
+  private <T> T doSingleWithBeanOutputConverter(org.springframework.ai.converter.StructuredOutputConverter<T>, org.springframework.ai.chat.client.advisor.api.BaseAdvisorChain);
+invokestatic  #126                // Method org/springframework/ai/chat/model/GuardrailRefusal.isRefusal:(Lorg/springframework/ai/chat/model/ChatResponse;)Z
+  private <T> T doSingleWithBeanOutputConverter(org.springframework.ai.converter.StructuredOutputConverter<T>, org.springframework.ai.chat.client.advisor.api.BaseAdvisorChain);
+new           #229                // class org/springframework/ai/chat/client/GuardrailRefusalException
+  private <T> T doSingleWithBeanOutputConverter(org.springframework.ai.converter.StructuredOutputConverter<T>, org.springframework.ai.chat.client.advisor.api.BaseAdvisorChain);
+invokespecial #231                // Method org/springframework/ai/chat/client/GuardrailRefusalException."<init>":(Lorg/springframework/ai/chat/client/ChatClientResponse;)V

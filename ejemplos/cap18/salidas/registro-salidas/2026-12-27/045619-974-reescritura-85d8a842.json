@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:56:19.974+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:85d8a84279e39c7726c5f04ad033d53e9df38c4ef8e4ebb791c432a3fa26958d",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Cuánto dura la pila del ratón?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/3-raton.md\",\n      \"seccion\": \"Especificaciones\"\n    }\n  ],\n  \"texto\": \"Unos 12 meses con un uso de ocho horas al día.\"\n}\nUSER: ¿Y cómo sé que se está acabando?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/3-raton.md\",\n      \"seccion\": \"Especificaciones\"\n    }\n  ],\n  \"texto\": \"Cuando le queda poca carga, la luz de arriba se pone roja durante unos segundos al encenderlo.\"\n}\nUSER: ¿Y la garantía?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Lo que no cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Qué cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Cuánto dura\"\n    }\n  ],\n  \"texto\": \"Todos los productos tienen tres años de garantía desde el día de la entrega. Cubre fallos de fabricación o de funcionamiento con uso normal; la tienda repara, cambia o devuelve el dinero. No cubre golpes, caídas, líquidos derramados, desgaste normal (como la pila del ratón) ni productos abiertos o reparados por alguien que no sea la tienda.\"\n}\nUSER: ¿Y cuánto pesa?\n\nÚltimo mensaje: ¿Y cuánto pesa?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto pesa el ratón?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 455,
+  "tokensSalida" : 284,
+  "error" : null
+}

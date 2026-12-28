@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:36:56.412+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:2026fded677fde56a42e48ea96bd0639390e0f41754a09d350ee4c8fe8b5f063",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Puedo usar el ratón sin ocupar un puerto USB?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "ratón inalámbrico Bluetooth sin puerto USB",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 68,
+  "tokensSalida" : 370,
+  "error" : null
+}

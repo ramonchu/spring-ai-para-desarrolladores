@@ -1,0 +1,9 @@
+Fecha: 2026-12-27 05:25:01 +0100
+Orden: docker compose rm -s -f catalogo (el contenedor de catalogo, parado y borrado; la base y su volumen se quedan)
+Código de salida: 0
+
+ Container catalogo-catalogo-1 Stopping 
+ Container catalogo-catalogo-1 Stopped 
+Going to remove catalogo-catalogo-1
+ Container catalogo-catalogo-1 Removing 
+ Container catalogo-catalogo-1 Removed 

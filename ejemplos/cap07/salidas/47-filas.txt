@@ -1,0 +1,13 @@
+Fecha: 2026-12-24 21:20:28 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "SELECT id, content, metadata FROM vector_store ORDER BY (metadata->>'producto_id')::int"
+Código de salida: 0
+
+                  id                  |          content          |                                 metadata                                  
+--------------------------------------+---------------------------+---------------------------------------------------------------------------
+ 721a9872-9c73-4cec-a27f-833f99d1753a | Teclado mecánico          | {"nombre": "Teclado mecánico", "precio": 89.9, "producto_id": 1}
+ 5a69297b-a6cc-49b0-92f3-bc66917a4351 | Monitor 27 pulgadas       | {"nombre": "Monitor 27 pulgadas", "precio": 249.0, "producto_id": 2}
+ cf3519de-183a-4c9e-92fe-c3739e60491c | Ratón inalámbrico         | {"nombre": "Ratón inalámbrico", "precio": 39.5, "producto_id": 3}
+ 38acbd7d-eecf-4a51-9862-9a91be20c783 | Auriculares con micrófono | {"nombre": "Auriculares con micrófono", "precio": 59.0, "producto_id": 4}
+ f39e41bd-5208-41fa-ba26-7da9269de87f | Cable HDMI                | {"nombre": "Cable HDMI", "precio": 14.9, "producto_id": 5}
+(5 rows)
+

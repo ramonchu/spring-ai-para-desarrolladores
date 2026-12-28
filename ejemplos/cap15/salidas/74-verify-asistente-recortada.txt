@@ -1,0 +1,9 @@
+Recorte de 73-verify-asistente.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso)
+y el resultado de Maven, cortadas a 240 caracteres.
+
+[INFO] Running com.ejemplo.asistentemcp.AsistenteMcpApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.783 s -- in com.ejemplo.asistentemcp.AsistenteMcpApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  4.369 s

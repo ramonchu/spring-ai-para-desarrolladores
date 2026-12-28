@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:14:09.954+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:c5ae4efc67e29697b3cccc0e8247acba30d497337bd7bd58dc3bbf5a0c44b730",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿El monitor tiene altavoces?\n\n\tResponse:\n\tNo, el monitor no tiene altavoces.\n\n\tContext:\n\t# Monitor 27 pulgadas\n\n\t## Especificaciones\n\n\tLa pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por 1440\n\tpíxeles a 75 hercios. El brillo llega a 350 candelas por metro cuadrado y\n\tcubre el 99 % del espacio de color sRGB, suficiente para fotografía y\n\tprogramación.\n\n\tTiene dos entradas HDMI 2.0, una DisplayPort 1.4 y una salida de\n\tauriculares. No tiene altavoces. El pie permite subir y bajar la pantalla\n\t11 centímetros, inclinarla y girarla en vertical.\n\t# Monitor 27 pulgadas\n\n\t## Problemas frecuentes\n\n\tSi la pantalla dice «Sin señal», comprueba que el cable está bien\n\tencajado en los dos extremos y elige la entrada a mano en el menú, con el\n\tbotón de la parte de atrás. Algunos portátiles necesitan que se active la\n\tpantalla externa desde el sistema.\n\n\tSi la imagen parpadea, cambia el cable: un cable HDMI antiguo o muy largo\n\tno siempre aguanta 2560 por 1440 a 75 hercios. Si los colores se ven\n\tapagados, restablece el modo de imagen a «Estándar» en el menú.\n\t# Devoluciones\n\n\t## Estado del producto\n\n\tEl producto tiene que volver completo, con sus accesorios, sus manuales y\n\tsu caja original, y sin señales de uso más allá de haberlo probado. Un\n\tteclado con las teclas cambiadas o un monitor con el pie montado de otra\n\tforma se aceptan si se devuelven como venían.\n\n\tLos auriculares solo se aceptan si el precinto de higiene de las\n\talmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\t# Auriculares con micrófono\n\n\t## Especificaciones\n\n\tSon auriculares cerrados de diadema, con altavoces de 40 milímetros y\n\talmohadillas de espuma con memoria que se pueden cambiar. El cable mide 2\n\tmetros y lleva un mando con el volumen y un botón para silenciar el\n\tmicrófono.\n\n\tEl micrófono va en un brazo flexible que se gira hacia arriba cuando no se\n\tusa, y filtra el ruido de fondo para que en una videollamada se oiga la\n\tvoz y no el teclado. Pesan 240 gramos.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 767,
+  "tokensSalida" : 43,
+  "error" : null
+}

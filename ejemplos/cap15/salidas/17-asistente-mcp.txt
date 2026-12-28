@@ -1,0 +1,28 @@
+Fecha: 2026-12-26 10:53:34 +0100
+asistente-mcp, creado en cap15/asistente-mcp: los ficheros de pasos/asistente-mcp;
+mvnw, mvnw.cmd, .mvn/wrapper/maven-wrapper.properties y .gitattributes,
+copiados de catalogo; RegistroSalidasAdvisor, ListaModelos y
+RegistroSalidasConfig, copiados de catalogo con el paquete cambiado
+(sed 's/^package com.ejemplo.catalogo.asistente;$/package com.ejemplo.asistentemcp;/').
+Ficheros (find cap15/asistente-mcp -type f | sort):
+cap15/asistente-mcp/.gitattributes
+cap15/asistente-mcp/.gitignore
+cap15/asistente-mcp/.mvn/wrapper/maven-wrapper.properties
+cap15/asistente-mcp/mvnw
+cap15/asistente-mcp/mvnw.cmd
+cap15/asistente-mcp/pom.xml
+cap15/asistente-mcp/src/main/java/com/ejemplo/asistentemcp/AsistenteMcpApplication.java
+cap15/asistente-mcp/src/main/java/com/ejemplo/asistentemcp/ListaModelos.java
+cap15/asistente-mcp/src/main/java/com/ejemplo/asistentemcp/PreguntasController.java
+cap15/asistente-mcp/src/main/java/com/ejemplo/asistentemcp/RegistroSalidasAdvisor.java
+cap15/asistente-mcp/src/main/java/com/ejemplo/asistentemcp/RegistroSalidasConfig.java
+cap15/asistente-mcp/src/main/java/com/ejemplo/asistentemcp/Respuesta.java
+cap15/asistente-mcp/src/main/resources/application.properties
+cap15/asistente-mcp/src/main/resources/prompts/sistema.st
+cap15/asistente-mcp/src/test/java/com/ejemplo/asistentemcp/AsistenteMcpApplicationTests.java
+
+diff <RegistroSalidasAdvisor.java de catalogo> <el de asistente-mcp>:
+1c1
+< package com.ejemplo.catalogo.asistente;
+---
+> package com.ejemplo.asistentemcp;

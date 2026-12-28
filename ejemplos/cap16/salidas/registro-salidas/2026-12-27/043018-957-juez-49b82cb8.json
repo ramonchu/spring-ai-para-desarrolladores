@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:30:18.957+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:49b82cb89127b5563a233436691c5bcbfc176609784f1506c910ff4c324b68c6",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Cuánto cuesta el envío de un pedido de 30 euros?\n\n\tResponse:\n\t4,90 €\n\n\tContext:\n\t# Envíos\n\n\t## Precio del envío\n\n\tEl envío es gratis en los pedidos de 50 € o más, IVA incluido. En los de\n\tmenos, cuesta 4,90 €, sea cual sea el peso o el número de productos.\n\n\tUn pedido que se divide en varios paquetes porque algún producto sale de\n\totro almacén se cobra una sola vez.\n\t# Envíos\n\n\t## Plazos de entrega\n\n\tLos pedidos hechos antes de las 14:00 de un día laborable salen ese mismo\n\tdía del almacén; los de después, al día laborable siguiente. En la\n\tpenínsula se entregan en 24 o 48 horas laborables desde la salida.\n\n\tA Baleares, el plazo es de tres a cinco días laborables. A Canarias,\n\tCeuta y Melilla la tienda no envía por ahora, porque los trámites de\n\taduana alargan la entrega más de lo que podemos garantizar.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\t# Devoluciones\n\n\t## Plazo para devolver\n\n\tPuedes devolver cualquier producto en los 30 días naturales siguientes a\n\tla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\n\talbarán de entrega.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 563,
+  "tokensSalida" : 58,
+  "error" : null
+}

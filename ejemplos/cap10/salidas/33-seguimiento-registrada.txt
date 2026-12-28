@@ -1,0 +1,98 @@
+Fecha: 2026-12-24 21:49:46 +0100
+Fichero: salidas/2026-12-24/214935-878-documentos-a34d4cd0.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/214935-878-documentos-a34d4cd0.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 946 de entrada, 864 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 2442 caracteres
+Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: politicas/garantia.md
+Sección: Cuánto dura
+
+# Garantía
+
+## Cuánto dura
+
+Todos los productos tienen tres años de garantía desde el día de la
+entrega, también los que se compran rebajados. La fecha que cuenta es la
+del albarán de entrega, no la del pedido.
+
+Un producto reparado o cambiado dentro de la garantía no empieza una
+garantía nueva: sigue con la del producto original, y si a esta le quedan
+menos de seis meses, se amplía hasta completar seis meses desde la
+reparación.
+
+Fuente: politicas/garantia.md
+Sección: Garantía de los proveedores
+
+# Garantía
+
+## Garantía de los proveedores
+
+La tienda solo da de alta productos cuyo proveedor ofrece una garantía de
+al menos 24 meses. El tercer año de garantía lo cubre la tienda por su
+cuenta, sin repercutirlo en el precio.
+
+Fuente: politicas/alta-proveedores.md
+Sección: Condiciones que pedimos
+
+# Alta de proveedores
+
+## Condiciones que pedimos
+
+La garantía mínima es de 24 meses, la misma que exige la política de
+garantía. El proveedor tiene que aceptar las devoluciones de producto
+defectuoso durante toda la garantía, con los portes a su cargo.
+
+Pagamos las facturas a 60 días desde la fecha de recepción de la
+mercancía, por transferencia. No trabajamos con pagos por adelantado
+salvo en el primer pedido de un proveedor nuevo, y nunca por encima de
+2.000 €.
+
+Fuente: politicas/garantia.md
+Sección: Qué cubre
+
+# Garantía
+
+## Qué cubre
+
+La garantía cubre cualquier fallo de fabricación o de funcionamiento que
+aparezca con un uso normal del producto: una tecla que deja de responder,
+un píxel muerto en el centro de la pantalla, un auricular que deja de
+sonar o un cable que pierde la señal sin haber sufrido daños.
+
+Durante la garantía, la tienda repara el producto o lo cambia por otro
+igual, sin coste para el cliente. Si ya no quedan unidades del mismo
+modelo, lo cambia por uno de características iguales o superiores o, si
+el cliente lo prefiere, le devuelve el dinero.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Y cuánto dura la garantía?
+
+--- formato, 907 caracteres
+Your response should be in JSON format.
+Do not include any explanations, only pr
+--- respuesta
+{
+  "citas": [
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Cuánto dura"
+    }
+  ],
+  "texto": "Todos los productos tienen tres años de garantía desde el día de la entrega, también los que se compran rebajados. La fecha que cuenta es la del albarán de entrega, no la del pedido."
+}

@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:15:55.758+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:ebd6a618a0401fa69ae2dd5e72fddec78f74d081b809d2a34242ca071f55335b",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto dura la pila del ratón?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Depende del modelo. ¿Podrías decirme cuál es el ratón para darte la duración exacta?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 58,
+  "tokensSalida" : 185,
+  "error" : null
+}

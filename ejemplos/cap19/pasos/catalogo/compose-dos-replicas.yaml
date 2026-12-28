@@ -1,0 +1,8 @@
+# Dos réplicas de catalogo (error provocado 3): sin puerto publicado, que
+# solo puede tenerlo una, y con la ingesta al arrancar en las dos.
+# docker compose -f compose.yaml -f compose-dos-replicas.yaml up -d --wait
+services:
+  catalogo:
+    ports: !reset []
+    deploy:
+      replicas: 2

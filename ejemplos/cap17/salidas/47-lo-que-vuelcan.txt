@@ -1,0 +1,26 @@
+Fecha: 2026-12-27 04:49:14 +0100
+Orden: de 44-registro-encendido.txt: los avisos de arranque y las primeras líneas de cada bloque que vuelcan los manejadores, con los datos que lleva cada uno
+Código de salida: 0
+
+WARN .s.a.m.c.c.a.ChatClientAutoConfiguration : You have enabled logging out the ChatClient prompt content with the risk of exposing sensitive or private information. Please, be careful!
+WARN .s.a.m.c.c.a.ChatClientAutoConfiguration : You have enabled logging out the ChatClient completion content with the risk of exposing sensitive or private information. Please, be careful!
+WARN m.c.o.a.ChatObservationAutoConfiguration : You have enabled logging out the prompt content with the risk of exposing sensitive or private information. Please, be careful!
+WARN m.c.o.a.ChatObservationAutoConfiguration : You have enabled logging out the completion content with the risk of exposing sensitive or private information. Please, be careful!
+WARN o.s.a.m.t.a.ToolCallingAutoConfiguration : You have enabled the inclusion of the tool call arguments and result in the observations, with the risk of exposing sensitive or private information. Please, be careful!
+
+INFO .o.ChatModelCompletionObservationHandler : Chat Model Completion:
+    ["{"garantiaMeses":24,"iva":"aparte","nombre":"Funda para portátil de 15 pulgadas","precio":19.9,"unidades":150}"]
+    … 1 líneas; «00000000T»: no; «000 000 000»: no; «joan.mas.fundas@correo.example»: no
+INFO ChatModelPromptContentObservationHandler : Chat Model Prompt Content:
+    ["Extraes la ficha de producto del correo de un distribuidor:
+    - nombre: el del producto, tal como lo escribe el correo;
+    - precio: el número que da el correo, sin moneda;
+    … 63 líneas; «00000000T»: no; «000 000 000»: no; «joan.mas.fundas@correo.example»: no
+INFO o.ChatClientCompletionObservationHandler : Chat Client Completion:
+    ["{"garantiaMeses":24,"iva":"aparte","nombre":"Funda para portátil de 15 pulgadas","precio":19.9,"unidades":150}"]
+    … 1 líneas; «00000000T»: no; «000 000 000»: no; «joan.mas.fundas@correo.example»: no
+INFO hatClientPromptContentObservationHandler : Chat Client Prompt Content:
+    ["system":"Extraes la ficha de producto del correo de un distribuidor:
+    - nombre: el del producto, tal como lo escribe el correo;
+    - precio: el número que da el correo, sin moneda;
+    … 26 líneas; «00000000T»: sí; «000 000 000»: sí; «joan.mas.fundas@correo.example»: sí

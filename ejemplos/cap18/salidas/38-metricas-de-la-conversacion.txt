@@ -1,0 +1,285 @@
+Fecha: 2026-12-27 04:56:30 +0100
+Orden: curl -s -g 'localhost:8090/actuator/metrics/http.server.requests?tag=uri:/asistente/conversaciones/%7Bid%7D/mensajes' | jq; curl -s -g 'localhost:8090/actuator/metrics/spring.ai.chat.client' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:chat' | jq; curl -s -g 'localhost:8090/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:embedding' | jq; curl -s -g 'localhost:8090/actuator/metrics/db.vector.client.operation?tag=db.operation.name:query' | jq; curl -s -g 'localhost:8090/actuator/metrics/spring.ai.advisor?tag=spring.ai.advisor.name:RetrievalAugmentationAdvisor' | jq
+
+/actuator/metrics/http.server.requests?tag=uri:/asistente/conversaciones/%7Bid%7D/mensajes
+{
+  "availableTags": [
+    {
+      "tag": "exception",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "method",
+      "values": [
+        "POST"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "outcome",
+      "values": [
+        "SUCCESS"
+      ]
+    },
+    {
+      "tag": "status",
+      "values": [
+        "200"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 4.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 60.950921792
+    },
+    {
+      "statistic": "MAX",
+      "value": 20.549641125
+    }
+  ],
+  "name": "http.server.requests"
+}
+
+/actuator/metrics/spring.ai.chat.client
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "framework"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "chat_client"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "spring.ai.chat.client.stream",
+      "values": [
+        "false"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "spring_ai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 8.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 80.254759331
+    },
+    {
+      "statistic": "MAX",
+      "value": 20.545745458
+    }
+  ],
+  "name": "spring.ai.chat.client"
+}
+
+/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:chat
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "nvidia/nemotron-3.5-super-vl:free"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 8.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 54.877843623
+    },
+    {
+      "statistic": "MAX",
+      "value": 15.484465375
+    }
+  ],
+  "name": "gen_ai.client.operation"
+}
+
+/actuator/metrics/gen_ai.client.operation?tag=gen_ai.operation.name:embedding
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.response.model",
+      "values": [
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "gen_ai.request.model",
+      "values": [
+        "intfloat/multilingual-e5-large"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "openai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 4.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 5.479190291
+    },
+    {
+      "statistic": "MAX",
+      "value": 3.057805458
+    }
+  ],
+  "name": "gen_ai.client.operation"
+}
+
+/actuator/metrics/db.vector.client.operation?tag=db.operation.name:query
+{
+  "availableTags": [
+    {
+      "tag": "db.system",
+      "values": [
+        "pg_vector"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "vector_store"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 4.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 5.534178042
+    },
+    {
+      "statistic": "MAX",
+      "value": 3.07089025
+    }
+  ],
+  "name": "db.vector.client.operation"
+}
+
+/actuator/metrics/spring.ai.advisor?tag=spring.ai.advisor.name:RetrievalAugmentationAdvisor
+{
+  "availableTags": [
+    {
+      "tag": "gen_ai.operation.name",
+      "values": [
+        "framework"
+      ]
+    },
+    {
+      "tag": "spring.ai.kind",
+      "values": [
+        "advisor"
+      ]
+    },
+    {
+      "tag": "error",
+      "values": [
+        "none"
+      ]
+    },
+    {
+      "tag": "gen_ai.system",
+      "values": [
+        "spring_ai"
+      ]
+    }
+  ],
+  "baseUnit": "seconds",
+  "measurements": [
+    {
+      "statistic": "COUNT",
+      "value": 4.0
+    },
+    {
+      "statistic": "TOTAL_TIME",
+      "value": 60.652578374
+    },
+    {
+      "statistic": "MAX",
+      "value": 20.500449666
+    }
+  ],
+  "name": "spring.ai.advisor"
+}
+

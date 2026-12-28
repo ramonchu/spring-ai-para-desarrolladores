@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:06:05 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio-temperatura.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: temperature 0.7
+HTTP: 200, en 7,9 s
+
+{
+  "id": "gen-1798103157-HhgXJEtorHuZ6LHRocOV",
+  "object": "chat.completion",
+  "created": 1798103157,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Lo siento, no dispongo de la información de precios del teclado mecánico en este momento.",
+        "refusal": null,
+        "reasoning": "The user is asking for the price of a mechanical keyboard. I need to respond in one sentence, in Spanish (since the user asked in Spanish), and always give the price in euros as per the system instruction.\n\nHowever, I don't have access to a specific catalog, inventory, or real-time pricing data. I am an AI assistant, not actually connected to a store catalog system despite the system prompt saying \"Atiendes la tienda catalogo\" (You attend the catalog store). I don't know which mechanical keyboard they're referring to, nor do I have prices.\n\nI should be honest that I don't have that information, but I need to do it in one sentence, in Spanish, and if I mention a price, it must be in euros. Since I don't know the price, I can't invent one. I should say I don't have the price information available.\n\nPossible response: \"Lo siento, no dispongo de la información de precios del teclado mecánico en este momento.\" (I'm sorry, I don't have the pricing information for the mechanical keyboard at this moment.)\n\nThis is one sentence, in Spanish, and doesn't invent a price in euros (which would be hallucination). The instruction \"Da siempre el precio en euros\" applies when I give a price; if I can't give one, I shouldn't make one up.\n\nLet me check if there's any implicit context I'm missing. The user says \"el teclado mecánico\" (the mechanical keyboard) as if there's a specific one, but no product details were provided. I cannot know the price.\n\nFinal answer: One sentence in Spanish, stating I don't have the price.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "The user is asking for the price of a mechanical keyboard. I need to respond in one sentence, in Spanish (since the user asked in Spanish), and always give the price in euros as per the system instruction.\n\nHowever, I don't have access to a specific catalog, inventory, or real-time pricing data. I am an AI assistant, not actually connected to a store catalog system despite the system prompt saying \"Atiendes la tienda catalogo\" (You attend the catalog store). I don't know which mechanical keyboard they're referring to, nor do I have prices.\n\nI should be honest that I don't have that information, but I need to do it in one sentence, in Spanish, and if I mention a price, it must be in euros. Since I don't know the price, I can't invent one. I should say I don't have the price information available.\n\nPossible response: \"Lo siento, no dispongo de la información de precios del teclado mecánico en este momento.\" (I'm sorry, I don't have the pricing information for the mechanical keyboard at this moment.)\n\nThis is one sentence, in Spanish, and doesn't invent a price in euros (which would be hallucination). The instruction \"Da siempre el precio en euros\" applies when I give a price; if I can't give one, I shouldn't make one up.\n\nLet me check if there's any implicit context I'm missing. The user says \"el teclado mecánico\" (the mechanical keyboard) as if there's a specific one, but no product details were provided. I cannot know the price.\n\nFinal answer: One sentence in Spanish, stating I don't have the price.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 365,
+    "total_tokens": 414,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 343,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

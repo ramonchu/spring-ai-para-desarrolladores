@@ -1,0 +1,14 @@
+Fecha: 2026-12-27 04:58:11 +0100
+Orden: jq '{etiqueta, modeloPedido, modeloServido, identificadorFechado, motivoParada, tokensEntrada, tokensSalida, respuesta}' <la salida por-partes más reciente de salidas/>
+Código de salida: 0
+
+{
+  "etiqueta": "por-partes",
+  "modeloPedido": "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido": "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado": "nvidia/nemotron-3.5-super-vl-20261015",
+  "motivoParada": "STOP",
+  "tokensEntrada": 923,
+  "tokensSalida": 699,
+  "respuesta": "No, el teclado KM-87 no funciona por Bluetooth. Su conexión es solo por cable y no tiene Bluetooth ni receptor inalámbrico.\n\nCitas:\nFuente: manuales/1-teclado.md\nSección: Especificaciones"
+}

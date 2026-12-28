@@ -1,0 +1,20 @@
+Dos ejecuciones de la medida entera del 10 anteriores a la de salidas/,
+guardadas para que se vea cuánto cambian las columnas que llaman al
+modelo de chat. Las dos, con una versión del código anterior a la
+publicada (después se acortaron las líneas del informe a 80 caracteres
+sin cambiar lo que mide): por eso la leyenda y las notas de 27-informe-
+medida.txt tienen otro formato que las de salidas/.
+
+1-guion/: los pasos 25 a 28 de la primera ejecución del guion
+  (2026-12-24, 19:55).
+2-revision/: los mismos pasos de la repetición entera de los guiones del
+  6 al 10 (2026-12-24, 20:39, PUERTO=8090), copiados tal cual.
+
+Primer puesto, de 30 (vectores, texto, híbrida, reescritura, expansión,
+tokens):
+  1-guion:         26, 24, 26, 30, 27, 28
+  2-revision:      26, 24, 26, 28, 26, 28
+Las columnas sin modelo de chat dan lo mismo; la reescritura cambia en
+la 18 y la 19, y la expansión en la 23.
+
+Ninguno de los ficheros lleva la clave (comprobado con grep -F).

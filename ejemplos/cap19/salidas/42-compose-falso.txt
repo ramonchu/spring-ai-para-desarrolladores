@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 05:22:13 +0100
+Orden: cat compose-proveedor-falso.yaml; export CLAVE_DEL_PROVEEDOR_FALSO=clave-del-proveedor-falso
+Código de salida: 0
+
+# catalogo contra el proveedor falso del capítulo 5, que corre en tu
+# máquina (java ProveedorFalso.java <puerto> 429), con su clave (la
+# variable CLAVE_DEL_PROVEEDOR_FALSO) y sin la ingesta al arrancar, que
+# también llamaría al proveedor.
+services:
+  catalogo:
+    environment:
+      PROVEEDOR_URL: http://host.docker.internal:${PUERTO_FALSO}/v1
+      ASISTENTE_INGESTA_AL_ARRANCAR: "false"
+
+secrets:
+  OPENROUTER_API_KEY:
+    environment: CLAVE_DEL_PROVEEDOR_FALSO

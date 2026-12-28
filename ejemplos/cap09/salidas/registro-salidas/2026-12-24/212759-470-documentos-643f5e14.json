@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T21:27:59.470+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:643f5e14591beb7a240fdb06f3abaa3e12d1cd6d9136c16c978f33b842cd4d05",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Context information is below.\n\n---------------------\n# Teclado mecánico KM-87\n\n## Problemas frecuentes\n\nSi una tecla escribe dos veces la misma letra, sopla con aire a presión\nbajo la tecla o retírala con el extractor que viene en la caja y límpiala.\nSi sigue repitiendo, el interruptor se puede cambiar sin soldar.\n\nSi ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la\nretroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc\ndurante cinco segundos para volver a la configuración de fábrica.\n---------------------\n\nGiven the context information and no prior knowledge, answer the query.\n\nFollow these rules:\n\n1. If the answer is not in the context, just say that you don't know.\n2. Avoid statements like \"Based on the context...\" or \"The provided information...\".\n\nQuery: ¿Cómo vuelvo a la configuración de fábrica?\n\nAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Mantén pulsadas las teclas Fn y Esc durante cinco segundos.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 252,
+  "tokensSalida" : 143,
+  "error" : null
+}

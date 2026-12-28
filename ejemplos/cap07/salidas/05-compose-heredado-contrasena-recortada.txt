@@ -1,0 +1,26 @@
+Recorte de 04-compose-heredado-contrasena.txt: el registro de Spring Boot sin la
+fecha, el proceso ni el hilo de cada línea, sin el dibujo de arranque,
+sin las líneas de Maven (salvo BUILD FAILURE), sin las de la pila de
+llamadas que empiezan por «at » y sin los pasos de la construcción de
+la imagen (las líneas que empiezan por #), cortadas a 240 caracteres.
+
+INFO c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 70258 (…/catalogo/target/classes started by … in …/catalogo)
+INFO c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+INFO .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/catalogo/compose.yaml
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Recreate 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Recreated 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Recreate 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Recreated 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Starting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Started 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Waiting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Healthy 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Starting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Started 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Waiting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Waiting 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Healthy 
+INFO o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Healthy 
+ERROR o.s.boot.SpringApplication               : Application run failed
+java.lang.IllegalStateException: No host port mapping found for container port 5432
+[ERROR] BUILD FAILURE

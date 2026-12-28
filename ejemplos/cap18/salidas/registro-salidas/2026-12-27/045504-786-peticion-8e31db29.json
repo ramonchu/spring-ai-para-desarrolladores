@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-27T04:55:04.786+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:8e31db2982aa525e8e3b1230c32ca71ffa607ffb8997848a79aa452f0ecf5338",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Qué productos cuestan más de 100 euros?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a listarProductos: {}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de listarProductos: [{\"id\":1,\"nombre\":\"Teclado mecánico\",\"precio\":89.9},{\"id\":2,\"nombre\":\"Monitor 27 pulgadas\",\"precio\":249.0},{\"id\":3,\"nombre\":\"Ratón inalámbrico\",\"precio\":39.5},{\"id\":4,\"nombre\":\"Auriculares con micrófono\",\"precio\":59.0},{\"id\":5,\"nombre\":\"Cable HDMI\",\"precio\":14.9}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Solo hay un producto que cuesta más de 100 euros:\n\n- **Monitor 27 pulgadas** – 249,00 €",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1271,
+  "tokensSalida" : 159,
+  "error" : null
+}

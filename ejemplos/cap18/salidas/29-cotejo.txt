@@ -1,0 +1,9 @@
+Fecha: 2026-12-27 04:55:21 +0100
+Orden: de la familia herramientas: gen_ai.client.token.usage de chat, las cuentas de CuentaAdvisor en cada respuesta, los tokens de los ficheros de salidas/ del paso y el usage de cada respuesta en registro.jsonl (medir.py cotejo)
+Código de salida: 0
+
+fuente                                          llamadas  entrada   salida
+gen_ai.client.token.usage (chat)                       -    25881     3362
+CuentaAdvisor, sumada                                 30    25881     3362
+RegistroSalidasAdvisor, ficheros del paso             30    25881     3362
+registro.py, usage de cada respuesta 200              30    25881     3362

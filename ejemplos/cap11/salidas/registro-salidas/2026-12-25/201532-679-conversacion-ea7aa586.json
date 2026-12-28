@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-25T20:15:32.679+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:ea7aa58670590ddd124d86c535c55afa20714741ed76edc237e22cae3338104a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto dura la pila del ratón?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Depende del modelo del ratón. ¿Podrías decirme cuál es para darte la duración exacta?"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cómo sé que se está acabando?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Por lo general, notarás:\n\n* Luz LED parpadeante o cambio de color.\n* Retraso en el movimiento del cursor.\n* Desconexiones frecuentes.\n* Notificación en la computadora (si tiene software).",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 106,
+  "tokensSalida" : 303,
+  "error" : null
+}

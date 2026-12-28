@@ -1,0 +1,28 @@
+Fecha: 2026-12-27 04:36:08 +0100
+Orden: diff <(grep '^ficha' informes/linea-base.txt) <(grep '^ficha' informes/sin-garantia.txt)
+Código de salida: 1
+
+1,2c1,2
+< ficha-01 01-webcam.txt    acierto  acierto  acierto  acierto  acierto
+< ficha-02 02-hub.txt       acierto  acierto  acierto  acierto  acierto
+---
+> ficha-01 01-webcam.txt    acierto  acierto  acierto  acierto  fallo
+> ficha-02 02-hub.txt       acierto  acierto  acierto  acierto  fallo
+6c6
+< ficha-06 06-monitor.txt   acierto  acierto  acierto  acierto  acierto
+---
+> ficha-06 06-monitor.txt   acierto  acierto  acierto  acierto  fallo
+9c9
+< ficha-09 09-microfono.txt acierto  acierto  acierto  nulo     acierto
+---
+> ficha-09 09-microfono.txt acierto  acierto  acierto  nulo     fallo
+11,12c11,12
+< fichas: con ficha 9 de 10; enteras 9 de 10
+< fichas: acertados 40 de 40; fallados 0 de 40
+---
+> fichas: con ficha 9 de 10; enteras 5 de 10
+> fichas: acertados 36 de 40; fallados 4 de 40
+18c18
+< fichas: garantiaMeses acertado en 7
+---
+> fichas: garantiaMeses acertado en 3

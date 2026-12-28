@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:31:17.336+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:968772e7bd6b74dd7d50e0c2347434f53d9fab860c716f2df2433973a82f6a5e",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Cuántos días tengo para devolver un producto?\n\n\tResponse:\n\tPuedes devolver cualquier producto en los 30 días naturales siguientes a la entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del albarán de entrega.\n\n\tContext:\n\t# Devoluciones\n\n\t## Plazo para devolver\n\n\tPuedes devolver cualquier producto en los 30 días naturales siguientes a\n\tla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\n\talbarán de entrega.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\t# Devoluciones\n\n\t## Cómo devolver\n\n\tPide la devolución en devoluciones@tienda.example con el número de pedido\n\ty los productos que devuelves. Te mandamos una etiqueta de envío para\n\tpegarla en la caja y la dirección del punto de recogida más cercano.\n\n\tSi devuelves por un fallo o porque te enviamos otro producto, la\n\tdevolución es gratis. Si devuelves porque has cambiado de opinión, se\n\tdescuentan 4,90 € del reembolso por el envío de vuelta.\n\t# Garantía\n\n\t## Cuánto dura\n\n\tTodos los productos tienen tres años de garantía desde el día de la\n\tentrega, también los que se compran rebajados. La fecha que cuenta es la\n\tdel albarán de entrega, no la del pedido.\n\n\tUn producto reparado o cambiado dentro de la garantía no empieza una\n\tgarantía nueva: sigue con la del producto original, y si a esta le quedan\n\tmenos de seis meses, se amplía hasta completar seis meses desde la\n\treparación.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 623,
+  "tokensSalida" : 55,
+  "error" : null
+}

@@ -1,0 +1,30 @@
+Fecha: 2026-12-24 10:41:23 +0100
+Orden: unzip -p ~/.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-openai/2.1.1/spring-ai-autoconfigure-model-openai-2.1.1.jar META-INF/spring-configuration-metadata.json | jq '.properties[] | select(.name | test("^spring\\.ai\\.openai\\.(base-url|api-key|chat\\.model|chat\\.options\\.model)$"))'
+Código de salida: 0
+
+{
+  "name": "spring.ai.openai.api-key",
+  "type": "java.lang.String",
+  "description": "The API key to connect to OpenAI.",
+  "sourceType": "org.springframework.ai.model.openai.autoconfigure.OpenAiCommonProperties"
+}
+{
+  "name": "spring.ai.openai.base-url",
+  "type": "java.lang.String",
+  "description": "The deployment URL to connect to OpenAI.",
+  "sourceType": "org.springframework.ai.model.openai.autoconfigure.OpenAiCommonProperties"
+}
+{
+  "name": "spring.ai.openai.chat.model",
+  "type": "java.lang.String",
+  "sourceType": "org.springframework.ai.model.openai.autoconfigure.OpenAiChatProperties"
+}
+{
+  "name": "spring.ai.openai.chat.options.model",
+  "type": "java.lang.String",
+  "sourceType": "org.springframework.ai.model.openai.autoconfigure.OpenAiChatProperties$Options",
+  "deprecated": true,
+  "deprecation": {
+    "replacement": "spring.ai.openai.chat.model"
+  }
+}

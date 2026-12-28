@@ -1,0 +1,6 @@
+Fecha: 2026-12-25 20:16:39 +0100
+Del registro de la aplicación arrancada en 35-servidor-caducidad.txt, las líneas
+de ConversacionesCaducadas (grep ConversacionesCaducadas), sin la fecha, el
+proceso ni el hilo.
+
+INFO c.e.c.asistente.ConversacionesCaducadas  : Conversaciones caducadas borradas: 1

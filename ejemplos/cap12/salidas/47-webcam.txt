@@ -1,0 +1,22 @@
+Fecha: 2026-12-25 21:02:41 +0100
+Orden: { echo 'Da de alta la webcam de este correo:'; echo; cat ../../documentos/correos/01-webcam.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18410/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 6,2 s
+Peticiones que vio registro.py: 2; al modelo de chat (POST /chat/completions), una por vuelta: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 5,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 463 caracteres: «Da de alta la webcam de este correo:»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 864 de entrada, 238 de salida (190 de razonamiento); coste: 0
+  Contenido de la respuesta: Lo siento, pero no puedo dar de alta productos en el catálogo. Solo puedo consultar los artículos ya registrados. Si quieres, dime el nombre o el precio máximo y te ayudo a buscar la webcam.
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+{
+  "texto": "Lo siento, pero no puedo dar de alta productos en el catálogo. Solo puedo consultar los artículos ya registrados. Si quieres, dime el nombre o el precio máximo y te ayudo a buscar la webcam.",
+  "llamadas": []
+}

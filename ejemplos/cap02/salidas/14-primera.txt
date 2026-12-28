@@ -1,0 +1,11 @@
+Fecha: 2026-12-24 10:41:41 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Qué es un teclado mecánico? Responde en una frase.'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18748/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 6,7 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 6,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: messages, model
+  finish_reason: stop; tokens: 31 de entrada, 298 de salida (245 de razonamiento); coste: 0
+
+Un teclado mecánico es un teclado que utiliza interruptores mecánicos individuales bajo cada tecla en lugar de una membrana de goma, lo que ofrece mayor durabilidad, precisión y una retroalimentación táctil o sonora distintiva.

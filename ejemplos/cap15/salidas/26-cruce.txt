@@ -1,0 +1,13 @@
+Fecha: 2026-12-26 10:53:52 +0100
+Orden: curl -s localhost:8091/preguntas -H 'Content-Type: text/plain' -d '¿Qué productos cuestan menos de 50 euros?' | jq
+asistente-mcp: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18196/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); CATALOGO_URL=http://localhost:8090
+catalogo: arrancado en el puerto 8090
+Respuesta de asistente-mcp: HTTP 500, en 0,0 s
+Peticiones que vio registro.py: 0; al modelo de chat (POST /chat/completions), una por vuelta: 0
+
+{
+  "timestamp": "2026-12-26T09:53:52.698Z",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/preguntas"
+}

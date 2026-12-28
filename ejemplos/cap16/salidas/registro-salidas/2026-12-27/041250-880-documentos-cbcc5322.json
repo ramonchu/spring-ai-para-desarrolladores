@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:12:50.880+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:cbcc532281982cd96291393b3fa1ac32bdcb3cad24a52a1f94a78be7d19f0a2c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/devoluciones.md\nSección: Estado del producto\n\n# Devoluciones\n\n## Estado del producto\n\nEl producto tiene que volver completo, con sus accesorios, sus manuales y\nsu caja original, y sin señales de uso más allá de haberlo probado. Un\nteclado con las teclas cambiadas o un monitor con el pie montado de otra\nforma se aceptan si se devuelven como venían.\n\nLos auriculares solo se aceptan si el precinto de higiene de las\nalmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\nFuente: manuales/1-teclado.md\nSección: Problemas frecuentes\n\n# Teclado mecánico KM-87\n\n## Problemas frecuentes\n\nSi una tecla escribe dos veces la misma letra, sopla con aire a presión\nbajo la tecla o retírala con el extractor que viene en la caja y límpiala.\nSi sigue repitiendo, el interruptor se puede cambiar sin soldar.\n\nSi ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la\nretroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc\ndurante cinco segundos para volver a la configuración de fábrica.\n\nFuente: manuales/1-teclado.md\nSección: Instalación\n\n# Teclado mecánico KM-87\n\n## Instalación\n\nEl teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros que\nviene en la caja. No necesita controladores: Windows, macOS y Linux lo\nreconocen como un teclado estándar en cuanto se enchufa.\n\nAntes de escribir, comprueba la distribución en el sistema operativo. El\nKM-87 lleva la distribución española ISO, con la tecla Ñ y la tecla Intro\nen forma de L invertida. Si al pulsar la Ñ aparece otro carácter, el\nsistema tiene configurada otra distribución.\n\nFuente: manuales/3-raton.md\nSección: Problemas frecuentes\n\n# Ratón inalámbrico\n\n## Problemas frecuentes\n\nSi el puntero va a saltos, limpia el sensor de la parte de abajo y no\nuses el ratón sobre cristal o superficies brillantes. Si el receptor está\ndetrás de la torre del ordenador, acércalo con un alargador USB.\n\nSi el ratón no responde al volver de una pausa, muévelo o pulsa un botón:\nse duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin\nresponder, cambia la pila y vuelve a enchufar el receptor.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Cómo vuelvo el teclado a la configuración de fábrica?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/1-teclado.md\",\n      \"seccion\": \"Problemas frecuentes\"\n    }\n  ],\n  \"texto\": \"Si la retroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc durante cinco segundos para volver a la configuración de fábrica.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1021,
+  "tokensSalida" : 511,
+  "error" : null
+}

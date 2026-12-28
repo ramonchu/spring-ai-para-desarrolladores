@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-27T04:32:59.224+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:03d4ac165755fa45751d523064114abe95efd83269851af252dddbaacc3ce824",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Dime el nombre del producto 5."
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a consultarProducto: {\"id\":5}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de consultarProducto: {\"id\":5,\"nombre\":\"Cable HDMI\",\"precio\":14.9}"
+  } ],
+  "formato" : null,
+  "respuesta" : "El producto 5 se llama **Cable HDMI**.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1117,
+  "tokensSalida" : 35,
+  "error" : null
+}

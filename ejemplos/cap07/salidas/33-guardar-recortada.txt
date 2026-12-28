@@ -1,0 +1,10 @@
+Recorte de 32-guardar.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Guardados 5 Document en el almacén vectorial:
+  b3532549-03ff-4ad5-bf18-a49bf5f622fd  producto_id 1  Teclado mecánico
+  055d6bb9-f9e3-4306-803c-422d2828af9c  producto_id 2  Monitor 27 pulgadas
+  39257ca7-de7e-4b99-91f1-c7df248dd1c8  producto_id 3  Ratón inalámbrico
+  ebde07c2-867a-4f3a-95ef-bf5ba43ddab9  producto_id 4  Auriculares con micrófono
+  0f6ba935-444b-4b07-88d0-328548ad2590  producto_id 5  Cable HDMI

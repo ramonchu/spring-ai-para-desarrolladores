@@ -1,0 +1,19 @@
+Fecha: 2026-12-24 11:01:55 +0100
+Orden: curl -s localhost:8081/asistente/productos/1/descripcion
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18285/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); prompts/describir-producto.st con las llaves escapadas (pasos/describir-producto-escapadas.st)
+Respuesta de catalogo: HTTP 200, en 9,2 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: messages, model
+  Opciones del cuerpo: ninguna
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Atiendes dudas sobre los productos de catalogo, una tienda de
+      periféricos. Respondes en español y en pocas frases.
+    user: Escribe una descripción de dos frases para la página de este
+      producto en la tienda:
+      {"nombre": "Teclado mecánico", "precio": "89,90 €"}
+      Di el precio tal cual y no añadas datos que no estén aquí.
+  finish_reason: stop; tokens: 103 de entrada, 565 de salida (538 de razonamiento); coste: 0
+
+Teclado mecánico por 89,90 €. Disponible en nuestra tienda de periféricos.

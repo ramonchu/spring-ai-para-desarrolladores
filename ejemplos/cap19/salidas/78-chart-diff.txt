@@ -1,0 +1,23 @@
+Fecha: 2026-12-27 05:25:18 +0100
+Orden: diff -r <chart de ejemplos/partida-docker-kubernetes/catalogo> chart
+Código de salida: 1
+
+diff -r <HEAD>:ejemplos/partida-docker-kubernetes/catalogo/chart/templates/deployment.yaml chart/templates/deployment.yaml
+49a50,52
+>             {{- with .Values.env }}
+>             {{- toYaml . | nindent 12 }}
+>             {{- end }}
+92a96,99
+>               {{- range .Values.secretKeys }}
+>               - key: {{ . }}
+>                 path: {{ . }}
+>               {{- end }}
+Only in chart: values-kind.yaml
+diff -r <HEAD>:ejemplos/partida-docker-kubernetes/catalogo/chart/values.yaml chart/values.yaml
+12a13,18
+> # Más claves del Secret, cada una en un fichero con su nombre en
+> # /run/secrets/catalogo/.
+> secretKeys: []
+> 
+> # Variables de entorno de más para el contenedor de catalogo.
+> env: []

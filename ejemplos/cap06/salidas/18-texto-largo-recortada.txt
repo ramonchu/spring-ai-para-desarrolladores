@@ -1,0 +1,10 @@
+Recorte de 17-texto-largo.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+garantia.md
+  2127 caracteres, 501 tokens
+garantia.md + devoluciones.md
+  3682 caracteres, 512 tokens; distancia al anterior 0,0014
+garantia.md + devoluciones.md + envios.md
+  5254 caracteres, 512 tokens; distancia al anterior 0,0000

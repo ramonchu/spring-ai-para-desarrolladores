@@ -1,0 +1,77 @@
+name: catalogo
+
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    environment:
+      POSTGRES_USER: catalogo
+      POSTGRES_PASSWORD_FILE: /run/secrets/spring.datasource.password
+    secrets:
+      # Del entorno de Compose, no de un fichero: así valen uid y mode.
+      - source: bd
+        target: spring.datasource.password
+        uid: "999"
+        mode: 0400
+    volumes:
+      - datos:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "catalogo"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks: [bd]
+
+  catalogo:
+    build:
+      context: .
+      additional_contexts:
+        documentos: ../../documentos
+    image: catalogo:0.5
+    ports:
+      - "127.0.0.1:${PUERTO:-8080}:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: despliegue
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/catalogo
+      SPRING_DATASOURCE_USERNAME: catalogo
+      PROVEEDOR_URL: ${PROVEEDOR_URL:-https://openrouter.ai/api/v1}
+      MODELO_CHAT: ${MODELO_CHAT:-nvidia/nemotron-3.5-super-vl:free}
+      MODELO_EMBEDDINGS: ${MODELO_EMBEDDINGS:-intfloat/multilingual-e5-large}
+    secrets:
+      # Solo para el usuario 1001 de la imagen, y solo de lectura.
+      - source: OPENROUTER_API_KEY
+        uid: "1001"
+        mode: 0400
+      - source: bd
+        target: spring.datasource.password
+        uid: "1001"
+        mode: 0400
+    volumes:
+      - salidas:/app/salidas
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      # La imagen no trae curl: la petición, con el /dev/tcp de bash.
+      test: ["CMD", "bash", "-c",
+        "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /actuator/health HTTP/1.0\\r\\n\\r\\n' >&3 && head -1 <&3 | grep -q ' 200 '"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+      start_period: 120s
+    networks: [frontal, bd]
+
+secrets:
+  # Los dos salen de variables de tu terminal, no de ficheros en disco.
+  OPENROUTER_API_KEY:
+    environment: OPENROUTER_API_KEY
+  bd:
+    environment: DB_PASSWORD
+
+networks:
+  frontal:
+  bd:
+    internal: true
+
+volumes:
+  datos:
+  salidas:

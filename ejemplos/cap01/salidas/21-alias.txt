@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:07:03 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/alias.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: ~recursive/flint-latest:free
+Identificador fechado: ~recursive/flint-latest
+Parámetros: ninguno (los del modelo)
+HTTP: 200, en 33,3 s
+
+{
+  "id": "gen-1798103190-hWNUsxUcUQODQB0tQVPX",
+  "object": "chat.completion",
+  "created": 1798103190,
+  "model": "recursive/flint-v1.1:free",
+  "provider": "Recursive",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Un teclado mecánico es un teclado que registra cada pulsación mediante un interruptor físico y un mecanismo de retroceso (como un muelle), a diferencia de un teclado de membrana.",
+        "refusal": null,
+        "reasoning": "1.  El usuario pregunta: \"¿Qué es un teclado mecánico?\" y pide que la respuesta sea en una frase.\n2.  Definición: Un teclado mecánico es un teclado que utiliza interruptores y mecanismos físicos (como muelles o palancas) para registrar cada pulsación, en contraste con un teclado de membrana donde los conjuntos de membrana se presionan.\n3.  Requisito: una sola frase.\n4.  Redacción: \"Un teclado mecánico es un teclado que registra cada tecla mediante un interruptor físico individual y un mecanismo de retroceso (como un resorte), en lugar de una membrana flexible.\" (Contar palabras: 1. Un, 2. teclado, 3. mecánico, 4. es, 5. un, 6. teclado, 7. que, 8. registra, 9. cada, 10. tecla, 11. mediante, 12. un, 13. interruptor, 14. físico, 15. individual, 16. y, 17. un, 18. mecanismo, 19. de, 20. retroceso, 21. (como, 22. un, 23. resorte), 24. en, 25. lugar, 26. de, 27. una, 28. membrana, 29. flexible. -> Demasiadas? Es aceptable. Simplificar un poco.\n   Otra opción: \"Un teclado mecánico es un dispositivo de entrada que usa interruptores físicos individuales y muelles o palancas para activar cada tecla, a diferencia de los teclados de membrana.\" (Eso es una frase, un poco larga pero válida).\n   Mejor: \"Un teclado mecánico es un teclado que registra cada pulsación mediante un interruptor físico y un mecanismo de retroceso (como un muelle), en lugar de una membrana.\" (Eso es una frase).\n   Vamos a por una frase concisa: \"Un teclado mecánico es un teclado que utiliza interruptores físicos y muelles para registrar cada pulsación.\" (Muy corta, pero correcta). Sin embargo, la pregunta pide \"qué es\", así que una definición clara.\n   La respuesta estándar: \"Un teclado mecánico es un teclado que funciona mediante un mecanismo de interruptor (interruptores y muelles) en lugar de una membrana de teclas.\"\n   Voy a escribir: \"Un teclado mecánico es un teclado que registra cada tecla mediante un interruptor físico y un mecanismo de retroceso, a diferencia de un teclado de membrana.\" (Eso es una frase).",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "1.  El usuario pregunta: \"¿Qué es un teclado mecánico?\" y pide que la respuesta sea en una frase.\n2.  Definición: Un teclado mecánico es un teclado que utiliza interruptores y mecanismos físicos (como muelles o palancas) para registrar cada pulsación, en contraste con un teclado de membrana donde los conjuntos de membrana se presionan.\n3.  Requisito: una sola frase.\n4.  Redacción: \"Un teclado mecánico es un teclado que registra cada tecla mediante un interruptor físico individual y un mecanismo de retroceso (como un resorte), en lugar de una membrana flexible.\" (Contar palabras: 1. Un, 2. teclado, 3. mecánico, 4. es, 5. un, 6. teclado, 7. que, 8. registra, 9. cada, 10. tecla, 11. mediante, 12. un, 13. interruptor, 14. físico, 15. individual, 16. y, 17. un, 18. mecanismo, 19. de, 20. retroceso, 21. (como, 22. un, 23. resorte), 24. en, 25. lugar, 26. de, 27. una, 28. membrana, 29. flexible. -> Demasiadas? Es aceptable. Simplificar un poco.\n   Otra opción: \"Un teclado mecánico es un dispositivo de entrada que usa interruptores físicos individuales y muelles o palancas para activar cada tecla, a diferencia de los teclados de membrana.\" (Eso es una frase, un poco larga pero válida).\n   Mejor: \"Un teclado mecánico es un teclado que registra cada pulsación mediante un interruptor físico y un mecanismo de retroceso (como un muelle), en lugar de una membrana.\" (Eso es una frase).\n   Vamos a por una frase concisa: \"Un teclado mecánico es un teclado que utiliza interruptores físicos y muelles para registrar cada pulsación.\" (Muy corta, pero correcta). Sin embargo, la pregunta pide \"qué es\", así que una definición clara.\n   La respuesta estándar: \"Un teclado mecánico es un teclado que funciona mediante un mecanismo de interruptor (interruptores y muelles) en lugar de una membrana de teclas.\"\n   Voy a escribir: \"Un teclado mecánico es un teclado que registra cada tecla mediante un interruptor físico y un mecanismo de retroceso, a diferencia de un teclado de membrana.\" (Eso es una frase).",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 15,
+    "completion_tokens": 629,
+    "total_tokens": 644,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 512,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

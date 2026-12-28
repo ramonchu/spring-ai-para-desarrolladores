@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:52:40 +0100
+Orden: diff <pom.xml del 14> pom.xml
+Código de salida: 1
+
+76a77,80
+> 		<dependency>
+> 			<groupId>org.springframework.ai</groupId>
+> 			<artifactId>spring-ai-starter-mcp-server-webmvc</artifactId>
+> 		</dependency>

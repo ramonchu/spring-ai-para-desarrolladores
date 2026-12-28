@@ -1,0 +1,68 @@
+Fecha: 2026-12-24 21:26:52 +0100
+Fichero: salidas/2026-12-24/212647-581-documentos-34dcb9d5.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/212647-581-documentos-34dcb9d5.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 570 de entrada, 284 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 2050 caracteres
+¿Cuál es el horario de atención al cliente?
+
+Context information is below, surrounded by ---------------------
+
+---------------------
+# Envíos
+
+## Plazos de entrega
+
+Los pedidos hechos antes de las 14:00 de un día laborable salen ese mismo
+día del almacén; los de después, al día laborable siguiente. En la
+península se entregan en 24 o 48 horas laborables desde la salida.
+
+A Baleares, el plazo es de tres a cinco días laborables. A Canarias,
+Ceuta y Melilla la tienda no envía por ahora, porque los trámites de
+aduana alargan la entrega más de lo que podemos garantizar.
+# Garantía
+
+## Garantía de los proveedores
+
+La tienda solo da de alta productos cuyo proveedor ofrece una garantía de
+al menos 24 meses. El tercer año de garantía lo cubre la tienda por su
+cuenta, sin repercutirlo en el precio.
+# Garantía
+
+## Qué cubre
+
+La garantía cubre cualquier fallo de fabricación o de funcionamiento que
+aparezca con un uso normal del producto: una tecla que deja de responder,
+un píxel muerto en el centro de la pantalla, un auricular que deja de
+sonar o un cable que pierde la señal sin haber sufrido daños.
+
+Durante la garantía, la tienda repara el producto o lo cambia por otro
+igual, sin coste para el cliente. Si ya no quedan unidades del mismo
+modelo, lo cambia por uno de características iguales o superiores o, si
+el cliente lo prefiere, le devuelve el dinero.
+# Alta de proveedores
+
+## Condiciones que pedimos
+
+La garantía mínima es de 24 meses, la misma que exige la política de
+garantía. El proveedor tiene que aceptar las devoluciones de producto
+defectuoso durante toda la garantía, con los portes a su cargo.
+
+Pagamos las facturas a 60 días desde la fecha de recepción de la
+mercancía, por transferencia. No trabajamos con pagos por adelantado
+salvo en el primer pedido de un proveedor nuevo, y nunca por encima de
+2.000 €.
+---------------------
+
+Given the context and provided history information and not prior knowledge,
+reply to the user comment. If the answer is not in the context, inform
+the user that you can't answer the question.
+
+--- formato, 0 caracteres
+
+--- respuesta
+No dispongo de información sobre el horario de atención al cliente en el contexto proporcionado.

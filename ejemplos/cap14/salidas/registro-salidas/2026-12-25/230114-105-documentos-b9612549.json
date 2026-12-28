@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T23:01:14.105+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:b96125499bd421cea89873d9a7ab2e4b56136d5cc82e1551a3da5023f3f342ec",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/garantia.md\nSección: Lo que no cubre\n\n# Garantía\n\n## Lo que no cubre\n\nLa garantía no cubre los golpes, las caídas, los líquidos derramados ni\nel desgaste normal de las piezas que se gastan con el uso, como las\nalmohadillas de los auriculares o la pila del ratón. Tampoco cubre un\nproducto abierto o reparado por alguien que no sea la tienda.\n\nUn cable doblado o pisado hasta romperse no es un fallo de fabricación,\naunque deje de funcionar dentro de los tres años.\n\nFuente: politicas/garantia.md\nSección: Qué cubre\n\n# Garantía\n\n## Qué cubre\n\nLa garantía cubre cualquier fallo de fabricación o de funcionamiento que\naparezca con un uso normal del producto: una tecla que deja de responder,\nun píxel muerto en el centro de la pantalla, un auricular que deja de\nsonar o un cable que pierde la señal sin haber sufrido daños.\n\nDurante la garantía, la tienda repara el producto o lo cambia por otro\nigual, sin coste para el cliente. Si ya no quedan unidades del mismo\nmodelo, lo cambia por uno de características iguales o superiores o, si\nel cliente lo prefiere, le devuelve el dinero.\n\nFuente: manuales/3-raton.md\nSección: Problemas frecuentes\n\n# Ratón inalámbrico\n\n## Problemas frecuentes\n\nSi el puntero va a saltos, limpia el sensor de la parte de abajo y no\nuses el ratón sobre cristal o superficies brillantes. Si el receptor está\ndetrás de la torre del ordenador, acércalo con un alargador USB.\n\nSi el ratón no responde al volver de una pausa, muévelo o pulsa un botón:\nse duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin\nresponder, cambia la pila y vuelve a enchufar el receptor.\n\nFuente: politicas/garantia.md\nSección: Cuánto dura\n\n# Garantía\n\n## Cuánto dura\n\nTodos los productos tienen tres años de garantía desde el día de la\nentrega, también los que se compran rebajados. La fecha que cuenta es la\ndel albarán de entrega, no la del pedido.\n\nUn producto reparado o cambiado dentro de la garantía no empieza una\ngarantía nueva: sigue con la del producto original, y si a esta le quedan\nmenos de seis meses, se amplía hasta completar seis meses desde la\nreparación.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: Además, una clienta reclama porque su ratón inalámbrico ha dejado de funcionar a los 14 meses de comprarlo: ¿lo cubre la garantía?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Cuánto dura\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Qué cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Lo que no cubre\"\n    }\n  ],\n  \"texto\": \"Sí, si es un fallo de fabricación o de funcionamiento con uso normal, porque la garantía dura tres años desde la entrega. No cubre daños por golpes, caídas, líquidos ni desgaste normal como la pila del ratón.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1028,
+  "tokensSalida" : 1081,
+  "error" : null
+}

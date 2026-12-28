@@ -1,0 +1,43 @@
+Fecha: 2026-12-27 05:22:12 +0100
+Orden: { echo 'Da de alta la webcam de este correo si no existe ya:'; echo; cat ../../documentos/correos/01-webcam.txt; } | curl -s localhost:18090/asistente/peticiones -H 'Content-Type: text/plain;charset=UTF-8' -H 'X-Usuario: lucia.ferrer' --data-binary @- | jq
+Respuesta de catalogo: HTTP 200, en 22,8 s (time_total de curl)
+Peticiones que vio registro.py: 2
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 16,7 s · enrutado · tokens: 521 de entrada, 1064 de salida (1034 de razonamiento)
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 5,9 s · «Da de alta la webcam de este correo si n…» · tokens: 566 de entrada, 473 de salida (432 de razonamiento)
+
+{
+  "partes": [
+    {
+      "categoria": "alta",
+      "texto": "Da de alta la webcam de este correo si no existe ya:",
+      "resultado": {
+        "camino": "alta_pendiente",
+        "ficha": {
+          "nombre": "Webcam Full HD 1080p",
+          "precio": 45.0,
+          "iva": "aparte",
+          "unidades": 60,
+          "garantiaMeses": 24
+        },
+        "alta": {
+          "id": "20fa0d02-5f5c-3dff-9a17-e29978abc2bb",
+          "nombre": "Webcam Full HD 1080p",
+          "precio": 45.0,
+          "iva": "aparte",
+          "unidades": 60,
+          "garantiaMeses": 24,
+          "solicitante": "lucia.ferrer",
+          "estado": "pendiente",
+          "productoId": null
+        },
+        "existente": null,
+        "motivo": "Falta que una persona la confirme"
+      }
+    }
+  ],
+  "coste": {
+    "llamadas": 2,
+    "tokensEntrada": 1087,
+    "tokensSalida": 1537
+  }
+}

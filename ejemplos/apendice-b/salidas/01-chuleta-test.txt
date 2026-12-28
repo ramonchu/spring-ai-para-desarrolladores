@@ -1,0 +1,44 @@
+Fecha: 2026-12-27 14:15:42 +0100
+Orden: ./mvnw -B test -Dtest=ChuletaTest (con Chuleta.java, ChuletaTest.java y Proveedor.java)
+
+… Producto 3 para lucia.ferrer
+CHULETA orden TextoDelJuez = HIGHEST
+CHULETA orden EnmascararDatosAdvisor = HIGHEST + 100
+CHULETA orden SessionTurnAdvisor = HIGHEST + 200
+CHULETA orden SessionMemoryAdvisor = HIGHEST + 1000
+CHULETA orden ToolCallingAdvisor = HIGHEST + 300
+CHULETA orden LlamadasAdvisor = HIGHEST + 400
+CHULETA orden SimpleLoggerAdvisor = 0
+CHULETA orden QuestionAnswerAdvisor = 0
+CHULETA orden RetrievalAugmentationAdvisor = 0
+CHULETA orden SafeGuardAdvisor = 1
+CHULETA orden StructuredOutputValidationAdvisor = LOWEST - 2000
+CHULETA orden RegistroSalidasAdvisor = LOWEST - 1000
+CHULETA orden CuentaAdvisor = LOWEST - 900
+CHULETA orden LimitePorMinuto = LOWEST - 800
+CHULETA dimensiones = 1024
+CHULETA cercanos = 1
+CHULETA similitud = 1.0
+CHULETA fragmentos = 1
+CHULETA enUnaLinea = QuestionAnswerAdvisor
+CHULETA respuesta = Respuesta[texto=Falso., citas=[]]
+CHULETA recuperados = 1
+CHULETA reescrita = Respuesta del proveedor falso.
+CHULETA llamadas con el validador = 3
+CHULETA texto = Respuesta del proveedor falso.
+CHULETA contenido = Respuesta del proveedor falso.
+CHULETA motivo = STOP
+CHULETA uso = 7/3
+CHULETA partes = Hola, |esto es falso.
+CHULETA resultado = Respuesta del proveedor falso.
+CHULETA esperan = []
+CHULETA limite = false
+CHULETA remotas = 0
+CHULETA ficha = Ficha[nombre=Ratón, precio=9.9]
+CHULETA conDatos = Ficha[nombre=Ratón, precio=9.9]
+CHULETA estricta = Ficha[nombre=Ratón, precio=9.9]
+CHULETA validada = Ficha[nombre=Ratón, precio=9.9]
+CHULETA errores = []
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.66 s -- in com.ejemplo.catalogo.asistente.ChuletaTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

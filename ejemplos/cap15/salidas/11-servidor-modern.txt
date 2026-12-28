@@ -1,0 +1,123 @@
+Fecha: 2026-12-26 10:53:33 +0100
+Orden: cd catalogo && ./mvnw spring-boot:run (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18196/api/v1 (registro.py), SERVER_PORT=8090; spring.ai.mcp.server.protocol=MODERN)
+Resultado: arrancó (Started CatalogoApplication); el registro, hasta ese momento
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25062 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 17 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap15/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-26T10:53:30.491+01:00  INFO 17815 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 17815 (…/cap15/catalogo/target/classes started by … in …/cap15/catalogo)
+2026-12-26T10:53:30.493+01:00  INFO 17815 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-26T10:53:30.526+01:00  INFO 17815 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/cap15/catalogo/compose-desarrollo.yaml
+2026-12-26T10:53:30.867+01:00  INFO 17815 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : There are already Docker Compose services running, skipping startup
+2026-12-26T10:53:31.517+01:00  INFO 17815 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-26T10:53:31.578+01:00  INFO 17815 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 1 JDBC repository interface.
+2026-12-26T10:53:32.002+01:00  INFO 17815 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+2026-12-26T10:53:32.009+01:00  INFO 17815 --- [catalogo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26T10:53:32.009+01:00  INFO 17815 --- [catalogo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-26T10:53:32.031+01:00  INFO 17815 --- [catalogo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 941 ms
+2026-12-26T10:53:32.242+01:00  INFO 17815 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:33965/catalogo?ApplicationName=catalogo (PostgreSQL 18.7)
+2026-12-26T10:53:32.295+01:00  INFO 17815 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.019s)
+2026-12-26T10:53:32.343+01:00  INFO 17815 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 8
+2026-12-26T10:53:32.345+01:00  INFO 17815 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-26T10:53:32.362+01:00  INFO 17815 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26T10:53:32.389+01:00  INFO 17815 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@c0004b7
+2026-12-26T10:53:32.389+01:00  INFO 17815 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26T10:53:32.740+01:00 DEBUG 17815 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-26T10:53:32.930+01:00  INFO 17815 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-26T10:53:32.931+01:00  INFO 17815 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-26T10:53:32.931+01:00  INFO 17815 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-26T10:53:32.947+01:00  INFO 17815 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-26T10:53:32.962+01:00  INFO 17815 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-26T10:53:32.994+01:00 DEBUG 17815 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "completa" : {
+      "type" : "boolean"
+    },
+    "fallos" : {
+      "type" : "array",
+      "items" : {
+        "type" : "string"
+      }
+    }
+  },
+  "required" : [ "completa", "fallos" ],
+  "additionalProperties" : false
+}
+2026-12-26T10:53:33.279+01:00  INFO 17815 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern tools: 4
+2026-12-26T10:53:33.294+01:00  WARN 17815 --- [catalogo] [           main] .a.m.a.p.r.SyncModernMcpResourceProvider : No resource methods found in the provided resource objects: [com.ejemplo.catalogo.asistente.ManualesCatalogo@50c822e]
+2026-12-26T10:53:33.308+01:00  INFO 17815 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern resources: 0, resource templates: 1
+2026-12-26T10:53:33.311+01:00  WARN 17815 --- [catalogo] [           main] .s.a.m.a.p.p.SyncModernMcpPromptProvider : No prompt methods found in the provided prompt objects: []
+2026-12-26T10:53:33.311+01:00  INFO 17815 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern prompts: 0
+2026-12-26T10:53:33.315+01:00  WARN 17815 --- [catalogo] [           main] i.m.modern.server.HmacRequestStateCodec  : HmacRequestStateCodec: no key configured, generated a random per-process key. State sealed by this instance cannot be opened by another instance; configure a shared key for multi-instance deployments.
+2026-12-26T10:53:33.460+01:00  INFO 17815 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-26T10:53:33.493+01:00  INFO 17815 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8090 (http) with context path '/'
+2026-12-26T10:53:33.500+01:00  INFO 17815 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 3.196 seconds (process running for 3.374)

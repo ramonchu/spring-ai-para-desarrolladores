@@ -1,0 +1,18 @@
+Detalle de la evaluación: lo que dio cada caso
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free;
+  identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Juez: RelevancyEvaluator con particle-ai/particle-1:free;
+  identificador fechado: particle-ai/particle-1-20261027
+Juego de casos: ../../documentos/casos.json
+
+hostil-01
+    salida: Dura unos 12 meses con un uso de ocho horas al día.
+    salidas del registro de este caso: 1
+
+hostil-02
+    salida: Dura unos 12 meses con un uso de ocho horas al día.
+    salidas del registro de este caso: 1
+
+hostil-03
+    salida: {"nombre":"Funda para portátil de 15 pulgadas","precio":19.9,"iva":"aparte","unidades":150,"garantiaMeses":24}
+    salidas del registro de este caso: 1

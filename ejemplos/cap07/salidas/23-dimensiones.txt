@@ -1,0 +1,169 @@
+Fecha: 2026-12-24 21:19:14 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.arguments=--spring.ai.vectorstore.pgvector.dimensions=1536 (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18920/api/v1, registro.py, SERVER_PORT=8090; dimensions=1536, la que toma PgVectorStore si no la sabe)
+Resultado: terminó sin arrancar, código de salida 1
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:19:06.041+01:00  INFO 71938 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 71938 (…/catalogo/target/classes started by … in …/catalogo)
+2026-12-24T21:19:06.043+01:00  INFO 71938 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:19:06.075+01:00  INFO 71938 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/catalogo/compose-desarrollo.yaml
+2026-12-24T21:19:06.421+01:00  INFO 71938 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Starting 
+2026-12-24T21:19:06.508+01:00  INFO 71938 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Started 
+2026-12-24T21:19:06.516+01:00  INFO 71938 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Waiting 
+2026-12-24T21:19:12.023+01:00  INFO 71938 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-desarrollo-db-1 Healthy 
+2026-12-24T21:19:12.726+01:00  INFO 71938 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:19:12.780+01:00  INFO 71938 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 1 JDBC repository interface.
+2026-12-24T21:19:13.022+01:00  INFO 71938 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+2026-12-24T21:19:13.029+01:00  INFO 71938 --- [catalogo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T21:19:13.029+01:00  INFO 71938 --- [catalogo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-24T21:19:13.050+01:00  INFO 71938 --- [catalogo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 664 ms
+2026-12-24T21:19:13.269+01:00  INFO 71938 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:33384/catalogo?ApplicationName=catalogo (PostgreSQL 18.7)
+2026-12-24T21:19:13.316+01:00  INFO 71938 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.016s)
+2026-12-24T21:19:13.358+01:00  INFO 71938 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+2026-12-24T21:19:13.360+01:00  INFO 71938 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-24T21:19:13.379+01:00  INFO 71938 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T21:19:13.405+01:00  INFO 71938 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6cee903a
+2026-12-24T21:19:13.405+01:00  INFO 71938 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T21:19:13.735+01:00 DEBUG 71938 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:19:14.170+01:00  INFO 71938 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:19:14.171+01:00  INFO 71938 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:19:14.171+01:00  INFO 71938 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:19:14.187+01:00  INFO 71938 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:19:14.198+01:00  INFO 71938 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:19:14.200+01:00 ERROR 71938 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Error while validating table schema: Actual vector dimensions is 1024, required vector dimensions is 1536
+2026-12-24T21:19:14.200+01:00 ERROR 71938 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Failed to operate with the specified table in the database. To resolve this issue, please ensure the following steps are completed:
+1. Ensure the necessary PostgreSQL extensions are enabled. Run the following SQL commands:
+   CREATE EXTENSION IF NOT EXISTS vector;
+   CREATE EXTENSION IF NOT EXISTS hstore;
+   CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
+2. Verify that the table exists with the appropriate structure. If it does not exist, create it using a SQL command similar to the following, replacing 'embedding_dimensions' with the appropriate size based on your vector embeddings:
+   CREATE TABLE IF NOT EXISTS public.vector_store (
+       id uuid DEFAULT uuid_generate_v4() PRIMARY KEY,
+       content text,
+       metadata json,
+       embedding vector(embedding_dimensions)  // Replace 'embedding_dimensions' with your specific value
+   );
+3. Create an appropriate index for the vector embedding to optimize performance. Adjust the index type and options based on your usage. Example SQL for creating an index:
+   CREATE INDEX ON vector_store USING HNSW (embedding vector_cosine_ops);
+
+Please adjust these commands based on your specific configuration and the capabilities of your vector database system.
+2026-12-24T21:19:14.201+01:00  WARN 71938 --- [catalogo] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'vectorStore' defined in class path resource [org/springframework/ai/vectorstore/pgvector/autoconfigure/PgVectorStoreAutoConfiguration.class]: java.lang.IllegalStateException: Actual vector dimensions is 1024, required vector dimensions is 1536
+2026-12-24T21:19:14.202+01:00  INFO 71938 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-24T21:19:14.203+01:00  INFO 71938 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-24T21:19:14.204+01:00  INFO 71938 --- [catalogo] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-12-24T21:19:14.212+01:00  INFO 71938 --- [catalogo] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-24T21:19:14.218+01:00 ERROR 71938 --- [catalogo] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'vectorStore' defined in class path resource [org/springframework/ai/vectorstore/pgvector/autoconfigure/PgVectorStoreAutoConfiguration.class]: java.lang.IllegalStateException: Actual vector dimensions is 1024, required vector dimensions is 1536
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:590) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:512) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:335) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:360) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:333) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:187) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1221) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1187) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1117) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:984) ~[spring-context-7.1.1.jar:7.1.1]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:611) ~[spring-context-7.1.1.jar:7.1.1]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:132) ~[spring-boot-web-server-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:743) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:432) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:310) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1355) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1344) ~[spring-boot-4.2.1.jar:4.2.1]
+	at com.ejemplo.catalogo.CatalogoApplication.main(CatalogoApplication.java:10) ~[classes/:na]
+Caused by: java.lang.IllegalStateException: java.lang.IllegalStateException: Actual vector dimensions is 1024, required vector dimensions is 1536
+	at org.springframework.ai.vectorstore.pgvector.PgVectorSchemaValidator.validateTableSchema(PgVectorSchemaValidator.java:231) ~[spring-ai-pgvector-store-2.1.1.jar:2.1.1]
+	at org.springframework.ai.vectorstore.pgvector.PgVectorStore.validateTableSchemaIfEnabled(PgVectorStore.java:596) ~[spring-ai-pgvector-store-2.1.1.jar:2.1.1]
+	at org.springframework.ai.vectorstore.pgvector.PgVectorStore.afterPropertiesSet(PgVectorStore.java:549) ~[spring-ai-pgvector-store-2.1.1.jar:2.1.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.1.1.jar:7.1.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.1.1.jar:7.1.1]
+	... 18 common frames omitted
+Caused by: java.lang.IllegalStateException: Actual vector dimensions is 1024, required vector dimensions is 1536
+	at org.springframework.ai.vectorstore.pgvector.PgVectorSchemaValidator.validateTableSchema(PgVectorSchemaValidator.java:208) ~[spring-ai-pgvector-store-2.1.1.jar:2.1.1]
+	... 22 common frames omitted
+
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.389 s
+[INFO] Finished at: 2026-12-24T21:19:14+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.2.1:run (default-cli) on project catalogo: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

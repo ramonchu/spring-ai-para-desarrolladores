@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:21:23 +0100
+Orden: docker image rm catalogo:clave; rm Dockerfile-clave
+Código de salida: 0
+
+Untagged: catalogo:clave
+Deleted: sha256:2245da4768c06ce34e1cc2e950b9eaef3d16e3015555490d921ee9165fd0cf15

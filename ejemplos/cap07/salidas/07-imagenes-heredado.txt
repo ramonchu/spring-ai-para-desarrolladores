@@ -1,0 +1,5 @@
+Fecha: 2026-12-24 21:18:11 +0100
+Orden: docker image inspect, de las dos imágenes que dejó el compose.yaml heredado
+
+postgres:18: la huella fijada (sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579)
+catalogo:0.2: sha256:5bb4630197bfb21a75e6e45bfafab82abe43f12b416e8d254aef21bfb58f190a, creada 2026-12-24T21:17:56.580928092+01:00

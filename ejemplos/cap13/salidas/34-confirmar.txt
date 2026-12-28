@@ -1,0 +1,15 @@
+Fecha: 2026-12-25 21:31:00 +0100
+Orden: curl -s -X POST localhost:8090/asistente/confirmaciones/ea22a1b3-436a-454f-ab54-ef55eecb5697 -H 'Content-Type: application/json' -d '{"decision": "confirmar"}'
+Respuesta de catalogo: HTTP 200
+
+{
+  "id": "ea22a1b3-436a-454f-ab54-ef55eecb5697",
+  "nombre": "Webcam Full HD 1080p",
+  "precio": 45.0,
+  "iva": "aparte",
+  "unidades": 60,
+  "garantiaMeses": 24,
+  "solicitante": null,
+  "estado": "confirmada",
+  "productoId": 6
+}

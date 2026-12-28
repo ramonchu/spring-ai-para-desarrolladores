@@ -1,0 +1,74 @@
+Pasos del capítulo 10 en …, 2026-12-24 21:30
+Modelo de embeddings: intfloat/multilingual-e5-large (intfloat/multilingual-e5-large-20251117)
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap09/catalogo de HEAD (…)
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: si
+
+El catalogo y el almacén del capítulo 9
+01-copia                           guardado
+02-clave-antes                     salida 0
+03-levantar                        salida 0
+04-ingerir                         salida 0
+05-ingerir-recortada               guardado
+06-cuenta                          salida 0
+
+Medir antes de tocar
+07-medida-vectores                 salida 0
+08-medida-vectores-recortada       guardado
+09-informe-medida-vectores         guardado
+
+Lo que los vectores no ven
+Preguntas que los vectores no dan en el primer puesto: 4 15 17 19
+10-buscar-fallos                   salida 0
+11-buscar-fallos-recortada         guardado
+
+El texto completo de PostgreSQL
+12-recuperar-texto                 salida 0
+13-recuperar-texto-recortada       guardado
+14-columna                         salida 0
+15-raiz                            salida 0
+16-todas-o-alguna                  salida 0
+17-ingles                          salida 0
+
+Combinar dos búsquedas
+18-recuperar-hibrido               salida 0
+19-recuperar-hibrido-recortada     guardado
+20-medida-hibrida                  salida 0
+21-medida-hibrida-recortada        guardado
+22-informe-medida-hibrida          guardado
+23-verify-cap10                    salida 0
+24-verify-cap10-recortada          guardado
+
+Transformar la pregunta
+25-medida                          salida 0
+26-medida-recortada                guardado
+27-informe-medida                  guardado
+28-medida-ritmo                    guardado
+  Peticiones a modelos :free: 62 (62 con HTTP 200)
+  De la primera a la última: 21:34:23 a 21:49:15
+  Máximo en 60 segundos seguidos: 8 (el límite es de 20 por minuto)
+29-servidor                        arranca
+30-servidor-recortada              guardado
+31-raton                           200  12,8 s  {"texto":"El ratón funciona con una sola
+32-seguimiento                     200  11,6 s  {"texto":"Todos los productos tienen tre
+33-seguimiento-registrada          guardado
+
+El estado final
+34-verify                          salida 0
+35-verify-recortada                guardado
+
+Lo que ha costado
+Salidas de RegistroSalidasAdvisor: 68, copiadas a salidas/registro-salidas/
+36-clave-despues                   salida 0
+37-coste                           guardado
+  intfloat/multilingual-e5-large: 349 peticiones (349 con HTTP 200) con 512 textos; tokens: 23920 de entrada; usage.cost sumado: 0.0002392
+  nvidia/nemotron-3.5-super-vl:free: 68 peticiones (68 con HTTP 200); tokens: 9675 de entrada, 34256 de salida; usage.cost sumado: 0
+  
+  usage de la clave: 0.002990639 antes de la primera petición y 0.003229839 al terminar
+  Diferencia: 0.0002392 dólares
+Pruebas por defecto: Tests run: 31, Failures: 0, Errors: 0, Skipped: 0
+Pruebas con -Dgroups=modelo: Tests run: 182, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap10/catalogo de HEAD: sin diferencias.

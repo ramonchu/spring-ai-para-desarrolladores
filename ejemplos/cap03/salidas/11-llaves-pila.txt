@@ -1,0 +1,18 @@
+Recorte de 10-llaves-registro.txt: las líneas de nivel ERROR y la excepción, con su pila
+de llamadas hasta catalogo.
+
+2026-12-24T11:01:42.301+01:00 ERROR 7402 --- [catalogo] [nio-8081-exec-1] o.s.ai.template.st.StTemplateRenderer    : 3:11: '"{nombre}"' came as a complete surprise to me
+2026-12-24T11:01:42.304+01:00 ERROR 7402 --- [catalogo] [nio-8081-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.IllegalArgumentException: The template string is not valid.] with root cause
+
+org.stringtemplate.v4.compiler.STException
+	at org.stringtemplate.v4.compiler.Compiler.reportMessageAndThrowSTException(Compiler.java:224) ~[ST4-4.3.4.jar:na]
+	at org.stringtemplate.v4.compiler.Compiler.compile(Compiler.java:154) ~[ST4-4.3.4.jar:na]
+	at org.stringtemplate.v4.STGroup.compile(STGroup.java:514) ~[ST4-4.3.4.jar:na]
+	at org.stringtemplate.v4.ST.<init>(ST.java:162) ~[ST4-4.3.4.jar:na]
+	at org.springframework.ai.template.st.StTemplateRenderer.createST(StTemplateRenderer.java:120) ~[spring-ai-template-st-2.1.1.jar:2.1.1]
+	at org.springframework.ai.template.st.StTemplateRenderer.apply(StTemplateRenderer.java:106) ~[spring-ai-template-st-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.prompt.PromptTemplate.render(PromptTemplate.java:122) ~[spring-ai-model-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.client.DefaultChatClientUtils.toChatClientRequest(DefaultChatClientUtils.java:90) ~[spring-ai-client-chat-2.1.1.jar:2.1.1]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultChatClientRequestSpec.call(DefaultChatClient.java:1232) ~[spring-ai-client-chat-2.1.1.jar:2.1.1]
+	at com.ejemplo.catalogo.asistente.AsistenteService.describir(AsistenteService.java:49) ~[classes/:na]
+	…

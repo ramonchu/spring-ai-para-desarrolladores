@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 05:21:49 +0100
+Orden: curl -s -G localhost:18090/asistente/documentos --data-urlencode 'pregunta=¿El teclado KM-87 funciona por Bluetooth?' | jq
+Respuesta de catalogo: HTTP 200, en 6,6 s (time_total de curl)
+Peticiones que vio registro.py: 3
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 0,9 s · embeddings de 1 texto · tokens: 12 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 5,3 s · respuesta con fragmentos · tokens: 1165 de entrada, 399 de salida (332 de razonamiento)
+  GET /api/v1/models, HTTP 200
+
+{
+  "texto": "No, el teclado KM-87 no funciona por Bluetooth; su conexión es solo por cable.",
+  "citas": [
+    {
+      "fuente": "manuales/1-teclado.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

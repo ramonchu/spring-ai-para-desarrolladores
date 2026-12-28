@@ -1,0 +1,16 @@
+Fecha: 2026-12-24 12:32:28 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Tenéis webcams?'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=scaledown/toolcall-fast:free (en la lista de modelos del 2026-12-22: sí; en https://openrouter.ai/api/v1/models hoy: no); PROVEEDOR_URL=http://127.0.0.1:18568/api/v1 (registro.py)
+Respuesta de catalogo: HTTP 500, en 0,7 s
+Peticiones que vio registro.py: 1
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 404, en 0,3 s
+  Modelo pedido: scaledown/toolcall-fast:free
+  Identificador fechado: no está en /api/v1/models
+  Opciones del cuerpo: seed 42, temperature 0.0
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Atiendes dudas sobre los productos de catalogo, una tienda de
+      periféricos. Respondes en español y en pocas frases.
+    user: ¿Tenéis webcams?
+  Error: This model is unavailable for free. The paid version is available now - use this slug instead: scaledown/toolcall-fast
+
+{"timestamp":"2026-12-24T11:32:27.988Z","status":500,"error":"Internal Server Error","path":"/asistente/pregunta"}

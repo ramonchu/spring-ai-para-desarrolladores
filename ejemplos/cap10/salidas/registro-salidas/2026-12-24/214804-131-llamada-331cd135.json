@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:48:04.131+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:331cd135df96a9f546866a7c2d0b19144b70cdb89c8481601a64b3a494ca31aa",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿A cuántos días pagáis las facturas a los proveedores?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuál es el plazo de pago habitual para las facturas de los proveedores?\n¿En cuántos días se efectúa el pago de las facturas a proveedores?\n¿Qué condiciones de pago se aplican a las facturas de proveedores en términos de días?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 125,
+  "tokensSalida" : 512,
+  "error" : null
+}

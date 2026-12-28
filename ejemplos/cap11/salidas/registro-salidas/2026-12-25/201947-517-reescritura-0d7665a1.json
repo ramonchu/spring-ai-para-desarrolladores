@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-25T20:19:47.517+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:0d7665a133dcdb64364968e03464211cabb2123593619c782a1ccdfb554360cf",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Y la garantía?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Qué cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Lo que no cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Cuánto dura\"\n    }\n  ],\n  \"texto\": \"La garantía cubre fallos de fabricación o de funcionamiento con uso normal, como una tecla que deja de responder, un píxel muerto, un auricular que deja de sonar o un cable que pierde señal sin daños. Durante la garantía, la tienda repara o cambia el producto sin coste; si no quedan unidades iguales, lo cambia por uno de características iguales o superiores o devuelve el dinero. Dura tres años desde la entrega, según el albarán. No cubre golpes, caídas, líquidos derramados, desgaste normal (almohadillas, pila del ratón), productos abiertos o reparados por terceros, ni cables doblados o pisados hasta romperse.\"\n}\nUSER: ¿Y cuánto pesa?\n\nÚltimo mensaje: ¿Y cuánto pesa?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto pesa el producto del catálogo?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 362,
+  "tokensSalida" : 505,
+  "error" : null
+}

@@ -1,0 +1,11 @@
+Fecha: 2026-12-27 14:16:16 +0100
+Orden: python3 comprobar.py apendice-b-chuleta.md <repo> salidas/01-chuleta-test.txt
+
+Java: 14 bloques, 31 párrafos
+Artefactos: 11 y el BOM 2.1.1
+Propiedades: 32
+SQL de creación: 5 sentencias
+Advisors: 14
+Valores por defecto de spring.ai.tools: 4
+
+Sin diferencias.

@@ -1,0 +1,31 @@
+Fecha: 2026-12-27 08:45:02 +0100
+Orden: ./mvnw -B --no-transfer-progress clean compile -Dspring-ai.version=2.1.1 > ../ia1-2x.log
+  sed -n '/COMPILATION/,/BUILD FAILURE/p' ../ia1-2x.log
+
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[18,9] org.springframework.ai.chat.memory.ChatMemory in org.springframework.ai.chat.memory has been deprecated and marked for removal
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[18,30] org.springframework.ai.chat.memory.MessageWindowChatMemory in org.springframework.ai.chat.memory has been deprecated and marked for removal
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[26,25] org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor in org.springframework.ai.chat.client.advisor has been deprecated and marked for removal
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[29,25] org.springframework.ai.chat.client.advisor.ToolCallAdvisor in org.springframework.ai.chat.client.advisor has been deprecated and marked for removal
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[29,40] builder() in org.springframework.ai.chat.client.advisor.ToolCallAdvisor has been deprecated and marked for removal
+[WARNING] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[29,50] build() in org.springframework.ai.chat.client.advisor.ToolCallAdvisor.Builder has been deprecated and marked for removal
+[INFO] 6 warnings 
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[5,50] cannot find symbol
+  symbol:   class PromptChatMemoryAdvisor
+  location: package org.springframework.ai.chat.client.advisor
+[ERROR] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[24,31] incompatible types: org.springframework.ai.openai.OpenAiChatOptions cannot be converted to org.springframework.ai.chat.prompt.ChatOptions.Builder
+[ERROR] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[27,33] cannot find symbol
+  symbol:   method conversationId(java.lang.String)
+  location: class org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor.Builder
+[ERROR] …/ia1/src/main/java/com/ejemplo/antiguo/AsistenteSoporte.java:[33,25] cannot find symbol
+  symbol:   variable PromptChatMemoryAdvisor
+  location: class com.ejemplo.antiguo.AsistenteSoporte
+[INFO] 4 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE

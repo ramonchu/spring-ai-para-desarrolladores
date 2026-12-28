@@ -1,0 +1,62 @@
+Fecha: 2026-12-24 10:06:24 +0100
+Orden: POST https://openrouter.ai/api/v1/chat/completions -d @peticiones/precio-semilla.json
+Clave: la de OPENROUTER_API_KEY
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+Parámetros: temperature 0, seed 42
+HTTP: 200, en 6,2 s
+
+{
+  "id": "gen-1798103177-sBpQZKa9jxkBO64YJ769",
+  "object": "chat.completion",
+  "created": 1798103177,
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "provider": "Nvidia",
+  "system_fingerprint": null,
+  "service_tier": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Lo siento, no tengo acceso al catálogo de la tienda ni a los precios de los teclados mecánicos en euros.",
+        "refusal": null,
+        "reasoning": "El usuario pregunta por el precio de un teclado mecánico, pidiendo que responda en una frase y que dé el precio en euros. Sin embargo, no tengo acceso a un catálogo real, base de datos de productos, ni información específica sobre precios de teclados mecánicos en una tienda catálogo. No puedo inventar un precio específico sin información real.\n\nDebo ser honesto y decir que no tengo acceso al catálogo ni a precios específicos, por lo que no puedo dar un precio concreto. Debo responder en una frase (o al menos ser conciso) y en español.\n\nPosible respuesta: \"No dispongo del catálogo ni de precios actualizados, por lo que no puedo indicarte el coste del teclado mecánico en euros.\"\n\nO más corto: \"Lo siento, no tengo acceso al catálogo de la tienda ni a los precios de los teclados mecánicos en euros.\"\n\nEl usuario pidió \"Responde en una frase\", así que debo limitarme a una frase.\n\nRespuesta final en español, una frase, sin inventar precios.",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "El usuario pregunta por el precio de un teclado mecánico, pidiendo que responda en una frase y que dé el precio en euros. Sin embargo, no tengo acceso a un catálogo real, base de datos de productos, ni información específica sobre precios de teclados mecánicos en una tienda catálogo. No puedo inventar un precio específico sin información real.\n\nDebo ser honesto y decir que no tengo acceso al catálogo ni a precios específicos, por lo que no puedo dar un precio concreto. Debo responder en una frase (o al menos ser conciso) y en español.\n\nPosible respuesta: \"No dispongo del catálogo ni de precios actualizados, por lo que no puedo indicarte el coste del teclado mecánico en euros.\"\n\nO más corto: \"Lo siento, no tengo acceso al catálogo de la tienda ni a los precios de los teclados mecánicos en euros.\"\n\nEl usuario pidió \"Responde en una frase\", así que debo limitarme a una frase.\n\nRespuesta final en español, una frase, sin inventar precios.",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 49,
+    "completion_tokens": 248,
+    "total_tokens": 297,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 221,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

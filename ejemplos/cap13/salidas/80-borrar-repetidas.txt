@@ -1,0 +1,5 @@
+Fecha: 2026-12-25 21:33:27 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c "DELETE FROM alta_pendiente WHERE nombre LIKE 'Lámpara%'"
+Código de salida: 0
+
+DELETE 2

@@ -1,0 +1,21 @@
+Fecha: 2026-12-25 20:15:32 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-4/mensajes -H 'Content-Type: text/plain' -d '¿Cuánto dura la pila del ratón?'
+Conversación: raton-4, turno 1
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18929/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 4,1 s
+Peticiones que vio registro.py: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 31 caracteres: «¿Cuánto dura la pila del ratón?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 58 de entrada, 179 de salida (152 de razonamiento); coste: 0
+  Contenido de la respuesta: Depende del modelo del ratón. ¿Podrías decirme cuál es para darte la duración exacta?
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+
+{
+  "texto": "Depende del modelo del ratón. ¿Podrías decirme cuál es para darte la duración exacta?",
+  "citas": []
+}

@@ -1,0 +1,28 @@
+Recorte de 42-comprobar-todos.txt: lo que escribe BandejaProveedores,
+sin las líneas de Maven (salvo BUILD FAILURE) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Fichas con comprobación, en paralelo: 1 correo, tope de 3 rondas
+Semáforo: 20 llamadas al modelo por minuto
+
+05-altavoz.txt: sin dar por buena tras 3 de 3 rondas; llamadas: 6; tokens: 3048
+  de entrada y 2931 de salida; 40,3 s
+  ronda 1: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    - precio está a null
+    - iva está a null
+    - garantiaMeses está a null
+  ronda 2: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    - precio
+    - iva
+    - garantiaMeses
+  ronda 3: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    - precio
+    - iva
+    - garantiaMeses
+
+Llamadas que esperaron al semáforo: 0
+Total: 0 de 1 fichas dadas por buenas; llamadas: 6; tokens: 3048 de entrada y
+  2931 de salida; 40,3 s

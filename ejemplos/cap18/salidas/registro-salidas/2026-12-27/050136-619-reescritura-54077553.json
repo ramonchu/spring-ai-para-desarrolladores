@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T05:01:36.619+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:54077553db9bf43b8ab4e0e9aaa8130f91a30e39d3afa2d24595b5c194f9c182",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Y la garantía?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Cuánto dura\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Qué cubre\"\n    },\n    {\n      \"fuente\": \"politicas/garantia.md\",\n      \"seccion\": \"Lo que no cubre\"\n    }\n  ],\n  \"texto\": \"Todos los productos tienen tres años de garantía desde el día de la entrega. Cubre fallos de fabricación o de funcionamiento con uso normal, y la tienda repara o cambia el producto sin coste. No cubre golpes, caídas, líquidos derramados, desgaste normal ni productos abiertos o reparados por terceros.\"\n}\nUSER: ¿Y cuánto pesa?\n\nÚltimo mensaje: ¿Y cuánto pesa?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto pesa el producto?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 282,
+  "tokensSalida" : 453,
+  "error" : null
+}

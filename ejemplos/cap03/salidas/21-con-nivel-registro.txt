@@ -1,0 +1,221 @@
+Fecha: 2026-12-24 11:03:02 +0100
+Orden: ./mvnw spring-boot:run (parado al terminar el paso anterior)
+Entorno: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18285/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); SERVER_PORT=8081
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T11:02:54.819+01:00  INFO 8966 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 8966 (…/catalogo/target/classes started by … in …/catalogo)
+2026-12-24T11:02:54.821+01:00  INFO 8966 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T11:02:55.238+01:00  INFO 8966 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T11:02:55.301+01:00  INFO 8966 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JDBC repository interface.
+2026-12-24T11:02:55.784+01:00  INFO 8966 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-24T11:02:55.795+01:00  INFO 8966 --- [catalogo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T11:02:55.796+01:00  INFO 8966 --- [catalogo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-24T11:02:55.832+01:00  INFO 8966 --- [catalogo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 985 ms
+2026-12-24T11:02:56.148+01:00  INFO 8966 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T11:02:56.273+01:00  INFO 8966 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:catalogo user=SA
+2026-12-24T11:02:56.274+01:00  INFO 8966 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T11:02:56.280+01:00  INFO 8966 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:catalogo (H2 2.5)
+2026-12-24T11:02:56.307+01:00  WARN 8966 --- [catalogo] [           main] o.f.c.internal.database.base.Database    : Using H2 2.5.252 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-12-24T11:02:56.322+01:00  INFO 8966 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-12-24T11:02:56.323+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.008s)
+2026-12-24T11:02:56.327+01:00  INFO 8966 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-12-24T11:02:56.345+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-12-24T11:02:56.349+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - esquema"
+2026-12-24T11:02:56.357+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "2 - datos"
+2026-12-24T11:02:56.360+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "3 - auriculares"
+2026-12-24T11:02:56.362+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "4 - cable hdmi"
+2026-12-24T11:02:56.366+01:00  INFO 8966 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 4 migrations to schema "PUBLIC", now at version v4 (execution time 00:00.006s)
+2026-12-24T11:02:57.274+01:00  INFO 8966 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T11:02:57.315+01:00  INFO 8966 --- [catalogo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-24T11:02:57.321+01:00  INFO 8966 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 2.687 seconds (process running for 2.884)
+2026-12-24T11:02:58.146+01:00  INFO 8966 --- [catalogo] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-24T11:02:58.146+01:00  INFO 8966 --- [catalogo] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-24T11:02:58.147+01:00  INFO 8966 --- [catalogo] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-24T11:02:58.242+01:00 DEBUG 8966 --- [catalogo] [nio-8081-exec-1] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+', parts=[TextPart[text=Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@9fc6cf6d}, context={}]
+2026-12-24T11:03:02.763+01:00 DEBUG 8966 --- [catalogo] [nio-8081-exec-1] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798106578-zA08KLkIfGJJvBMTq8J8",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 100,
+      "completionTokens" : 270,
+      "totalTokens" : 370,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 270,
+        "prompt_tokens" : 100,
+        "total_tokens" : 370,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 241,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798106578-zA08KLkIfGJJvBMTq8J8",
+        "reasoningContent" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple todo.\n\nVerifico:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (sí).\n- No añadir datos que no estén: no menciono switches, retroiluminación, marca, etc.\n\nRespuesta final."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple todo.\n\nVerifico:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (sí).\n- No añadir datos que no estén: no menciono switches, retroiluminación, marca, etc.\n\nRespuesta final.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple todo.\n\nVerifico:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (sí).\n- No añadir datos que no estén: no menciono switches, retroiluminación, marca, etc.\n\nRespuesta final.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798106578-zA08KLkIfGJJvBMTq8J8",
+        "reasoningContent" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple todo.\n\nVerifico:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (sí).\n- No añadir datos que no estén: no menciono switches, retroiluminación, marca, etc.\n\nRespuesta final."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple todo.\n\nVerifico:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (sí).\n- No añadir datos que no estén: no menciono switches, retroiluminación, marca, etc.\n\nRespuesta final.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple todo.\n\nVerifico:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (sí).\n- No añadir datos que no estén: no menciono switches, retroiluminación, marca, etc.\n\nRespuesta final.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T11:03:02.825+01:00  INFO 8966 --- [catalogo] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-24T11:03:02.830+01:00  INFO 8966 --- [catalogo] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-24T11:03:02.833+01:00  INFO 8966 --- [catalogo] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-24T11:03:02.834+01:00  INFO 8966 --- [catalogo] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

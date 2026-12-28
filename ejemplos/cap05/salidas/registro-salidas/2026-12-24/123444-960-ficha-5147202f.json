@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T12:34:44.960+01:00",
+  "etiqueta" : "ficha",
+  "hashPrompt" : "sha256:5147202fd6de8b1c0a20fe91faee9e317562e96bcae369e6bb6aab5acbb41607",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Extraes la ficha de producto del correo de un distribuidor:\n- nombre: el del producto, tal como lo escribe el correo;\n- precio: el número que da el correo, sin moneda;\n- iva: incluido si el precio lo lleva, aparte si no;\n- unidades: las que tiene en almacén;\n- garantiaMeses: la garantía, en meses.\nSi el correo no dice un dato, ese campo va a null: no lo inventes.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "De: Pau Serra <pau.serra@sonido-balear.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Altavoces Bluetooth\n\nHola, Lucía:\n\nTenemos disponible el Altavoz Bluetooth portátil resistente al agua que\nvimos en la feria, con 200 unidades en stock.\n\nEl precio depende del volumen del pedido: dime cuántas te interesarían y\nte preparo una tarifa a medida.\n\nUn abrazo,\nPau Serra\nSonido Balear\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"garantiaMeses\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    },\n    \"iva\" : {\n      \"anyOf\" : [ {\n        \"type\" : \"null\"\n      }, {\n        \"type\" : \"string\",\n        \"enum\" : [ \"incluido\", \"aparte\" ]\n      } ]\n    },\n    \"nombre\" : {\n      \"type\" : \"string\"\n    },\n    \"precio\" : {\n      \"type\" : [ \"number\", \"null\" ],\n      \"format\" : \"double\"\n    },\n    \"unidades\" : {\n      \"type\" : [ \"integer\", \"null\" ],\n      \"format\" : \"int32\"\n    }\n  },\n  \"required\" : [ \"garantiaMeses\", \"iva\", \"nombre\", \"precio\", \"unidades\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"garantiaMeses\": null, \"iva\": null, \"nombre\": \"Altavoz Bluetooth portátil resistente al agua\", \"precio\": null, \"unidades\": 200}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 541,
+  "tokensSalida" : 292,
+  "error" : null
+}

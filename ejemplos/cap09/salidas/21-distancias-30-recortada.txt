@@ -1,0 +1,154 @@
+Recorte de 20-distancias-30.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+«¿El teclado KM-87 funciona por Bluetooth?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1082  manuales/1-teclado.md · Especificaciones
+     «El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interrup…»
+«¿Hay que instalar controladores para usar el teclado?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1632  manuales/1-teclado.md · Instalación
+     «El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros q…»
+«Una tecla del teclado escribe la letra dos veces, ¿qué hago?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1227  manuales/1-teclado.md · Problemas frecuentes
+     «Si una tecla escribe dos veces la misma letra, sopla con aire a presió…»
+«¿Cómo vuelvo el teclado a la configuración de fábrica?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1614  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿Qué resolución tiene el monitor?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1362  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+«¿Puedo colgar el monitor en la pared?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1638  manuales/2-monitor.md · Instalación
+     «Monta el pie antes de sacar la pantalla de la caja: encaja la base en …»
+«La pantalla no encuentra la señal del ordenador, ¿qué hago?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1567  manuales/2-monitor.md · Problemas frecuentes
+     «Si la pantalla dice «Sin señal», comprueba que el cable está bien enca…»
+«¿El monitor tiene altavoces?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1619  manuales/2-monitor.md · Especificaciones
+     «La pantalla es de 27 pulgadas, con panel IPS y resolución de 2560 por …»
+«¿Cuánto dura la pila del ratón?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1183  manuales/3-raton.md · Especificaciones
+     «El ratón funciona con una sola pila AA, que dura unos 12 meses con un …»
+«¿Puedo usar el ratón sin ocupar un puerto USB?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1403  manuales/3-raton.md · Instalación
+     «Quita la tapa de la parte de abajo, pon la pila AA que viene en la caj…»
+«¿Por qué el puntero del ratón se mueve a saltos?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1480  manuales/3-raton.md · Problemas frecuentes
+     «Si el puntero va a saltos, limpia el sensor de la parte de abajo y no …»
+«En las videollamadas no me oyen con los auriculares»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1217  manuales/4-auriculares.md · Problemas frecuentes
+     «Si en la videollamada no te oyen, comprueba que el botón de silencio d…»
+«¿Se pueden conectar los auriculares al móvil?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1434  manuales/4-auriculares.md · Instalación
+     «Los auriculares se conectan por USB-A o, con el adaptador que viene en…»
+«¿Cuánto pesan los auriculares?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1473  manuales/4-auriculares.md · Especificaciones
+     «Son auriculares cerrados de diadema, con altavoces de 40 milímetros y …»
+«¿El cable HDMI sirve para 4K a 120 hercios?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1235  manuales/5-cable-hdmi.md · Problemas frecuentes
+     «Si no hay imagen, desenchufa el cable de los dos lados, vuelve a enchu…»
+«¿Cuántos años de garantía tienen los productos?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1438  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+«¿La garantía cubre que se me caiga el monitor al suelo?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1310  politicas/garantia.md · Qué cubre
+     «La garantía cubre cualquier fallo de fabricación o de funcionamiento q…»
+«¿Quién paga el envío de un producto en garantía?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1395  politicas/garantia.md · Cómo se tramita
+     «Escribe a garantia@tienda.example con el número de pedido, una descrip…»
+«¿Cuánto tarda la reparación de un producto en garantía?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1319  politicas/garantia.md · Cuánto dura
+     «Todos los productos tienen tres años de garantía desde el día de la en…»
+«¿Cuánto cuesta el envío de un pedido de 30 euros?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1360  politicas/envios.md · Precio del envío
+     «El envío es gratis en los pedidos de 50 € o más, IVA incluido. En los …»
+«¿Enviáis a Canarias?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1849  politicas/envios.md · Plazos de entrega
+     «Los pedidos hechos antes de las 14:00 de un día laborable salen ese mi…»
+«El paquete llegó con la caja mojada, ¿qué hago?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1312  politicas/envios.md · Paquetes dañados
+     «Antes de firmar la entrega, mira el estado de la caja. Si está abollad…»
+«¿Cuánto tarda un pedido en llegar a Mallorca?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1223  politicas/envios.md · Plazos de entrega
+     «Los pedidos hechos antes de las 14:00 de un día laborable salen ese mi…»
+«¿Cuántos días tengo para devolver un producto?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1205  politicas/devoluciones.md · Plazo para devolver
+     «Puedes devolver cualquier producto en los 30 días naturales siguientes…»
+«¿Puedo devolver unos auriculares que ya he probado?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1296  politicas/devoluciones.md · Estado del producto
+     «El producto tiene que volver completo, con sus accesorios, sus manuale…»
+«¿Cuándo me devolvéis el dinero de una devolución?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1371  politicas/devoluciones.md · Reembolso
+     «Devolvemos el dinero en los 14 días siguientes a recibir el producto e…»
+«¿Puedo cambiar un producto por otro en vez del dinero?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1453  politicas/devoluciones.md · Cambios
+     «Si prefieres otro producto en lugar del dinero, dilo al pedir la devol…»
+«¿Qué datos tiene que traer la oferta de un proveedor?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1174  politicas/alta-proveedores.md · Qué tiene que traer una oferta
+     «Cada oferta de un proveedor tiene que decir, por cada producto, su nom…»
+«¿A cuántos días pagáis las facturas a los proveedores?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1383  politicas/alta-proveedores.md · Condiciones que pedimos
+     «La garantía mínima es de 24 meses, la misma que exige la política de g…»
+«¿Hay que mandar una muestra antes del primer pedido?»
+  topK 1: la búsqueda devuelve 1
+  #   distancia  fuente · seccion
+  1      0,1168  politicas/alta-proveedores.md · Muestra antes del primer pedido
+     «Antes del primer pedido pedimos una unidad de muestra de cada producto…»

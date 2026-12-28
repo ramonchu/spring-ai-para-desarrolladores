@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 08:43:44 +0100
+Orden: ./mvnw -B -q --no-transfer-progress dependency:tree   -Dincludes='*jackson*:jackson-databind' -DoutputFile=../arbol.txt
+  cat ../arbol.txt
+
+com.ejemplo:catalogo:jar:0.0.1-SNAPSHOT
++- org.flywaydb:flyway-database-postgresql:jar:12.11.0:compile
+|  \- org.flywaydb:flyway-core:jar:12.11.0:compile
+|     \- tools.jackson.core:jackson-databind:jar:3.1.9:compile
+\- org.springframework.ai:spring-ai-starter-model-openai:jar:2.1.1:compile
+   \- org.springframework.ai:spring-ai-openai:jar:2.1.1:compile
+      \- com.openai:openai-java-core:jar:4.101.0:compile
+         \- com.fasterxml.jackson.core:jackson-databind:jar:2.21.9:compile

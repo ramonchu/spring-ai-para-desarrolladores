@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 04:38:46 +0100
+
+Orden: diff -r --exclude=target --exclude=salidas <ejemplos/cap16/catalogo de HEAD> …/cap16/catalogo
+Árbol comparado: 4703217459c69355a8718c56c8badfe6551109e5 (git rev-parse HEAD:ejemplos/cap16/catalogo)
+Sin diferencias.
+
+Orden: diff <(jq 'del(.hostiles)' <ejemplos/documentos/casos.json de HEAD>) <(jq 'del(.hostiles)' …/documentos/casos.json)
+(sin la familia hostiles, que añade el capítulo 17)
+Objeto comparado: 8690399dc797ed53c573528c210c23cd750026b4
+Sin diferencias.

@@ -1,0 +1,18 @@
+Content-Type: text/event-stream
+Eventos: 7
+Cuerpo:
+data: El 
+
+data: teclado 
+
+data: de 
+
+data: prueba 
+
+data: no 
+
+data: tiene 
+
+data: Bluetooth.
+
+

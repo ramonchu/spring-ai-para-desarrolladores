@@ -1,0 +1,35 @@
+Fecha: 2026-12-25 21:00:19 +0100
+Los ficheros de RegistroSalidasAdvisor de 20-cincuenta-registro.txt (etiqueta
+peticion; enteros, en salidas/registro-salidas/), uno por llamada al modelo,
+con: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto // "" | length) caracteres", .texto), "--- respuesta", .respuesta' <fichero>
+
+=== salidas/2026-12-25/210014-506-peticion-319e0718.json
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 728 de entrada, 90 de salida; motivo de parada: TOOL_CALLS
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 32 caracteres
+¿Qué puedo comprar con 50 euros?
+--- respuesta
+Llamada a buscarProductos: {"precioMaximo":50}
+
+=== salidas/2026-12-25/210017-222-peticion-4c545b9c.json
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 878 de entrada, 109 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 32 caracteres
+¿Qué puedo comprar con 50 euros?
+--- assistant, 46 caracteres
+Llamada a buscarProductos: {"precioMaximo":50}
+--- tool, 128 caracteres
+Resultado de buscarProductos: [{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]
+--- respuesta
+Con 50 euros puedes comprar:
+
+- Cable HDMI: 14,90 €
+- Ratón inalámbrico: 39,50 €
+
+Ambos están dentro de tu presupuesto. ¿Te interesa alguno?

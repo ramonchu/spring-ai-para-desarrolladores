@@ -1,0 +1,64 @@
+Fecha: 2026-12-24 21:21:59 +0100
+Orden: git archive HEAD ejemplos/cap07/catalogo ejemplos/documentos/manuales
+ejemplos/documentos/politicas, copiados a cap08/catalogo/ y documentos/
+Commit: …
+Copiado (find cap08/catalogo documentos -type f | sort):
+cap08/catalogo/.dockerignore
+cap08/catalogo/.gitattributes
+cap08/catalogo/.gitignore
+cap08/catalogo/.mvn/wrapper/maven-wrapper.properties
+cap08/catalogo/compose-desarrollo.yaml
+cap08/catalogo/compose.yaml
+cap08/catalogo/Dockerfile
+cap08/catalogo/mvnw
+cap08/catalogo/mvnw.cmd
+cap08/catalogo/pom.xml
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/AsistenteService.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/Descripcion.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/Distancias.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/FichaProducto.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/FichasController.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/FichasService.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/ListaModelos.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/PreguntaController.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/ProductosVectorizados.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/RegistroSalidasAdvisor.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/RegistroSalidasConfig.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/asistente/SimilitudDemo.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/CatalogoApplication.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/Producto.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/ProductoController.java
+cap08/catalogo/src/main/java/com/ejemplo/catalogo/ProductoRepository.java
+cap08/catalogo/src/main/resources/application-segundo-modelo.properties
+cap08/catalogo/src/main/resources/application-similitud.properties
+cap08/catalogo/src/main/resources/application-vectores.properties
+cap08/catalogo/src/main/resources/application.properties
+cap08/catalogo/src/main/resources/db/migration/V1__esquema.sql
+cap08/catalogo/src/main/resources/db/migration/V2__datos.sql
+cap08/catalogo/src/main/resources/db/migration/V3__auriculares.sql
+cap08/catalogo/src/main/resources/db/migration/V4__cable_hdmi.sql
+cap08/catalogo/src/main/resources/db/migration/V5__vectores.sql
+cap08/catalogo/src/main/resources/prompts/describir-producto.st
+cap08/catalogo/src/main/resources/prompts/extraer-ficha.st
+cap08/catalogo/src/main/resources/prompts/sistema.st
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/Cap03Test.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/Cap04Test.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/Cap05Test.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/Cap06Test.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/Cap07Test.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/EmbeddingsFalsos.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/ModeloFalso.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/asistente/ProveedorFalso.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/CatalogoApplicationTests.java
+cap08/catalogo/src/test/java/com/ejemplo/catalogo/PostgresDePrueba.java
+documentos/manuales/1-teclado.md
+documentos/manuales/2-monitor.md
+documentos/manuales/3-raton.md
+documentos/manuales/4-auriculares.md
+documentos/manuales/5-cable-hdmi.md
+documentos/manuales/README.md
+documentos/politicas/alta-proveedores.md
+documentos/politicas/devoluciones.md
+documentos/politicas/envios.md
+documentos/politicas/garantia.md
+documentos/politicas/README.md

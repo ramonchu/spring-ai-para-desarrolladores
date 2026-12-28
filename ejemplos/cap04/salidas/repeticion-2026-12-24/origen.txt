@@ -1,0 +1,18 @@
+Dos salidas de una repetición entera de ejemplos/cap04/ejecutar.sh, el
+2026-12-24 a las 12:54, en una copia limpia del repositorio, con el mismo
+código del capítulo 4. Mismo entorno que la ejecución guardada en salidas/:
+Java 25.0.5.1, curl 8.7.1, jq-1.8.2, Python 3.14.5, modelo
+nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015).
+
+No sustituyen a las de salidas/: el texto cita aquellas. Se guardan porque
+dan el otro final de dos pasos que dependen de cuánto razona el modelo:
+
+- 16-corto.txt: con .maxTokens(300), HTTP 200 y la ficha entera
+  (finish_reason stop, 187 tokens de razonamiento); en salidas/16, HTTP 502
+  con el JSON a medias.
+- 17-validar-altavoz.txt: validateSchema() con el esquema sin null, HTTP
+  502 «No content to map due to end-of-input» a los 229,1 s (la cuarta
+  llamada gastó los 4.000 tokens razonando); en salidas/17, HTTP 200 con
+  la ficha con null a los 216,4 s.
+
+Copiadas tal cual, sin tocar; sin la clave (comprobado con grep).

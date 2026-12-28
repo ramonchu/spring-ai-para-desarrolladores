@@ -1,0 +1,20 @@
+name: catalogo-desarrollo
+
+services:
+  db:
+    image: postgres:18@sha256:5bf055c7e002b432aea71501b03b09c53097f68e4456a87529efb48637fae579
+    environment:
+      POSTGRES_USER: catalogo
+      POSTGRES_PASSWORD: catalogo
+    ports:
+      - "5432"
+    volumes:
+      - datos:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "catalogo"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  datos:

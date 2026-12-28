@@ -1,0 +1,12 @@
+{
+  "01-webcam.txt": {"nombre": "Webcam Full HD 1080p", "precio": 45.0, "iva": "aparte", "unidades": 60, "garantia_meses": 24},
+  "02-hub.txt": {"nombre": "Hub USB-C de 7 puertos", "precio": 27.3, "iva": "aparte", "unidades": 80, "garantia_meses": 12},
+  "03-silla.txt": {"nombre": "Silla ergonómica de oficina con reposacabezas", "precio": 228.69, "iva": "incluido", "unidades": 8, "garantia_meses": 36},
+  "04-cable.txt": {"nombre": "Cable USB-C de 2 metros", "precio": 6.2, "iva": "aparte", "unidades": 0, "garantia_meses": 12},
+  "05-altavoz.txt": {"nombre": "Altavoz Bluetooth portátil resistente al agua", "precio": null, "iva": null, "unidades": 200, "garantia_meses": null},
+  "06-monitor.txt": {"nombre": "Monitor 32 pulgadas 4K para diseño", "precio": 1149.0, "iva": "aparte", "unidades": 6, "garantia_meses": 36},
+  "07-raton.txt": {"nombre": "Ratón vertical ergonómico", "precio": 32.9, "iva": "aparte", "unidades": 120, "garantia_meses": null},
+  "08-soporte.txt": {"nombre": "Soporte para móvil de aluminio", "precio": null, "iva": null, "unidades": 20, "garantia_meses": null},
+  "09-microfono.txt": {"nombre": "Micrófono USB de condensador", "precio": 56.4, "iva": "aparte", "unidades": null, "garantia_meses": 24},
+  "10-lampara.txt": {"nombre": "Lámpara LED de escritorio con regulador", "precio": 18.0, "iva": "aparte", "unidades": 30, "garantia_meses": 24}
+}

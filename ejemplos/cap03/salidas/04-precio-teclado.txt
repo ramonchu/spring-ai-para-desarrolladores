@@ -1,0 +1,15 @@
+Fecha: 2026-12-24 11:01:21 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Cuánto cuesta el teclado mecánico?'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18285/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 3,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: messages, model
+  Opciones del cuerpo: ninguna
+  Mensajes del cuerpo (sin el salto de línea final, con sangría):
+    system: Atiendes dudas sobre los productos de catalogo, una tienda de periféricos. Respondes en español y en pocas frases.
+    user: ¿Cuánto cuesta el teclado mecánico?
+  finish_reason: stop; tokens: 56 de entrada, 137 de salida (107 de razonamiento); coste: 0
+
+No tengo el catálogo de precios a mano. ¿Podrías decirme la marca o el modelo del teclado para buscarlo?

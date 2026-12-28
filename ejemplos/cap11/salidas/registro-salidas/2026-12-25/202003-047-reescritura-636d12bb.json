@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-25T20:20:03.047+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:636d12bb82a35a908c350bcd2ebfec9c613899fabf0b28e533cd35a92332d50d",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Cuánto cuesta el teclado?\n\nÚltimo mensaje: ¿Cuánto cuesta el teclado?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto cuesta el teclado?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 101,
+  "tokensSalida" : 924,
+  "error" : null
+}

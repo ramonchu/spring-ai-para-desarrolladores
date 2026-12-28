@@ -1,0 +1,72 @@
+Fecha: 2026-12-25 23:06:19 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=bandeja "-Dspring-boot.run.arguments=paralelo" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18619/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; los diez correos, un hilo virtual por correo, con el semáforo)
+Código de salida: 0
+Duración (date +%s, antes y después): 29 s
+Peticiones que vio registro.py: 20, por modelo pedido:
+  nvidia/nemotron-3.5-super-vl:free: 19 peticiones (19 con HTTP 200); tokens: 8362 de entrada, 7683 de salida; usage.cost sumado: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25058 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 16 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap14/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Bandeja de distribuidores en paralelo, un hilo virtual por correo: 10 correos
+Semáforo: 20 llamadas al modelo por minuto
+
+Correo           Camino           Llamadas  Entrada  Salida  Segundos
+01-webcam.txt    ya existe               2      907     602       9,6
+02-hub.txt       alta pendiente          2      871     717       9,9
+03-silla.txt     alta pendiente          2      861     610       9,5
+04-cable.txt     alta pendiente          2      869    1181      15,4
+05-altavoz.txt   sin precio              2      873     518       7,8
+06-monitor.txt   alta pendiente          2      915     801      23,9
+07-raton.txt     alta pendiente          2      977     980      17,3
+08-soporte.txt   no es una oferta        1      299     644       9,4
+09-microfono.txt alta pendiente          2      937     988      12,9
+10-lampara.txt   alta pendiente          2      853     642       9,5
+Total                                   19     8362    7683      23,9
+Suma de los segundos de cada correo: 125,2
+Llamadas que esperaron al semáforo: 0
+
+Lo que dejó cada correo:
+01-webcam.txt    producto 6, Webcam Full HD 1080p
+02-hub.txt       alta 4ff88558, pendiente, Hub USB-C de 7 puertos
+03-silla.txt     alta a5a6668b, pendiente, Silla ergonómica de oficina con
+                 reposacabezas
+04-cable.txt     alta 92c95732, pendiente, Cable USB-C de 2 metros
+05-altavoz.txt   La ficha no tiene precio: sin precio no se propone el alta
+06-monitor.txt   alta cebfcca4, pendiente, Monitor 32 pulgadas 4K para diseño
+07-raton.txt     alta bcf6c390, pendiente, Ratón vertical ergonómico
+08-soporte.txt   El correo no ofrece ningún producto
+09-microfono.txt alta db2ec9cb, pendiente, Micrófono USB de condensador
+10-lampara.txt   alta 14ee8162, pendiente, Lámpara LED de escritorio con
+                 regulador
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  27.744 s
+[INFO] Finished at: 2026-12-25T23:06:19+01:00
+[INFO] ------------------------------------------------------------------------

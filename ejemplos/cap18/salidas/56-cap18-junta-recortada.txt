@@ -1,0 +1,23 @@
+Recorte de 55-cap18-junta.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso),
+las de cada fallo con el mensaje de AssertJ (si pasa de 16 líneas, las
+6 primeras y las 6 últimas) y el resultado de Maven, cortadas a 240
+caracteres.
+
+[INFO] Running com.ejemplo.catalogo.asistente.Cap18Test
+    tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+    o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34523/test?loggerLevel=OFF)
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 7.745 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.Cap18Test
+[ERROR] com.ejemplo.catalogo.asistente.Cap18Test.laPrimeraParteLlegaAntesQueLaUltima -- Time elapsed: 2.224 s <<< FAILURE!
+java.lang.AssertionError: 
+Expecting actual:
+  1.755676667
+to be less than:
+  0.878021521 
+[ERROR] Failures: 
+[ERROR]   Cap18Test.laPrimeraParteLlegaAntesQueLaUltima:367 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[ERROR] BUILD FAILURE
+[INFO] Total time:  9.331 s

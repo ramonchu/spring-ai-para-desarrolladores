@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 04:51:20 +0100
+Orden: curl -s -X POST localhost:8090/asistente/ingesta | jq
+Respuesta de catalogo: HTTP 200, en 4,0 s (time_total de curl)
+Peticiones que vio registro.py: 1
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 3,6 s · embeddings de 33 textos · tokens: 3701 de entrada
+
+{
+  "documentos": 9,
+  "fragmentos": 33
+}

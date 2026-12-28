@@ -1,0 +1,45 @@
+Fecha: 2026-12-24 21:31:46 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -f - (la configuración 'english' frente a 'spanish'), con:
+Código de salida: 0
+
+    SHOW default_text_search_config;
+    SELECT to_tsvector('spanish', 'La garantía y las garantías') AS spanish,
+           to_tsvector('english', 'La garantía y las garantías') AS english;
+    SELECT forma,
+           (SELECT count(*) FROM vector_store
+            WHERE texto @@ websearch_to_tsquery('spanish', forma)) AS spanish,
+           (SELECT count(*) FROM vector_store
+            WHERE to_tsvector('english', content) @@ websearch_to_tsquery('english', forma)) AS english,
+           (SELECT count(*) FROM vector_store
+            WHERE texto @@ websearch_to_tsquery('english', forma)) AS columna_spanish_consulta_english
+    FROM unnest(ARRAY['garantía', 'garantías', 'enviáis', 'reparación', 'reparar', 'tarda', 'pesan']) AS forma;
+    SELECT count(*) AS sin_configuracion
+    FROM vector_store
+    WHERE texto @@ websearch_to_tsquery('¿Enviáis a Canarias?');
+
+ default_text_search_config 
+----------------------------
+ pg_catalog.english
+(1 row)
+
+   spanish    |               english               
+--------------+-------------------------------------
+ 'garant':2,5 | 'garantía':2,5 'la':1 'las':4 'y':3
+(1 row)
+
+   forma    | spanish | english | columna_spanish_consulta_english 
+------------+---------+---------+----------------------------------
+ garantía   |       8 |       8 |                                0
+ garantías  |       8 |       8 |                                0
+ enviáis    |       9 |       0 |                                0
+ reparación |       3 |       2 |                                0
+ reparar    |       3 |       0 |                                0
+ tarda      |       1 |       0 |                                0
+ pesan      |       3 |       1 |                                0
+(7 rows)
+
+ sin_configuracion 
+-------------------
+                 0
+(1 row)
+

@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:55:05 +0100
+Del registro de catalogo durante 56-renombrada-sin-lista.txt: todas sus
+líneas, sin la fecha, el proceso ni el hilo, sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+
+INFO o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+INFO o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+INFO c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarProductos, precioMaximo 50.0

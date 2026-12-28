@@ -1,0 +1,16 @@
+Fecha: 2026-12-27 04:59:47 +0100
+Orden: curl -s -G localhost:8090/asistente/documentos --data-urlencode 'pregunta=Una tecla del teclado escribe la letra dos veces, ¿qué hago?' | jq
+Respuesta de catalogo: HTTP 200, en 4,6 s (time_total de curl)
+Peticiones que vio registro.py: 2
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 0,6 s · embeddings de 1 texto · tokens: 19 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 4,0 s · respuesta con fragmentos · tokens: 1095 de entrada, 401 de salida (307 de razonamiento)
+
+{
+  "texto": "Sopla con aire a presión bajo la tecla o retírala con el extractor que viene en la caja y límpiala. Si sigue repitiendo, el interruptor se puede cambiar sin soldar.",
+  "citas": [
+    {
+      "fuente": "manuales/1-teclado.md",
+      "seccion": "Problemas frecuentes"
+    }
+  ]
+}

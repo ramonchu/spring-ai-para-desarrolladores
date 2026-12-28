@@ -1,0 +1,235 @@
+Fecha: 2026-12-25 23:06:19 +0100
+De salidas/registro.jsonl, lo que vio registro.py durante 32-paralelo.txt.
+
+Peticiones al modelo de chat: 19; de la primera a la última respuesta: 23,6 s
+A la vez, como mucho: 10; en el minuto más cargado empezaron 19
+  +   0,0 s    3,9 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,0 s    4,5 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,0 s    4,6 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,0 s    4,8 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,0 s    6,8 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,0 s    4,5 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,4 s    8,7 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,5 s    4,6 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,5 s    3,2 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   0,5 s    4,1 s  HTTP 200  «Lees un correo que llega a la persona de com…»
+  +   4,0 s    3,4 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   4,0 s   13,0 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   4,5 s    4,6 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   4,5 s    8,1 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   4,6 s    4,5 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   4,6 s   19,0 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   4,8 s    4,7 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   5,1 s    4,2 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+  +   6,8 s    8,3 s  HTTP 200  «Extraes la ficha de producto del correo de u…»
+
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 1048 caracteres: «De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 384 de entrada, 231 de salida (222 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,9 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 944 caracteres: «De: Pau Serra <pau.serra@sonido-balear.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 332 de entrada, 225 de salida (216 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 881 caracteres: «De: Toni Vidal <toni@mobiliario-oficina-vidal.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 322 de entrada, 274 de salida (265 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 1018 caracteres: «De: Carlos Bonet <carlos.bonet.audio@correo.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 364 de entrada, 290 de salida (281 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 908 caracteres: «De: Toni Vidal <toni@mobiliario-oficina-vidal.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 326 de entrada, 217 de salida (208 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,1 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 974 caracteres: «De: Elena Mas <emas@pantallas-mediterraneo.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 353 de entrada, 249 de salida (240 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 927 caracteres: «De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 331 de entrada, 240 de salida (231 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 974 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 349 de entrada, 226 de salida (217 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 6,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 939 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 330 de entrada, 371 de salida (362 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": true}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,4 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1414 caracteres: «De: Pau Serra <pau.serra@sonido-balear.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 541 de entrada, 293 de salida (246 de razonamiento); coste: 0
+  Contenido de la respuesta: {"garantiaMeses": null, "iva": null, "nombre": "Altavoz Bluetooth portátil resistente al agua", "precio": null, "unidades": 200}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,6 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1351 caracteres: «De: Toni Vidal <toni@mobiliario-oficina-vidal.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 531 de entrada, 368 de salida (318 de razonamiento); coste: 0
+  Contenido de la respuesta: {"garantiaMeses": 24, "iva": "aparte", "nombre": "Lámpara LED de escritorio con regulador", "precio": 18, "unidades": 30}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 198 caracteres: «Lees un correo que llega a la persona de compras de catalogo, una tienda»
+    user, 834 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 299 de entrada, 644 de salida (635 de razonamiento); coste: 0
+  Contenido de la respuesta: {"oferta": false}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,5 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1378 caracteres: «De: Toni Vidal <toni@mobiliario-oficina-vidal.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 535 de entrada, 393 de salida (345 de razonamiento); coste: 0
+  Contenido de la respuesta: {"garantiaMeses":36,"iva":"incluido","nombre":"Silla ergonómica de oficina con reposacabezas","precio":228.69,"unidades":8}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1444 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 558 de entrada, 376 de salida (335 de razonamiento); coste: 0
+  Contenido de la respuesta: {"garantiaMeses":24,"iva":"aparte","nombre":"Webcam Full HD 1080p","precio":45,"unidades":60}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1397 caracteres: «De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 540 de entrada, 477 de salida (435 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Hub USB-C de 7 puertos","precio":27.30,"iva":"aparte","unidades":80,"garantiaMeses":12}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8,1 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1488 caracteres: «De: Carlos Bonet <carlos.bonet.audio@correo.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 573 de entrada, 698 de salida (659 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","unidades":null,"garantiaMeses":24}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1409 caracteres: «De: Jorge Pons <jorge.pons@llevant-distribuciones.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 539 de entrada, 810 de salida (771 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Cable USB-C de 2 metros","precio":6.2,"iva":"aparte","unidades":0,"garantiaMeses":12}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 13 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1518 caracteres: «De: Marta Ruiz <marta.ruiz@conecta-perifericos.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 593 de entrada, 749 de salida (709 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre":"Ratón vertical ergonómico","precio":32.90,"iva":"aparte","unidades":120,"garantiaMeses":null}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 19 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 366 caracteres: «Extraes la ficha de producto del correo de un distribuidor:»
+    user, 1444 caracteres: «De: Elena Mas <emas@pantallas-mediterraneo.example>»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 562 de entrada, 552 de salida (498 de razonamiento); coste: 0
+  Contenido de la respuesta: {"nombre": "Monitor 32 pulgadas 4K para diseño", "precio": 1149.0, "iva": "aparte", "unidades": 6, "garantiaMeses": 36}
+  Llamadas pedidas en la respuesta: 0

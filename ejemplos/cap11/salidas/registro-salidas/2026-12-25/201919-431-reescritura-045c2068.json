@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-25T20:19:19.431+01:00",
+  "etiqueta" : "reescritura",
+  "hashPrompt" : "sha256:045c20680b4e85ea0eb035ff4d365ba9919240ede561cfe0918b99242e0c4ddd",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Reescribe el último mensaje de esta conversación con un cliente de\ncatalogo como una pregunta que se entienda sin la conversación:\nañade lo que haga falta de ella, como el producto del que se habla.\nResponde solo con la pregunta, en español.\n\nConversación:\nUSER: ¿Cuánto dura la pila del ratón?\nASSISTANT: {\n  \"citas\": [\n    {\n      \"fuente\": \"manuales/3-raton.md\",\n      \"seccion\": \"Especificaciones\"\n    }\n  ],\n  \"texto\": \"Unos 12 meses con un uso de ocho horas al día.\"\n}\nUSER: ¿Y cómo sé que se está acabando?\n\nÚltimo mensaje: ¿Y cómo sé que se está acabando?\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cómo sé que la pila del ratón se está acabando?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 179,
+  "tokensSalida" : 222,
+  "error" : null
+}

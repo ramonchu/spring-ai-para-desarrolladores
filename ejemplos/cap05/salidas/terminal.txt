@@ -1,0 +1,108 @@
+Pasos del capítulo 5 en …, 2026-12-24 12:31
+Modelo del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+Segundo modelo: particle-ai/particle-1:free (particle-ai/particle-1-20261027)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+catalogo de partida: ejemplos/cap04/catalogo de HEAD (…)
+
+El catalogo del capítulo 4
+01-copia                           guardado
+
+Tiempo agotado
+02-timeout                         500   7,4 s  {"timestamp":"2026-12-24T11:31:24.465Z",
+03-timeout-falso                   guardado
+04-timeout-error                   guardado
+
+Reintentar lo que se puede reintentar
+05-reintento                       200   0,9 s  Respuesta del proveedor falso.
+06-reintento-falso                 guardado
+07-retry-after                     200  10,5 s  Respuesta del proveedor falso.
+08-retry-after-falso               guardado
+09-agotados                        500   3,6 s  {"timestamp":"2026-12-24T11:31:56.465Z",
+10-agotados-falso                  guardado
+11-agotados-error                  guardado
+12-retry-max-attempts              200   1,8 s  Respuesta del proveedor falso.
+13-retry-max-attempts-falso        guardado
+14-chat-max-retries                500   0,4 s  {"timestamp":"2026-12-24T11:32:10.160Z",
+15-chat-max-retries-falso          guardado
+16-chat-max-retries-error          guardado
+17-chat-max-retries-3              500   0,4 s  {"timestamp":"2026-12-24T11:32:16.342Z",
+18-chat-max-retries-3-falso        guardado
+19-chat-max-retries-3-error        guardado
+20-clave                           500   0,4 s  {"timestamp":"2026-12-24T11:32:22.489Z",
+21-clave-falso                     guardado
+22-clave-error                     guardado
+23-modelo-desaparecido             500   0,7 s  {"timestamp":"2026-12-24T11:32:27.988Z",
+24-modelo-desaparecido-error       guardado
+25-modelo-mal-escrito              500   0,6 s  {"timestamp":"2026-12-24T11:32:32.968Z",
+26-modelo-mal-escrito-error        guardado
+27-reintentos-2                    500   1,7 s  {"timestamp":"2026-12-24T11:32:40.002Z",
+28-reintentos-2-falso              guardado
+29-reintentos-2-error              guardado
+30-verify-1                        salida 0
+31-verify-1-recortada              guardado
+
+Registrar cada salida
+32-registro-ficha                  200  37,1 s  {"nombre":"Webcam Full HD 1080p","precio
+33-registro-registro               guardado
+34-registro-ls                     guardado
+35-registro-fichero                guardado
+36-registro-fichero-recortado      guardado
+37-verify                          salida 0
+38-verify-recortada                guardado
+
+Cambiar de modelo sin tocar el código
+  01-webcam.txt      200   6,2 s  {"nombre":"Webcam Full HD 1080p","precio
+  02-hub.txt         200   9,8 s  {"nombre":"Hub USB-C de 7 puertos","prec
+  03-silla.txt       200   6,7 s  {"nombre":"Silla ergonómica de oficina c
+  04-cable.txt       200  26,0 s  {"nombre":"Cable USB-C de 2 metros","pre
+  05-altavoz.txt     200   5,0 s  {"nombre":"Altavoz Bluetooth portátil re
+  06-monitor.txt     200  12,9 s  {"nombre":"Monitor 32 pulgadas 4K para d
+  07-raton.txt       200  13,4 s  {"nombre":"Ratón vertical ergonómico","p
+  08-soporte.txt     422  11,3 s  {"status":422,"title":"La ficha no pasa 
+  09-microfono.txt   200   6,4 s  {"nombre":"Micrófono USB de condensador"
+  10-lampara.txt     200   3,9 s  {"nombre":"Lámpara LED de escritorio con
+39-fichas-libro                    guardado
+40-fichas-libro-medida             guardado
+  Acertados: 40 de 40; fallados: 0 de 40.
+  Nulos correctos: 5 de 5; inventados: 0 de 5.
+  Fichas enteras: 9 de 10.
+  Peticiones al modelo que vio registro.py: 10 para 10 correos.
+  01-webcam.txt      200   5,4 s  {"nombre":"Webcam Full HD 1080p","precio
+  02-hub.txt         200   9,1 s  {"nombre":"Hub USB-C de 7 puertos","prec
+  03-silla.txt       500   6,8 s  {"timestamp":"2026-12-24T11:36:04.180Z",
+  04-cable.txt       200   4,6 s  {"nombre":"Cable USB-C de 2 metros","pre
+  05-altavoz.txt     200   2,6 s  {"nombre":"Altavoz Bluetooth portátil re
+  06-monitor.txt     500   6,0 s  {"timestamp":"2026-12-24T11:36:17.576Z",
+  07-raton.txt       200   9,3 s  {"nombre":"Ratón vertical ergonómico","p
+  08-soporte.txt     500   5,8 s  {"timestamp":"2026-12-24T11:36:32.804Z",
+  09-microfono.txt   500   6,1 s  {"timestamp":"2026-12-24T11:36:39.001Z",
+  10-lampara.txt     200   3,9 s  {"nombre":"Lámpara LED de escritorio con
+41-fichas-segundo                  guardado
+42-fichas-segundo-medida           guardado
+  Acertados: 26 de 26; fallados: 0 de 26.
+  Nulos correctos: 4 de 4; inventados: 0 de 4.
+  Fichas enteras: 6 de 10.
+  Peticiones al modelo que vio registro.py: 36 para 10 correos.
+43-fichas-segundo-error            guardado
+44-429-real                        guardado
+45-comparacion                     guardado
+  Campos con ficha de los dos modelos: 30.
+  Con el mismo valor: 30; con valores distintos: 0.
+46-registro-hashes                 guardado
+47-modelos-gratuitos               guardado
+
+Lo que cuesta una llamada
+48-coste                           guardado
+49-km87                            200   4,4 s  No tengo acceso al manual específico del
+50-km87-fichero                    guardado
+
+51-verify-modelo                   salida 0
+52-verify-modelo-recortada         guardado
+
+Salidas de RegistroSalidasAdvisor: 24, copiadas a salidas/registro-salidas/
+Uso de la clave: el mismo antes y después (0.000026489 $): coste 0 €.
+Peticiones que vio registro.py: 57 (52 a chat/completions)
+Pruebas por defecto: Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+Pruebas con -Dgroups=modelo: Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+ejemplos/cap05/catalogo no está en HEAD: haz commit y lanza
+./ejecutar.sh comparar para compararlo con lo que ha quedado en ….

@@ -1,0 +1,9 @@
+Fecha: 2026-12-25 21:32:14 +0100
+Del registro de catalogo durante 54-altavoz.txt, las líneas de
+HerramientasCatalogo y de HerramientasAlta (grep -E
+'HerramientasCatalogo|HerramientasAlta'), con el hilo entre corchetes y sin
+la fecha, el proceso ni el nombre de la clase.
+
+INFO [nio-8090-exec-6] Herramienta buscarPorNombre, texto «Altavoz Bluetooth portátil resistente al agua»
+INFO [nio-8090-exec-6] Herramienta buscarPorNombre, texto «Altavoz Bluetooth»
+INFO [nio-8090-exec-6] Herramienta proponerAlta, FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua, precio=null, iva=null, unidades=200, garantiaMeses=null]

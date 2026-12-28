@@ -1,0 +1,9 @@
+Fecha: 2026-12-26 10:52:56 +0100
+Orden: curl -s -N --max-time 2 localhost:8090/sse
+Código de salida: 0
+
+event:endpoint
+data: /mcp/message?sessionId=e80f28fc-6bb7-44f0-8428-100a3900eb6b
+
+
+(curl: 0)

@@ -1,0 +1,35 @@
+Fecha: 2026-12-24 10:42:59 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Cuánto cuesta el teclado mecánico?'
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18748/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 18,9 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 18,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Campos del cuerpo: messages, model
+  finish_reason: stop; tokens: 28 de entrada, 984 de salida (602 de razonamiento); coste: 0
+
+El precio de un teclado mecánico varía mucho según la marca, el modelo, el tamaño y las características. No hay un precio único sin saber cuál buscas.
+
+Aquí tienes rangos aproximados (en USD, pueden variar según tu país):
+
+*   **Gama de entrada:** $30 – $60 USD  
+    (Ejemplos: teclados básicos de marcas como Redragon, Royal Kludge, Keychron entrada)
+*   **Gama media:** $60 – $120 USD  
+    (Ejemplos: Keychron Q/K series, Corsair K, Razer BlackWidow, modelos con aluminio o hot-swap)
+*   **Gama alta / personalizados:** $150 – $300+ USD  
+    (Teclados custom, switches premium, carcasa de aluminio, teclas PBT, etc.)
+
+**Factores que influyen en el costo:**
+*   **Switches:** Cherry MX, Gateron, Kailh, etc.
+*   **Materiales:** plástico vs. aluminio
+*   **Teclas (keycaps):** ABS vs. PBT
+*   **Conectividad:** con cable, inalámbrico o Bluetooth
+*   **Tamaño:** 100%, TKL (80%), 75%, 60%, etc.
+*   **Extras:** iluminación RGB, teclas macro, hot-swap, pantalla OLED, etc.
+
+**Para darte un precio más exacto, dime:**
+1. ¿Qué marca o modelo te interesa?
+2. ¿Cuál es tu presupuesto aproximado?
+3. ¿En qué país estás (para consultar precios locales)?
+
+Si me das esos detalles, puedo buscarte opciones específicas.

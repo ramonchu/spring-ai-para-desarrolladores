@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T21:28:15.110+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:76e3264bd3335717f08653c0e63837878f3381c4afbf7e736acb384f48b4c8b8",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "The user query is outside your knowledge base.\nPolitely inform the user that you can't answer it.\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Lo siento, no puedo responder a esa consulta. Solo atiendo dudas sobre los productos de nuestro catálogo de periféricos. ¿Te interesa algo sobre teclados, ratones, auriculares u otros accesorios?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 67,
+  "tokensSalida" : 192,
+  "error" : null
+}

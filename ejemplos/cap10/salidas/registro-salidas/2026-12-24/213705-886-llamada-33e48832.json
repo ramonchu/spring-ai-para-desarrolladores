@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:37:05.886+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:33e488321f80ab511673dc103df4a71d5e67f458ac0fba15d222877510d184f5",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Por qué el puntero del ratón se mueve a saltos?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "puntero del ratón se mueve a saltos causa",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 70,
+  "tokensSalida" : 695,
+  "error" : null
+}

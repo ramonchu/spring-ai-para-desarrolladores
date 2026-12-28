@@ -1,0 +1,44 @@
+Fecha: 2026-12-25 21:00:42 +0100
+Orden: curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -d '¿Cuánto cuesta el producto 42?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18410/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 3,8 s
+Peticiones que vio registro.py: 3; al modelo de chat (POST /chat/completions), una por vuelta: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 30 caracteres: «¿Cuánto cuesta el producto 42?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 730 de entrada, 57 de salida (29 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-ac68bec6-2210-4909-a58e-15b692b72a8b: consultarProducto {"id":42}
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 4: consultarProducto, buscarPorNombre, buscarProductos, listarProductos
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 30 caracteres: «¿Cuánto cuesta el producto 42?»
+    assistant, 0 caracteres: «»
+      llamada call-ac68bec6-2210-4909-a58e-15b692b72a8b: consultarProducto {"id":42}
+    tool, 35 caracteres, resultado de call-ac68bec6-2210-4909-a58e-15b692b72a8b: «No hay ningún producto con el id 42»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 814 de entrada, 52 de salida (31 de razonamiento); coste: 0
+  Contenido de la respuesta: Lo siento, no existe ningún producto con el identificador 42 en nuestro catálogo.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "Lo siento, no existe ningún producto con el identificador 42 en nuestro catálogo.",
+  "llamadas": [
+    {
+      "herramienta": "consultarProducto",
+      "argumentos": {
+        "id": 42
+      }
+    }
+  ]
+}

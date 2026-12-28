@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 08:43:22 +0100
+Orden: grep -E 'Started|Flyway|Table "PRODUCTO"' ../flyway.log | head -3
+
+2026-12-27T08:43:21.770+01:00  INFO 70924 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Started CatalogoApplication in 7.021 seconds (process running for 7.86)
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCTO" not found (this database is empty); SQL statement:

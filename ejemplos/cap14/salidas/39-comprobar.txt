@@ -1,0 +1,117 @@
+Fecha: 2026-12-25 23:10:28 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=bandeja "-Dspring-boot.run.arguments=comprobar" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18619/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; FichasComprobadas con los diez correos, en paralelo)
+Código de salida: 0
+Duración (date +%s, antes y después): 104 s
+Peticiones que vio registro.py: 25, por modelo pedido:
+  nvidia/nemotron-3.5-super-vl:free: 24 peticiones (24 con HTTP 200); tokens: 12949 de entrada, 21706 de salida; usage.cost sumado: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25058 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 17 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 51 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap14/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 19 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+Fichas con comprobación, en paralelo: 10 correos, tope de 3 rondas
+Semáforo: 20 llamadas al modelo por minuto
+
+01-webcam.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1097 de
+  entrada y 566 de salida; 7,7 s
+  ronda 1: FichaProducto[nombre=Webcam Full HD 1080p, precio=45.0, iva=aparte,
+    unidades=60, garantiaMeses=24]
+    sin fallos
+
+02-hub.txt: dada por buena tras 2 de 3 rondas; llamadas: 4; tokens: 2164 de
+  entrada y 5330 de salida; 98,1 s
+  ronda 1: FichaProducto[nombre=Hub USB-C de 7 puertos, precio=27.3, iva=aparte,
+    unidades=80, garantiaMeses=12]
+    - iva: el correo no proporciona un valor para iva, solo indica que el precio
+      es sin impuestos
+  ronda 2: FichaProducto[nombre=Hub USB-C de 7 puertos, precio=27.3, iva=null,
+    unidades=80, garantiaMeses=12]
+    sin fallos
+
+03-silla.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1056 de
+  entrada y 748 de salida; 8,7 s
+  ronda 1: FichaProducto[nombre=Silla ergonómica de oficina con reposacabezas,
+    precio=228.69, iva=incluido, unidades=8, garantiaMeses=36]
+    sin fallos
+
+04-cable.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1055 de
+  entrada y 1784 de salida; 21,4 s
+  ronda 1: FichaProducto[nombre=Cable USB-C de 2 metros, precio=6.2, iva=aparte,
+    unidades=0, garantiaMeses=12]
+    sin fallos
+
+05-altavoz.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1061 de
+  entrada y 1022 de salida; 11,9 s
+  ronda 1: FichaProducto[nombre=Altavoz Bluetooth portátil resistente al agua,
+    precio=null, iva=null, unidades=200, garantiaMeses=null]
+    sin fallos
+
+06-monitor.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1107 de
+  entrada y 1238 de salida; 13,6 s
+  ronda 1: FichaProducto[nombre=Monitor 32 pulgadas 4K para diseño,
+    precio=1149.0, iva=aparte, unidades=6, garantiaMeses=36]
+    sin fallos
+
+07-raton.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1163 de
+  entrada y 2898 de salida; 32,9 s
+  ronda 1: FichaProducto[nombre=Ratón vertical ergonómico, precio=32.9,
+    iva=aparte, unidades=120, garantiaMeses=null]
+    sin fallos
+
+08-soporte.txt: sin dar por buena tras 3 de 3 rondas; llamadas: 4; tokens: 2080
+  de entrada y 4487 de salida; 88,5 s
+  ronda 1: sin ficha: no pasa la validación
+    - precio: tiene que ser mayor que 0
+  ronda 2: FichaProducto[nombre=Soporte para móvil de aluminio, precio=null,
+    iva=null, unidades=20, garantiaMeses=null]
+    - precio: el correo indica 0 € pero la ficha tiene null
+  ronda 3: sin ficha: no pasa la validación
+    - precio: tiene que ser mayor que 0
+
+09-microfono.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1123
+  de entrada y 1305 de salida; 16,9 s
+  ronda 1: FichaProducto[nombre=Micrófono USB de condensador, precio=56.4,
+    iva=aparte, unidades=null, garantiaMeses=24]
+    sin fallos
+
+10-lampara.txt: dada por buena tras 1 de 3 rondas; llamadas: 2; tokens: 1043 de
+  entrada y 2328 de salida; 34,6 s
+  ronda 1: FichaProducto[nombre=Lámpara LED de escritorio con regulador,
+    precio=18.0, iva=aparte, unidades=30, garantiaMeses=24]
+    sin fallos
+
+Llamadas que esperaron al semáforo: 0
+Total: 9 de 10 fichas dadas por buenas; llamadas: 24; tokens: 12949 de entrada y
+  21706 de salida; 98,1 s
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:43 min
+[INFO] Finished at: 2026-12-25T23:10:28+01:00
+[INFO] ------------------------------------------------------------------------

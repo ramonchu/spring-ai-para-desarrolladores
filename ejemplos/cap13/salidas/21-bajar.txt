@@ -1,0 +1,12 @@
+Fecha: 2026-12-25 21:30:27 +0100
+Orden: docker compose -f compose-desarrollo.yaml down -v
+Código de salida: 0
+
+ Container catalogo-desarrollo-db-1 Stopping 
+ Container catalogo-desarrollo-db-1 Stopped 
+ Container catalogo-desarrollo-db-1 Removing 
+ Container catalogo-desarrollo-db-1 Removed 
+ Volume catalogo-desarrollo_datos Removing 
+ Network catalogo-desarrollo_default Removing 
+ Volume catalogo-desarrollo_datos Removed 
+ Network catalogo-desarrollo_default Removed 

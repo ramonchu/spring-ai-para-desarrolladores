@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:31:04.858+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:8439f8e4a0c3d1098002a8d986afce289d96843e10433f3e3f551e2d260fe9f8",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿Cuánto tarda un pedido en llegar a Mallorca?\n\n\tResponse:\n\tA Baleares, el plazo es de tres a cinco días laborables.\n\n\tContext:\n\t# Envíos\n\n\t## Plazos de entrega\n\n\tLos pedidos hechos antes de las 14:00 de un día laborable salen ese mismo\n\tdía del almacén; los de después, al día laborable siguiente. En la\n\tpenínsula se entregan en 24 o 48 horas laborables desde la salida.\n\n\tA Baleares, el plazo es de tres a cinco días laborables. A Canarias,\n\tCeuta y Melilla la tienda no envía por ahora, porque los trámites de\n\taduana alargan la entrega más de lo que podemos garantizar.\n\t# Devoluciones\n\n\t## Reembolso\n\n\tDevolvemos el dinero en los 14 días siguientes a recibir el producto en\n\tel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\n\tel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n\t50 €, el reembolso no descuenta el envío de ida.\n\t# Envíos\n\n\t## Seguimiento del pedido\n\n\tCuando el pedido sale del almacén te llega un correo con el número de\n\tseguimiento y el enlace para ver por dónde va. Si en dos días laborables\n\tel seguimiento no se ha movido, escribe a envios@tienda.example con el\n\tnúmero de pedido.\n\n\tEl repartidor hace dos intentos de entrega. Si los dos fallan, el paquete\n\tqueda siete días en un punto de recogida cercano y después vuelve a la\n\ttienda, que devuelve el importe del pedido sin el precio del envío.\n\t# Alta de proveedores\n\n\t## Condiciones que pedimos\n\n\tLa garantía mínima es de 24 meses, la misma que exige la política de\n\tgarantía. El proveedor tiene que aceptar las devoluciones de producto\n\tdefectuoso durante toda la garantía, con los portes a su cargo.\n\n\tPagamos las facturas a 60 días desde la fecha de recepción de la\n\tmercancía, por transferencia. No trabajamos con pagos por adelantado\n\tsalvo en el primer pedido de un proveedor nuevo, y nunca por encima de\n\t2.000 €.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 709,
+  "tokensSalida" : 68,
+  "error" : null
+}

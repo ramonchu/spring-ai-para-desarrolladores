@@ -1,0 +1,6 @@
+Fecha: 2026-12-24 12:31:24 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Tenéis webcams?'
+catalogo: ./mvnw spring-boot:run -Dspring-boot.run.arguments="--spring.ai.openai.timeout=1s" con PROVEEDOR_URL=http://127.0.0.1:9090/v1, OPENROUTER_API_KEY=clave-del-proveedor-falso y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; spring.ai.openai.timeout=1s; max-retries sin fijar (3); el proveedor falso tarda 3 s en cada petición
+Respuesta de catalogo: HTTP 500, en 7,4 s
+
+{"timestamp":"2026-12-24T11:31:24.465Z","status":500,"error":"Internal Server Error","path":"/asistente/pregunta"}

@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:15:49.271+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:d8cc7bc165f32721db41b292a392b1b9ce9f293c75d2d9ebe3655b64b23c2163",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\t¿El cable HDMI sirve para 4K a 120 hercios?\n\n\tResponse:\n\tSí, el cable HDMI cumple la norma HDMI 2.1 y lleva imagen 4K a 120 hercios.\n\n\tContext:\n\t# Cable HDMI\n\n\t## Problemas frecuentes\n\n\tSi no hay imagen, desenchufa el cable de los dos lados, vuelve a enchufarlo\n\tcon los dos aparatos encendidos y elige la entrada correcta en la\n\tpantalla. Si un televisor solo da 4K a 60 hercios, comprueba que la\n\tentrada que usas es HDMI 2.1: muchos televisores solo la tienen en una de\n\tsus entradas.\n\n\tSi la imagen se corta o aparecen puntos de colores, el cable puede estar\n\tdoblado en exceso cerca del conector. No hagas curvas cerradas junto a la\n\tclavija ni lo pises con la silla.\n\t# Cable HDMI\n\n\t## Especificaciones\n\n\tEl cable mide 2 metros y cumple la norma HDMI 2.1, con un ancho de banda\n\tde 48 gigabits por segundo. Lleva imagen 4K a 120 hercios u 8K a 60\n\thercios, y sonido multicanal, entre ellos el del canal de retorno de\n\taudio mejorado de los televisores.\n\n\tLos conectores son HDMI de tamaño estándar (tipo A) en los dos extremos.\n\tPara un portátil con mini HDMI, micro HDMI o USB-C hace falta un\n\tadaptador, que no viene incluido.\n\t# Cable HDMI\n\n\t## Instalación\n\n\tEnchufa un extremo a la salida HDMI del ordenador o de la consola y el\n\totro a la entrada HDMI del monitor o del televisor. Los dos extremos son\n\tiguales y el cable funciona en los dos sentidos. Si la pantalla tiene\n\tvarias entradas, elige con su mando o su menú la que has usado.\n\t# Monitor 27 pulgadas\n\n\t## Problemas frecuentes\n\n\tSi la pantalla dice «Sin señal», comprueba que el cable está bien\n\tencajado en los dos extremos y elige la entrada a mano en el menú, con el\n\tbotón de la parte de atrás. Algunos portátiles necesitan que se active la\n\tpantalla externa desde el sistema.\n\n\tSi la imagen parpadea, cambia el cable: un cable HDMI antiguo o muy largo\n\tno siempre aguanta 2560 por 1440 a 75 hercios. Si los colores se ven\n\tapagados, restablece el modo de imagen a «Estándar» en el menú.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 760,
+  "tokensSalida" : 84,
+  "error" : null
+}

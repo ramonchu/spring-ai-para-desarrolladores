@@ -1,0 +1,5 @@
+Fecha: 2026-12-26 10:53:52 +0100
+Del registro de catalogo durante 26-cruce.txt: todas sus
+líneas, sin la fecha, el proceso ni el hilo, sin las de la pila de
+llamadas que empiezan por «at », cortadas a 240 caracteres.
+

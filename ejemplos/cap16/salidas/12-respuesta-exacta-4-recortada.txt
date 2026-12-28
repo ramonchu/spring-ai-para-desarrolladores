@@ -1,0 +1,22 @@
+Recorte de 11-respuesta-exacta-4.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso),
+las de cada fallo y el resultado de Maven, cortadas a 240 caracteres
+salvo las de expected: y but was:.
+
+[INFO] Running com.ejemplo.catalogo.asistente.RespuestaExactaTest
+    tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+    o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34436/test?loggerLevel=OFF)
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 28.47 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.RespuestaExactaTest
+[ERROR] com.ejemplo.catalogo.asistente.RespuestaExactaTest.daLaMismaRespuestaQueLaVezAnterior -- Time elapsed: 22.92 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+expected: "Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano."
+ but was: "Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano. Si devuelves por un fallo o porque te enviamos otro producto, la devolución es gratis. Si devuelves porque has cambiado de opinión, se descuentan 4,90 € del reembolso por el envío de vuelta."
+[ERROR] Failures: 
+[ERROR]   RespuestaExactaTest.daLaMismaRespuestaQueLaVezAnterior:46 
+expected: "Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano."
+ but was: "Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano. Si devuelves por un fallo o porque te enviamos otro producto, la devolución es gratis. Si devuelves porque has cambiado de opinión, se descuentan 4,90 € del reembolso por el envío de vuelta."
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[ERROR] BUILD FAILURE
+[INFO] Total time:  30.096 s

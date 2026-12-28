@@ -1,0 +1,5 @@
+Recorte de lo que escribió catalogo (./mvnw spring-boot:run) en el
+paso anterior: la excepción de la línea ERROR y la causa raíz.
+
+Excepción: Request processing failed: com.openai.errors.NotFoundException: 404: This model is unavailable for free. The paid version is available now - use this slug instead: scaledown/toolcall-fast
+Causa raíz: com.openai.errors.NotFoundException: 404: This model is unavailable for free. The paid version is available now - use this slug instead: scaledown/toolcall-fast

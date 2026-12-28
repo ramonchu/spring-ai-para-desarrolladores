@@ -1,0 +1,11 @@
+Fecha: 2026-12-26 10:53:52 +0100
+Orden: curl -s -i localhost:8090/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2025-11-25", "capabilities": {}, "clientInfo": {"name": "curl", "version": "8"}}}'
+Código de salida: 0
+
+HTTP/1.1 200 
+Mcp-Session-Id: f1c308ac-d06f-434b-b499-d00edd0fb771
+Content-Type: application/json
+Content-Length: 275
+Date: Sat, 26 Dec 2026 09:53:52 GMT
+
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":"2025-11-25","capabilities":{"completions":{},"logging":{},"prompts":{"listChanged":true},"resources":{"subscribe":false,"listChanged":true},"tools":{"listChanged":true}},"serverInfo":{"name":"catalogo","version":"1.0.0"}}}

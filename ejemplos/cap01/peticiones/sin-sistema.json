@@ -1,0 +1,9 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "¿Cuánto cuesta el teclado mecánico? Responde en una frase."
+    }
+  ]
+}

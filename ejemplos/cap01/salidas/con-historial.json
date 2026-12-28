@@ -1,0 +1,21 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Atiendes la tienda catalogo. Da siempre el precio en euros."
+    },
+    {
+      "role": "user",
+      "content": "Toma nota: el teclado mecánico cuesta 89,90 €."
+    },
+    {
+      "role": "assistant",
+      "content": "He tomado nota:\n\n**Teclado mecánico: 89,90 €**\n\nQuedó registrado en el catálogo. ¿Necesitas que añada algo más o consultas algún otro producto?"
+    },
+    {
+      "role": "user",
+      "content": "¿Cuánto cuesta el teclado mecánico? Responde en una frase."
+    }
+  ]
+}

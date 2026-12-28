@@ -1,0 +1,20 @@
+Fecha: 2026-12-27 04:20:25 +0100
+Orden: javap -cp spring-ai-client-chat-2.1.1.jar:spring-ai-commons-2.1.1.jar -c <cada evaluador> | sed -n '/EvaluationResponse evaluate/,/areturn/p' | grep -E 'content|strip|String yes|String$|equalsIgnoreCase|EvaluationResponse."<init>"' (el jar de ~/.m2)
+Código de salida: 0
+
+== RelevancyEvaluator
+        61: invokeinterface #84,  1           // InterfaceMethod org/springframework/ai/chat/client/ChatClient$CallResponseSpec.content:()Ljava/lang/String;
+        81: invokevirtual #89                 // Method java/lang/String.strip:()Ljava/lang/String;
+        87: ldc           #94                 // String
+        91: ldc           #96                 // String yes
+        95: invokevirtual #98                 // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
+       115: ldc           #94                 // String
+       120: invokespecial #110                // Method org/springframework/ai/evaluation/EvaluationResponse."<init>":(ZFLjava/lang/String;Ljava/util/Map;)V
+== FactCheckingEvaluator
+        43: invokeinterface #77,  1           // InterfaceMethod org/springframework/ai/chat/client/ChatClient$CallResponseSpec.content:()Ljava/lang/String;
+        57: invokevirtual #82                 // Method java/lang/String.strip:()Ljava/lang/String;
+        63: ldc           #87                 // String
+        67: ldc           #89                 // String yes
+        71: invokevirtual #91                 // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
+        82: ldc           #87                 // String
+        87: invokespecial #103                // Method org/springframework/ai/evaluation/EvaluationResponse."<init>":(ZLjava/lang/String;Ljava/util/Map;)V

@@ -1,0 +1,18 @@
+Fecha: 2026-12-27 04:55:46 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-1/mensajes -H 'Content-Type: text/plain;charset=UTF-8' -d '¿Cuánto dura la pila del ratón?' | jq
+Respuesta de catalogo: HTTP 200, en 17,1 s (time_total de curl)
+Peticiones que vio registro.py: 4
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 7,9 s · reescritura · tokens: 105 de entrada, 426 de salida (405 de razonamiento)
+  GET /api/v1/models, HTTP 200
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 0,7 s · embeddings de 1 texto · tokens: 19 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 7,6 s · respuesta con fragmentos · tokens: 1136 de entrada, 632 de salida (571 de razonamiento)
+
+{
+  "texto": "Unos 12 meses con un uso de ocho horas al día.",
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

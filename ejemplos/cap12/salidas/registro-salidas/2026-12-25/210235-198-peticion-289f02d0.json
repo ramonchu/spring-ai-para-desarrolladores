@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T21:02:35.198+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:289f02d08fdf1cc76f3ff95278269a2f3d8e8e8957010fe90cba7c6d64bac20a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta la webcam de este correo:\n\nDe: Jorge Pons <jorge.pons@llevant-distribuciones.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Oferta webcam\n\nHola, Lucía:\n\nComo hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.\nEl precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en\nalmacén para envío inmediato. La garantía es de dos años.\n\nSi te encaja, me dices y os la reservo.\n\nUn saludo,\nJorge Pons\nDistribuciones Llevant\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Lo siento, pero no puedo dar de alta productos en el catálogo. Solo puedo consultar los artículos ya registrados. Si quieres, dime el nombre o el precio máximo y te ayudo a buscar la webcam.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 864,
+  "tokensSalida" : 238,
+  "error" : null
+}

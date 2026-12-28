@@ -1,0 +1,20 @@
+Recorte de 46-ci-evaluacion.txt: las líneas de Surefire, las de
+Testcontainers que arrancan contenedores (sin la fecha ni el proceso),
+las de cada fallo y el resultado de Maven, cortadas a 240 caracteres
+salvo las de expected: y but was:.
+
+[INFO] Running com.ejemplo.catalogo.asistente.EvaluacionTest
+    tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+    o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+    t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+    t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34476/test?loggerLevel=OFF)
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'com.ejemplo.catalogo.asistente.EvaluacionTest': Injection of autowired dependencies failed
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'MODELO_CHAT' in value "${MODELO_CHAT}" <-- "${spring.ai.openai.chat.model}"
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 11.18 s <<< FAILURE! -- in com.ejemplo.catalogo.asistente.EvaluacionTest
+[ERROR] com.ejemplo.catalogo.asistente.EvaluacionTest.initializationError -- Time elapsed: 11.18 s <<< ERROR!
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'com.ejemplo.catalogo.asistente.EvaluacionTest': Injection of autowired dependencies failed
+[ERROR] Errors: 
+[ERROR]   EvaluacionTest.initializationError » BeanCreation Error creating bean with name 'com.ejemplo.catalogo.asistente.EvaluacionTest': Injection of autowired dependencies failed
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+[ERROR] BUILD FAILURE
+[INFO] Total time:  13.781 s

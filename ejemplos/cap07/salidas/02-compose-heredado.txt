@@ -1,0 +1,389 @@
+Fecha: 2026-12-24 21:17:58 +0100
+Orden: ./mvnw spring-boot:run (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large, PROVEEDOR_URL=http://127.0.0.1:18920/api/v1, registro.py, SERVER_PORT=8090; sin spring.docker.compose.file: el compose.yaml heredado, sin DB_PASSWORD)
+Resultado: terminó sin arrancar, código de salida 1
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] Copying 7 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 15 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 7 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:17:50.233+01:00  INFO 70027 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : Starting CatalogoApplication using Java 25.0.5.1 with PID 70027 (…/catalogo/target/classes started by … in …/catalogo)
+2026-12-24T21:17:50.234+01:00  INFO 70027 --- [catalogo] [           main] c.ejemplo.catalogo.CatalogoApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:17:50.262+01:00  INFO 70027 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file …/catalogo/compose.yaml
+2026-12-24T21:17:50.573+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   : time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+2026-12-24T21:17:50.574+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   : time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+2026-12-24T21:17:50.647+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 Pulling 
+2026-12-24T21:17:51.329+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 pull access denied for catalogo, repository does not exist or may require 'docker login' 
+2026-12-24T21:17:51.488+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 Building 
+2026-12-24T21:17:51.574+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #1 [internal] load local bake definitions
+2026-12-24T21:17:51.725+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #1 reading from stdin 595B done
+2026-12-24T21:17:51.727+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #1 DONE 0.0s
+2026-12-24T21:17:51.902+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:51.902+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #2 [internal] load build definition from Dockerfile
+2026-12-24T21:17:51.902+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #2 transferring dockerfile: 836B done
+2026-12-24T21:17:51.902+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #2 DONE 0.0s
+2026-12-24T21:17:51.903+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:51.903+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #3 [internal] load metadata for docker.io/library/eclipse-temurin:25-jdk
+2026-12-24T21:17:52.463+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #3 ...
+2026-12-24T21:17:52.465+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.465+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #4 [internal] load metadata for docker.io/library/eclipse-temurin:25-jre
+2026-12-24T21:17:52.465+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #4 DONE 0.7s
+2026-12-24T21:17:52.707+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.707+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #3 [internal] load metadata for docker.io/library/eclipse-temurin:25-jdk
+2026-12-24T21:17:52.708+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #3 DONE 0.7s
+2026-12-24T21:17:52.708+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.708+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #5 [internal] load .dockerignore
+2026-12-24T21:17:52.708+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #5 transferring context: 64B done
+2026-12-24T21:17:52.708+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #5 DONE 0.0s
+2026-12-24T21:17:52.709+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.709+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #6 [stage-1 1/7] FROM docker.io/library/eclipse-temurin:25-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+2026-12-24T21:17:52.709+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #6 resolve docker.io/library/eclipse-temurin:25-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a 0.0s done
+2026-12-24T21:17:52.709+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #6 DONE 0.0s
+2026-12-24T21:17:52.710+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.710+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #7 [build 1/7] FROM docker.io/library/eclipse-temurin:25-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+2026-12-24T21:17:52.710+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #7 resolve docker.io/library/eclipse-temurin:25-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677 0.0s done
+2026-12-24T21:17:52.710+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #7 DONE 0.0s
+2026-12-24T21:17:52.710+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #8 [internal] load build context
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #8 transferring context: 76.46kB done
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #8 DONE 0.0s
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #9 [build 3/7] COPY mvnw pom.xml ./
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #9 CACHED
+2026-12-24T21:17:52.711+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #10 [build 2/7] WORKDIR /src
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #10 CACHED
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #11 [build 4/7] COPY .mvn .mvn
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #11 CACHED
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #12 [build 5/7] COPY src src
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #12 DONE 0.0s
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:52.712+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 [build 6/7] RUN --mount=type=cache,target=/root/.m2     ./mvnw package -DskipTests
+2026-12-24T21:17:53.424+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 0.869 [INFO] Scanning for projects...
+2026-12-24T21:17:53.636+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 0.931 [INFO] Loaded 25050 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+2026-12-24T21:17:53.641+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.087 [INFO] 
+2026-12-24T21:17:53.642+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.087 [INFO] ------------------------< com.ejemplo:catalogo >------------------------
+2026-12-24T21:17:53.642+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.087 [INFO] Building catalogo 0.0.1-SNAPSHOT
+2026-12-24T21:17:53.642+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.087 [INFO]   from pom.xml
+2026-12-24T21:17:53.642+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.087 [INFO] --------------------------------[ jar ]---------------------------------
+2026-12-24T21:17:53.914+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.359 [INFO] 
+2026-12-24T21:17:53.914+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.359 [INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+2026-12-24T21:17:54.054+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.424 [INFO] Copying 3 resources from src/main/resources to target/classes
+2026-12-24T21:17:54.061+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.431 [INFO] Copying 7 resources from src/main/resources to target/classes
+2026-12-24T21:17:54.062+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.433 [INFO] 
+2026-12-24T21:17:54.062+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.433 [INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+2026-12-24T21:17:54.062+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.499 [INFO] Recompiling the module because of changed source code.
+2026-12-24T21:17:54.213+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 1.506 [INFO] Compiling 15 source files with javac [debug parameters release 25] to target/classes
+2026-12-24T21:17:54.752+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.198 [INFO] 
+2026-12-24T21:17:54.753+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.198 [INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+2026-12-24T21:17:54.917+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.200 [INFO] skip non existing resourceDirectory /src/src/test/resources
+2026-12-24T21:17:54.918+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.200 [INFO] 
+2026-12-24T21:17:54.918+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.200 [INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+2026-12-24T21:17:54.918+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.210 [INFO] Recompiling the module because of changed dependency.
+2026-12-24T21:17:54.918+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.211 [INFO] Compiling 7 source files with javac [debug parameters release 25] to target/test-classes
+2026-12-24T21:17:55.123+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.567 [INFO] 
+2026-12-24T21:17:55.124+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.567 [INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+2026-12-24T21:17:55.318+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.637 [INFO] Tests are skipped.
+2026-12-24T21:17:55.319+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.637 [INFO] 
+2026-12-24T21:17:55.319+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.637 [INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+2026-12-24T21:17:55.319+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.763 [INFO] Building jar: /src/target/catalogo-0.0.1-SNAPSHOT.jar
+2026-12-24T21:17:55.501+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.795 [INFO] 
+2026-12-24T21:17:55.502+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 2.795 [INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+2026-12-24T21:17:55.846+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.291 [INFO] Replacing main artifact /src/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+2026-12-24T21:17:55.847+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.291 [INFO] The original artifact has been renamed to /src/target/catalogo-0.0.1-SNAPSHOT.jar.original
+2026-12-24T21:17:55.948+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.291 [INFO] ------------------------------------------------------------------------
+2026-12-24T21:17:55.948+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.291 [INFO] BUILD SUCCESS
+2026-12-24T21:17:55.948+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.291 [INFO] ------------------------------------------------------------------------
+2026-12-24T21:17:55.949+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.292 [INFO] Total time:  2.444 s
+2026-12-24T21:17:55.949+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.292 [INFO] Finished at: 2026-12-24T20:17:55Z
+2026-12-24T21:17:55.949+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 3.292 [INFO] ------------------------------------------------------------------------
+2026-12-24T21:17:55.949+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #13 DONE 3.4s
+2026-12-24T21:17:56.101+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.101+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #14 [build 7/7] RUN java -Djarmode=tools -jar target/*.jar     extract --layers --destination extraido
+2026-12-24T21:17:56.480+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #14 DONE 0.5s
+2026-12-24T21:17:56.581+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.581+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #15 [stage-1 5/7] COPY --from=build /src/extraido/spring-boot-loader/ ./
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #15 CACHED
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #16 [stage-1 2/7] RUN groupadd --gid 1001 app  && useradd --uid 1001 --gid app --no-create-home app
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #16 CACHED
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #17 [stage-1 3/7] WORKDIR /app
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #17 CACHED
+2026-12-24T21:17:56.582+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #18 [stage-1 4/7] COPY --from=build /src/extraido/dependencies/ ./
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #18 CACHED
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #19 [stage-1 6/7] COPY --from=build /src/extraido/snapshot-dependencies/ ./
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #19 CACHED
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #20 [stage-1 7/7] COPY --from=build /src/extraido/application/ ./
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #20 DONE 0.0s
+2026-12-24T21:17:56.583+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:56.584+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 exporting to image
+2026-12-24T21:17:56.792+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 exporting layers 0.0s done
+2026-12-24T21:17:56.792+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 exporting manifest sha256:1330f898dbf3359e075419f8b5d2d32a956f30fa190cfd11263ed7c767227a90 done
+2026-12-24T21:17:56.793+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 exporting config sha256:ad89db72ff5ec6618e884b793925dac26c2ca2e8f1986e1fe8500a2f534638a6 done
+2026-12-24T21:17:56.793+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 exporting attestation manifest sha256:01bf3549465e128f1d3fd42c18939a71b68502fee6b4eb0fbf74c43d1a8bfc85 done
+2026-12-24T21:17:56.793+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 exporting manifest list sha256:5bb4630197bfb21a75e6e45bfafab82abe43f12b416e8d254aef21bfb58f190a done
+2026-12-24T21:17:56.793+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 naming to docker.io/library/catalogo:0.2 done
+2026-12-24T21:17:56.793+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 unpacking to docker.io/library/catalogo:0.2
+2026-12-24T21:17:57.207+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 unpacking to docker.io/library/catalogo:0.2 0.6s done
+2026-12-24T21:17:57.290+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #21 DONE 0.6s
+2026-12-24T21:17:57.290+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : 
+2026-12-24T21:17:57.290+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #22 resolving provenance for metadata file
+2026-12-24T21:17:57.290+01:00  INFO 70027 --- [catalogo] [utReader-stdout] o.s.boot.docker.compose.core.DockerCli   : #22 DONE 0.0s
+2026-12-24T21:17:57.307+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Image catalogo:0.2 Built 
+2026-12-24T21:17:57.315+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_frontal Creating 
+2026-12-24T21:17:57.316+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_bd Creating 
+2026-12-24T21:17:57.316+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Volume catalogo_datos Creating 
+2026-12-24T21:17:57.318+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Volume catalogo_datos Created 
+2026-12-24T21:17:57.325+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_bd Created 
+2026-12-24T21:17:57.325+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Creating 
+2026-12-24T21:17:57.337+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Network catalogo_frontal Created 
+2026-12-24T21:17:57.427+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Created 
+2026-12-24T21:17:57.428+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Creating 
+2026-12-24T21:17:57.455+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 Created 
+2026-12-24T21:17:57.456+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Starting 
+2026-12-24T21:17:57.515+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Started 
+2026-12-24T21:17:57.515+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Waiting 
+2026-12-24T21:17:58.023+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-db-1 Error dependency db failed to start
+2026-12-24T21:17:58.024+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container catalogo-catalogo-1 not started: condition "service_healthy" of service "db" not met 
+2026-12-24T21:17:58.024+01:00  INFO 70027 --- [catalogo] [utReader-stderr] o.s.boot.docker.compose.core.DockerCli   : dependency failed to start: container catalogo-db-1 exited (1)
+2026-12-24T21:17:58.161+01:00  INFO 70027 --- [catalogo] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : docker compose up failed with the following logs:
+
+db-1  | Error: Database is uninitialized and superuser password is not specified.
+db-1  |        You must specify POSTGRES_PASSWORD to a non-empty value for the
+db-1  |        superuser. For example, "-e POSTGRES_PASSWORD=password" on "docker run".
+db-1  | 
+db-1  |        You may also use "POSTGRES_HOST_AUTH_METHOD=trust" to allow all
+db-1  |        connections without a password. This is *not* recommended.
+db-1  | 
+db-1  |        See PostgreSQL documentation about "trust":
+db-1  |        https://www.postgresql.org/docs/current/auth-trust.html
+
+2026-12-24T21:17:58.170+01:00 ERROR 70027 --- [catalogo] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.boot.docker.compose.core.ProcessExitException: 'docker compose --file …/catalogo/compose.yaml --ansi never up --no-color --detach --wait' failed with exit code 1.
+
+Stdout:
+#1 [internal] load local bake definitions
+#1 reading from stdin 595B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 836B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:25-jdk
+#3 ...
+
+#4 [internal] load metadata for docker.io/library/eclipse-temurin:25-jre
+#4 DONE 0.7s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:25-jdk
+#3 DONE 0.7s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 64B done
+#5 DONE 0.0s
+
+#6 [stage-1 1/7] FROM docker.io/library/eclipse-temurin:25-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+#6 resolve docker.io/library/eclipse-temurin:25-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a 0.0s done
+#6 DONE 0.0s
+
+#7 [build 1/7] FROM docker.io/library/eclipse-temurin:25-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+#7 resolve docker.io/library/eclipse-temurin:25-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677 0.0s done
+#7 DONE 0.0s
+
+#8 [internal] load build context
+#8 transferring context: 76.46kB done
+#8 DONE 0.0s
+
+#9 [build 3/7] COPY mvnw pom.xml ./
+#9 CACHED
+
+#10 [build 2/7] WORKDIR /src
+#10 CACHED
+
+#11 [build 4/7] COPY .mvn .mvn
+#11 CACHED
+
+#12 [build 5/7] COPY src src
+#12 DONE 0.0s
+
+#13 [build 6/7] RUN --mount=type=cache,target=/root/.m2     ./mvnw package -DskipTests
+#13 0.869 [INFO] Scanning for projects...
+#13 0.931 [INFO] Loaded 25050 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+#13 1.087 [INFO] 
+#13 1.087 [INFO] ------------------------< com.ejemplo:catalogo >------------------------
+#13 1.087 [INFO] Building catalogo 0.0.1-SNAPSHOT
+#13 1.087 [INFO]   from pom.xml
+#13 1.087 [INFO] --------------------------------[ jar ]---------------------------------
+#13 1.359 [INFO] 
+#13 1.359 [INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+#13 1.424 [INFO] Copying 3 resources from src/main/resources to target/classes
+#13 1.431 [INFO] Copying 7 resources from src/main/resources to target/classes
+#13 1.433 [INFO] 
+#13 1.433 [INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+#13 1.499 [INFO] Recompiling the module because of changed source code.
+#13 1.506 [INFO] Compiling 15 source files with javac [debug parameters release 25] to target/classes
+#13 2.198 [INFO] 
+#13 2.198 [INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+#13 2.200 [INFO] skip non existing resourceDirectory /src/src/test/resources
+#13 2.200 [INFO] 
+#13 2.200 [INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+#13 2.210 [INFO] Recompiling the module because of changed dependency.
+#13 2.211 [INFO] Compiling 7 source files with javac [debug parameters release 25] to target/test-classes
+#13 2.567 [INFO] 
+#13 2.567 [INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+#13 2.637 [INFO] Tests are skipped.
+#13 2.637 [INFO] 
+#13 2.637 [INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+#13 2.763 [INFO] Building jar: /src/target/catalogo-0.0.1-SNAPSHOT.jar
+#13 2.795 [INFO] 
+#13 2.795 [INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+#13 3.291 [INFO] Replacing main artifact /src/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+#13 3.291 [INFO] The original artifact has been renamed to /src/target/catalogo-0.0.1-SNAPSHOT.jar.original
+#13 3.291 [INFO] ------------------------------------------------------------------------
+#13 3.291 [INFO] BUILD SUCCESS
+#13 3.291 [INFO] ------------------------------------------------------------------------
+#13 3.292 [INFO] Total time:  2.444 s
+#13 3.292 [INFO] Finished at: 2026-12-24T20:17:55Z
+#13 3.292 [INFO] ------------------------------------------------------------------------
+#13 DONE 3.4s
+
+#14 [build 7/7] RUN java -Djarmode=tools -jar target/*.jar     extract --layers --destination extraido
+#14 DONE 0.5s
+
+#15 [stage-1 5/7] COPY --from=build /src/extraido/spring-boot-loader/ ./
+#15 CACHED
+
+#16 [stage-1 2/7] RUN groupadd --gid 1001 app  && useradd --uid 1001 --gid app --no-create-home app
+#16 CACHED
+
+#17 [stage-1 3/7] WORKDIR /app
+#17 CACHED
+
+#18 [stage-1 4/7] COPY --from=build /src/extraido/dependencies/ ./
+#18 CACHED
+
+#19 [stage-1 6/7] COPY --from=build /src/extraido/snapshot-dependencies/ ./
+#19 CACHED
+
+#20 [stage-1 7/7] COPY --from=build /src/extraido/application/ ./
+#20 DONE 0.0s
+
+#21 exporting to image
+#21 exporting layers 0.0s done
+#21 exporting manifest sha256:1330f898dbf3359e075419f8b5d2d32a956f30fa190cfd11263ed7c767227a90 done
+#21 exporting config sha256:ad89db72ff5ec6618e884b793925dac26c2ca2e8f1986e1fe8500a2f534638a6 done
+#21 exporting attestation manifest sha256:01bf3549465e128f1d3fd42c18939a71b68502fee6b4eb0fbf74c43d1a8bfc85 done
+#21 exporting manifest list sha256:5bb4630197bfb21a75e6e45bfafab82abe43f12b416e8d254aef21bfb58f190a done
+#21 naming to docker.io/library/catalogo:0.2 done
+#21 unpacking to docker.io/library/catalogo:0.2
+#21 unpacking to docker.io/library/catalogo:0.2 0.6s done
+#21 DONE 0.6s
+
+#22 resolving provenance for metadata file
+#22 DONE 0.0s
+
+
+Stderr:
+time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+time="2026-12-24T21:17:50+01:00" level=warning msg="The \"DB_PASSWORD\" variable is not set. Defaulting to a blank string."
+ Image catalogo:0.2 Pulling 
+ Image catalogo:0.2 pull access denied for catalogo, repository does not exist or may require 'docker login' 
+ Image catalogo:0.2 Building 
+ Image catalogo:0.2 Built 
+ Network catalogo_frontal Creating 
+ Network catalogo_bd Creating 
+ Volume catalogo_datos Creating 
+ Volume catalogo_datos Created 
+ Network catalogo_bd Created 
+ Container catalogo-db-1 Creating 
+ Network catalogo_frontal Created 
+ Container catalogo-db-1 Created 
+ Container catalogo-catalogo-1 Creating 
+ Container catalogo-catalogo-1 Created 
+ Container catalogo-db-1 Starting 
+ Container catalogo-db-1 Started 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Error dependency db failed to start
+ Container catalogo-catalogo-1 not started: condition "service_healthy" of service "db" not met 
+dependency failed to start: container catalogo-db-1 exited (1)
+
+	at org.springframework.boot.docker.compose.core.ProcessRunner.run(ProcessRunner.java:91) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.boot.docker.compose.core.DockerCli.run(DockerCli.java:71) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.boot.docker.compose.core.DefaultDockerCompose.up(DefaultDockerCompose.java:47) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.boot.docker.compose.lifecycle.StartCommand.applyTo(StartCommand.java:40) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeLifecycleManager.start(DockerComposeLifecycleManager.java:122) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeListener.onApplicationEvent(DockerComposeListener.java:42) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.boot.docker.compose.lifecycle.DockerComposeListener.onApplicationEvent(DockerComposeListener.java:24) ~[spring-boot-docker-compose-4.2.1.jar:4.2.1]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.doInvokeListener(SimpleApplicationEventMulticaster.java:169) ~[spring-context-7.1.1.jar:7.1.1]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.invokeListener(SimpleApplicationEventMulticaster.java:162) ~[spring-context-7.1.1.jar:7.1.1]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:140) ~[spring-context-7.1.1.jar:7.1.1]
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:122) ~[spring-context-7.1.1.jar:7.1.1]
+	at org.springframework.boot.context.event.EventPublishingRunListener.multicastInitialEvent(EventPublishingRunListener.java:126) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.context.event.EventPublishingRunListener.contextLoaded(EventPublishingRunListener.java:88) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplicationRunListeners.lambda$contextLoaded$0(SpringApplicationRunListeners.java:63) ~[spring-boot-4.2.1.jar:4.2.1]
+	at java.base/java.util.ImmutableCollections$List12.forEach(ImmutableCollections.java:681) ~[na:na]
+	at org.springframework.boot.SpringApplicationRunListeners.doWithListeners(SpringApplicationRunListeners.java:116) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplicationRunListeners.doWithListeners(SpringApplicationRunListeners.java:110) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplicationRunListeners.contextLoaded(SpringApplicationRunListeners.java:63) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.prepareContext(SpringApplication.java:405) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1355) ~[spring-boot-4.2.1.jar:4.2.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1344) ~[spring-boot-4.2.1.jar:4.2.1]
+	at com.ejemplo.catalogo.CatalogoApplication.main(CatalogoApplication.java:10) ~[classes/:na]
+
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.920 s
+[INFO] Finished at: 2026-12-24T21:17:58+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.2.1:run (default-cli) on project catalogo: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

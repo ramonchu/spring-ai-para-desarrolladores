@@ -1,0 +1,44 @@
+{
+  "fecha" : "2026-12-25T21:33:18.337+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:2c9d3dc4aba7a4e23fbfd15fa0b709ef27f16342ac4e1cdbef89361d76e4b083",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Da de alta la lámpara de este correo si no existe ya:\n\nDe: Toni Vidal <toni@mobiliario-oficina-vidal.example>\nPara: Lucía Ferrer <compras@tienda.example>\nAsunto: Lámparas\n\nHola, Lucía:\n\nLa Lámpara LED de escritorio con regulador sale a 18 € la unidad, IVA no\nincluido. Tengo 30 unidades y llevan 24 meses de garantía.\n\nEl envío son 6 € por pedido, sea cual sea el tamaño.\n\nSaludos,\nToni\n"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"lámpara\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: []"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarPorNombre: {\"texto\":\"LED\"}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarPorNombre: []"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a proponerAlta: {\"ficha\":{\"nombre\":\"Lámpara LED de escritorio con regulador\",\"precio\":18,\"iva\":\"aparte\",\"unidades\":30,\"garantiaMeses\":24}}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de proponerAlta: {\"id\":\"01a0ab5d-8e0d-4942-a344-831a9d29bbc0\",\"nombre\":\"Lámpara LED de escritorio con regulador\",\"precio\":18.0,\"iva\":\"aparte\",\"unidades\":30,\"garantiaMeses\":24,\"solicitante\":\"lucia.ferrer\",\"estado\":\"pendiente\",\"productoId\":null}"
+  } ],
+  "formato" : null,
+  "respuesta" : "He dado de alta la lámpara en el catálogo como propuesta pendiente:\n\n- **Nombre:** Lámpara LED de escritorio con regulador\n- **Precio:** 18 € (IVA aparte)\n- **Unidades:** 30\n- **Garantía:** 24 meses\n\nQueda a la espera de que alguien confirme o rechace el alta. No existía previamente en el catálogo.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1736,
+  "tokensSalida" : 113,
+  "error" : null
+}

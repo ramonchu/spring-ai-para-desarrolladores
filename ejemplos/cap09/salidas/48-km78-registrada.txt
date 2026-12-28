@@ -1,0 +1,69 @@
+Fecha: 2026-12-24 21:29:41 +0100
+Fichero: salidas/2026-12-24/212937-165-documentos-952e5a77.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/212937-165-documentos-952e5a77.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 787 de entrada, 264 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 1760 caracteres
+Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/1-teclado.md
+Sección: Especificaciones
+
+# Teclado mecánico KM-87
+
+## Especificaciones
+
+El KM-87 es un teclado sin bloque numérico, de 87 teclas, con interruptores
+mecánicos lineales de 45 gramos de fuerza de pulsación y 4 milímetros de
+recorrido. Cada interruptor está garantizado para 50 millones de
+pulsaciones.
+
+La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor
+inalámbrico. El cable se puede desenchufar del teclado para guardarlo o
+cambiarlo por otro USB-C.
+
+La retroiluminación es blanca, con cinco niveles de brillo que se cambian
+con Fn y las flechas arriba y abajo. Las teclas son de plástico PBT con
+los caracteres grabados, que no se borran con el uso.
+
+Fuente: manuales/1-teclado.md
+Sección: Instalación
+
+# Teclado mecánico KM-87
+
+## Instalación
+
+El teclado KM-87 se conecta con el cable USB-C a USB-A de 1,8 metros que
+viene en la caja. No necesita controladores: Windows, macOS y Linux lo
+reconocen como un teclado estándar en cuanto se enchufa.
+
+Antes de escribir, comprueba la distribución en el sistema operativo. El
+KM-87 lleva la distribución española ISO, con la tecla Ñ y la tecla Intro
+en forma de L invertida. Si al pulsar la Ñ aparece otro carácter, el
+sistema tiene configurada otra distribución.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿El KM-78 tiene Bluetooth?
+
+--- formato, 907 caracteres
+Your response should be in JSON format.
+Do not include any explanations, only pr
+--- respuesta
+{
+  "citas": [],
+  "texto": "No lo sé."
+}

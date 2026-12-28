@@ -1,0 +1,88 @@
+Fecha: 2026-12-25 20:59:49 +0100
+De salidas/registro.jsonl, la primera petición a /chat/completions de
+06-teclado.txt: el campo tools del cuerpo, que Spring AI genera
+con HerramientasCatalogo, tal cual (jq '.peticion.tools').
+
+[
+  {
+    "function": {
+      "name": "consultarProducto",
+      "description": "Devuelve el producto con ese identificador, con su nombre y su precio en euros. Falla si no existe.",
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "description": "Identificador del producto"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "strict": false
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "name": "buscarPorNombre",
+      "description": "Busca los productos cuyo nombre contiene el texto, sin distinguir mayúsculas. Devuelve una lista, vacía si no hay ninguno.",
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "texto": {
+            "type": "string",
+            "description": "Una palabra del nombre, como teclado"
+          }
+        },
+        "required": [
+          "texto"
+        ],
+        "additionalProperties": false
+      },
+      "strict": false
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "name": "buscarProductos",
+      "description": "Devuelve los productos que cuestan como mucho ese precio en euros, del más barato al más caro.",
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "precioMaximo": {
+            "type": "number",
+            "description": "Precio máximo en euros"
+          }
+        },
+        "required": [
+          "precioMaximo"
+        ],
+        "additionalProperties": false
+      },
+      "strict": false
+    },
+    "type": "function"
+  },
+  {
+    "function": {
+      "name": "listarProductos",
+      "description": "Devuelve todos los productos con su precio en euros.",
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "strict": false
+    },
+    "type": "function"
+  }
+]

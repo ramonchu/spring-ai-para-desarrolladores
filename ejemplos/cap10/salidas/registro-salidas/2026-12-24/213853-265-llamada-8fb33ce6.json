@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:38:53.265+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:8fb33ce677f764c3db69ed4953d9a2a526872291ce61eea0b850c10e645bf82c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\nEl paquete llegó con la caja mojada, ¿qué hago?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Paquete con caja mojada: pasos a seguir y reclamación",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 69,
+  "tokensSalida" : 436,
+  "error" : null
+}

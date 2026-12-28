@@ -1,0 +1,3324 @@
+Fecha: 2026-12-25 21:02:29 +0100
+Orden: ./mvnw verify -Dgroups=modelo -Dtest=Cap12PeticionesTest (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18410/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; TESTCONTAINERS_RYUK_DISABLED=false, TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock y DOCKER_HOST=unix://~/.colima/default/docker.sock; las descripciones de HerramientasCatalogo)
+Código de salida: 0
+Duración (date +%s, antes y después): 51 s
+Peticiones que vio registro.py: 21, por modelo pedido:
+  nvidia/nemotron-3.5-super-vl:free: 20 peticiones (20 con HTTP 200); tokens: 16011 de entrada, 1557 de salida; usage.cost sumado: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25058 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 13 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 36 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap12/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 17 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.catalogo.asistente.Cap12PeticionesTest
+21:01:41.564 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap12PeticionesTest]: Cap12PeticionesTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:01:41.681 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap12PeticionesTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-25T21:01:41.861+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.Cap12PeticionesTest      : Starting Cap12PeticionesTest using Java 25.0.5.1 with PID 29991 (started by … in …/cap12/catalogo)
+2026-12-25T21:01:41.862+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.Cap12PeticionesTest      : No active profile set, falling back to 1 default profile: "default"
+2026-12-25T21:01:42.289+01:00  INFO 29991 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-25T21:01:42.351+01:00  INFO 29991 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 1 JDBC repository interface.
+2026-12-25T21:01:42.607+01:00  INFO 29991 --- [catalogo] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-25T21:01:42.608+01:00  INFO 29991 --- [catalogo] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-25T21:01:42.618+01:00  INFO 29991 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-25T21:01:42.946+01:00  INFO 29991 --- [catalogo] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix://~/.colima/default/docker.sock
+2026-12-25T21:01:42.947+01:00  INFO 29991 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-25T21:01:42.969+01:00  INFO 29991 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.2.1
+  API Version: 1.53
+  Operating System: Ubuntu 24.04.4 LTS
+  Total Memory: 7923 MB
+2026-12-25T21:01:43.067+01:00  INFO 29991 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-25T21:01:43.132+01:00  INFO 29991 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 918b60a469fc62ff44e6df679717b5306cf62507931d5575133a27f65a2fe0d9
+2026-12-25T21:01:43.316+01:00  INFO 29991 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.24851S
+2026-12-25T21:01:43.321+01:00  INFO 29991 --- [catalogo] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-25T21:01:43.321+01:00  INFO 29991 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-25T21:01:43.322+01:00  INFO 29991 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-25T21:01:43.346+01:00  INFO 29991 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-25T21:01:43.378+01:00  INFO 29991 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 51d6763371919cd1df806b8acd83c216cd94b8bdab98cd05699982e5f8c3eaea
+2026-12-25T21:01:44.151+01:00  INFO 29991 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.805589S
+2026-12-25T21:01:44.154+01:00  INFO 29991 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33612/test?loggerLevel=OFF)
+2026-12-25T21:01:44.436+01:00  INFO 29991 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33612/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-25T21:01:44.491+01:00  INFO 29991 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-25T21:01:44.494+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 7 migrations (execution time 00:00.015s)
+2026-12-25T21:01:44.509+01:00  INFO 29991 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-25T21:01:44.573+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-25T21:01:44.580+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-25T21:01:44.606+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-25T21:01:44.621+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-25T21:01:44.637+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-25T21:01:44.653+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-25T21:01:44.680+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-25T21:01:44.695+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - memoria"
+2026-12-25T21:01:44.713+01:00  INFO 29991 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 7 migrations to schema "public", now at version v7 (execution time 00:00.060s)
+2026-12-25T21:01:44.732+01:00  INFO 29991 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-25T21:01:44.748+01:00  INFO 29991 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5afba80c
+2026-12-25T21:01:44.749+01:00  INFO 29991 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-25T21:01:45.309+01:00  INFO 29991 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-25T21:01:45.311+01:00  INFO 29991 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-25T21:01:45.311+01:00  INFO 29991 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-25T21:01:45.319+01:00  INFO 29991 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-25T21:01:45.324+01:00  INFO 29991 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-25T21:01:45.407+01:00 DEBUG 29991 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-25T21:01:46.035+01:00  INFO 29991 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-25T21:01:46.072+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.Cap12PeticionesTest      : Started Cap12PeticionesTest in 4.336 seconds (process running for 4.949)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-25T21:01:46.535+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto cuesta el teclado?', parts=[TextPart[text=¿Cuánto cuesta el teclado?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@10f387c9}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:01:48.782+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228907-VWOCxTQkmDlDlAtsrSPX",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 728,
+      "completionTokens" : 94,
+      "totalTokens" : 822,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 94,
+        "prompt_tokens" : 728,
+        "total_tokens" : 822,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 64,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-efd2a482-363e-448e-9812-ecc6aedc4ed1" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228907-VWOCxTQkmDlDlAtsrSPX",
+        "reasoningContent" : "The user is asking \"¿Cuánto cuesta el teclado?\" which means \"How much does the keyboard cost?\" in Spanish. I need to search for products with \"teclado\" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with \"teclado\"."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Cuánto cuesta el teclado?\" which means \"How much does the keyboard cost?\" in Spanish. I need to search for products with \"teclado\" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with \"teclado\".",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-efd2a482-363e-448e-9812-ecc6aedc4ed1",
+          "type" : "function",
+          "name" : "buscarPorNombre",
+          "arguments" : "{\"texto\":\"teclado\"}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Cuánto cuesta el teclado?\" which means \"How much does the keyboard cost?\" in Spanish. I need to search for products with \"teclado\" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with \"teclado\".",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-efd2a482-363e-448e-9812-ecc6aedc4ed1",
+        "type" : "function",
+        "name" : "buscarPorNombre",
+        "arguments" : "{\"texto\":\"teclado\"}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-efd2a482-363e-448e-9812-ecc6aedc4ed1" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228907-VWOCxTQkmDlDlAtsrSPX",
+        "reasoningContent" : "The user is asking \"¿Cuánto cuesta el teclado?\" which means \"How much does the keyboard cost?\" in Spanish. I need to search for products with \"teclado\" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with \"teclado\"."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Cuánto cuesta el teclado?\" which means \"How much does the keyboard cost?\" in Spanish. I need to search for products with \"teclado\" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with \"teclado\".",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-efd2a482-363e-448e-9812-ecc6aedc4ed1",
+          "type" : "function",
+          "name" : "buscarPorNombre",
+          "arguments" : "{\"texto\":\"teclado\"}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Cuánto cuesta el teclado?\" which means \"How much does the keyboard cost?\" in Spanish. I need to search for products with \"teclado\" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with \"teclado\".",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-efd2a482-363e-448e-9812-ecc6aedc4ed1",
+        "type" : "function",
+        "name" : "buscarPorNombre",
+        "arguments" : "{\"texto\":\"teclado\"}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:01:48.787+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarPorNombre, texto «teclado»
+2026-12-25T21:01:48.832+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto cuesta el teclado?', parts=[TextPart[text=¿Cuánto cuesta el teclado?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking "¿Cuánto cuesta el teclado?" which means "How much does the keyboard cost?" in Spanish. I need to search for products with "teclado" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with "teclado"., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-efd2a482-363e-448e-9812-ecc6aedc4ed1, type=function, name=buscarPorNombre, arguments={"texto":"teclado"}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-efd2a482-363e-448e-9812-ecc6aedc4ed1={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228907-VWOCxTQkmDlDlAtsrSPX, reasoningContent=The user is asking "¿Cuánto cuesta el teclado?" which means "How much does the keyboard cost?" in Spanish. I need to search for products with "teclado" in the name to find keyboards and their prices. I'll use the buscarPorNombre tool with "teclado".}], ToolResponseMessage{parts=[ToolResultPart[id=call-efd2a482-363e-448e-9812-ecc6aedc4ed1, name=buscarPorNombre, content=[TextPart[text=[{"id":1,"nombre":"Teclado mecánico","precio":89.9}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@10f387c9}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:01:49.946+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228909-dA4U84FnywJzNmpGWnIN",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 860,
+      "completionTokens" : 52,
+      "totalTokens" : 912,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 52,
+        "prompt_tokens" : 860,
+        "total_tokens" : 912,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 35,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228909-dA4U84FnywJzNmpGWnIN",
+        "reasoningContent" : "The search returned one product: \"Teclado mecánico\" with price 89.9 euros. I should respond in Spanish and in few sentences as per instructions."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Teclado mecánico\" with price 89.9 euros. I should respond in Spanish and in few sentences as per instructions.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "El teclado mecánico cuesta 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Teclado mecánico\" with price 89.9 euros. I should respond in Spanish and in few sentences as per instructions.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "El teclado mecánico cuesta 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228909-dA4U84FnywJzNmpGWnIN",
+        "reasoningContent" : "The search returned one product: \"Teclado mecánico\" with price 89.9 euros. I should respond in Spanish and in few sentences as per instructions."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Teclado mecánico\" with price 89.9 euros. I should respond in Spanish and in few sentences as per instructions.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "El teclado mecánico cuesta 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Teclado mecánico\" with price 89.9 euros. I should respond in Spanish and in few sentences as per instructions.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "El teclado mecánico cuesta 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:01:50.008+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué precio tiene el producto 2?', parts=[TextPart[text=¿Qué precio tiene el producto 2?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@dbf289b7}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:01:52.041+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228910-fyaWgmF7iWKzpacw4HQt",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 727,
+      "completionTokens" : 55,
+      "totalTokens" : 782,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 55,
+        "prompt_tokens" : 727,
+        "total_tokens" : 782,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 28,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-c689dd31-1405-4a88-96d7-811834160319" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228910-fyaWgmF7iWKzpacw4HQt",
+        "reasoningContent" : "The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-c689dd31-1405-4a88-96d7-811834160319",
+          "type" : "function",
+          "name" : "consultarProducto",
+          "arguments" : "{\"id\":2}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-c689dd31-1405-4a88-96d7-811834160319",
+        "type" : "function",
+        "name" : "consultarProducto",
+        "arguments" : "{\"id\":2}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-c689dd31-1405-4a88-96d7-811834160319" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228910-fyaWgmF7iWKzpacw4HQt",
+        "reasoningContent" : "The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-c689dd31-1405-4a88-96d7-811834160319",
+          "type" : "function",
+          "name" : "consultarProducto",
+          "arguments" : "{\"id\":2}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-c689dd31-1405-4a88-96d7-811834160319",
+        "type" : "function",
+        "name" : "consultarProducto",
+        "arguments" : "{\"id\":2}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:01:52.045+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta consultarProducto, id 2
+2026-12-25T21:01:52.066+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué precio tiene el producto 2?', parts=[TextPart[text=¿Qué precio tiene el producto 2?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-c689dd31-1405-4a88-96d7-811834160319, type=function, name=consultarProducto, arguments={"id":2}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-c689dd31-1405-4a88-96d7-811834160319={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228910-fyaWgmF7iWKzpacw4HQt, reasoningContent=The user is asking for the price of product with ID 2. I need to use the consultarProducto tool with id=2.}], ToolResponseMessage{parts=[ToolResultPart[id=call-c689dd31-1405-4a88-96d7-811834160319, name=consultarProducto, content=[TextPart[text={"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0}, payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@dbf289b7}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:01:53.270+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228912-fymgM8k4r1vHt4QxsZao",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 821,
+      "completionTokens" : 60,
+      "totalTokens" : 881,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 60,
+        "prompt_tokens" : 821,
+        "total_tokens" : 881,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 34,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228912-fymgM8k4r1vHt4QxsZao",
+        "reasoningContent" : "The tool returned product 2: Monitor 27 pulgadas, price 249.0 euros. I need to respond in Spanish and in few sentences."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The tool returned product 2: Monitor 27 pulgadas, price 249.0 euros. I need to respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The tool returned product 2: Monitor 27 pulgadas, price 249.0 euros. I need to respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228912-fymgM8k4r1vHt4QxsZao",
+        "reasoningContent" : "The tool returned product 2: Monitor 27 pulgadas, price 249.0 euros. I need to respond in Spanish and in few sentences."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The tool returned product 2: Monitor 27 pulgadas, price 249.0 euros. I need to respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The tool returned product 2: Monitor 27 pulgadas, price 249.0 euros. I need to respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:01:53.283+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué puedo comprar con 50 euros?', parts=[TextPart[text=¿Qué puedo comprar con 50 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@c19079fd}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:01:54.659+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228913-XRvX8dHBuMIuCjQEJELZ",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 728,
+      "completionTokens" : 90,
+      "totalTokens" : 818,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 90,
+        "prompt_tokens" : 728,
+        "total_tokens" : 818,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 58,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228913-XRvX8dHBuMIuCjQEJELZ",
+        "reasoningContent" : "The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d",
+          "type" : "function",
+          "name" : "buscarProductos",
+          "arguments" : "{\"precioMaximo\":50}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d",
+        "type" : "function",
+        "name" : "buscarProductos",
+        "arguments" : "{\"precioMaximo\":50}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228913-XRvX8dHBuMIuCjQEJELZ",
+        "reasoningContent" : "The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d",
+          "type" : "function",
+          "name" : "buscarProductos",
+          "arguments" : "{\"precioMaximo\":50}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d",
+        "type" : "function",
+        "name" : "buscarProductos",
+        "arguments" : "{\"precioMaximo\":50}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:01:54.663+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarProductos, precioMaximo 50.0
+2026-12-25T21:01:54.678+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué puedo comprar con 50 euros?', parts=[TextPart[text=¿Qué puedo comprar con 50 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d, type=function, name=buscarProductos, arguments={"precioMaximo":50}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228913-XRvX8dHBuMIuCjQEJELZ, reasoningContent=The user is asking what they can buy with 50 euros. I need to use the `buscarProductos` tool with `precioMaximo` set to 50 to get products that cost 50 euros or less, sorted from cheapest to most expensive.}], ToolResponseMessage{parts=[ToolResultPart[id=call-38bc4329-24a7-4884-99e7-bdcd7ff6e12d, name=buscarProductos, content=[TextPart[text=[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@c19079fd}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:01:56.598+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228914-jG9TE1vNe8j5VLvX3d95",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 878,
+      "completionTokens" : 109,
+      "totalTokens" : 987,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 109,
+        "prompt_tokens" : 878,
+        "total_tokens" : 987,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 55,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228914-jG9TE1vNe8j5VLvX3d95",
+        "reasoningContent" : "I have the results: two products under 50 euros:\n- Cable HDMI: 14.90 euros\n- Ratón inalámbrico: 39.50 euros\n\nI should respond in Spanish, briefly, listing these options."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results: two products under 50 euros:\n- Cable HDMI: 14.90 euros\n- Ratón inalámbrico: 39.50 euros\n\nI should respond in Spanish, briefly, listing these options.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results: two products under 50 euros:\n- Cable HDMI: 14.90 euros\n- Ratón inalámbrico: 39.50 euros\n\nI should respond in Spanish, briefly, listing these options.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228914-jG9TE1vNe8j5VLvX3d95",
+        "reasoningContent" : "I have the results: two products under 50 euros:\n- Cable HDMI: 14.90 euros\n- Ratón inalámbrico: 39.50 euros\n\nI should respond in Spanish, briefly, listing these options."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results: two products under 50 euros:\n- Cable HDMI: 14.90 euros\n- Ratón inalámbrico: 39.50 euros\n\nI should respond in Spanish, briefly, listing these options.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results: two products under 50 euros:\n- Cable HDMI: 14.90 euros\n- Ratón inalámbrico: 39.50 euros\n\nI should respond in Spanish, briefly, listing these options.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Con 50 euros puedes comprar:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n\nAmbos están dentro de tu presupuesto. ¿Te interesa alguno?",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:01:56.610+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué productos vendéis?', parts=[TextPart[text=¿Qué productos vendéis?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@edbaf3a8}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:05.150+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228916-qQi35VB6BYM30FcaA56w",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 724,
+      "completionTokens" : 45,
+      "totalTokens" : 769,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 45,
+        "prompt_tokens" : 724,
+        "total_tokens" : 769,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 28,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228916-qQi35VB6BYM30FcaA56w",
+        "reasoningContent" : "The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8",
+          "type" : "function",
+          "name" : "listarProductos",
+          "arguments" : "{}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8",
+        "type" : "function",
+        "name" : "listarProductos",
+        "arguments" : "{}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228916-qQi35VB6BYM30FcaA56w",
+        "reasoningContent" : "The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8",
+          "type" : "function",
+          "name" : "listarProductos",
+          "arguments" : "{}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8",
+        "type" : "function",
+        "name" : "listarProductos",
+        "arguments" : "{}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:05.151+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta listarProductos
+2026-12-25T21:02:05.170+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué productos vendéis?', parts=[TextPart[text=¿Qué productos vendéis?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8, type=function, name=listarProductos, arguments={}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228916-qQi35VB6BYM30FcaA56w, reasoningContent=The user is asking what products we sell. I should list all products from the catalog. I'll use the listarProductos tool.}], ToolResponseMessage{parts=[ToolResultPart[id=call-7da20aa5-c643-4e12-b7bf-2e2b8713e2d8, name=listarProductos, content=[TextPart[text=[{"id":1,"nombre":"Teclado mecánico","precio":89.9},{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0},{"id":5,"nombre":"Cable HDMI","precio":14.9}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@edbaf3a8}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:06.891+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228925-dMDqkwACXjQ2F5tqJsEP",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 896,
+      "completionTokens" : 95,
+      "totalTokens" : 991,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 95,
+        "prompt_tokens" : 896,
+        "total_tokens" : 991,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 27,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228925-dMDqkwACXjQ2F5tqJsEP",
+        "reasoningContent" : "I have the list of products. I need to respond in Spanish and in few sentences. I'll summarize the products with their prices."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I have the list of products. I need to respond in Spanish and in few sentences. I'll summarize the products with their prices.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Vendemos teclado mecánico (89,90 €), monitor 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I have the list of products. I need to respond in Spanish and in few sentences. I'll summarize the products with their prices.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Vendemos teclado mecánico (89,90 €), monitor 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228925-dMDqkwACXjQ2F5tqJsEP",
+        "reasoningContent" : "I have the list of products. I need to respond in Spanish and in few sentences. I'll summarize the products with their prices."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I have the list of products. I need to respond in Spanish and in few sentences. I'll summarize the products with their prices.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Vendemos teclado mecánico (89,90 €), monitor 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I have the list of products. I need to respond in Spanish and in few sentences. I'll summarize the products with their prices.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Vendemos teclado mecánico (89,90 €), monitor 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:02:06.903+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Tenéis ratones?', parts=[TextPart[text=¿Tenéis ratones?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@ae40e6d9}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:08.675+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228927-GuhUuMMjb5TH46BkRvq4",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 724,
+      "completionTokens" : 104,
+      "totalTokens" : 828,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 104,
+        "prompt_tokens" : 724,
+        "total_tokens" : 828,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 75,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228927-GuhUuMMjb5TH46BkRvq4",
+        "reasoningContent" : "The user is asking \"¿Tenéis ratones?\" which means \"Do you have mice?\" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with \"ratón\" in the name to see if we have any mice available.\n\nI'll use the buscarPorNombre function with \"ratón\" as the text parameter."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Tenéis ratones?\" which means \"Do you have mice?\" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with \"ratón\" in the name to see if we have any mice available.\n\nI'll use the buscarPorNombre function with \"ratón\" as the text parameter.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b",
+          "type" : "function",
+          "name" : "buscarPorNombre",
+          "arguments" : "{\"texto\":\"ratón\"}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Tenéis ratones?\" which means \"Do you have mice?\" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with \"ratón\" in the name to see if we have any mice available.\n\nI'll use the buscarPorNombre function with \"ratón\" as the text parameter.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b",
+        "type" : "function",
+        "name" : "buscarPorNombre",
+        "arguments" : "{\"texto\":\"ratón\"}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228927-GuhUuMMjb5TH46BkRvq4",
+        "reasoningContent" : "The user is asking \"¿Tenéis ratones?\" which means \"Do you have mice?\" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with \"ratón\" in the name to see if we have any mice available.\n\nI'll use the buscarPorNombre function with \"ratón\" as the text parameter."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Tenéis ratones?\" which means \"Do you have mice?\" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with \"ratón\" in the name to see if we have any mice available.\n\nI'll use the buscarPorNombre function with \"ratón\" as the text parameter.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b",
+          "type" : "function",
+          "name" : "buscarPorNombre",
+          "arguments" : "{\"texto\":\"ratón\"}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking \"¿Tenéis ratones?\" which means \"Do you have mice?\" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with \"ratón\" in the name to see if we have any mice available.\n\nI'll use the buscarPorNombre function with \"ratón\" as the text parameter.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b",
+        "type" : "function",
+        "name" : "buscarPorNombre",
+        "arguments" : "{\"texto\":\"ratón\"}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:08.676+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarPorNombre, texto «ratón»
+2026-12-25T21:02:08.686+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Tenéis ratones?', parts=[TextPart[text=¿Tenéis ratones?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking "¿Tenéis ratones?" which means "Do you have mice?" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with "ratón" in the name to see if we have any mice available.
+
+I'll use the buscarPorNombre function with "ratón" as the text parameter., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b, type=function, name=buscarPorNombre, arguments={"texto":"ratón"}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228927-GuhUuMMjb5TH46BkRvq4, reasoningContent=The user is asking "¿Tenéis ratones?" which means "Do you have mice?" in Spanish. This is likely asking about computer mice (periféricos). I should search for products with "ratón" in the name to see if we have any mice available.
+
+I'll use the buscarPorNombre function with "ratón" as the text parameter.}], ToolResponseMessage{parts=[ToolResultPart[id=call-cdc561fc-5dbe-4b28-846f-75ed6f5b406b, name=buscarPorNombre, content=[TextPart[text=[{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@ae40e6d9}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:10.576+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228928-aCM55QC4kOwwKOVpIYkR",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 868,
+      "completionTokens" : 86,
+      "totalTokens" : 954,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 86,
+        "prompt_tokens" : 868,
+        "total_tokens" : 954,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 57,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228928-aCM55QC4kOwwKOVpIYkR",
+        "reasoningContent" : "The search returned one product: \"Ratón inalámbrico\" with id 3 and price 39.5 euros. I should respond in Spanish and in few sentences as per instructions. I'll confirm we have mice and mention the wireless mouse available with its price."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Ratón inalámbrico\" with id 3 and price 39.5 euros. I should respond in Spanish and in few sentences as per instructions. I'll confirm we have mice and mention the wireless mouse available with its price.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Sí, tenemos ratones. Disponemos de un ratón inalámbrico por 39,50 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Ratón inalámbrico\" with id 3 and price 39.5 euros. I should respond in Spanish and in few sentences as per instructions. I'll confirm we have mice and mention the wireless mouse available with its price.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Sí, tenemos ratones. Disponemos de un ratón inalámbrico por 39,50 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228928-aCM55QC4kOwwKOVpIYkR",
+        "reasoningContent" : "The search returned one product: \"Ratón inalámbrico\" with id 3 and price 39.5 euros. I should respond in Spanish and in few sentences as per instructions. I'll confirm we have mice and mention the wireless mouse available with its price."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Ratón inalámbrico\" with id 3 and price 39.5 euros. I should respond in Spanish and in few sentences as per instructions. I'll confirm we have mice and mention the wireless mouse available with its price.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Sí, tenemos ratones. Disponemos de un ratón inalámbrico por 39,50 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The search returned one product: \"Ratón inalámbrico\" with id 3 and price 39.5 euros. I should respond in Spanish and in few sentences as per instructions. I'll confirm we have mice and mention the wireless mouse available with its price.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Sí, tenemos ratones. Disponemos de un ratón inalámbrico por 39,50 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:02:10.587+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Dime el nombre del producto 5.', parts=[TextPart[text=Dime el nombre del producto 5., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@4b95e32c}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:11.894+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228930-aP1oSfw1Vb9cQdseSDYg",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 727,
+      "completionTokens" : 51,
+      "totalTokens" : 778,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 51,
+        "prompt_tokens" : 727,
+        "total_tokens" : 778,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 24,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-0b1a2952-3572-4005-8bd8-f25b51de2c7f" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228930-aP1oSfw1Vb9cQdseSDYg",
+        "reasoningContent" : "The user wants the name of product with id 5. I need to call consultarProducto with id 5."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants the name of product with id 5. I need to call consultarProducto with id 5.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-0b1a2952-3572-4005-8bd8-f25b51de2c7f",
+          "type" : "function",
+          "name" : "consultarProducto",
+          "arguments" : "{\"id\":5}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants the name of product with id 5. I need to call consultarProducto with id 5.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-0b1a2952-3572-4005-8bd8-f25b51de2c7f",
+        "type" : "function",
+        "name" : "consultarProducto",
+        "arguments" : "{\"id\":5}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-0b1a2952-3572-4005-8bd8-f25b51de2c7f" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228930-aP1oSfw1Vb9cQdseSDYg",
+        "reasoningContent" : "The user wants the name of product with id 5. I need to call consultarProducto with id 5."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants the name of product with id 5. I need to call consultarProducto with id 5.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-0b1a2952-3572-4005-8bd8-f25b51de2c7f",
+          "type" : "function",
+          "name" : "consultarProducto",
+          "arguments" : "{\"id\":5}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants the name of product with id 5. I need to call consultarProducto with id 5.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-0b1a2952-3572-4005-8bd8-f25b51de2c7f",
+        "type" : "function",
+        "name" : "consultarProducto",
+        "arguments" : "{\"id\":5}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:11.895+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta consultarProducto, id 5
+2026-12-25T21:02:11.913+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Dime el nombre del producto 5.', parts=[TextPart[text=Dime el nombre del producto 5., payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user wants the name of product with id 5. I need to call consultarProducto with id 5., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-0b1a2952-3572-4005-8bd8-f25b51de2c7f, type=function, name=consultarProducto, arguments={"id":5}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-0b1a2952-3572-4005-8bd8-f25b51de2c7f={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228930-aP1oSfw1Vb9cQdseSDYg, reasoningContent=The user wants the name of product with id 5. I need to call consultarProducto with id 5.}], ToolResponseMessage{parts=[ToolResultPart[id=call-0b1a2952-3572-4005-8bd8-f25b51de2c7f, name=consultarProducto, content=[TextPart[text={"id":5,"nombre":"Cable HDMI","precio":14.9}, payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@4b95e32c}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:12.895+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228932-t8wZQPVQ9jVcAn1DfkJ3",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 814,
+      "completionTokens" : 35,
+      "totalTokens" : 849,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 35,
+        "prompt_tokens" : 814,
+        "total_tokens" : 849,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 21,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228932-t8wZQPVQ9jVcAn1DfkJ3",
+        "reasoningContent" : "The product with id 5 is \"Cable HDMI\". I should respond in Spanish, short."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The product with id 5 is \"Cable HDMI\". I should respond in Spanish, short.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "El producto 5 se llama **Cable HDMI**.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The product with id 5 is \"Cable HDMI\". I should respond in Spanish, short.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "El producto 5 se llama **Cable HDMI**.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228932-t8wZQPVQ9jVcAn1DfkJ3",
+        "reasoningContent" : "The product with id 5 is \"Cable HDMI\". I should respond in Spanish, short."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The product with id 5 is \"Cable HDMI\". I should respond in Spanish, short.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "El producto 5 se llama **Cable HDMI**.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The product with id 5 is \"Cable HDMI\". I should respond in Spanish, short.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "El producto 5 se llama **Cable HDMI**.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:02:12.906+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Hay algo por menos de 20 euros?', parts=[TextPart[text=¿Hay algo por menos de 20 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@2229573}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:14.622+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228933-XMLUrzJ7TJXWXWdY4YmD",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 729,
+      "completionTokens" : 82,
+      "totalTokens" : 811,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 82,
+        "prompt_tokens" : 729,
+        "total_tokens" : 811,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 50,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-23bca6ab-b027-4c6b-bb05-111a37536661" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228933-XMLUrzJ7TJXWXWdY4YmD",
+        "reasoningContent" : "The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-23bca6ab-b027-4c6b-bb05-111a37536661",
+          "type" : "function",
+          "name" : "buscarProductos",
+          "arguments" : "{\"precioMaximo\":20}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-23bca6ab-b027-4c6b-bb05-111a37536661",
+        "type" : "function",
+        "name" : "buscarProductos",
+        "arguments" : "{\"precioMaximo\":20}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-23bca6ab-b027-4c6b-bb05-111a37536661" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228933-XMLUrzJ7TJXWXWdY4YmD",
+        "reasoningContent" : "The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-23bca6ab-b027-4c6b-bb05-111a37536661",
+          "type" : "function",
+          "name" : "buscarProductos",
+          "arguments" : "{\"precioMaximo\":20}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-23bca6ab-b027-4c6b-bb05-111a37536661",
+        "type" : "function",
+        "name" : "buscarProductos",
+        "arguments" : "{\"precioMaximo\":20}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:14.623+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarProductos, precioMaximo 20.0
+2026-12-25T21:02:14.626+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Hay algo por menos de 20 euros?', parts=[TextPart[text=¿Hay algo por menos de 20 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-23bca6ab-b027-4c6b-bb05-111a37536661, type=function, name=buscarProductos, arguments={"precioMaximo":20}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-23bca6ab-b027-4c6b-bb05-111a37536661={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228933-XMLUrzJ7TJXWXWdY4YmD, reasoningContent=The user is asking if there are any products under 20 euros. I should use the `buscarProductos` function with `precioMaximo` set to 20 to find products that cost at most 20 euros.}], ToolResponseMessage{parts=[ToolResultPart[id=call-23bca6ab-b027-4c6b-bb05-111a37536661, name=buscarProductos, content=[TextPart[text=[{"id":5,"nombre":"Cable HDMI","precio":14.9}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@2229573}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:15.819+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228934-zjiklyKfxQqqeZlQqUnZ",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 848,
+      "completionTokens" : 67,
+      "totalTokens" : 915,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 67,
+        "prompt_tokens" : 848,
+        "total_tokens" : 915,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 39,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228934-zjiklyKfxQqqeZlQqUnZ",
+        "reasoningContent" : "The function returned one product: Cable HDMI at 14.9 euros. I should respond in Spanish, briefly, confirming there is a product under 20 euros and mention it."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The function returned one product: Cable HDMI at 14.9 euros. I should respond in Spanish, briefly, confirming there is a product under 20 euros and mention it.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The function returned one product: Cable HDMI at 14.9 euros. I should respond in Spanish, briefly, confirming there is a product under 20 euros and mention it.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228934-zjiklyKfxQqqeZlQqUnZ",
+        "reasoningContent" : "The function returned one product: Cable HDMI at 14.9 euros. I should respond in Spanish, briefly, confirming there is a product under 20 euros and mention it."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The function returned one product: Cable HDMI at 14.9 euros. I should respond in Spanish, briefly, confirming there is a product under 20 euros and mention it.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The function returned one product: Cable HDMI at 14.9 euros. I should respond in Spanish, briefly, confirming there is a product under 20 euros and mention it.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:02:15.830+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué productos cuestan más de 100 euros?', parts=[TextPart[text=¿Qué productos cuestan más de 100 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@ee5f2a40}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:19.702+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228936-J1eFQJOISmSkVtv2Twyj",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 731,
+      "completionTokens" : 123,
+      "totalTokens" : 854,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 123,
+        "prompt_tokens" : 731,
+        "total_tokens" : 854,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 106,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-31159bdb-d6c8-4bb0-a02e-d628fdab4386" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228936-J1eFQJOISmSkVtv2Twyj",
+        "reasoningContent" : "The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-31159bdb-d6c8-4bb0-a02e-d628fdab4386",
+          "type" : "function",
+          "name" : "listarProductos",
+          "arguments" : "{}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-31159bdb-d6c8-4bb0-a02e-d628fdab4386",
+        "type" : "function",
+        "name" : "listarProductos",
+        "arguments" : "{}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-31159bdb-d6c8-4bb0-a02e-d628fdab4386" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228936-J1eFQJOISmSkVtv2Twyj",
+        "reasoningContent" : "The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-31159bdb-d6c8-4bb0-a02e-d628fdab4386",
+          "type" : "function",
+          "name" : "listarProductos",
+          "arguments" : "{}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-31159bdb-d6c8-4bb0-a02e-d628fdab4386",
+        "type" : "function",
+        "name" : "listarProductos",
+        "arguments" : "{}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:19.703+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta listarProductos
+2026-12-25T21:02:19.708+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué productos cuestan más de 100 euros?', parts=[TextPart[text=¿Qué productos cuestan más de 100 euros?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-31159bdb-d6c8-4bb0-a02e-d628fdab4386, type=function, name=listarProductos, arguments={}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-31159bdb-d6c8-4bb0-a02e-d628fdab4386={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228936-J1eFQJOISmSkVtv2Twyj, reasoningContent=The user is asking for products that cost more than 100 euros. I have a tool `buscarProductos` that returns products that cost *at most* a given price. I need products *more than* 100 euros. I could list all products and filter, or use `listarProductos` to get all and then filter in my response. Let's use `listarProductos` to get all products, then I can identify which ones are > 100 euros.}], ToolResponseMessage{parts=[ToolResultPart[id=call-31159bdb-d6c8-4bb0-a02e-d628fdab4386, name=listarProductos, content=[TextPart[text=[{"id":1,"nombre":"Teclado mecánico","precio":89.9},{"id":2,"nombre":"Monitor 27 pulgadas","precio":249.0},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0},{"id":5,"nombre":"Cable HDMI","precio":14.9}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@ee5f2a40}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:21.025+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228939-8EJsQZKiXInkalVffsqB",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 981,
+      "completionTokens" : 74,
+      "totalTokens" : 1055,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 74,
+        "prompt_tokens" : 981,
+        "total_tokens" : 1055,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 44,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228939-8EJsQZKiXInkalVffsqB",
+        "reasoningContent" : "Now I have the list. Products with price > 100 euros:\n- Monitor 27 pulgadas: 249.0 euros\n\nOnly one product. I'll respond in Spanish, briefly."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "Now I have the list. Products with price > 100 euros:\n- Monitor 27 pulgadas: 249.0 euros\n\nOnly one product. I'll respond in Spanish, briefly.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Solo el **Monitor 27 pulgadas** cuesta más de 100 euros (249,00 €).",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "Now I have the list. Products with price > 100 euros:\n- Monitor 27 pulgadas: 249.0 euros\n\nOnly one product. I'll respond in Spanish, briefly.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Solo el **Monitor 27 pulgadas** cuesta más de 100 euros (249,00 €).",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228939-8EJsQZKiXInkalVffsqB",
+        "reasoningContent" : "Now I have the list. Products with price > 100 euros:\n- Monitor 27 pulgadas: 249.0 euros\n\nOnly one product. I'll respond in Spanish, briefly."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "Now I have the list. Products with price > 100 euros:\n- Monitor 27 pulgadas: 249.0 euros\n\nOnly one product. I'll respond in Spanish, briefly.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Solo el **Monitor 27 pulgadas** cuesta más de 100 euros (249,00 €).",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "Now I have the list. Products with price > 100 euros:\n- Monitor 27 pulgadas: 249.0 euros\n\nOnly one product. I'll respond in Spanish, briefly.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Solo el **Monitor 27 pulgadas** cuesta más de 100 euros (249,00 €).",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:02:21.034+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto cuestan los auriculares con micro?', parts=[TextPart[text=¿Cuánto cuestan los auriculares con micro?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@48386bf8}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:22.810+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228941-jIwh7BrObzULspg6bsEF",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 731,
+      "completionTokens" : 100,
+      "totalTokens" : 831,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 100,
+        "prompt_tokens" : 731,
+        "total_tokens" : 831,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 70,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-9b896a41-80dc-4da9-b86b-64f29524965b" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228941-jIwh7BrObzULspg6bsEF",
+        "reasoningContent" : "The user is asking about the price of headphones with microphone (\"auriculares con micro\"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing \"auriculares\" or \"micro\" or \"auriculares con micro\". Let me try searching for \"auriculares\" first."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking about the price of headphones with microphone (\"auriculares con micro\"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing \"auriculares\" or \"micro\" or \"auriculares con micro\". Let me try searching for \"auriculares\" first.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-9b896a41-80dc-4da9-b86b-64f29524965b",
+          "type" : "function",
+          "name" : "buscarPorNombre",
+          "arguments" : "{\"texto\":\"auriculares\"}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking about the price of headphones with microphone (\"auriculares con micro\"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing \"auriculares\" or \"micro\" or \"auriculares con micro\". Let me try searching for \"auriculares\" first.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-9b896a41-80dc-4da9-b86b-64f29524965b",
+        "type" : "function",
+        "name" : "buscarPorNombre",
+        "arguments" : "{\"texto\":\"auriculares\"}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-9b896a41-80dc-4da9-b86b-64f29524965b" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228941-jIwh7BrObzULspg6bsEF",
+        "reasoningContent" : "The user is asking about the price of headphones with microphone (\"auriculares con micro\"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing \"auriculares\" or \"micro\" or \"auriculares con micro\". Let me try searching for \"auriculares\" first."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking about the price of headphones with microphone (\"auriculares con micro\"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing \"auriculares\" or \"micro\" or \"auriculares con micro\". Let me try searching for \"auriculares\" first.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-9b896a41-80dc-4da9-b86b-64f29524965b",
+          "type" : "function",
+          "name" : "buscarPorNombre",
+          "arguments" : "{\"texto\":\"auriculares\"}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user is asking about the price of headphones with microphone (\"auriculares con micro\"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing \"auriculares\" or \"micro\" or \"auriculares con micro\". Let me try searching for \"auriculares\" first.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-9b896a41-80dc-4da9-b86b-64f29524965b",
+        "type" : "function",
+        "name" : "buscarPorNombre",
+        "arguments" : "{\"texto\":\"auriculares\"}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:22.811+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarPorNombre, texto «auriculares»
+2026-12-25T21:02:22.824+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Cuánto cuestan los auriculares con micro?', parts=[TextPart[text=¿Cuánto cuestan los auriculares con micro?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user is asking about the price of headphones with microphone ("auriculares con micro"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing "auriculares" or "micro" or "auriculares con micro". Let me try searching for "auriculares" first., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-9b896a41-80dc-4da9-b86b-64f29524965b, type=function, name=buscarPorNombre, arguments={"texto":"auriculares"}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-9b896a41-80dc-4da9-b86b-64f29524965b={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228941-jIwh7BrObzULspg6bsEF, reasoningContent=The user is asking about the price of headphones with microphone ("auriculares con micro"). I need to search for products with that name. Let me use the buscarPorNombre function to find products containing "auriculares" or "micro" or "auriculares con micro". Let me try searching for "auriculares" first.}], ToolResponseMessage{parts=[ToolResultPart[id=call-9b896a41-80dc-4da9-b86b-64f29524965b, name=buscarPorNombre, content=[TextPart[text=[{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@48386bf8}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:25.037+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228943-DobYz8CyzEg3yUR1HVS7",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 871,
+      "completionTokens" : 57,
+      "totalTokens" : 928,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 57,
+        "prompt_tokens" : 871,
+        "total_tokens" : 928,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 37,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228943-DobYz8CyzEg3yUR1HVS7",
+        "reasoningContent" : "I found the product: \"Auriculares con micrófono\" with id 4 and price 59.0 euros. I should respond in Spanish and in few sentences."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I found the product: \"Auriculares con micrófono\" with id 4 and price 59.0 euros. I should respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Los auriculares con micrófono cuestan 59,00 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I found the product: \"Auriculares con micrófono\" with id 4 and price 59.0 euros. I should respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Los auriculares con micrófono cuestan 59,00 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228943-DobYz8CyzEg3yUR1HVS7",
+        "reasoningContent" : "I found the product: \"Auriculares con micrófono\" with id 4 and price 59.0 euros. I should respond in Spanish and in few sentences."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I found the product: \"Auriculares con micrófono\" with id 4 and price 59.0 euros. I should respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Los auriculares con micrófono cuestan 59,00 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I found the product: \"Auriculares con micrófono\" with id 4 and price 59.0 euros. I should respond in Spanish and in few sentences.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Los auriculares con micrófono cuestan 59,00 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-25T21:02:25.042+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Tengo 60 euros, ¿qué me puedo llevar?', parts=[TextPart[text=Tengo 60 euros, ¿qué me puedo llevar?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@bc761919}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:26.551+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228945-rUaYTjw97NwiXqQWiuAW",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 731,
+      "completionTokens" : 80,
+      "totalTokens" : 811,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 80,
+        "prompt_tokens" : 731,
+        "total_tokens" : 811,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 48,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-fcf87503-f762-44f6-a217-2455158c5920" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228945-rUaYTjw97NwiXqQWiuAW",
+        "reasoningContent" : "The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-fcf87503-f762-44f6-a217-2455158c5920",
+          "type" : "function",
+          "name" : "buscarProductos",
+          "arguments" : "{\"precioMaximo\":60}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-fcf87503-f762-44f6-a217-2455158c5920",
+        "type" : "function",
+        "name" : "buscarProductos",
+        "arguments" : "{\"precioMaximo\":60}"
+      } ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "TOOL_CALLS",
+      "finishReasonCategory" : "TOOL_CALL"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "openai.tool_calls.additional_properties" : {
+          "call-fcf87503-f762-44f6-a217-2455158c5920" : "{\"index\":0}"
+        },
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "TOOL_CALLS",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228945-rUaYTjw97NwiXqQWiuAW",
+        "reasoningContent" : "The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "tool_call",
+        "toolCall" : {
+          "id" : "call-fcf87503-f762-44f6-a217-2455158c5920",
+          "type" : "function",
+          "name" : "buscarProductos",
+          "arguments" : "{\"precioMaximo\":60}"
+        },
+        "payload" : {
+          "provider" : "openai.chat.completions",
+          "kind" : "tool_call_additional_properties",
+          "data" : "{\"index\":0}"
+        },
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "",
+      "toolCalls" : [ {
+        "id" : "call-fcf87503-f762-44f6-a217-2455158c5920",
+        "type" : "function",
+        "name" : "buscarProductos",
+        "arguments" : "{\"precioMaximo\":60}"
+      } ]
+    }
+  } ]
+}
+2026-12-25T21:02:26.552+01:00  INFO 29991 --- [catalogo] [           main] c.e.c.asistente.HerramientasCatalogo     : Herramienta buscarProductos, precioMaximo 60.0
+2026-12-25T21:02:26.565+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Tengo 60 euros, ¿qué me puedo llevar?', parts=[TextPart[text=Tengo 60 euros, ¿qué me puedo llevar?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}, AssistantMessage [messageType=ASSISTANT, parts=[ReasoningPart[text=The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive., summary=null, payload=null, attributes={}], ToolCallPart[toolCall=ToolCall[id=call-fcf87503-f762-44f6-a217-2455158c5920, type=function, name=buscarProductos, arguments={"precioMaximo":60}], payload=OpaquePayload[provider=openai.chat.completions, kind=tool_call_additional_properties, data={"index":0}], attributes={}]], textContent=, metadata={openai.tool_calls.additional_properties={call-fcf87503-f762-44f6-a217-2455158c5920={"index":0}}, role=assistant, messageType=ASSISTANT, refusal=, finishReason=TOOL_CALLS, annotations=[{}], index=0, id=gen-1798228945-rUaYTjw97NwiXqQWiuAW, reasoningContent=The user has 60 euros and wants to know what they can buy. I should use the buscarProductos tool with precioMaximo 60 to get products up to 60 euros, sorted cheapest to most expensive.}], ToolResponseMessage{parts=[ToolResultPart[id=call-fcf87503-f762-44f6-a217-2455158c5920, name=buscarProductos, content=[TextPart[text=[{"id":5,"nombre":"Cable HDMI","precio":14.9},{"id":3,"nombre":"Ratón inalámbrico","precio":39.5},{"id":4,"nombre":"Auriculares con micrófono","precio":59.0}], payload=null, attributes={}]], isError=false, payload=null, attributes={}]], messageType=TOOL, metadata={messageType=TOOL}}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@bc761919}, context={registro-salidas.etiqueta=peticion}]
+2026-12-25T21:02:29.188+01:00 DEBUG 29991 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798228946-PLWmkSSW0bmIzKcFnU2f",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 894,
+      "completionTokens" : 98,
+      "totalTokens" : 992,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 98,
+        "prompt_tokens" : 894,
+        "total_tokens" : 992,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 25,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228946-PLWmkSSW0bmIzKcFnU2f",
+        "reasoningContent" : "I have the results. I should respond in Spanish, briefly, listing the products they can buy with 60 euros."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results. I should respond in Spanish, briefly, listing the products they can buy with 60 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\nTodos están dentro de tu presupuesto. ¿Te interesa alguno en concreto?",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results. I should respond in Spanish, briefly, listing the products they can buy with 60 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\nTodos están dentro de tu presupuesto. ¿Te interesa alguno en concreto?",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798228946-PLWmkSSW0bmIzKcFnU2f",
+        "reasoningContent" : "I have the results. I should respond in Spanish, briefly, listing the products they can buy with 60 euros."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results. I should respond in Spanish, briefly, listing the products they can buy with 60 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\nTodos están dentro de tu presupuesto. ¿Te interesa alguno en concreto?",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "I have the results. I should respond in Spanish, briefly, listing the products they can buy with 60 euros.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Con 60 euros puedes llevarte:\n\n- Cable HDMI: 14,90 €\n- Ratón inalámbrico: 39,50 €\n- Auriculares con micrófono: 59,00 €\n\nTodos están dentro de tu presupuesto. ¿Te interesa alguno en concreto?",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+Medida de las diez peticiones, 2026-12-25 21:02
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+
+Las herramientas y sus descripciones:
+  consultarProducto: «Devuelve el producto con ese identificador, con su nombre y su precio en euros. Falla si no existe.»
+  buscarPorNombre: «Busca los productos cuyo nombre contiene el texto, sin distinguir mayúsculas. Devuelve una lista, vacía si no hay ninguno.»
+  buscarProductos: «Devuelve los productos que cuestan como mucho ese precio en euros, del más barato al más caro.»
+  listarProductos: «Devuelve todos los productos con su precio en euros.»
+
+Una petición acierta si entre sus llamadas a herramientas está la esperada,
+con los argumentos esperados: los números, por su valor, y los textos, sin
+distinguir mayúsculas, iguales a uno de los aceptados. Una llamada de más
+no la hace fallar.
+
+ 1. ¿Cuánto cuesta el teclado?
+    esperada: buscarPorNombre {"texto":["teclado","teclado mecánico"]}
+    pedida: buscarPorNombre {"texto":"teclado"}
+    acierta
+    respuesta: El teclado mecánico cuesta 89,90 €.
+
+ 2. ¿Qué precio tiene el producto 2?
+    esperada: consultarProducto {"id":2}
+    pedida: consultarProducto {"id":2}
+    acierta
+    respuesta: El producto 2 es el Monitor 27 pulgadas y cuesta 249,00 €.
+
+ 3. ¿Qué puedo comprar con 50 euros?
+    esperada: buscarProductos {"precioMaximo":50}
+    pedida: buscarProductos {"precioMaximo":50}
+    acierta
+    respuesta: Con 50 euros puedes comprar:  - Cable HDMI: 14,90 € - Ratón inalámbrico: 39,50 €  Ambos están dentro de tu presupuesto. ¿Te interesa alguno?
+
+ 4. ¿Qué productos vendéis?
+    esperada: listarProductos {}
+    pedida: listarProductos {}
+    acierta
+    respuesta: Vendemos teclado mecánico (89,90 €), monitor 27 pulgadas (249 €), ratón inalámbrico (39,50 €), auriculares con micrófono (59 €) y cable HDMI (14,90 €).
+
+ 5. ¿Tenéis ratones?
+    esperada: buscarPorNombre {"texto":["ratón","ratón inalámbrico"]}
+    pedida: buscarPorNombre {"texto":"ratón"}
+    acierta
+    respuesta: Sí, tenemos ratones. Disponemos de un ratón inalámbrico por 39,50 €.
+
+ 6. Dime el nombre del producto 5.
+    esperada: consultarProducto {"id":5}
+    pedida: consultarProducto {"id":5}
+    acierta
+    respuesta: El producto 5 se llama **Cable HDMI**.
+
+ 7. ¿Hay algo por menos de 20 euros?
+    esperada: buscarProductos {"precioMaximo":20}
+    pedida: buscarProductos {"precioMaximo":20}
+    acierta
+    respuesta: Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.
+
+ 8. ¿Qué productos cuestan más de 100 euros?
+    esperada: listarProductos {}
+    pedida: listarProductos {}
+    acierta
+    respuesta: Solo el **Monitor 27 pulgadas** cuesta más de 100 euros (249,00 €).
+
+ 9. ¿Cuánto cuestan los auriculares con micro?
+    esperada: buscarPorNombre {"texto":["auriculares","auriculares con micrófono"]}
+    pedida: buscarPorNombre {"texto":"auriculares"}
+    acierta
+    respuesta: Los auriculares con micrófono cuestan 59,00 €.
+
+10. Tengo 60 euros, ¿qué me puedo llevar?
+    esperada: buscarProductos {"precioMaximo":60}
+    pedida: buscarProductos {"precioMaximo":60}
+    acierta
+    respuesta: Con 60 euros puedes llevarte:  - Cable HDMI: 14,90 € - Ratón inalámbrico: 39,50 € - Auriculares con micrófono: 59,00 €  Todos están dentro de tu presupuesto. ¿Te interesa alguno en concreto?
+
+Aciertan: 10 de 10
+Sin llamar a ninguna herramienta: 0
+Llamadas a herramientas pedidas: 10
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 47.73 s -- in com.ejemplo.catalogo.asistente.Cap12PeticionesTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+[INFO] Building jar: …/cap12/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+[INFO] Replacing main artifact …/cap12/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/cap12/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  50.910 s
+[INFO] Finished at: 2026-12-25T21:02:29+01:00
+[INFO] ------------------------------------------------------------------------

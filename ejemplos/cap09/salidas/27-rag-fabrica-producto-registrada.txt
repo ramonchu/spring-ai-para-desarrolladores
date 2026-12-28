@@ -1,0 +1,41 @@
+Fecha: 2026-12-24 21:28:01 +0100
+Fichero: salidas/2026-12-24/212759-470-documentos-643f5e14.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-24/212759-470-documentos-643f5e14.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 252 de entrada, 143 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 863 caracteres
+Context information is below.
+
+---------------------
+# Teclado mecánico KM-87
+
+## Problemas frecuentes
+
+Si una tecla escribe dos veces la misma letra, sopla con aire a presión
+bajo la tecla o retírala con el extractor que viene en la caja y límpiala.
+Si sigue repitiendo, el interruptor se puede cambiar sin soldar.
+
+Si ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la
+retroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc
+durante cinco segundos para volver a la configuración de fábrica.
+---------------------
+
+Given the context information and no prior knowledge, answer the query.
+
+Follow these rules:
+
+1. If the answer is not in the context, just say that you don't know.
+2. Avoid statements like "Based on the context..." or "The provided information...".
+
+Query: ¿Cómo vuelvo a la configuración de fábrica?
+
+Answer:
+
+--- formato, 0 caracteres
+
+--- respuesta
+Mantén pulsadas las teclas Fn y Esc durante cinco segundos.

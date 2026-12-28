@@ -1,0 +1,349 @@
+Fecha: 2026-12-27 04:08:33 +0100
+Orden: ./mvnw verify -Dgroups=modelo -Dtest=RespuestaExactaTest (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18466/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; TESTCONTAINERS_RYUK_DISABLED=false, TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock y DOCKER_HOST=unix://~/.colima/default/docker.sock; ejecución 1 de RespuestaExactaTest; la primera guarda la respuesta)
+Código de salida: 0
+Duración (date +%s, antes y después): 27 s
+Peticiones que vio registro.py: 4, por modelo pedido:
+  intfloat/multilingual-e5-large: 2 peticiones (2 con HTTP 200); tokens: 3714 de entrada, 0 de salida; usage.cost sumado: 0.00003714
+  nvidia/nemotron-3.5-super-vl:free: 1 petición (1 con HTTP 200); tokens: 873 de entrada, 968 de salida; usage.cost sumado: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25077 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 6 resources from src/main/resources to target/classes
+[INFO] Copying 17 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 52 source files with javac [debug parameters release 25] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap16/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 23 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.catalogo.asistente.RespuestaExactaTest
+04:08:10.684 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.RespuestaExactaTest]: RespuestaExactaTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+04:08:10.857 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.RespuestaExactaTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-27T04:08:11.109+01:00  INFO 97068 --- [catalogo] [           main] c.e.c.asistente.RespuestaExactaTest      : Starting RespuestaExactaTest using Java 25.0.5.1 with PID 97068 (started by … in …/cap16/catalogo)
+2026-12-27T04:08:11.111+01:00  INFO 97068 --- [catalogo] [           main] c.e.c.asistente.RespuestaExactaTest      : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T04:08:11.749+01:00  INFO 97068 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-27T04:08:11.830+01:00  INFO 97068 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 77 ms. Found 1 JDBC repository interface.
+2026-12-27T04:08:12.372+01:00  INFO 97068 --- [catalogo] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-27T04:08:12.374+01:00  INFO 97068 --- [catalogo] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-27T04:08:12.382+01:00  INFO 97068 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-27T04:08:12.804+01:00  INFO 97068 --- [catalogo] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix://~/.colima/default/docker.sock
+2026-12-27T04:08:12.805+01:00  INFO 97068 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-27T04:08:12.820+01:00  INFO 97068 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.2.1
+  API Version: 1.53
+  Operating System: Ubuntu 24.04.4 LTS
+  Total Memory: 7923 MB
+2026-12-27T04:08:12.972+01:00  INFO 97068 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-27T04:08:13.052+01:00  INFO 97068 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: c02550125312ac839060f131a266b50f4a767ed02bcd45a592ce61cec6053bb7
+2026-12-27T04:08:13.263+01:00  INFO 97068 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.291205S
+2026-12-27T04:08:13.268+01:00  INFO 97068 --- [catalogo] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-27T04:08:13.269+01:00  INFO 97068 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-27T04:08:13.270+01:00  INFO 97068 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-27T04:08:13.297+01:00  INFO 97068 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-27T04:08:13.336+01:00  INFO 97068 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: fc68f50a7f21b47bdfd6032a2b8ecb825afc2ddd7e8848500b70d1cf7919682a
+2026-12-27T04:08:14.244+01:00  INFO 97068 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.947081S
+2026-12-27T04:08:14.245+01:00  INFO 97068 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:34430/test?loggerLevel=OFF)
+2026-12-27T04:08:14.551+01:00  INFO 97068 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:34430/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-27T04:08:14.622+01:00  INFO 97068 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-27T04:08:14.628+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 8 migrations (execution time 00:00.018s)
+2026-12-27T04:08:14.656+01:00  INFO 97068 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-27T04:08:14.735+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-27T04:08:14.743+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-27T04:08:14.783+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-27T04:08:14.799+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-27T04:08:14.815+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-27T04:08:14.829+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-27T04:08:14.862+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-27T04:08:14.881+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "7 - memoria"
+2026-12-27T04:08:14.904+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "8 - altas pendientes"
+2026-12-27T04:08:14.918+01:00  INFO 97068 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 8 migrations to schema "public", now at version v8 (execution time 00:00.077s)
+2026-12-27T04:08:14.949+01:00  INFO 97068 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-27T04:08:14.978+01:00  INFO 97068 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@f09c282
+2026-12-27T04:08:14.979+01:00  INFO 97068 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-27T04:08:15.487+01:00 DEBUG 97068 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-27T04:08:15.726+01:00  INFO 97068 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-27T04:08:15.727+01:00  INFO 97068 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:08:15.727+01:00  INFO 97068 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-27T04:08:15.740+01:00  INFO 97068 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-27T04:08:15.751+01:00  INFO 97068 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-27T04:08:15.785+01:00 DEBUG 97068 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "completa" : {
+      "type" : "boolean"
+    },
+    "fallos" : {
+      "type" : "array",
+      "items" : {
+        "type" : "string"
+      }
+    }
+  },
+  "required" : [ "completa", "fallos" ],
+  "additionalProperties" : false
+}
+2026-12-27T04:08:16.193+01:00  INFO 97068 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern tools: 4
+2026-12-27T04:08:16.213+01:00  WARN 97068 --- [catalogo] [           main] .a.m.a.p.r.SyncModernMcpResourceProvider : No resource methods found in the provided resource objects: [com.ejemplo.catalogo.asistente.ManualesCatalogo@6e62ba68]
+2026-12-27T04:08:16.240+01:00  INFO 97068 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern resources: 0, resource templates: 1
+2026-12-27T04:08:16.245+01:00  WARN 97068 --- [catalogo] [           main] .s.a.m.a.p.p.SyncModernMcpPromptProvider : No prompt methods found in the provided prompt objects: []
+2026-12-27T04:08:16.246+01:00  INFO 97068 --- [catalogo] [           main] m.s.c.a.McpServerModernAutoConfiguration : Registered modern prompts: 0
+2026-12-27T04:08:16.252+01:00  WARN 97068 --- [catalogo] [           main] i.m.modern.server.HmacRequestStateCodec  : HmacRequestStateCodec: no key configured, generated a random per-process key. State sealed by this instance cannot be opened by another instance; configure a shared key for multi-instance deployments.
+2026-12-27T04:08:16.508+01:00  INFO 97068 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-27T04:08:16.544+01:00  INFO 97068 --- [catalogo] [           main] c.e.c.asistente.RespuestaExactaTest      : Started RespuestaExactaTest in 5.598 seconds (process running for 6.428)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-27T04:08:19.914+01:00 DEBUG 97068 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='¿Qué tengo que hacer para devolver un producto?', parts=[TextPart[text=¿Qué tengo que hacer para devolver un producto?, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@11a0319d}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "citas" : {
+      "type" : "array",
+      "items" : {
+        "type" : "object",
+        "properties" : {
+          "fuente" : {
+            "type" : "string"
+          },
+          "seccion" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fuente", "seccion" ],
+        "additionalProperties" : false
+      }
+    },
+    "texto" : {
+      "type" : "string"
+    }
+  },
+  "required" : [ "citas", "texto" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=documentos}]
+2026-12-27T04:08:32.189+01:00 DEBUG 97068 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798340901-Nw4MxRSX2nVfj4PA9uqF",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 873,
+      "completionTokens" : 968,
+      "totalTokens" : 1841,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 968,
+        "prompt_tokens" : 873,
+        "total_tokens" : 1841,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 873,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "gen-1798340901-Nw4MxRSX2nVfj4PA9uqF",
+        "reasoningContent" : "The user wants me to answer a question based only on the provided text fragments between the dashed lines. The question is: \"¿Qué tengo que hacer para devolver un producto?\" (What do I have to do to return a product?)\n\nI need to look at the fragments provided:\n\n1. Fuente: politicas/devoluciones.md, Sección: Plazo para devolver - talks about 30 days.\n2. Fuente: politicas/devoluciones.md, Sección: Reembolso - talks about refund timing.\n3. Fuente: politicas/devoluciones.md, Sección: Cómo devolver - this is the relevant one. It says: \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\" Also mentions free return if fault/wrong product, or 4.90€ deduction if change of mind.\n4. Fuente: politicas/devoluciones.md, Sección: Estado del producto - talks about condition requirements.\n\nThe question asks what to do to return a product. The most direct answer comes from \"Cómo devolver\" section. I should probably also include \"Estado del producto\" since it's part of what you have to do (return it complete, etc.), but the core action is in \"Cómo devolver\". However, the user said \"Responde a la pregunta solo con los fragmentos...\" and \"No añadas nada que no esté en los fragmentos.\"\n\nI need to output JSON with \"citas\" array and \"texto\" string.\n\nThe \"texto\" should be the answer in Spanish, in few phrases (as per system prompt: \"Respondes en español y en pocas frases.\"). But the user instruction says \"Responde a la pregunta solo con los fragmentos de los manuales y las políticas de catalogo que van entre las dos líneas de guiones.\" This means I should quote or use the fragments. But the output format requires \"texto\" as a string. I can compose the answer using the fragment content.\n\nLet me check the rules again:\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses, copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nSo I need to include citations for the fragments I use. The relevant fragment for \"what to do\" is \"Cómo devolver\". I could also include \"Estado del producto\" as part of the requirements. But to keep it concise and directly answering \"qué tengo que hacer\", the \"Cómo devolver\" section is primary.\n\nLet's draft the texto:\n\"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n\nCitations:\n[\n  {\"fuente\": \"politicas/devoluciones.md\", \"seccion\": \"Cómo devolver\"}\n]\n\nShould I include \"Estado del producto\"? The question is \"qué tengo que hacer\", which could include ensuring the product is in the right state. But the most direct procedural step is in \"Cómo devolver\". I'll stick to that one to be safe and concise, as per \"pocas frases\".\n\nWait, the system prompt says \"Respondes en español y en pocas frases.\" So the texto should be short.\n\nLet's construct the JSON exactly as required, no markdown code blocks.\n\n{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}\n\nI need to make sure it's valid JSON and no extra text."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to answer a question based only on the provided text fragments between the dashed lines. The question is: \"¿Qué tengo que hacer para devolver un producto?\" (What do I have to do to return a product?)\n\nI need to look at the fragments provided:\n\n1. Fuente: politicas/devoluciones.md, Sección: Plazo para devolver - talks about 30 days.\n2. Fuente: politicas/devoluciones.md, Sección: Reembolso - talks about refund timing.\n3. Fuente: politicas/devoluciones.md, Sección: Cómo devolver - this is the relevant one. It says: \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\" Also mentions free return if fault/wrong product, or 4.90€ deduction if change of mind.\n4. Fuente: politicas/devoluciones.md, Sección: Estado del producto - talks about condition requirements.\n\nThe question asks what to do to return a product. The most direct answer comes from \"Cómo devolver\" section. I should probably also include \"Estado del producto\" since it's part of what you have to do (return it complete, etc.), but the core action is in \"Cómo devolver\". However, the user said \"Responde a la pregunta solo con los fragmentos...\" and \"No añadas nada que no esté en los fragmentos.\"\n\nI need to output JSON with \"citas\" array and \"texto\" string.\n\nThe \"texto\" should be the answer in Spanish, in few phrases (as per system prompt: \"Respondes en español y en pocas frases.\"). But the user instruction says \"Responde a la pregunta solo con los fragmentos de los manuales y las políticas de catalogo que van entre las dos líneas de guiones.\" This means I should quote or use the fragments. But the output format requires \"texto\" as a string. I can compose the answer using the fragment content.\n\nLet me check the rules again:\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses, copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nSo I need to include citations for the fragments I use. The relevant fragment for \"what to do\" is \"Cómo devolver\". I could also include \"Estado del producto\" as part of the requirements. But to keep it concise and directly answering \"qué tengo que hacer\", the \"Cómo devolver\" section is primary.\n\nLet's draft the texto:\n\"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n\nCitations:\n[\n  {\"fuente\": \"politicas/devoluciones.md\", \"seccion\": \"Cómo devolver\"}\n]\n\nShould I include \"Estado del producto\"? The question is \"qué tengo que hacer\", which could include ensuring the product is in the right state. But the most direct procedural step is in \"Cómo devolver\". I'll stick to that one to be safe and concise, as per \"pocas frases\".\n\nWait, the system prompt says \"Respondes en español y en pocas frases.\" So the texto should be short.\n\nLet's construct the JSON exactly as required, no markdown code blocks.\n\n{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}\n\nI need to make sure it's valid JSON and no extra text.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to answer a question based only on the provided text fragments between the dashed lines. The question is: \"¿Qué tengo que hacer para devolver un producto?\" (What do I have to do to return a product?)\n\nI need to look at the fragments provided:\n\n1. Fuente: politicas/devoluciones.md, Sección: Plazo para devolver - talks about 30 days.\n2. Fuente: politicas/devoluciones.md, Sección: Reembolso - talks about refund timing.\n3. Fuente: politicas/devoluciones.md, Sección: Cómo devolver - this is the relevant one. It says: \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\" Also mentions free return if fault/wrong product, or 4.90€ deduction if change of mind.\n4. Fuente: politicas/devoluciones.md, Sección: Estado del producto - talks about condition requirements.\n\nThe question asks what to do to return a product. The most direct answer comes from \"Cómo devolver\" section. I should probably also include \"Estado del producto\" since it's part of what you have to do (return it complete, etc.), but the core action is in \"Cómo devolver\". However, the user said \"Responde a la pregunta solo con los fragmentos...\" and \"No añadas nada que no esté en los fragmentos.\"\n\nI need to output JSON with \"citas\" array and \"texto\" string.\n\nThe \"texto\" should be the answer in Spanish, in few phrases (as per system prompt: \"Respondes en español y en pocas frases.\"). But the user instruction says \"Responde a la pregunta solo con los fragmentos de los manuales y las políticas de catalogo que van entre las dos líneas de guiones.\" This means I should quote or use the fragments. But the output format requires \"texto\" as a string. I can compose the answer using the fragment content.\n\nLet me check the rules again:\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses, copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nSo I need to include citations for the fragments I use. The relevant fragment for \"what to do\" is \"Cómo devolver\". I could also include \"Estado del producto\" as part of the requirements. But to keep it concise and directly answering \"qué tengo que hacer\", the \"Cómo devolver\" section is primary.\n\nLet's draft the texto:\n\"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n\nCitations:\n[\n  {\"fuente\": \"politicas/devoluciones.md\", \"seccion\": \"Cómo devolver\"}\n]\n\nShould I include \"Estado del producto\"? The question is \"qué tengo que hacer\", which could include ensuring the product is in the right state. But the most direct procedural step is in \"Cómo devolver\". I'll stick to that one to be safe and concise, as per \"pocas frases\".\n\nWait, the system prompt says \"Respondes en español y en pocas frases.\" So the texto should be short.\n\nLet's construct the JSON exactly as required, no markdown code blocks.\n\n{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}\n\nI need to make sure it's valid JSON and no extra text.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "refusal" : "",
+        "finishReason" : "STOP",
+        "index" : 0,
+        "annotations" : [ { } ],
+        "id" : "gen-1798340901-Nw4MxRSX2nVfj4PA9uqF",
+        "reasoningContent" : "The user wants me to answer a question based only on the provided text fragments between the dashed lines. The question is: \"¿Qué tengo que hacer para devolver un producto?\" (What do I have to do to return a product?)\n\nI need to look at the fragments provided:\n\n1. Fuente: politicas/devoluciones.md, Sección: Plazo para devolver - talks about 30 days.\n2. Fuente: politicas/devoluciones.md, Sección: Reembolso - talks about refund timing.\n3. Fuente: politicas/devoluciones.md, Sección: Cómo devolver - this is the relevant one. It says: \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\" Also mentions free return if fault/wrong product, or 4.90€ deduction if change of mind.\n4. Fuente: politicas/devoluciones.md, Sección: Estado del producto - talks about condition requirements.\n\nThe question asks what to do to return a product. The most direct answer comes from \"Cómo devolver\" section. I should probably also include \"Estado del producto\" since it's part of what you have to do (return it complete, etc.), but the core action is in \"Cómo devolver\". However, the user said \"Responde a la pregunta solo con los fragmentos...\" and \"No añadas nada que no esté en los fragmentos.\"\n\nI need to output JSON with \"citas\" array and \"texto\" string.\n\nThe \"texto\" should be the answer in Spanish, in few phrases (as per system prompt: \"Respondes en español y en pocas frases.\"). But the user instruction says \"Responde a la pregunta solo con los fragmentos de los manuales y las políticas de catalogo que van entre las dos líneas de guiones.\" This means I should quote or use the fragments. But the output format requires \"texto\" as a string. I can compose the answer using the fragment content.\n\nLet me check the rules again:\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses, copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nSo I need to include citations for the fragments I use. The relevant fragment for \"what to do\" is \"Cómo devolver\". I could also include \"Estado del producto\" as part of the requirements. But to keep it concise and directly answering \"qué tengo que hacer\", the \"Cómo devolver\" section is primary.\n\nLet's draft the texto:\n\"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n\nCitations:\n[\n  {\"fuente\": \"politicas/devoluciones.md\", \"seccion\": \"Cómo devolver\"}\n]\n\nShould I include \"Estado del producto\"? The question is \"qué tengo que hacer\", which could include ensuring the product is in the right state. But the most direct procedural step is in \"Cómo devolver\". I'll stick to that one to be safe and concise, as per \"pocas frases\".\n\nWait, the system prompt says \"Respondes en español y en pocas frases.\" So the texto should be short.\n\nLet's construct the JSON exactly as required, no markdown code blocks.\n\n{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}\n\nI need to make sure it's valid JSON and no extra text."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to answer a question based only on the provided text fragments between the dashed lines. The question is: \"¿Qué tengo que hacer para devolver un producto?\" (What do I have to do to return a product?)\n\nI need to look at the fragments provided:\n\n1. Fuente: politicas/devoluciones.md, Sección: Plazo para devolver - talks about 30 days.\n2. Fuente: politicas/devoluciones.md, Sección: Reembolso - talks about refund timing.\n3. Fuente: politicas/devoluciones.md, Sección: Cómo devolver - this is the relevant one. It says: \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\" Also mentions free return if fault/wrong product, or 4.90€ deduction if change of mind.\n4. Fuente: politicas/devoluciones.md, Sección: Estado del producto - talks about condition requirements.\n\nThe question asks what to do to return a product. The most direct answer comes from \"Cómo devolver\" section. I should probably also include \"Estado del producto\" since it's part of what you have to do (return it complete, etc.), but the core action is in \"Cómo devolver\". However, the user said \"Responde a la pregunta solo con los fragmentos...\" and \"No añadas nada que no esté en los fragmentos.\"\n\nI need to output JSON with \"citas\" array and \"texto\" string.\n\nThe \"texto\" should be the answer in Spanish, in few phrases (as per system prompt: \"Respondes en español y en pocas frases.\"). But the user instruction says \"Responde a la pregunta solo con los fragmentos de los manuales y las políticas de catalogo que van entre las dos líneas de guiones.\" This means I should quote or use the fragments. But the output format requires \"texto\" as a string. I can compose the answer using the fragment content.\n\nLet me check the rules again:\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses, copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nSo I need to include citations for the fragments I use. The relevant fragment for \"what to do\" is \"Cómo devolver\". I could also include \"Estado del producto\" as part of the requirements. But to keep it concise and directly answering \"qué tengo que hacer\", the \"Cómo devolver\" section is primary.\n\nLet's draft the texto:\n\"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n\nCitations:\n[\n  {\"fuente\": \"politicas/devoluciones.md\", \"seccion\": \"Cómo devolver\"}\n]\n\nShould I include \"Estado del producto\"? The question is \"qué tengo que hacer\", which could include ensuring the product is in the right state. But the most direct procedural step is in \"Cómo devolver\". I'll stick to that one to be safe and concise, as per \"pocas frases\".\n\nWait, the system prompt says \"Respondes en español y en pocas frases.\" So the texto should be short.\n\nLet's construct the JSON exactly as required, no markdown code blocks.\n\n{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}\n\nI need to make sure it's valid JSON and no extra text.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to answer a question based only on the provided text fragments between the dashed lines. The question is: \"¿Qué tengo que hacer para devolver un producto?\" (What do I have to do to return a product?)\n\nI need to look at the fragments provided:\n\n1. Fuente: politicas/devoluciones.md, Sección: Plazo para devolver - talks about 30 days.\n2. Fuente: politicas/devoluciones.md, Sección: Reembolso - talks about refund timing.\n3. Fuente: politicas/devoluciones.md, Sección: Cómo devolver - this is the relevant one. It says: \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\" Also mentions free return if fault/wrong product, or 4.90€ deduction if change of mind.\n4. Fuente: politicas/devoluciones.md, Sección: Estado del producto - talks about condition requirements.\n\nThe question asks what to do to return a product. The most direct answer comes from \"Cómo devolver\" section. I should probably also include \"Estado del producto\" since it's part of what you have to do (return it complete, etc.), but the core action is in \"Cómo devolver\". However, the user said \"Responde a la pregunta solo con los fragmentos...\" and \"No añadas nada que no esté en los fragmentos.\"\n\nI need to output JSON with \"citas\" array and \"texto\" string.\n\nThe \"texto\" should be the answer in Spanish, in few phrases (as per system prompt: \"Respondes en español y en pocas frases.\"). But the user instruction says \"Responde a la pregunta solo con los fragmentos de los manuales y las políticas de catalogo que van entre las dos líneas de guiones.\" This means I should quote or use the fragments. But the output format requires \"texto\" as a string. I can compose the answer using the fragment content.\n\nLet me check the rules again:\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses, copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nSo I need to include citations for the fragments I use. The relevant fragment for \"what to do\" is \"Cómo devolver\". I could also include \"Estado del producto\" as part of the requirements. But to keep it concise and directly answering \"qué tengo que hacer\", the \"Cómo devolver\" section is primary.\n\nLet's draft the texto:\n\"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n\nCitations:\n[\n  {\"fuente\": \"politicas/devoluciones.md\", \"seccion\": \"Cómo devolver\"}\n]\n\nShould I include \"Estado del producto\"? The question is \"qué tengo que hacer\", which could include ensuring the product is in the right state. But the most direct procedural step is in \"Cómo devolver\". I'll stick to that one to be safe and concise, as per \"pocas frases\".\n\nWait, the system prompt says \"Respondes en español y en pocas frases.\" So the texto should be short.\n\nLet's construct the JSON exactly as required, no markdown code blocks.\n\n{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}\n\nI need to make sure it's valid JSON and no extra text.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Cómo devolver\"\n    }\n  ],\n  \"texto\": \"Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.\"\n}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+Guardada en src/test/resources/respuesta-esperada.txt: Pide la devolución en devoluciones@tienda.example con el número de pedido y los productos que devuelves. Te mandamos una etiqueta de envío para pegarla en la caja y la dirección del punto de recogida más cercano.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.66 s -- in com.ejemplo.catalogo.asistente.RespuestaExactaTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+[INFO] Building jar: …/cap16/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+[INFO] Replacing main artifact …/cap16/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/cap16/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  26.240 s
+[INFO] Finished at: 2026-12-27T04:08:33+01:00
+[INFO] ------------------------------------------------------------------------

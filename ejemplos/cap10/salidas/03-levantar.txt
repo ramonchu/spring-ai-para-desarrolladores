@@ -1,0 +1,14 @@
+Fecha: 2026-12-24 21:30:22 +0100
+Orden: docker compose -f compose-desarrollo.yaml up -d --wait
+Código de salida: 0
+
+ Network catalogo-desarrollo_default Creating 
+ Volume catalogo-desarrollo_datos Creating 
+ Volume catalogo-desarrollo_datos Created 
+ Network catalogo-desarrollo_default Created 
+ Container catalogo-desarrollo-db-1 Creating 
+ Container catalogo-desarrollo-db-1 Created 
+ Container catalogo-desarrollo-db-1 Starting 
+ Container catalogo-desarrollo-db-1 Started 
+ Container catalogo-desarrollo-db-1 Waiting 
+ Container catalogo-desarrollo-db-1 Healthy 

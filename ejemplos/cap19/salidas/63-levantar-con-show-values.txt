@@ -1,0 +1,16 @@
+Fecha: 2026-12-27 05:24:53 +0100
+Orden: docker compose -f compose.yaml -f compose-proveedor-falso.yaml -f <tmp>/publicar.yaml up -d --wait (PUERTO=18090, PROVEEDOR_URL=http://host.docker.internal:18549/api/v1: registro.py, que reenvía a https://openrouter.ai/api/v1; con compose-proveedor-falso.yaml y, en environment:, MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE=health,metrics,env,configprops y MANAGEMENT_ENDPOINT_ENV_SHOW_VALUES=always (un fichero de Compose de más, del guion))
+Código de salida: 0
+Duración (date +%s, antes y después): 6 s
+
+ Container catalogo-db-1 Running 
+ Container catalogo-catalogo-1 Recreate 
+ Container catalogo-catalogo-1 Recreated 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-1 Starting 
+ Container catalogo-catalogo-1 Started 
+ Container catalogo-catalogo-1 Waiting 
+ Container catalogo-db-1 Waiting 
+ Container catalogo-db-1 Healthy 
+ Container catalogo-catalogo-1 Healthy 

@@ -1,0 +1,5 @@
+Recorte de 28-ingerir.txt: lo que escribe la aplicación, sin
+las líneas de Maven ([INFO], [WARNING], [ERROR]) ni las de la pila de
+llamadas que empiezan por «at ».
+
+Ingeridos 9 documentos en 33 fragmentos

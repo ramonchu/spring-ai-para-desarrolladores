@@ -1,0 +1,182 @@
+Fecha: 2026-12-26 10:56:12 +0100
+Orden: curl -s localhost:8090/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -H 'Mcp-Method: tools/list' -H 'MCP-Protocol-Version: 2026-07-28' -d '{"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {"_meta": {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {}, "io.modelcontextprotocol/clientInfo": {"name": "curl", "version": "8"}}}}' | jq
+Respuesta de catalogo: HTTP 200
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "buscarPorNombre",
+        "title": "buscarPorNombre",
+        "description": "Busca los productos cuyo nombre contiene el texto, sin distinguir mayúsculas. Devuelve una lista, vacía si no hay ninguno.",
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {
+            "texto": {
+              "type": "string",
+              "description": "Una palabra del nombre, como teclado"
+            }
+          },
+          "required": [
+            "texto"
+          ]
+        },
+        "annotations": {
+          "title": "",
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": false
+        }
+      },
+      {
+        "name": "buscarProductos",
+        "title": "buscarProductos",
+        "description": "Devuelve los productos que cuestan como mucho ese precio en euros, del más barato al más caro.",
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {
+            "precioMaximo": {
+              "type": "number",
+              "format": "double",
+              "description": "Precio máximo en euros"
+            }
+          },
+          "required": [
+            "precioMaximo"
+          ]
+        },
+        "annotations": {
+          "title": "",
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": false
+        }
+      },
+      {
+        "name": "consultarProducto",
+        "title": "consultarProducto",
+        "description": "Devuelve el producto con ese identificador, con su nombre y su precio en euros. Falla si no existe.",
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer",
+              "format": "int64",
+              "description": "Identificador del producto"
+            }
+          },
+          "required": [
+            "id"
+          ]
+        },
+        "annotations": {
+          "title": "",
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": false
+        }
+      },
+      {
+        "name": "crearProducto",
+        "description": "Crea un producto en el catálogo con su ficha y devuelve el producto creado.",
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": false,
+          "type": "object",
+          "properties": {
+            "ficha": {
+              "type": "object",
+              "properties": {
+                "garantiaMeses": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "format": "int32"
+                },
+                "iva": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "enum": [
+                        "incluido",
+                        "aparte"
+                      ]
+                    }
+                  ]
+                },
+                "nombre": {
+                  "type": "string"
+                },
+                "precio": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "format": "double"
+                },
+                "unidades": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "format": "int32"
+                }
+              },
+              "required": [
+                "garantiaMeses",
+                "iva",
+                "nombre",
+                "precio",
+                "unidades"
+              ],
+              "description": "La ficha del producto, con el precio en euros",
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "ficha"
+          ]
+        }
+      },
+      {
+        "name": "listarProductos",
+        "title": "listarProductos",
+        "description": "Devuelve todos los productos con su precio en euros.",
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "annotations": {
+          "title": "",
+          "readOnlyHint": true,
+          "destructiveHint": true,
+          "idempotentHint": false,
+          "openWorldHint": false
+        }
+      }
+    ],
+    "ttlMs": 0,
+    "cacheScope": "private",
+    "resultType": "complete",
+    "_meta": {
+      "io.modelcontextprotocol/serverInfo": {
+        "name": "catalogo",
+        "version": "1.0.0"
+      }
+    }
+  }
+}

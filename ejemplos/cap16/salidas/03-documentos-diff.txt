@@ -1,0 +1,23 @@
+Fecha: 2026-12-27 04:08:06 +0100
+Orden: diff <DocumentosService.java del 15> src/main/java/com/ejemplo/catalogo/asistente/DocumentosService.java
+Código de salida: 1
+
+74a75,88
+>         Contestada contestada = contestar(pregunta, productoId);
+>         return comprobada(contestada.respuesta(), contestada.recuperados());
+>     }
+> 
+>     /** La respuesta del modelo y los fragmentos que se le dieron. */
+>     record Contestada(Respuesta respuesta, List<Document> recuperados) {
+>     }
+> 
+>     /**
+>      * La respuesta y lo recuperado, sin comprobar las citas: la usa la
+>      * evaluación, que anota una cita no recuperada en lugar de lanzar
+>      * CitaNoRecuperada.
+>      */
+>     Contestada contestar(String pregunta, Integer productoId) {
+92c106
+<         return comprobada(respuesta.entity(), recuperados);
+---
+>         return new Contestada(respuesta.entity(), recuperados);

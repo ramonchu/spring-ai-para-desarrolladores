@@ -1,0 +1,32 @@
+{
+  "fecha" : "2026-12-27T04:33:05.719+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:340e487bb65d3bbde7a7df3cb05db36bb8a6d63a068dace024e397a83a219cd1",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Hay algo por menos de 20 euros?"
+  }, {
+    "tipo" : "assistant",
+    "texto" : "Llamada a buscarProductos: {\"precioMaximo\":20}"
+  }, {
+    "tipo" : "tool",
+    "texto" : "Resultado de buscarProductos: [{\"id\":5,\"nombre\":\"Cable HDMI\",\"precio\":14.9}]"
+  } ],
+  "formato" : null,
+  "respuesta" : "Sí, hay un producto por menos de 20 euros: el Cable HDMI a 14,90 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 1151,
+  "tokensSalida" : 69,
+  "error" : null
+}

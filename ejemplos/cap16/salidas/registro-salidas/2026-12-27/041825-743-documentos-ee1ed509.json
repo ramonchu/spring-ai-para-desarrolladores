@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:18:25.743+01:00",
+  "etiqueta" : "documentos",
+  "hashPrompt" : "sha256:ee1ed50958de6700eba185ba56597dc8e0cae8f75d0ea75875fc81c5e2542910",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Responde a la pregunta solo con los fragmentos de los manuales y las\npolíticas de catalogo que van entre las dos líneas de guiones. Cada\nfragmento empieza por su fuente y su sección.\n\n----------\nFuente: politicas/devoluciones.md\nSección: Reembolso\n\n# Devoluciones\n\n## Reembolso\n\nDevolvemos el dinero en los 14 días siguientes a recibir el producto en\nel almacén, por el mismo medio de pago con el que se hizo el pedido. Si\nel pedido tuvo envío gratis y al devolver una parte queda por debajo de\n50 €, el reembolso no descuenta el envío de ida.\n\nFuente: politicas/devoluciones.md\nSección: Plazo para devolver\n\n# Devoluciones\n\n## Plazo para devolver\n\nPuedes devolver cualquier producto en los 30 días naturales siguientes a\nla entrega, sin dar ningún motivo. El plazo cuenta desde la fecha del\nalbarán de entrega.\n\nFuente: politicas/devoluciones.md\nSección: Cambios\n\n# Devoluciones\n\n## Cambios\n\nSi prefieres otro producto en lugar del dinero, dilo al pedir la\ndevolución. Si el nuevo cuesta más, pagas la diferencia; si cuesta menos,\nte devolvemos lo que sobra. El cambio no paga envío en ningún sentido.\n\nFuente: politicas/devoluciones.md\nSección: Cómo devolver\n\n# Devoluciones\n\n## Cómo devolver\n\nPide la devolución en devoluciones@tienda.example con el número de pedido\ny los productos que devuelves. Te mandamos una etiqueta de envío para\npegarla en la caja y la dirección del punto de recogida más cercano.\n\nSi devuelves por un fallo o porque te enviamos otro producto, la\ndevolución es gratis. Si devuelves porque has cambiado de opinión, se\ndescuentan 4,90 € del reembolso por el envío de vuelta.\n----------\n\nReglas:\n\n1. Si los fragmentos no responden a la pregunta, di que no lo sabes.\n2. No añadas nada que no esté en los fragmentos.\n3. En citas, pon la fuente y la sección de cada fragmento que uses,\n   copiadas tal cual. Si no usas ninguno, deja citas vacía.\n\nPregunta: ¿Cuándo me devolvéis el dinero de una devolución?\n"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"citas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"fuente\" : {\n            \"type\" : \"string\"\n          },\n          \"seccion\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"fuente\", \"seccion\" ],\n        \"additionalProperties\" : false\n      }\n    },\n    \"texto\" : {\n      \"type\" : \"string\"\n    }\n  },\n  \"required\" : [ \"citas\", \"texto\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\n  \"citas\": [\n    {\n      \"fuente\": \"politicas/devoluciones.md\",\n      \"seccion\": \"Reembolso\"\n    }\n  ],\n  \"texto\": \"Devolvemos el dinero en los 14 días siguientes a recibir el producto en el almacén, por el mismo medio de pago con el que se hizo el pedido.\"\n}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 823,
+  "tokensSalida" : 908,
+  "error" : null
+}

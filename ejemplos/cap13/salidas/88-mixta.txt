@@ -1,0 +1,113 @@
+Fecha: 2026-12-25 21:34:06 +0100
+Orden: { echo 'Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no está. Además, una clienta reclama porque su ratón inalámbrico ha dejado de funcionar a los 14 meses de comprarlo: ¿lo cubre la garantía?'; echo; cat ../../documentos/correos/01-webcam.txt; } | curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' --data-binary @-
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18303/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 17,1 s
+Peticiones que vio registro.py: 4; al modelo de chat (POST /chat/completions), una por vuelta: 4
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 650 caracteres: «Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no est…»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1221 de entrada, 201 de salida (172 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: buscarPorNombre {"texto":"webcam"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 8,3 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 4
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 650 caracteres: «Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no est…»
+    assistant, 0 caracteres: «»
+      llamada call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: buscarPorNombre {"texto":"webcam"}
+    tool, 56 caracteres, resultado de call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: «[{"id":6,"nombre":"Webcam Full HD 1080p","precio":45.0}]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 1465 de entrada, 560 de salida (531 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-18126e99-9fc2-4f80-9e96-0eb989e5c7fa: buscarPorNombre {"texto":"ratón"}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 3,2 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 6
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 650 caracteres: «Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no est…»
+    assistant, 0 caracteres: «»
+      llamada call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: buscarPorNombre {"texto":"webcam"}
+    tool, 56 caracteres, resultado de call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: «[{"id":6,"nombre":"Webcam Full HD 1080p","precio":45.0}]»
+    assistant, 0 caracteres: «»
+      llamada call-18126e99-9fc2-4f80-9e96-0eb989e5c7fa: buscarPorNombre {"texto":"ratón"}
+    tool, 53 caracteres, resultado de call-18126e99-9fc2-4f80-9e96-0eb989e5c7fa: «[{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: tool_calls; tokens: 2065 de entrada, 159 de salida (132 de razonamiento); coste: 0
+  Contenido de la respuesta: null
+  Llamadas pedidas en la respuesta: 1
+    call-e5359b6f-97bd-4d1f-9a1d-3db191e1614a: consultarProducto {"id":3}
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 2,7 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: consultarProducto, buscarPorNombre, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 8
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 650 caracteres: «Comprueba si la webcam de este correo ya está en el catálogo y dala de alta solo si no est…»
+    assistant, 0 caracteres: «»
+      llamada call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: buscarPorNombre {"texto":"webcam"}
+    tool, 56 caracteres, resultado de call-3c3de772-91d7-4a2f-8918-9ee7ee68e79f: «[{"id":6,"nombre":"Webcam Full HD 1080p","precio":45.0}]»
+    assistant, 0 caracteres: «»
+      llamada call-18126e99-9fc2-4f80-9e96-0eb989e5c7fa: buscarPorNombre {"texto":"ratón"}
+    tool, 53 caracteres, resultado de call-18126e99-9fc2-4f80-9e96-0eb989e5c7fa: «[{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}]»
+    assistant, 0 caracteres: «»
+      llamada call-e5359b6f-97bd-4d1f-9a1d-3db191e1614a: consultarProducto {"id":3}
+    tool, 51 caracteres, resultado de call-e5359b6f-97bd-4d1f-9a1d-3db191e1614a: «{"id":3,"nombre":"Ratón inalámbrico","precio":39.5}»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 2263 de entrada, 247 de salida (145 de razonamiento); coste: 0
+  Contenido de la respuesta: La webcam **Webcam Full HD 1080p** ya está en el catálogo (45 €), así que no es necesario darla de alta.\n\nSobre el ratón inalámbrico, no dispongo de la información de garantía en el catálogo para ese producto, por lo que no puedo confirmar si cubre los 14 meses. Tendría que revisarse la ficha del modelo concreto o las condiciones de garantía de la tienda.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "texto": "La webcam **Webcam Full HD 1080p** ya está en el catálogo (45 €), así que no es necesario darla de alta.\n\nSobre el ratón inalámbrico, no dispongo de la información de garantía en el catálogo para ese producto, por lo que no puedo confirmar si cubre los 14 meses. Tendría que revisarse la ficha del modelo concreto o las condiciones de garantía de la tienda.",
+  "llamadas": [
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "webcam"
+      },
+      "resultado": [
+        {
+          "id": 6,
+          "nombre": "Webcam Full HD 1080p",
+          "precio": 45.0
+        }
+      ]
+    },
+    {
+      "herramienta": "buscarPorNombre",
+      "argumentos": {
+        "texto": "ratón"
+      },
+      "resultado": [
+        {
+          "id": 3,
+          "nombre": "Ratón inalámbrico",
+          "precio": 39.5
+        }
+      ]
+    },
+    {
+      "herramienta": "consultarProducto",
+      "argumentos": {
+        "id": 3
+      },
+      "resultado": {
+        "id": 3,
+        "nombre": "Ratón inalámbrico",
+        "precio": 39.5
+      }
+    }
+  ]
+}

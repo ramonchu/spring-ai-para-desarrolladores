@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:39:20.447+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:855ca0508416ad16510c205dc740d1c9ef37c331d19de19344e011e1843313a6",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuándo me devolvéis el dinero de una devolución?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Plazo de reembolso tras una devolución",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 68,
+  "tokensSalida" : 517,
+  "error" : null
+}

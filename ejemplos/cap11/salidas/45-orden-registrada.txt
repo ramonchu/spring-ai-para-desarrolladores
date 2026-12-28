@@ -1,0 +1,114 @@
+Fecha: 2026-12-25 20:17:01 +0100
+Fichero: salidas/2026-12-25/201658-470-conversacion-6c8418d2.json (RegistroSalidasAdvisor; entero, en salidas/registro-salidas/)
+Orden: jq -r '"modelo: \(.modeloServido) (\(.identificadorFechado)); tokens: \(.tokensEntrada) de entrada, \(.tokensSalida) de salida; motivo de parada: \(.motivoParada)", (.mensajes[] | "--- \(.tipo), \(.texto | length) caracteres", .texto), "--- formato, \(.formato // "" | length) caracteres", (.formato // "" | .[0:80]), "--- respuesta", .respuesta' salidas/2026-12-25/201658-470-conversacion-6c8418d2.json
+
+modelo: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015); tokens: 1200 de entrada, 234 de salida; motivo de parada: STOP
+--- system, 115 caracteres
+Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+
+--- user, 2688 caracteres
+Responde a la pregunta solo con los fragmentos de los manuales y las
+políticas de catalogo que van entre las dos líneas de guiones. Cada
+fragmento empieza por su fuente y su sección.
+
+----------
+Fuente: manuales/3-raton.md
+Sección: Especificaciones
+
+# Ratón inalámbrico
+
+## Especificaciones
+
+El ratón funciona con una sola pila AA, que dura unos 12 meses con un uso
+de ocho horas al día. Cuando le queda poca carga, la luz de arriba se pone
+roja durante unos segundos al encenderlo.
+
+El sensor óptico tiene tres sensibilidades, 800, 1.200 y 1.600 puntos por
+pulgada, que se cambian con el botón de debajo de la rueda. Los botones
+son silenciosos y el ratón pesa 85 gramos con la pila puesta. Es
+simétrico y sirve para zurdos.
+
+El receptor USB trabaja en la banda de 2,4 gigahercios y llega hasta 10
+metros sin obstáculos.
+
+Fuente: manuales/3-raton.md
+Sección: Problemas frecuentes
+
+# Ratón inalámbrico
+
+## Problemas frecuentes
+
+Si el puntero va a saltos, limpia el sensor de la parte de abajo y no
+uses el ratón sobre cristal o superficies brillantes. Si el receptor está
+detrás de la torre del ordenador, acércalo con un alargador USB.
+
+Si el ratón no responde al volver de una pausa, muévelo o pulsa un botón:
+se duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin
+responder, cambia la pila y vuelve a enchufar el receptor.
+
+Fuente: manuales/3-raton.md
+Sección: Instalación
+
+# Ratón inalámbrico
+
+## Instalación
+
+Quita la tapa de la parte de abajo, pon la pila AA que viene en la caja y
+saca el receptor USB de su hueco. Enchufa el receptor al ordenador y
+enciende el ratón con el interruptor de abajo: se empareja solo, sin
+instalar nada.
+
+Si prefieres no ocupar un puerto USB, el ratón también se conecta por
+Bluetooth. Mantén pulsado el botón de debajo de la rueda durante tres
+segundos, hasta que la luz parpadee en azul, y búscalo en los ajustes de
+Bluetooth del ordenador.
+
+Fuente: politicas/garantia.md
+Sección: Lo que no cubre
+
+# Garantía
+
+## Lo que no cubre
+
+La garantía no cubre los golpes, las caídas, los líquidos derramados ni
+el desgaste normal de las piezas que se gastan con el uso, como las
+almohadillas de los auriculares o la pila del ratón. Tampoco cubre un
+producto abierto o reparado por alguien que no sea la tienda.
+
+Un cable doblado o pisado hasta romperse no es un fallo de fabricación,
+aunque deje de funcionar dentro de los tres años.
+----------
+
+Reglas:
+
+1. Si los fragmentos no responden a la pregunta, di que no lo sabes.
+2. No añadas nada que no esté en los fragmentos.
+3. En citas, pon la fuente y la sección de cada fragmento que uses,
+   copiadas tal cual. Si no usas ninguno, deja citas vacía.
+
+Pregunta: ¿Cuánto dura la pila del ratón?
+
+--- assistant, 167 caracteres
+{
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ],
+  "texto": "unos 12 meses con un uso de ocho horas al día"
+}
+--- user, 201 caracteres
+Ningún fragmento de los manuales y las políticas de catalogo responde
+a la pregunta. Pon en texto exactamente «No lo sé: los manuales y las
+políticas de catalogo no hablan de eso.» y deja citas vacía.
+
+--- formato, 907 caracteres
+Your response should be in JSON format.
+Do not include any explanations, only pr
+--- respuesta
+{
+  "citas": [],
+  "texto": "No lo sé: los manuales y las políticas de catalogo no hablan de eso."
+}

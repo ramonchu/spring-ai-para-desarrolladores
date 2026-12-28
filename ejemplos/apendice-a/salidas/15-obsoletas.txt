@@ -1,0 +1,13 @@
+Fecha: 2026-12-27 08:45:13 +0100
+Orden: unzip -p ~/.m2/repository/org/springframework/ai/spring-ai-autoconfigure-model-openai/2.1.1/spring-ai-autoconfigure-model-openai-2.1.1.jar META-INF/spring-configuration-metadata.json |
+  jq -r '.properties[] | select(.deprecation.replacement)
+    | select(.name | test("openai\\.(chat|embedding)\\.options\\."))
+    | "\(.name) -> \(.deprecation.replacement)"' |
+  grep -E '(model|temperature|seed|timeout|dimensions) ->'
+
+spring.ai.openai.chat.options.model -> spring.ai.openai.chat.model
+spring.ai.openai.chat.options.seed -> spring.ai.openai.chat.seed
+spring.ai.openai.chat.options.temperature -> spring.ai.openai.chat.temperature
+spring.ai.openai.chat.options.timeout -> spring.ai.openai.timeout
+spring.ai.openai.embedding.options.dimensions -> spring.ai.openai.embedding.dimensions
+spring.ai.openai.embedding.options.model -> spring.ai.openai.embedding.model

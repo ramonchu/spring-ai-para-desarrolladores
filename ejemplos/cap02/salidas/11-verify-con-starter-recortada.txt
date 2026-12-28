@@ -1,0 +1,9 @@
+Recorte de 10-verify-con-starter.txt: la causa del fallo
+(la primera línea Caused by: java.lang.IllegalStateException) y el resumen de Maven.
+
+Caused by: java.lang.IllegalStateException: At least one credential source must be specified: credential (apiKey), workloadIdentity, or adminApiKey
+
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 2.093 s <<< FAILURE! -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[ERROR]   CatalogoApplicationTests.contextLoads » IllegalState Failed to load ApplicationContext for [WebMergedContextConfiguration@2027d56f testClass = com.ejemplo.catalogo.CatalogoApplicationTests, 
+[ERROR] Tests run: 1, Failures: 0, Errors: 1, Skipped: 0
+[ERROR] BUILD FAILURE

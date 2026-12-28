@@ -1,0 +1,6 @@
+Fecha: 2026-12-27 05:00:46 +0100
+Orden: git show HEAD:ejemplos/cap16/informes/linea-base.txt | grep '^pregunta-' | grep -o 'frase [0-9]*' | sort | uniq -c (el puesto de la frase esperada entre los cuatro fragmentos recuperados, en la evaluación del 16)
+Código de salida: 0
+
+  26 frase 1
+   4 frase 2

@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:14:45.744+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:85a78f3a6fa6384b7a1e40a5d4f79691c09ed5ccb29d1f5b8974fec6163423be",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y cuánto pesa?"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿De qué producto o modelo hablas? Dime cuál es para darte el peso exacto.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 54,
+  "tokensSalida" : 108,
+  "error" : null
+}

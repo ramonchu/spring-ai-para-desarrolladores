@@ -1,0 +1,5 @@
+Fecha: 2026-12-24 21:19:35 +0100
+Orden: docker compose -f compose-desarrollo.yaml exec db psql -U catalogo -c 'DROP EXTENSION hstore, "uuid-ossp"'
+Código de salida: 0
+
+DROP EXTENSION

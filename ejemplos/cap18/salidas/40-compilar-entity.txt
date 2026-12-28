@@ -1,0 +1,20 @@
+Fecha: 2026-12-27 04:56:33 +0100
+Orden: ./mvnw -q compile (ConversacionService con .stream().entity(Respuesta.class))
+Código de salida: 1
+Duración (date +%s, antes y después): 2 s
+
+[ERROR] COMPILATION ERROR : 
+[ERROR] …/cap18/catalogo/src/main/java/com/ejemplo/catalogo/asistente/ConversacionService.java:[93,13] cannot find symbol
+  symbol:   method entity(java.lang.Class<com.ejemplo.catalogo.asistente.Respuesta>)
+  location: interface org.springframework.ai.chat.client.ChatClient.StreamResponseSpec
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project catalogo: Compilation failure
+[ERROR] …/cap18/catalogo/src/main/java/com/ejemplo/catalogo/asistente/ConversacionService.java:[93,13] cannot find symbol
+[ERROR]   symbol:   method entity(java.lang.Class<com.ejemplo.catalogo.asistente.Respuesta>)
+[ERROR]   location: interface org.springframework.ai.chat.client.ChatClient.StreamResponseSpec
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

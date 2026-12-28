@@ -1,0 +1,33 @@
+Fecha: 2026-12-27 04:59:23 +0100
+Fichero: target/cap18/observaciones.txt, el que escribe Cap18Test en
+68-cap18.txt, copiado a informes/observaciones-final.txt
+
+Métricas de Spring AI tras una pregunta, con ModeloFalso y EmbeddingsFalsos:
+  db.vector.client.operation
+    db.system: ["pg_vector"]
+    spring.ai.kind: ["vector_store"]
+    error: ["none"]
+    db.operation.name: ["add","delete","query"]
+  spring.ai.advisor
+    gen_ai.operation.name: ["framework"]
+    spring.ai.kind: ["advisor"]
+    spring.ai.advisor.name:
+      "call"
+      "stream"
+      "SimpleLoggerAdvisor"
+      "Tool Calling Advisor"
+      "SessionTurnAdvisor"
+      "EnmascararDatosAdvisor"
+      "CuentaAdvisor"
+      "RegistroSalidasAdvisor"
+      "SessionMemoryAdvisor"
+      "LimitePorMinuto"
+      "RetrievalAugmentationAdvisor"
+    error: ["none"]
+    gen_ai.system: ["spring_ai"]
+  spring.ai.chat.client
+    gen_ai.operation.name: ["framework"]
+    spring.ai.kind: ["chat_client"]
+    error: ["none"]
+    spring.ai.chat.client.stream: ["false","true"]
+    gen_ai.system: ["spring_ai"]

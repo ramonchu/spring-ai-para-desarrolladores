@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: carga-productos
+data:
+  carga.sql: |
+    INSERT INTO producto (nombre, precio) VALUES
+        ('Alfombrilla', 12.50),
+        ('Soporte de portátil', 34.00),
+        ('Concentrador USB-C', 45.90);

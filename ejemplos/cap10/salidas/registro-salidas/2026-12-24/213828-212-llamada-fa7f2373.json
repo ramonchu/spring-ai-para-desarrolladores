@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:38:28.212+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:fa7f237312fee2167e258c51a57876e4ea9f50c96ea2b10fe5af3d8f1816e70c",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "Given a user query, rewrite it to provide better results when querying a vector store.\nRemove any irrelevant information, and ensure the query is concise and specific.\n\nOriginal query:\n¿Cuánto cuesta el envío de un pedido de 30 euros?\n\nRewritten query:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "costo envío pedido 30 euros",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 72,
+  "tokensSalida" : 264,
+  "error" : null
+}

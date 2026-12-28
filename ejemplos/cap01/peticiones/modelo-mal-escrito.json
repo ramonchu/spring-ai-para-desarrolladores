@@ -1,0 +1,9 @@
+{
+  "model": "nvidia/nemotron-3.5-super-v1:free",
+  "messages": [
+    {
+      "role": "user",
+      "content": "¿Qué es un teclado mecánico? Responde en una frase."
+    }
+  ]
+}

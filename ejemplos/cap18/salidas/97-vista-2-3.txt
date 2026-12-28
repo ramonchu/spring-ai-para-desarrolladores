@@ -1,0 +1,25 @@
+Fecha: 2026-12-27 05:01:36 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-2/mensajes -H 'Content-Type: text/plain;charset=UTF-8' -d '¿Y la garantía?' | jq
+Respuesta de catalogo: HTTP 200, en 21,6 s (time_total de curl)
+Peticiones que vio registro.py: 3
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 4,8 s · reescritura · tokens: 175 de entrada, 319 de salida (306 de razonamiento)
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 1,9 s · embeddings de 1 texto · tokens: 11 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 14,9 s · respuesta con fragmentos · tokens: 1190 de entrada, 1198 de salida (1024 de razonamiento)
+
+{
+  "texto": "Todos los productos tienen tres años de garantía desde el día de la entrega. Cubre fallos de fabricación o de funcionamiento con uso normal, y la tienda repara o cambia el producto sin coste. No cubre golpes, caídas, líquidos derramados, desgaste normal ni productos abiertos o reparados por terceros.",
+  "citas": [
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Cuánto dura"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Qué cubre"
+    },
+    {
+      "fuente": "politicas/garantia.md",
+      "seccion": "Lo que no cubre"
+    }
+  ]
+}

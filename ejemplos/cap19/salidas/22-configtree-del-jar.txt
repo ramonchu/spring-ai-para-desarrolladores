@@ -1,0 +1,5 @@
+Fecha: 2026-12-27 05:21:24 +0100
+Orden: javap -cp spring-boot-4.2.1.jar -c org.springframework.boot.context.config.ConfigTreeConfigDataLoader | grep 'ConfigTreePropertySource$Option\.' (el jar de ~/.m2; sin la posición ni el número de constante de cada instrucción)
+Código de salida: 0
+
+    Field org/springframework/boot/env/ConfigTreePropertySource$Option.AUTO_TRIM_TRAILING_NEW_LINE:Lorg/springframework/boot/env/ConfigTreePropertySource$Option;

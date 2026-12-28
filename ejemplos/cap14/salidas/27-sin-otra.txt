@@ -1,0 +1,46 @@
+Fecha: 2026-12-25 23:01:52 +0100
+Orden: curl -s localhost:8090/asistente/peticiones -H 'Content-Type: text/plain' -H 'X-Usuario: lucia.ferrer' -d '¿Qué tiempo hará mañana en Palma?'
+catalogo: OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18619/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1)
+Respuesta de catalogo: HTTP 200, en 7,2 s
+Peticiones que vio registro.py: 3; al modelo de chat (POST /chat/completions), una por vuelta: 2
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 4,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): ninguna
+  Mensajes del cuerpo: 2
+    system, 455 caracteres: «Repartes una petición que llega al asistente de catalogo, una tienda de»
+    user, 949 caracteres: «¿Qué tiempo hará mañana en Palma?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 375 de entrada, 385 de salida (359 de razonamiento); coste: 0
+  Contenido de la respuesta: {"tareas":[{"categoria":"consulta","texto":"¿Qué tiempo hará mañana en Palma?"}]}
+  Llamadas pedidas en la respuesta: 0
+Petición que vio registro.py: GET /api/v1/models, HTTP 200, en 0,1 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 200, en 1,8 s
+  Modelo pedido: nvidia/nemotron-3.5-super-vl:free
+  Identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+  Opciones del cuerpo: max_tokens 4000, seed 42, temperature 0.0
+  Herramientas del cuerpo (tools): 5: buscarPorNombre, consultarProducto, buscarProductos, listarProductos, proponerAlta
+  Mensajes del cuerpo: 2
+    system, 115 caracteres: «Atiendes dudas sobre los productos de catalogo, una tienda de»
+    user, 33 caracteres: «¿Qué tiempo hará mañana en Palma?»
+  Respuesta: modelo nvidia/nemotron-3.5-super-vl:free, origen Nvidia; finish_reason: stop; tokens: 1030 de entrada, 105 de salida (76 de razonamiento); coste: 0
+  Contenido de la respuesta: Lo siento, solo puedo ayudarte con dudas sobre los productos del catálogo de periféricos. No tengo información del tiempo.
+  Llamadas pedidas en la respuesta: 0
+
+{
+  "partes": [
+    {
+      "categoria": "consulta",
+      "texto": "¿Qué tiempo hará mañana en Palma?",
+      "resultado": {
+        "texto": "Lo siento, solo puedo ayudarte con dudas sobre los productos del catálogo de periféricos. No tengo información del tiempo.",
+        "llamadas": []
+      }
+    }
+  ],
+  "coste": {
+    "llamadas": 2,
+    "tokensEntrada": 1405,
+    "tokensSalida": 490
+  }
+}

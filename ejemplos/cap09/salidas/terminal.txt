@@ -1,0 +1,82 @@
+Pasos del capítulo 9 en …, 2026-12-24 21:25
+Modelo de embeddings: intfloat/multilingual-e5-large (intfloat/multilingual-e5-large-20251117)
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap08/catalogo de HEAD (…)
+Preguntas de preguntas.json: «¿El teclado KM-87 funciona por Bluetooth?», «¿Quién paga el envío de un producto en garantía?» y «¿Cuánto cuesta el envío de un pedido de 30 euros?»
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: si
+
+El catalogo y el almacén del capítulo 8
+01-copia                           guardado
+02-clave-antes                     salida 0
+03-levantar                        salida 0
+04-ingerir                         salida 0
+05-ingerir-recortada               guardado
+06-cuenta                          salida 0
+07-buscar-km87                     salida 0
+08-buscar-km87-recortada           guardado
+09-servidor-8                      arranca
+10-servidor-8-recortada            guardado
+11-pregunta-km87                   200   3,8 s  No tengo acceso al manual del teclado KM
+
+El RAG en una línea
+12-servidor-qa                     arranca
+13-servidor-qa-recortada           guardado
+14-qa-km87                         200  10,5 s  El KM-87 es un teclado mecánico de 87 te
+15-qa-km87-registrada              guardado
+16-qa-sin-fuente                   200   6,2 s  No dispongo de información sobre el hora
+17-qa-sin-fuente-registrada        guardado
+
+Montarlo por piezas
+18-distancias                      salida 0
+19-distancias-recortada            guardado
+20-distancias-30                   salida 0
+21-distancias-30-recortada         guardado
+22-sin-fuente-grep                 salida 1
+23-servidor-rag                    arranca
+24-servidor-rag-recortada          guardado
+25-rag-km87                        200   8,9 s  El KM-87 es un teclado mecánico de 87 te
+26-rag-fabrica-producto            200   3,4 s  Mantén pulsadas las teclas Fn y Esc dura
+27-rag-fabrica-producto-registrada guardado
+28-rag-sin-fuente                  200   7,0 s  Lo siento, pero no puedo responder a esa
+29-rag-sin-fuente-registrada       guardado
+30-servidor-umbral-alto            arranca
+31-servidor-umbral-alto-recortada  guardado
+32-umbral-alto                     200   5,1 s  Lo siento, no puedo responder a esa cons
+33-umbral-alto-registrada          guardado
+
+Citar la fuente
+34-servidor-citas                  arranca
+35-servidor-citas-recortada        guardado
+36-citas-manual                    200  22,3 s  {"texto":"No. La conexión es solo por ca
+37-citas-manual-registrada         guardado
+38-citas-politica                  200   9,2 s  {"texto":"El envío del producto en garan
+39-citas-cifra                     200   7,1 s  {"texto":"4,90 €","citas":[{"fuente":"po
+40-verify-citas                    salida 0
+41-verify-citas-recortada          guardado
+42-verify-citas-respuestas         guardado
+
+Cuando no hay fuente
+43-servidor-final                  arranca
+44-servidor-final-recortada        guardado
+45-sin-fuente                      200   4,0 s  {"texto":"No lo sé: los manuales y las p
+46-sin-fuente-registrada           guardado
+47-km78                            200   5,2 s  {"texto":"No lo sé.","citas":[]}
+48-km78-registrada                 guardado
+49-verify                          salida 0
+50-verify-recortada                guardado
+51-verify-respuestas               guardado
+
+Lo que ha costado
+Salidas de RegistroSalidasAdvisor: 12, copiadas a salidas/registro-salidas/
+52-clave-despues                   salida 0
+53-coste                           guardado
+  intfloat/multilingual-e5-large: 49 peticiones (49 con HTTP 200) con 81 textos; tokens: 4378 de entrada; usage.cost sumado: 0.00004378
+  nvidia/nemotron-3.5-super-vl:free: 12 peticiones (12 con HTTP 200); tokens: 6469 de entrada, 4509 de salida; usage.cost sumado: 0
+  
+  usage de la clave: 0.002946859 antes de la primera petición y 0.002990639 al terminar
+  Diferencia: 0.00004378 dólares
+Pruebas por defecto: Tests run: 28, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap09/catalogo de HEAD: sin diferencias.

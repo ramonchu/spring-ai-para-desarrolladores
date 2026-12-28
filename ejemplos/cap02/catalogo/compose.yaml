@@ -1,0 +1,55 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: catalogo
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - datos:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "catalogo"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks: [bd]
+
+  catalogo:
+    build: .
+    image: catalogo:0.2
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/catalogo
+      SPRING_DATASOURCE_USERNAME: catalogo
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./config-local:/app/config:ro
+    networks: [frontal, bd]
+    develop:
+      watch:
+        - path: src
+          action: rebuild
+        - path: pom.xml
+          action: rebuild
+        - path: config-local
+          action: restart
+
+  adminer:
+    image: adminer:6
+    profiles: [herramientas]
+    ports:
+      - "8081:8080"
+    depends_on:
+      - db
+    networks: [frontal, bd]
+
+networks:
+  frontal:
+  bd:
+    internal: true
+
+volumes:
+  datos:

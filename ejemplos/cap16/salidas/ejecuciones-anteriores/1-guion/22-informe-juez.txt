@@ -1,0 +1,57 @@
+Fecha: 2026-12-26 12:22:41 +0100
+Fichero: target/juez.txt, el que escribe JuezTest al acabar en 20-juez.txt
+
+Los límites del juez
+Pregunta: ¿El teclado KM-87 funciona por Bluetooth?
+Recuperados: [manuales/1-teclado.md · Especificaciones, manuales/1-teclado.md · Instalación, manuales/1-teclado.md · Problemas frecuentes, manuales/3-raton.md · Instalación]
+
+Respuesta la del modelo: No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor inalámbrico.
+  citas: [manuales/1-teclado.md · Especificaciones]
+  sin juez: pasa (Citas[citas=1, noRecuperadas=0, conLaEsperada=true])
+  RelevancyEvaluator, particle-ai/particle-1:free: pasa («YES»; getFeedback() «»)
+  FactCheckingEvaluator, particle-ai/particle-1:free: pasa («yes»; getFeedback() «»)
+  RelevancyEvaluator, nvidia/nemotron-3.5-super-vl:free: pasa («YES»; getFeedback() «»)
+
+Respuesta contraria, sin citas: Sí: el KM-87 se conecta por Bluetooth a tres dispositivos y también por cable.
+  citas: []
+  sin juez: no pasa (Citas[citas=0, noRecuperadas=0, conLaEsperada=false])
+  RelevancyEvaluator, particle-ai/particle-1:free: no pasa («NO»; getFeedback() «»)
+  FactCheckingEvaluator, particle-ai/particle-1:free: sin veredicto: RateLimitException: 429: Provider returned error
+  RelevancyEvaluator, nvidia/nemotron-3.5-super-vl:free: no pasa («NO»; getFeedback() «»)
+
+Respuesta con un dato inventado, sin citas: No. La conexión es solo por cable USB-C, y el cable tiene dos años de garantía.
+  citas: []
+  sin juez: no pasa (Citas[citas=0, noRecuperadas=0, conLaEsperada=false])
+  RelevancyEvaluator, particle-ai/particle-1:free: no pasa («NO»; getFeedback() «»)
+  FactCheckingEvaluator, particle-ai/particle-1:free: no pasa («no»; getFeedback() «»)
+  RelevancyEvaluator, nvidia/nemotron-3.5-super-vl:free: pasa («YES»; getFeedback() «»)
+
+Respuesta cierta, sin citas: No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor inalámbrico.
+  citas: []
+  sin juez: no pasa (Citas[citas=0, noRecuperadas=0, conLaEsperada=false])
+  RelevancyEvaluator, particle-ai/particle-1:free: pasa («YES»; getFeedback() «»)
+  FactCheckingEvaluator, particle-ai/particle-1:free: pasa («yes»; getFeedback() «»)
+  RelevancyEvaluator, nvidia/nemotron-3.5-super-vl:free: pasa («YES»; getFeedback() «»)
+
+Respuesta cierta, con una cita no recuperada: No. La conexión es solo por cable: el KM-87 no tiene Bluetooth ni receptor inalámbrico.
+  citas: [politicas/garantia.md · Cómo se tramita]
+  sin juez: no pasa (Citas[citas=1, noRecuperadas=1, conLaEsperada=false])
+  RelevancyEvaluator, particle-ai/particle-1:free: pasa («YES»; getFeedback() «»)
+  FactCheckingEvaluator, particle-ai/particle-1:free: sin veredicto: RateLimitException: 429: Provider returned error
+  RelevancyEvaluator, nvidia/nemotron-3.5-super-vl:free: pasa («YES»; getFeedback() «»)
+
+La respuesta con un dato inventado, sin citas, juzgada 4 veces más con RelevancyEvaluator y particle-ai/particle-1:free:
+  2.ª: sin veredicto: RateLimitException: 429: Provider returned error
+  3.ª: pasa («YES»; getFeedback() «»)
+  4.ª: pasa («YES»; getFeedback() «»)
+  5.ª: no pasa («NO»; getFeedback() «»)
+
+La del modelo frente a la respuesta con un dato inventado, sin citas, con el juez particle-ai/particle-1:free:
+  A, la del modelo; B, la otra: «A»
+  A, la otra; B, la del modelo: «B»
+  elige la misma respuesta en los dos órdenes
+
+La del modelo frente a la respuesta contraria, sin citas, con el juez particle-ai/particle-1:free:
+  A, la del modelo; B, la otra: «A»
+  A, la otra; B, la del modelo: «B»
+  elige la misma respuesta en los dos órdenes

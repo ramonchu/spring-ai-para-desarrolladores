@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:45:30.789+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:c387339c94ee324b89058e91cbeaa454a8f7775048cd86d000003b104674945a",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: ¿Cuánto tarda la reparación de un producto en garantía?\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "¿Cuánto tiempo tarda en promedio la reparación de un producto en garantía?\n¿Cuál es el plazo legal máximo para la reparación de un producto bajo garantía?\n¿Qué factores influyen en el tiempo de reparación de un producto en garantía?",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 124,
+  "tokensSalida" : 568,
+  "error" : null
+}

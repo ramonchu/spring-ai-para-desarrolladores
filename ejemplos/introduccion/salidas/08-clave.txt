@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 07:39:19 +0100
+Orden: curl -s https://openrouter.ai/api/v1/key \
+  -H "Authorization: Bearer $OPENROUTER_API_KEY" |
+  jq ".data | {usage, limit, limit_remaining}"
+
+{
+  "usage": 0.009429159,
+  "limit": 1,
+  "limit_remaining": 0.990570841
+}

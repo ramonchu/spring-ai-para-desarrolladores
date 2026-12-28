@@ -1,0 +1,11 @@
+Fecha: 2026-12-24 10:41:47 +0100
+Orden: curl -s -G localhost:8081/asistente/pregunta --data-urlencode 'texto=¿Qué es un teclado mecánico? Responde en una frase.'
+catalogo: sin la línea spring.ai.openai.chat.model en application.properties; PROVEEDOR_URL=http://127.0.0.1:18748/api/v1 (registro.py, que corta lo que no acaba en :free sin enviarlo)
+Respuesta de catalogo: HTTP 500, en 0,4 s
+Petición que vio registro.py: POST /api/v1/chat/completions, HTTP 403, en 0 s
+  Modelo pedido: gpt-5.4-mini
+  Identificador fechado: no está en /api/v1/models
+  Campos del cuerpo: messages, model
+  Error: registro.py: 'gpt-5.4-mini' no es un modelo gratuito
+
+{"timestamp":"2026-12-24T09:41:47.645Z","status":500,"error":"Internal Server Error","path":"/asistente/pregunta"}

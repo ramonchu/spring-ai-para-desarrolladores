@@ -1,0 +1,115 @@
+Fecha: 2026-12-27 14:22:53 +0100
+Orden: las de «### Compose»; exec db psql, con -T y una consulta, porque el guion no tiene terminal
+
+--- Orden:
+docker compose -f compose-desarrollo.yaml up -d --wait
+--- Sale con 0. Salida (recortada):
+ Container catalogo-desarrollo-db-1 Starting 
+ Container catalogo-desarrollo-db-1 Started 
+ Container catalogo-desarrollo-db-1 Waiting 
+ Container catalogo-desarrollo-db-1 Healthy 
+
+--- Orden:
+docker compose -f compose-desarrollo.yaml exec -T db psql -U catalogo -c 'SELECT count(*) FROM producto'
+--- Sale con 0. Salida (recortada):
+ count 
+-------
+     5
+(1 row)
+
+
+--- Orden:
+docker compose -f compose-desarrollo.yaml down
+--- Sale con 0. Salida (recortada):
+ Container catalogo-desarrollo-db-1 Stopping 
+ Container catalogo-desarrollo-db-1 Stopped 
+ Container catalogo-desarrollo-db-1 Removing 
+ Container catalogo-desarrollo-db-1 Removed 
+ Network catalogo-desarrollo_default Removing 
+ Network catalogo-desarrollo_default Removed 
+
+--- Orden:
+docker compose -f compose-desarrollo.yaml down -v
+--- Sale con 0. Salida (recortada):
+ Volume catalogo-desarrollo_datos Removing 
+ Volume catalogo-desarrollo_datos Removed 
+
+--- Orden:
+docker compose config --quiet
+--- Sale con 0. Salida (recortada):
+
+--- Orden:
+docker compose build catalogo
+--- Sale con 0. Salida (recortada):
+ Image catalogo:0.5 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 740B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.39kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:25.0.5.1_2-jdk@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677
+#3 DONE 0.0s
+
+#4 [context documentos] load .dockerignore
+#4 transferring documentos: 2B done
+#4 DONE 0.0s
+
+#5 [internal] lo
+--- Orden:
+docker compose up -d --wait
+--- Sale con 0. Salida (recortada):
+ Network catalogo_bd Creating 
+ Volume catalogo_datos Creating 
+ Network catalogo_frontal Creating 
+ Volume catalogo_salidas Creating 
+ Volume catalogo_datos Created 
+ Volume catalogo_salidas Created 
+ Network catalogo_bd Created 
+ Container catalogo-db-1 Creating 
+ Network catalogo_frontal Created 
+ Container catalogo-db-1 Created 
+ Container catalogo-catalogo-1 Creating 
+ Container catalogo-catalogo-1 Created 
+ Container catalogo-db-1 Starting 
+ Container catalogo-db-1 Started 
+ Container cata
+--- Orden:
+docker compose logs catalogo
+--- Sale con 0. Salida (recortada):
+catalogo-1  | 
+catalogo-1  |   .   ____          _            __ _ _
+catalogo-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+catalogo-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+catalogo-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+catalogo-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+catalogo-1  |  =========|_|==============|___/=/_/_/_/
+catalogo-1  | 
+catalogo-1  |  :: Spring Boot ::                (v4.2.1)
+catalogo-1  | 
+catalogo-1  | 2026-12-27T13:23:12.938Z  INFO 1 --- [catalogo] [  
+--- Orden:
+docker compose exec catalogo ls -ln /run/secrets
+--- Sale con 0. Salida (recortada):
+total 8
+-r-------- 1 1001 1001 11 Dec 27 13:23 OPENROUTER_API_KEY
+-r-------- 1 1001 1001 24 Dec 27 13:23 spring.datasource.password
+
+--- Orden:
+docker compose down
+--- Sale con 0. Salida (recortada):
+ Container catalogo-catalogo-1 Stopping 
+ Container catalogo-catalogo-1 Stopped 
+ Container catalogo-catalogo-1 Removing 
+ Container catalogo-catalogo-1 Removed 
+ Container catalogo-db-1 Stopping 
+ Container catalogo-db-1 Stopped 
+ Container catalogo-db-1 Removing 
+ Container catalogo-db-1 Removed 
+ Network catalogo_bd Removing 
+ Network catalogo_frontal Removing 
+ Network catalogo_bd Removed 
+ Network catalogo_frontal Removed 
+

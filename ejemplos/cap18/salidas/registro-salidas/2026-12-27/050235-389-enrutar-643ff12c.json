@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T05:02:35.389+01:00",
+  "etiqueta" : "enrutar",
+  "hashPrompt" : "sha256:643ff12ce135298060c704870d74c0c507ede65bfb24b9cb0d29d87ecf56a59f",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Repartes una petición que llega al asistente de catalogo, una tienda de\nperiféricos, en tareas: una por cada cosa que pide, con su categoría.\n\n- alta: dar de alta en el catálogo un producto que ofrece un distribuidor;\n- consulta: una pregunta sobre los productos del catálogo;\n- reclamacion: un cliente reclama por un producto que ha comprado;\n- otra: cualquier otra cosa.\n\nEn texto, la parte de la petición que pide esa tarea, copiada tal cual,\nsin el correo que pueda traer detrás.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Tenéis ratones?"
+  } ],
+  "formato" : "Your response should be in JSON format.\nDo not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.\nDo not include markdown code blocks in your response.\nRemove the ```json markdown from the output.\nHere is the JSON Schema instance your output must adhere to:\n```{\n  \"$schema\" : \"https://json-schema.org/draft/2020-12/schema\",\n  \"type\" : \"object\",\n  \"properties\" : {\n    \"tareas\" : {\n      \"type\" : \"array\",\n      \"items\" : {\n        \"type\" : \"object\",\n        \"properties\" : {\n          \"categoria\" : {\n            \"type\" : \"string\",\n            \"enum\" : [ \"alta\", \"consulta\", \"reclamacion\", \"otra\" ]\n          },\n          \"texto\" : {\n            \"type\" : \"string\"\n          }\n        },\n        \"required\" : [ \"categoria\", \"texto\" ],\n        \"additionalProperties\" : false\n      }\n    }\n  },\n  \"required\" : [ \"tareas\" ],\n  \"additionalProperties\" : false\n}```\n",
+  "respuesta" : "{\"tareas\":[{\"categoria\":\"consulta\",\"texto\":\"¿Tenéis ratones?\"}]}",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 468,
+  "tokensSalida" : 58,
+  "error" : null
+}

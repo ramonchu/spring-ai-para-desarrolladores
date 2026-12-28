@@ -1,0 +1,35 @@
+Fecha: 2026-12-27 07:39:19 +0100
+Orden: curl -s localhost:18091/productos | jq
+
+[
+  {
+    "id": 1,
+    "nombre": "Teclado mecánico",
+    "precio": 89.9
+  },
+  {
+    "id": 2,
+    "nombre": "Monitor 27 pulgadas",
+    "precio": 249.0
+  },
+  {
+    "id": 3,
+    "nombre": "Ratón inalámbrico",
+    "precio": 39.5
+  },
+  {
+    "id": 4,
+    "nombre": "Auriculares con micrófono",
+    "precio": 59.0
+  },
+  {
+    "id": 5,
+    "nombre": "Cable HDMI",
+    "precio": 14.9
+  },
+  {
+    "id": 6,
+    "nombre": "Webcam Full HD 1080p",
+    "precio": 45.0
+  }
+]

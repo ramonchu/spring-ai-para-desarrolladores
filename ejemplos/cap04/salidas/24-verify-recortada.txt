@@ -1,0 +1,46 @@
+Recorte de 23-verify.txt: las líneas de Surefire, el resultado de
+Maven, las de la respuesta que imprime MockMvc (Status, Body y la excepción
+resuelta) y los avisos de StructuredOutputValidationAdvisor, cortadas a 240
+caracteres.
+
+[INFO] Running com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.101 s -- in com.ejemplo.catalogo.CatalogoApplicationTests
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+2026-12-24T11:54:58.790+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): e
+2026-12-24T11:54:58.791+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): e
+2026-12-24T11:54:58.792+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected character ('`' (code 96)): e
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+             Type = com.ejemplo.catalogo.asistente.FichasController
+Resolved Exception:
+             Type = null
+           Status = 200
+             Body = {"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+2026-12-24T11:54:58.896+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting 
+2026-12-24T11:54:58.896+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting 
+2026-12-24T11:54:58.896+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=Invalid JSON: Unexpected end-of-input: was expecting 
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+             Type = com.ejemplo.catalogo.asistente.FichasController
+Resolved Exception:
+             Type = tools.jackson.core.exc.UnexpectedEndOfInputException
+           Status = 502
+             Body = {"detail":"Unexpected end-of-input: was expecting closing quote for a string value","status":502,"title":"La respuesta del modelo no es una ficha"}
+2026-12-24T11:54:58.927+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T11:54:58.928+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+2026-12-24T11:54:58.938+01:00  WARN 29138 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation failed: SchemaValidation[success=false, errorMessage=se encontraron string, se preveían [number, null]]
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+             Type = com.ejemplo.catalogo.asistente.FichasController
+Resolved Exception:
+             Type = tools.jackson.databind.exc.InvalidFormatException
+           Status = 502
+             Body = {"detail":"Cannot deserialize value of type `java.lang.Double` from String \"89,90 €\": not a valid `Double` value","status":502,"title":"La respuesta del modelo no es una ficha"}
+             Body = Webcam Full HD 1080p a 45 €, IVA aparte.
+             Type = com.ejemplo.catalogo.asistente.FichasController
+Resolved Exception:
+             Type = jakarta.validation.ConstraintViolationException
+           Status = 422
+             Body = {"status":422,"title":"La ficha no pasa la validación","errores":["garantiaMeses: tiene que ser mayor que 0"]}
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.280 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

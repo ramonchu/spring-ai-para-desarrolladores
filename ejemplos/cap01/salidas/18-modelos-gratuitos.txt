@@ -1,0 +1,75 @@
+Fecha: 2026-12-24 10:06:29 +0100
+Orden: curl -s https://openrouter.ai/api/v1/models | jq '[.data[] | select(.id | endswith(":free")) | {id, canonical_slug, context_length}]'
+
+[
+  {
+    "id": "prime-intellect/intellect-4:free",
+    "canonical_slug": "prime-intellect/intellect-4-20261218",
+    "context_length": 1048576
+  },
+  {
+    "id": "~recursive/flint-latest:free",
+    "canonical_slug": "~recursive/flint-latest",
+    "context_length": 262144
+  },
+  {
+    "id": "recursive/flint-v1.1:free",
+    "canonical_slug": "recursive/flint-v1.1-20261202",
+    "context_length": 262144
+  },
+  {
+    "id": "scaledown/toolcall:free",
+    "canonical_slug": "scaledown/toolcall-20261201",
+    "context_length": 1000000
+  },
+  {
+    "id": "liquid/lfm-3-1.7b:free",
+    "canonical_slug": "liquid/lfm-3-1.7b-20261106",
+    "context_length": 262144
+  },
+  {
+    "id": "particle-ai/particle-1:free",
+    "canonical_slug": "particle-ai/particle-1-20261027",
+    "context_length": 1048576
+  },
+  {
+    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
+    "context_length": 1000000
+  },
+  {
+    "id": "~z-ai/glm-latest:free",
+    "canonical_slug": "~z-ai/glm-latest",
+    "context_length": 1048576
+  },
+  {
+    "id": "z-ai/glm-5.3:free",
+    "canonical_slug": "z-ai/glm-5.3-20260816",
+    "context_length": 1048576
+  },
+  {
+    "id": "nvidia/nemotron-3.5-lightning:free",
+    "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
+    "context_length": 1000000
+  },
+  {
+    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+    "context_length": 1000000
+  },
+  {
+    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
+    "context_length": 256000
+  },
+  {
+    "id": "google/gemma-4-26b-a4b-it:free",
+    "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+    "context_length": 262144
+  },
+  {
+    "id": "google/gemma-4-31b-it:free",
+    "canonical_slug": "google/gemma-4-31b-it-20260402",
+    "context_length": 262144
+  }
+]

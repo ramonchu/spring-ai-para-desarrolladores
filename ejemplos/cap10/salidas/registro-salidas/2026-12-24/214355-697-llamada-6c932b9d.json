@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-24T21:43:55.697+01:00",
+  "etiqueta" : "llamada",
+  "hashPrompt" : "sha256:6c932b9da0500006f6f7c38f99b4858fd3a6e929a88100c49b573f63ee2dd2cf",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "You are an expert at information retrieval and search optimization.\nYour task is to generate 3 different versions of the given query.\n\nEach variant must cover different perspectives or aspects of the topic,\nwhile maintaining the core intent of the original query. The goal is to\nexpand the search space and improve the chances of finding relevant information.\n\nDo not explain your choices or add any other text.\nProvide the query variants separated by newlines.\n\nOriginal query: En las videollamadas no me oyen con los auriculares\n\nQuery variants:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Configurar micrófono de auriculares en videollamadas: permisos de audio y selección de dispositivo de entrada  \nNo me oyen en Zoom, Teams ni Meet con auriculares: solución de problemas de entrada de sonido  \nAuriculares con micrófono no se detectan en videollamadas: conexión jack, USB o Bluetooth y controladores de audio",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 124,
+  "tokensSalida" : 538,
+  "error" : null
+}

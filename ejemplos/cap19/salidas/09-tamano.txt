@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 05:21:22 +0100
+Orden: docker image ls catalogo:0.5; docker image ls eclipse-temurin
+Código de salida: 0
+
+IMAGE          ID             DISK USAGE   CONTENT SIZE   EXTRA
+catalogo:0.5   e4fc7124c9c9        773MB          248MB        
+
+IMAGE                                                                                     ID             DISK USAGE   CONTENT SIZE   EXTRA
+eclipse-temurin@sha256:a3004be8af9de358fb952d3535a3c3475d16d32430b9dff29f91a6fb8f9c8677   a3004be8af9d        615MB          154MB        
+eclipse-temurin@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a   daac5882d913        498MB          120MB        

@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 04:55:21 +0100
+Orden: los tokens de chat de la familia herramientas por el precio de nvidia/nemotron-3.5-super-vl, y el coste real de sus embeddings (medir.py coste)
+Código de salida: 0
+
+Precio de nvidia/nemotron-3.5-super-vl (nvidia/nemotron-3.5-super-vl-20261015):
+  0,15 $ por millón de tokens de entrada y 0,47 $ por millón de salida
+Tokens de las peticiones a nvidia/nemotron-3.5-super-vl:free:
+  25.881 de entrada y 3.362 de salida
+Coste estimado:
+  25.881 × 0,15 / 1.000.000 + 3.362 × 0,47 / 1.000.000 = 0,005462 $
+Embeddings de estas peticiones, de verdad:
+  0 peticiones, 0 tokens, usage.cost sumado 0,00000000 $

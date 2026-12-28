@@ -1,0 +1,4 @@
+Fecha: 2026-12-24 21:16:25 +0100
+Orden: curl -s localhost:8090/productos | jq '[.[] | select(.nombre | test("escribir"; "i"))]'
+
+[]

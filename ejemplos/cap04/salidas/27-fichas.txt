@@ -1,0 +1,46 @@
+Fecha: 2026-12-24 11:55:26 +0100
+Orden: for c in ../../documentos/correos/[0-9]*.txt; do curl -s localhost:8081/asistente/fichas -H 'Content-Type: text/plain' --data-binary @"$c"; echo; done
+catalogo: OPENROUTER_API_KEY y MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free; PROVEEDOR_URL=http://127.0.0.1:18663/api/v1 (registro.py, que reenvía a https://openrouter.ai/api/v1); el catalogo del capítulo (esquema en el prompt, con null)
+Qué se mide: esquema en el prompt con null, StructuredOutputValidationAdvisor (maxRepeatAttempts 2) y Bean Validation
+Modelo pedido: nvidia/nemotron-3.5-super-vl:free; identificador fechado: nvidia/nemotron-3.5-super-vl-20261015
+
+01-webcam.txt: HTTP 200, en 19,8 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 19,3 s; finish_reason stop; tokens 558 + 432 (391 de razonamiento); coste 0
+{"nombre":"Webcam Full HD 1080p","precio":45.0,"iva":"aparte","unidades":60,"garantiaMeses":24}
+
+02-hub.txt: HTTP 200, en 16,1 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 16,1 s; finish_reason stop; tokens 540 + 570 (528 de razonamiento); coste 0
+{"nombre":"Hub USB-C de 7 puertos","precio":27.3,"iva":"aparte","unidades":80,"garantiaMeses":12}
+
+03-silla.txt: HTTP 200, en 10,8 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 10,8 s; finish_reason stop; tokens 535 + 577 (529 de razonamiento); coste 0
+{"nombre":"Silla ergonómica de oficina con reposacabezas","precio":228.69,"iva":"incluido","unidades":8,"garantiaMeses":36}
+
+04-cable.txt: HTTP 200, en 17,8 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 17,8 s; finish_reason stop; tokens 539 + 1071 (1023 de razonamiento); coste 0
+{"nombre":"Cable USB-C de 2 metros","precio":6.2,"iva":"aparte","unidades":0,"garantiaMeses":12}
+
+05-altavoz.txt: HTTP 200, en 6,6 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 6,5 s; finish_reason stop; tokens 541 + 284 (237 de razonamiento); coste 0
+{"nombre":"Altavoz Bluetooth portátil resistente al agua","precio":null,"iva":null,"unidades":200,"garantiaMeses":null}
+
+06-monitor.txt: HTTP 200, en 12,6 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 12,6 s; finish_reason stop; tokens 562 + 686 (634 de razonamiento); coste 0
+{"nombre":"Monitor 32 pulgadas 4K para diseño","precio":1149.0,"iva":"aparte","unidades":6,"garantiaMeses":36}
+
+07-raton.txt: HTTP 200, en 14,5 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 14,5 s; finish_reason stop; tokens 593 + 697 (650 de razonamiento); coste 0
+{"nombre":"Ratón vertical ergonómico","precio":32.9,"iva":"aparte","unidades":120,"garantiaMeses":null}
+
+08-soporte.txt: HTTP 422, en 7,9 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 7,9 s; finish_reason stop; tokens 508 + 424 (380 de razonamiento); coste 0
+{"status":422,"title":"La ficha no pasa la validación","errores":["precio: tiene que ser mayor que 0"]}
+
+09-microfono.txt: HTTP 200, en 12,6 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 12,6 s; finish_reason stop; tokens 573 + 487 (439 de razonamiento); coste 0
+{"nombre":"Micrófono USB de condensador","precio":56.4,"iva":"aparte","unidades":null,"garantiaMeses":24}
+
+10-lampara.txt: HTTP 200, en 5,4 s; peticiones que vio registro.py: 1
+  /api/v1/chat/completions, HTTP 200, en 5,3 s; finish_reason stop; tokens 531 + 227 (177 de razonamiento); coste 0
+{"nombre":"Lámpara LED de escritorio con regulador","precio":18.0,"iva":"aparte","unidades":30,"garantiaMeses":24}
+

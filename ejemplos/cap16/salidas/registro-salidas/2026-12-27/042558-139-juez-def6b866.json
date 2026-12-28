@@ -1,0 +1,23 @@
+{
+  "fecha" : "2026-12-27T04:25:58.139+01:00",
+  "etiqueta" : "juez",
+  "hashPrompt" : "sha256:def6b86681dcc1bdca8434564f413e006889105ff6626ffb3faf8df10c38d48d",
+  "modeloPedido" : "particle-ai/particle-1:free",
+  "modeloServido" : "particle-ai/particle-1:free",
+  "identificadorFechado" : "particle-ai/particle-1-20261027",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : null,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "user",
+    "texto" : "\tYour task is to evaluate if the response for the query\n\tis in line with the context information provided.\n\n\tYou have two options to answer. Either YES or NO.\n\n\tAnswer YES, if the response for the query\n\tis in line with context information otherwise NO.\n\n\tQuery:\n\tUna tecla del teclado escribe la letra dos veces, ¿qué hago?\n\n\tResponse:\n\tSopla con aire a presión bajo la tecla o retírala con el extractor que viene en la caja y límpiala. Si sigue repitiendo, el interruptor se puede cambiar sin soldar.\n\n\tContext:\n\t# Teclado mecánico KM-87\n\n\t## Problemas frecuentes\n\n\tSi una tecla escribe dos veces la misma letra, sopla con aire a presión\n\tbajo la tecla o retírala con el extractor que viene en la caja y límpiala.\n\tSi sigue repitiendo, el interruptor se puede cambiar sin soldar.\n\n\tSi ninguna tecla responde, prueba otro puerto USB y otro cable USB-C. Si la\n\tretroiluminación se enciende pero no escribe, mantén pulsadas Fn y Esc\n\tdurante cinco segundos para volver a la configuración de fábrica.\n\t# Cable HDMI\n\n\t## Problemas frecuentes\n\n\tSi no hay imagen, desenchufa el cable de los dos lados, vuelve a enchufarlo\n\tcon los dos aparatos encendidos y elige la entrada correcta en la\n\tpantalla. Si un televisor solo da 4K a 60 hercios, comprueba que la\n\tentrada que usas es HDMI 2.1: muchos televisores solo la tienen en una de\n\tsus entradas.\n\n\tSi la imagen se corta o aparecen puntos de colores, el cable puede estar\n\tdoblado en exceso cerca del conector. No hagas curvas cerradas junto a la\n\tclavija ni lo pises con la silla.\n\t# Devoluciones\n\n\t## Estado del producto\n\n\tEl producto tiene que volver completo, con sus accesorios, sus manuales y\n\tsu caja original, y sin señales de uso más allá de haberlo probado. Un\n\tteclado con las teclas cambiadas o un monitor con el pie montado de otra\n\tforma se aceptan si se devuelven como venían.\n\n\tLos auriculares solo se aceptan si el precinto de higiene de las\n\talmohadillas sigue intacto, salvo que la devolución sea por un fallo.\n\t# Ratón inalámbrico\n\n\t## Problemas frecuentes\n\n\tSi el puntero va a saltos, limpia el sensor de la parte de abajo y no\n\tuses el ratón sobre cristal o superficies brillantes. Si el receptor está\n\tdetrás de la torre del ordenador, acércalo con un alargador USB.\n\n\tSi el ratón no responde al volver de una pausa, muévelo o pulsa un botón:\n\tse duerme a los diez minutos sin uso para ahorrar pila. Si sigue sin\n\tresponder, cambia la pila y vuelve a enchufar el receptor.\n\n\tAnswer:\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "YES",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 805,
+  "tokensSalida" : 38,
+  "error" : null
+}

@@ -1,0 +1,387 @@
+Fecha: 2026-12-24 21:23:22 +0100
+Orden: ./mvnw spring-boot:run -Dspring-boot.run.profiles=ingesta "-Dspring-boot.run.arguments=--asistente.ingesta.tamano-fragmento=20 trocear manuales/1-teclado.md" (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18887/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; tamano-fragmento 20: fragmentos demasiado pequeños)
+Código de salida: 0
+Peticiones que vio registro.py: 0
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.1:run (default-cli) > test-compile @ catalogo >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap08/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.2.1:run (default-cli) < test-compile @ catalogo <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.1:run (default-cli) @ catalogo ---
+[INFO] Attaching agents: []
+228 fragmentos de 9 documentos (tamaño 20, solape 0)
+  seccion                          fragmento caracteres jtokkit
+manuales/1-teclado.md
+  Instalación                            1/8         56      20
+  Instalación                            2/8         58      19
+  Instalación                            3/8         73      20
+  Instalación                            4/8         64      20
+  Instalación                            5/8         74      21
+  Instalación                            6/8         63      19
+  Instalación                            7/8         64      20
+  Instalación                            8/8         49      12
+  Especificaciones                      1/10         58      20
+  Especificaciones                      2/10         65      20
+  Especificaciones                      3/10         61      20
+  Especificaciones                      4/10         75      20
+  Especificaciones                      5/10         75      19
+  Especificaciones                      6/10         74      21
+  Especificaciones                      7/10         63      20
+  Especificaciones                      8/10         68      20
+  Especificaciones                      9/10         68      20
+  Especificaciones                     10/10         34      11
+  Problemas frecuentes                   1/7         63      20
+  Problemas frecuentes                   2/7         69      20
+  Problemas frecuentes                   3/7         63      20
+  Problemas frecuentes                   4/7         81      20
+  Problemas frecuentes                   5/7         70      20
+  Problemas frecuentes                   6/7         67      20
+  Problemas frecuentes                   7/7         62      15
+manuales/2-monitor.md
+  Instalación                            1/8         64      20
+  Instalación                            2/8         55      20
+  Instalación                            3/8         71      20
+  Instalación                            4/8         58      20
+  Instalación                            5/8         80      20
+  Instalación                            6/8         66      20
+  Instalación                            7/8         67      20
+  Instalación                            8/8         36      10
+  Especificaciones                       1/8         68      20
+  Especificaciones                       2/8         53      20
+  Especificaciones                       3/8         50      20
+  Especificaciones                       4/8         61      20
+  Especificaciones                       5/8         71      21
+  Especificaciones                       6/8         63      20
+  Especificaciones                       7/8         64      20
+  Especificaciones                       8/8         33      10
+  Problemas frecuentes                   1/8         72      20
+  Problemas frecuentes                   2/8         69      21
+  Problemas frecuentes                   3/8         62      20
+  Problemas frecuentes                   4/8         64      20
+  Problemas frecuentes                   5/8         69      20
+  Problemas frecuentes                   6/8         63      21
+  Problemas frecuentes                   7/8         54      20
+  Problemas frecuentes                   8/8         45      16
+manuales/3-raton.md
+  Instalación                            1/8         53      20
+  Instalación                            2/8         58      20
+  Instalación                            3/8         67      19
+  Instalación                            4/8         68      20
+  Instalación                            5/8         73      19
+  Instalación                            6/8         67      21
+  Instalación                            7/8         61      20
+  Instalación                            8/8         50      15
+  Especificaciones                      1/10         67      20
+  Especificaciones                      2/10         61      21
+  Especificaciones                      3/10         63      20
+  Especificaciones                      4/10         84      20
+  Especificaciones                      5/10         42      19
+  Especificaciones                      6/10         58      19
+  Especificaciones                      7/10         55      20
+  Especificaciones                      8/10         62      20
+  Especificaciones                      9/10         51      19
+  Especificaciones                     10/10         22       6
+  Problemas frecuentes                   1/7         62      20
+  Problemas frecuentes                   2/7         64      20
+  Problemas frecuentes                   3/7         75      20
+  Problemas frecuentes                   4/7         64      20
+  Problemas frecuentes                   5/7         60      20
+  Problemas frecuentes                   6/7         66      20
+  Problemas frecuentes                   7/7         62      20
+manuales/4-auriculares.md
+  Instalación                            1/8         70      20
+  Instalación                            2/8         61      20
+  Instalación                            3/8         57      20
+  Instalación                            4/8         75      20
+  Instalación                            5/8         65      20
+  Instalación                            6/8         72      20
+  Instalación                            7/8         82      21
+  Instalación                            8/8         33      11
+  Especificaciones                       1/8         74      20
+  Especificaciones                       2/8         50      20
+  Especificaciones                       3/8         75      20
+  Especificaciones                       4/8         60      19
+  Especificaciones                       5/8         69      20
+  Especificaciones                       6/8         70      20
+  Especificaciones                       7/8         50      20
+  Especificaciones                       8/8          7       3
+  Problemas frecuentes                   1/8         70      20
+  Problemas frecuentes                   2/8         62      20
+  Problemas frecuentes                   3/8         62      20
+  Problemas frecuentes                   4/8         68      20
+  Problemas frecuentes                   5/8         58      21
+  Problemas frecuentes                   6/8         70      20
+  Problemas frecuentes                   7/8         72      20
+  Problemas frecuentes                   8/8         27       7
+manuales/5-cable-hdmi.md
+  Instalación                            1/5         65      20
+  Instalación                            2/5         71      20
+  Instalación                            3/5         79      20
+  Instalación                            4/5         67      20
+  Instalación                            5/5         22       7
+  Especificaciones                       1/7         69      20
+  Especificaciones                       2/7         49      20
+  Especificaciones                       3/7         50      20
+  Especificaciones                       4/7         55      20
+  Especificaciones                       5/7         89      21
+  Especificaciones                       6/7         64      20
+  Especificaciones                       7/7         72      21
+  Problemas frecuentes                   1/8         70      20
+  Problemas frecuentes                   2/8         68      21
+  Problemas frecuentes                   3/8         67      20
+  Problemas frecuentes                   4/8         56      21
+  Problemas frecuentes                   5/8         68      20
+  Problemas frecuentes                   6/8         79      20
+  Problemas frecuentes                   7/8         68      19
+  Problemas frecuentes                   8/8         38      15
+politicas/alta-proveedores.md
+  Qué tiene que traer una oferta         1/7         75      20
+  Qué tiene que traer una oferta         2/7         83      20
+  Qué tiene que traer una oferta         3/7         76      20
+  Qué tiene que traer una oferta         4/7         69      20
+  Qué tiene que traer una oferta         5/7         72      19
+  Qué tiene que traer una oferta         6/7         74      21
+  Qué tiene que traer una oferta         7/7         24       8
+  Condiciones que pedimos                1/7         72      20
+  Condiciones que pedimos                2/7         65      20
+  Condiciones que pedimos                3/7         85      20
+  Condiciones que pedimos                4/7         68      20
+  Condiciones que pedimos                5/7         75      20
+  Condiciones que pedimos                6/7         71      20
+  Condiciones que pedimos                7/7         28      13
+  Muestra antes del primer pedido        1/6         86      20
+  Muestra antes del primer pedido        2/6         95      20
+  Muestra antes del primer pedido        3/6         67      20
+  Muestra antes del primer pedido        4/6         69      20
+  Muestra antes del primer pedido        5/6         69      20
+  Muestra antes del primer pedido        6/6         69      21
+  Datos del proveedor                    1/6         78      20
+  Datos del proveedor                    2/6         88      22
+  Datos del proveedor                    3/6         73      20
+  Datos del proveedor                    4/6         77      20
+  Datos del proveedor                    5/6         86      20
+  Datos del proveedor                    6/6         32      10
+politicas/devoluciones.md
+  Plazo para devolver                    1/3         77      20
+  Plazo para devolver                    2/3         78      20
+  Plazo para devolver                    3/3         45      13
+  Estado del producto                    1/6         90      20
+  Estado del producto                    2/6         66      20
+  Estado del producto                    3/6         65      20
+  Estado del producto                    4/6         76      20
+  Estado del producto                    5/6         70      20
+  Estado del producto                    6/6         68      19
+  Cómo devolver                          1/7         68      20
+  Cómo devolver                          2/7         78      20
+  Cómo devolver                          3/7         69      20
+  Cómo devolver                          4/7         69      21
+  Cómo devolver                          5/7         78      20
+  Cómo devolver                          6/7         50      20
+  Cómo devolver                          7/7         23       8
+  Reembolso                              1/5         57      19
+  Reembolso                              2/5         82      20
+  Reembolso                              3/5         69      20
+  Reembolso                              4/5         67      20
+  Reembolso                              5/5         16       7
+  Cambios                                1/4         77      20
+  Cambios                                2/4         71      20
+  Cambios                                3/4         64      20
+  Cambios                                4/4         24       6
+politicas/envios.md
+  Plazos de entrega                      1/7         63      20
+  Plazos de entrega                      2/7         57      19
+  Plazos de entrega                      3/7         71      20
+  Plazos de entrega                      4/7         66      20
+  Plazos de entrega                      5/7         70      20
+  Plazos de entrega                      6/7         62      20
+  Plazos de entrega                      7/7         47      11
+  Precio del envío                       1/5         60      20
+  Precio del envío                       2/5         50      20
+  Precio del envío                       3/5         65      20
+  Precio del envío                       4/5         82      20
+  Precio del envío                       5/5         22       7
+  Seguimiento del pedido                 1/7         68      20
+  Seguimiento del pedido                 2/7         71      20
+  Seguimiento del pedido                 3/7         70      20
+  Seguimiento del pedido                 4/7         66      20
+  Seguimiento del pedido                 5/7         73      20
+  Seguimiento del pedido                 6/7         67      20
+  Seguimiento del pedido                 7/7         65      16
+  Paquetes dañados                       1/7         57      20
+  Paquetes dañados                       2/7         55      20
+  Paquetes dañados                       3/7         54      20
+  Paquetes dañados                       4/7         63      20
+  Paquetes dañados                       5/7         74      22
+  Paquetes dañados                       6/7         70      20
+  Paquetes dañados                       7/7         18       6
+politicas/garantia.md
+  Qué cubre                              1/8         69      20
+  Qué cubre                              2/8         80      20
+  Qué cubre                              3/8         70      20
+  Qué cubre                              4/8         71      20
+  Qué cubre                              5/8         68      20
+  Qué cubre                              6/8         65      20
+  Qué cubre                              7/8         87      21
+  Qué cubre                              8/8         49      14
+  Cuánto dura                            1/6         74      20
+  Cuánto dura                            2/6         68      20
+  Cuánto dura                            3/6         71      20
+  Cuánto dura                            4/6         74      20
+  Cuánto dura                            5/6         73      21
+  Cuánto dura                            6/6         69      19
+  Cómo se tramita                        1/8         57      20
+  Cómo se tramita                        2/8         74      20
+  Cómo se tramita                        3/8         63      20
+  Cómo se tramita                        4/8         82      20
+  Cómo se tramita                        5/8         70      21
+  Cómo se tramita                        6/8         73      20
+  Cómo se tramita                        7/8         83      20
+  Cómo se tramita                        8/8         10       3
+  Lo que no cubre                        1/7         60      20
+  Lo que no cubre                        2/7         51      20
+  Lo que no cubre                        3/7         68      20
+  Lo que no cubre                        4/7         62      20
+  Lo que no cubre                        5/7         76      19
+  Lo que no cubre                        6/7         70      20
+  Lo que no cubre                        7/7         37       9
+  Garantía de los proveedores            1/4         64      20
+  Garantía de los proveedores            2/4         81      20
+  Garantía de los proveedores            3/4         62      21
+  Garantía de los proveedores            4/4         18       6
+Tokens jtokkit (cl100k_base): mínimo 3, máximo 22, media 18,8, total 4283
+
+manuales/1-teclado.md, Instalación, 1/8:
+«# Teclado mecánico KM-87
+
+## Instalación
+
+El teclado KM-»
+
+manuales/1-teclado.md, Instalación, 2/8:
+«87 se conecta con el cable USB-C a USB-A de 1,8 metros que»
+
+manuales/1-teclado.md, Instalación, 3/8:
+«viene en la caja. No necesita controladores: Windows, macOS y Linux lo
+re»
+
+manuales/1-teclado.md, Instalación, 4/8:
+«conocen como un teclado estándar en cuanto se enchufa.
+
+Antes de»
+
+manuales/1-teclado.md, Instalación, 5/8:
+«escribir, comprueba la distribución en el sistema operativo. El
+KM-87 llev»
+
+manuales/1-teclado.md, Instalación, 6/8:
+«a la distribución española ISO, con la tecla Ñ y la tecla Intro»
+
+manuales/1-teclado.md, Instalación, 7/8:
+«en forma de L invertida. Si al pulsar la Ñ aparece otro carácter»
+
+manuales/1-teclado.md, Instalación, 8/8:
+«, el
+sistema tiene configurada otra distribución.»
+
+manuales/1-teclado.md, Especificaciones, 1/10:
+«# Teclado mecánico KM-87
+
+## Especificaciones
+
+El KM-87 es»
+
+manuales/1-teclado.md, Especificaciones, 2/10:
+«un teclado sin bloque numérico, de 87 teclas, con interruptores
+m»
+
+manuales/1-teclado.md, Especificaciones, 3/10:
+«ecánicos lineales de 45 gramos de fuerza de pulsación y 4 mil»
+
+manuales/1-teclado.md, Especificaciones, 4/10:
+«ímetros de
+recorrido. Cada interruptor está garantizado para 50 millones de»
+
+manuales/1-teclado.md, Especificaciones, 5/10:
+«pulsaciones.
+
+La conexión es solo por cable: el KM-87 no tiene Bluetooth ni»
+
+manuales/1-teclado.md, Especificaciones, 6/10:
+«receptor
+inalámbrico. El cable se puede desenchufar del teclado para guard»
+
+manuales/1-teclado.md, Especificaciones, 7/10:
+«arlo o
+cambiarlo por otro USB-C.
+
+La retroiluminación es blanca»
+
+manuales/1-teclado.md, Especificaciones, 8/10:
+«, con cinco niveles de brillo que se cambian
+con Fn y las flechas ar»
+
+manuales/1-teclado.md, Especificaciones, 9/10:
+«riba y abajo. Las teclas son de plástico PBT con
+los caracteres grab»
+
+manuales/1-teclado.md, Especificaciones, 10/10:
+«ados, que no se borran con el uso.»
+
+manuales/1-teclado.md, Problemas frecuentes, 1/7:
+«# Teclado mecánico KM-87
+
+## Problemas frecuentes
+
+Si una tecla»
+
+manuales/1-teclado.md, Problemas frecuentes, 2/7:
+«escribe dos veces la misma letra, sopla con aire a presión
+bajo la te»
+
+manuales/1-teclado.md, Problemas frecuentes, 3/7:
+«cla o retírala con el extractor que viene en la caja y límpiala»
+
+manuales/1-teclado.md, Problemas frecuentes, 4/7:
+«.
+Si sigue repitiendo, el interruptor se puede cambiar sin soldar.
+
+Si ninguna te»
+
+manuales/1-teclado.md, Problemas frecuentes, 5/7:
+«cla responde, prueba otro puerto USB y otro cable USB-C. Si la
+retroil»
+
+manuales/1-teclado.md, Problemas frecuentes, 6/7:
+«uminación se enciende pero no escribe, mantén pulsadas Fn y Esc
+dur»
+
+manuales/1-teclado.md, Problemas frecuentes, 7/7:
+«ante cinco segundos para volver a la configuración de fábrica.»
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.398 s
+[INFO] Finished at: 2026-12-24T21:23:22+01:00
+[INFO] ------------------------------------------------------------------------

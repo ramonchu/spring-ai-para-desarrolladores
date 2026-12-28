@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-24T21:49:06.063+01:00",
+  "etiqueta" : "descripcion",
+  "hashPrompt" : "sha256:1265618ee3f04dd1ce25bb8010fde57e64ef84da5d52fc27ba120271b7dd8733",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 2000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "Escribe una descripción de dos frases para la página de este\nproducto en la tienda.\nProducto: Teclado mecánico\nPrecio: 89,90 €\nDi el precio tal cual y no añadas datos que no estén aquí.\n"
+  } ],
+  "formato" : null,
+  "respuesta" : "Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 100,
+  "tokensSalida" : 726,
+  "error" : null
+}

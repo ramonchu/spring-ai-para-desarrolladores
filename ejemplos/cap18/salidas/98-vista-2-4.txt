@@ -1,0 +1,17 @@
+Fecha: 2026-12-27 05:01:52 +0100
+Orden: curl -s localhost:8090/asistente/conversaciones/raton-2/mensajes -H 'Content-Type: text/plain;charset=UTF-8' -d '¿Y cuánto pesa?' | jq
+Respuesta de catalogo: HTTP 200, en 15,7 s (time_total de curl)
+Peticiones que vio registro.py: 3
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 5,7 s · reescritura · tokens: 282 de entrada, 453 de salida (442 de razonamiento)
+  POST /embeddings · intfloat/multilingual-e5-large · HTTP 200 en 1,1 s · embeddings de 1 texto · tokens: 10 de entrada
+  POST /chat/completions · nvidia/nemotron-3.5-super-vl:free · HTTP 200 en 8,8 s · respuesta con fragmentos · tokens: 1204 de entrada, 668 de salida (606 de razonamiento)
+
+{
+  "texto": "El ratón pesa 85 gramos con la pila puesta.",
+  "citas": [
+    {
+      "fuente": "manuales/3-raton.md",
+      "seccion": "Especificaciones"
+    }
+  ]
+}

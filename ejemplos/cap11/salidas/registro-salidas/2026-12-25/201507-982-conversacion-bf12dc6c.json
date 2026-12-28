@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-25T20:15:07.982+01:00",
+  "etiqueta" : "conversacion",
+  "hashPrompt" : "sha256:bf12dc6ce1e76d2d7248859caca51357d9c90f856a983d5ea31a4c3585f38982",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Y la garantía?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Depende del producto y la marca. Dime el modelo para confirmarte los plazos y condiciones. Por lo general, cubren defectos de fábrica y no daños por mal uso.",
+  "motivoParada" : "STOP",
+  "tokensEntrada" : 52,
+  "tokensSalida" : 262,
+  "error" : null
+}

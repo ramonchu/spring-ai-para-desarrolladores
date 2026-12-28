@@ -1,0 +1,26 @@
+{
+  "fecha" : "2026-12-27T04:20:05.203+01:00",
+  "etiqueta" : "peticion",
+  "hashPrompt" : "sha256:cc497f20711c943adb6a1d0c114e04b8e6d400f19d8ea5e50fdb3a106ee8bd84",
+  "modeloPedido" : "nvidia/nemotron-3.5-super-vl:free",
+  "modeloServido" : "nvidia/nemotron-3.5-super-vl:free",
+  "identificadorFechado" : "nvidia/nemotron-3.5-super-vl-20261015",
+  "opciones" : {
+    "temperature" : 0.0,
+    "maxTokens" : 4000,
+    "seed" : 42
+  },
+  "mensajes" : [ {
+    "tipo" : "system",
+    "texto" : "Atiendes dudas sobre los productos de catalogo, una tienda de\nperiféricos. Respondes en español y en pocas frases.\n"
+  }, {
+    "tipo" : "user",
+    "texto" : "¿Cuánto cuestan los auriculares con micro?"
+  } ],
+  "formato" : null,
+  "respuesta" : "Llamada a buscarPorNombre: {\"texto\":\"auriculares\"}",
+  "motivoParada" : "TOOL_CALLS",
+  "tokensEntrada" : 1034,
+  "tokensSalida" : 99,
+  "error" : null
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "peticion": "¿Cuánto cuesta el teclado?",
+    "herramienta": "buscarPorNombre",
+    "argumentos": {"texto": ["teclado", "teclado mecánico"]}
+  },
+  {
+    "peticion": "¿Qué precio tiene el producto 2?",
+    "herramienta": "consultarProducto",
+    "argumentos": {"id": 2}
+  },
+  {
+    "peticion": "¿Qué puedo comprar con 50 euros?",
+    "herramienta": "buscarProductos",
+    "argumentos": {"precioMaximo": 50}
+  },
+  {
+    "peticion": "¿Qué productos vendéis?",
+    "herramienta": "listarProductos",
+    "argumentos": {}
+  },
+  {
+    "peticion": "¿Tenéis ratones?",
+    "herramienta": "buscarPorNombre",
+    "argumentos": {"texto": ["ratón", "ratón inalámbrico"]}
+  },
+  {
+    "peticion": "Dime el nombre del producto 5.",
+    "herramienta": "consultarProducto",
+    "argumentos": {"id": 5}
+  },
+  {
+    "peticion": "¿Hay algo por menos de 20 euros?",
+    "herramienta": "buscarProductos",
+    "argumentos": {"precioMaximo": 20}
+  },
+  {
+    "peticion": "¿Qué productos cuestan más de 100 euros?",
+    "herramienta": "listarProductos",
+    "argumentos": {}
+  },
+  {
+    "peticion": "¿Cuánto cuestan los auriculares con micro?",
+    "herramienta": "buscarPorNombre",
+    "argumentos": {"texto": ["auriculares", "auriculares con micrófono"]}
+  },
+  {
+    "peticion": "Tengo 60 euros, ¿qué me puedo llevar?",
+    "herramienta": "buscarProductos",
+    "argumentos": {"precioMaximo": 60}
+  }
+]

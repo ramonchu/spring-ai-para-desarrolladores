@@ -1,0 +1,798 @@
+Fecha: 2026-12-24 21:49:16 +0100
+Orden: ./mvnw verify -Dgroups=modelo (OPENROUTER_API_KEY, MODELO_CHAT=nvidia/nemotron-3.5-super-vl:free, MODELO_EMBEDDINGS=intfloat/multilingual-e5-large; PROVEEDOR_URL=http://127.0.0.1:18439/api/v1, registro.py, que reenvía a https://openrouter.ai/api/v1; TESTCONTAINERS_RYUK_DISABLED=false, TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock y DOCKER_HOST=unix://~/.colima/default/docker.sock; Cap10RecuperacionTest entero: también la reescritura, la expansión y TokenTextSplitter solo)
+Código de salida: 0
+Duración (date +%s, antes y después): 907 s
+Peticiones que vio registro.py: 305, por modelo pedido:
+  nvidia/nemotron-3.5-super-vl:free: 62 peticiones (62 con HTTP 200); tokens: 6338 de entrada, 30967 de salida; usage.cost sumado: 0
+  intfloat/multilingual-e5-large: 242 peticiones (242 con HTTP 200) con 309 textos; tokens: 11310 de entrada; usage.cost sumado: 0.0001131
+
+[INFO] Scanning for projects...
+[INFO] Loaded 25042 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< com.ejemplo:catalogo >------------------------
+[INFO] Building catalogo 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo ---
+[INFO] Copying 5 resources from src/main/resources to target/classes
+[INFO] Copying 11 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ catalogo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo ---
+[INFO] skip non existing resourceDirectory …/cap10/catalogo/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ catalogo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 15 source files with javac [debug parameters release 25] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ catalogo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.ejemplo.catalogo.asistente.Cap04Test
+21:34:12.650 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap04Test]: Cap04Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:34:12.751 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap04Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.1)
+
+2026-12-24T21:34:12.940+01:00  INFO 86427 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap04Test   : Starting Cap04Test using Java 25.0.5.1 with PID 86427 (started by … in …/cap10/catalogo)
+2026-12-24T21:34:12.941+01:00  INFO 86427 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap04Test   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T21:34:13.332+01:00  INFO 86427 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-12-24T21:34:13.396+01:00  INFO 86427 --- [catalogo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JDBC repository interface.
+2026-12-24T21:34:13.643+01:00  INFO 86427 --- [catalogo] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-24T21:34:13.645+01:00  INFO 86427 --- [catalogo] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-24T21:34:13.655+01:00  INFO 86427 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-24T21:34:13.973+01:00  INFO 86427 --- [catalogo] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with Environment variables, system properties and defaults. Resolved dockerHost=unix://~/.colima/default/docker.sock
+2026-12-24T21:34:13.974+01:00  INFO 86427 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-24T21:34:13.990+01:00  INFO 86427 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.2.1
+  API Version: 1.53
+  Operating System: Ubuntu 24.04.4 LTS
+  Total Memory: 7923 MB
+2026-12-24T21:34:14.093+01:00  INFO 86427 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-24T21:34:14.161+01:00  INFO 86427 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: c11f369245118893fc3636c706546efc498d4e5e3d622821a9141ddae6558c2a
+2026-12-24T21:34:14.344+01:00  INFO 86427 --- [catalogo] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.251728S
+2026-12-24T21:34:14.349+01:00  INFO 86427 --- [catalogo] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-24T21:34:14.349+01:00  INFO 86427 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-24T21:34:14.350+01:00  INFO 86427 --- [catalogo] [           main] org.testcontainers.DockerClientFactory   : ✔︎ Docker server version should be at least 1.6.0
+2026-12-24T21:34:14.371+01:00  INFO 86427 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Creating container for image: pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
+2026-12-24T21:34:14.398+01:00  INFO 86427 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d is starting: 290a47468edefc6c92d6243b100b05365d5d6be70ab654522eb088ddc6635e74
+2026-12-24T21:34:15.175+01:00  INFO 86427 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container pgvector/pgvector:1.0.0-pg18@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d started in PT0.803824S
+2026-12-24T21:34:15.178+01:00  INFO 86427 --- [catalogo] [           main] t.p.0.0-pg18@sha256:63e9ce...            : Container is started (JDBC URL: jdbc:postgresql://localhost:33432/test?loggerLevel=OFF)
+2026-12-24T21:34:15.414+01:00  INFO 86427 --- [catalogo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:33432/test?loggerLevel=OFF (PostgreSQL 18.7)
+2026-12-24T21:34:15.470+01:00  INFO 86427 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-24T21:34:15.473+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.017s)
+2026-12-24T21:34:15.500+01:00  INFO 86427 --- [catalogo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-24T21:34:15.556+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-24T21:34:15.563+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - esquema"
+2026-12-24T21:34:15.591+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - datos"
+2026-12-24T21:34:15.608+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - auriculares"
+2026-12-24T21:34:15.625+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - cable hdmi"
+2026-12-24T21:34:15.640+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - vectores"
+2026-12-24T21:34:15.667+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - texto completo"
+2026-12-24T21:34:15.681+01:00  INFO 86427 --- [catalogo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.048s)
+2026-12-24T21:34:15.699+01:00  INFO 86427 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T21:34:15.722+01:00  INFO 86427 --- [catalogo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@70f3bf00
+2026-12-24T21:34:15.724+01:00  INFO 86427 --- [catalogo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T21:34:16.201+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: vector_store. Is empty: false
+2026-12-24T21:34:16.202+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:34:16.203+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled true
+2026-12-24T21:34:16.217+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : Validating PGVectorStore schema for table: vector_store in schema: public
+2026-12-24T21:34:16.228+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.p.PgVectorSchemaValidator        : PG VectorStore schema validation successful
+2026-12-24T21:34:16.312+01:00 DEBUG 86427 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Generated JSON Schema:
+{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}
+2026-12-24T21:34:16.876+01:00  INFO 86427 --- [catalogo] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-24T21:34:16.914+01:00  INFO 86427 --- [catalogo] [           main] c.ejemplo.catalogo.asistente.Cap04Test   : Started Cap04Test in 4.1 seconds (process running for 4.714)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (~/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-24T21:34:17.344+01:00 DEBUG 86427 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Extraes la ficha de producto del correo de un distribuidor:
+- nombre: el del producto, tal como lo escribe el correo;
+- precio: el número que da el correo, sin moneda;
+- iva: incluido si el precio lo lleva, aparte si no;
+- unidades: las que tiene en almacén;
+- garantiaMeses: la garantía, en meses.
+Si el correo no dice un dato, ese campo va a null: no lo inventes.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='De: Jorge Pons <jorge.pons@llevant-distribuciones.example>
+Para: Lucía Ferrer <compras@tienda.example>
+Asunto: Oferta webcam
+
+Hola, Lucía:
+
+Como hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.
+El precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en
+almacén para envío inmediato. La garantía es de dos años.
+
+Si te encaja, me dices y os la reservo.
+
+Un saludo,
+Jorge Pons
+Distribuciones Llevant', parts=[TextPart[text=De: Jorge Pons <jorge.pons@llevant-distribuciones.example>
+Para: Lucía Ferrer <compras@tienda.example>
+Asunto: Oferta webcam
+
+Hola, Lucía:
+
+Como hablamos el martes, te paso la oferta de la Webcam Full HD 1080p.
+El precio es de 45 € la unidad, IVA aparte, y tenemos 60 unidades en
+almacén para envío inmediato. La garantía es de dos años.
+
+Si te encaja, me dices y os la reservo.
+
+Un saludo,
+Jorge Pons
+Distribuciones Llevant, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@11a0319d}, context={spring.ai.chat.client.output.format=Your response should be in JSON format.
+Do not include any explanations, only provide a RFC8259 compliant JSON response following this format without deviation.
+Do not include markdown code blocks in your response.
+Remove the ```json markdown from the output.
+Here is the JSON Schema instance your output must adhere to:
+```{
+  "$schema" : "https://json-schema.org/draft/2020-12/schema",
+  "type" : "object",
+  "properties" : {
+    "garantiaMeses" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    },
+    "iva" : {
+      "anyOf" : [ {
+        "type" : "null"
+      }, {
+        "type" : "string",
+        "enum" : [ "incluido", "aparte" ]
+      } ]
+    },
+    "nombre" : {
+      "type" : "string"
+    },
+    "precio" : {
+      "type" : [ "number", "null" ],
+      "format" : "double"
+    },
+    "unidades" : {
+      "type" : [ "integer", "null" ],
+      "format" : "int32"
+    }
+  },
+  "required" : [ "garantiaMeses", "iva", "nombre", "precio", "unidades" ],
+  "additionalProperties" : false
+}```
+, registro-salidas.etiqueta=ficha}]
+2026-12-24T21:34:24.111+01:00 DEBUG 86427 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : Validating JSON output against schema. Attempts left: 2
+2026-12-24T21:34:24.115+01:00 DEBUG 86427 --- [catalogo] [           main] .c.c.a.StructuredOutputValidationAdvisor : JSON validation succeeded
+2026-12-24T21:34:24.139+01:00 DEBUG 86427 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798144457-4JOP27ZrYPZ7RUxEN2Tl",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 558,
+      "completionTokens" : 446,
+      "totalTokens" : 1004,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 446,
+        "prompt_tokens" : 558,
+        "total_tokens" : 1004,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 405,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798144457-4JOP27ZrYPZ7RUxEN2Tl",
+        "reasoningContent" : "The user wants me to extract product information from an email and output it as JSON following a specific schema.\n\nLet me analyze the email:\n- Product name: \"Webcam Full HD 1080p\" (from \"oferta de la Webcam Full HD 1080p\")\n- Price: 45 (from \"45 € la unidad\")\n- IVA: \"IVA aparte\" -> \"aparte\"\n- Units: 60 (from \"tenemos 60 unidades en almacén\")\n- Warranty: \"dos años\" -> 24 months\n\nSchema requirements:\n- garantiaMeses: integer or null, format int32\n- iva: null or string enum [\"incluido\", \"aparte\"]\n- nombre: string\n- precio: number or null, format double\n- unidades: integer or null, format int32\n- All required\n- No additional properties\n- No markdown code blocks\n- RFC8259 compliant JSON\n- No explanations\n\nSo the JSON should be:\n{\n  \"nombre\": \"Webcam Full HD 1080p\",\n  \"precio\": 45,\n  \"iva\": \"aparte\",\n  \"unidades\": 60,\n  \"garantiaMeses\": 24\n}\n\nWait, I need to make sure about the order. The schema doesn't require a specific order, but I'll follow a logical order. Also need to ensure no markdown blocks, just raw JSON.\n\nLet me double check:\n- nombre: \"Webcam Full HD 1080p\" - correct, as written in email\n- precio: 45 - number, no currency\n- iva: \"aparte\" - email says \"IVA aparte\"\n- unidades: 60 - integer\n- garantiaMeses: 24 - two years = 24 months\n\nOutput should be raw JSON without ```json markers."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to extract product information from an email and output it as JSON following a specific schema.\n\nLet me analyze the email:\n- Product name: \"Webcam Full HD 1080p\" (from \"oferta de la Webcam Full HD 1080p\")\n- Price: 45 (from \"45 € la unidad\")\n- IVA: \"IVA aparte\" -> \"aparte\"\n- Units: 60 (from \"tenemos 60 unidades en almacén\")\n- Warranty: \"dos años\" -> 24 months\n\nSchema requirements:\n- garantiaMeses: integer or null, format int32\n- iva: null or string enum [\"incluido\", \"aparte\"]\n- nombre: string\n- precio: number or null, format double\n- unidades: integer or null, format int32\n- All required\n- No additional properties\n- No markdown code blocks\n- RFC8259 compliant JSON\n- No explanations\n\nSo the JSON should be:\n{\n  \"nombre\": \"Webcam Full HD 1080p\",\n  \"precio\": 45,\n  \"iva\": \"aparte\",\n  \"unidades\": 60,\n  \"garantiaMeses\": 24\n}\n\nWait, I need to make sure about the order. The schema doesn't require a specific order, but I'll follow a logical order. Also need to ensure no markdown blocks, just raw JSON.\n\nLet me double check:\n- nombre: \"Webcam Full HD 1080p\" - correct, as written in email\n- precio: 45 - number, no currency\n- iva: \"aparte\" - email says \"IVA aparte\"\n- unidades: 60 - integer\n- garantiaMeses: 24 - two years = 24 months\n\nOutput should be raw JSON without ```json markers.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to extract product information from an email and output it as JSON following a specific schema.\n\nLet me analyze the email:\n- Product name: \"Webcam Full HD 1080p\" (from \"oferta de la Webcam Full HD 1080p\")\n- Price: 45 (from \"45 € la unidad\")\n- IVA: \"IVA aparte\" -> \"aparte\"\n- Units: 60 (from \"tenemos 60 unidades en almacén\")\n- Warranty: \"dos años\" -> 24 months\n\nSchema requirements:\n- garantiaMeses: integer or null, format int32\n- iva: null or string enum [\"incluido\", \"aparte\"]\n- nombre: string\n- precio: number or null, format double\n- unidades: integer or null, format int32\n- All required\n- No additional properties\n- No markdown code blocks\n- RFC8259 compliant JSON\n- No explanations\n\nSo the JSON should be:\n{\n  \"nombre\": \"Webcam Full HD 1080p\",\n  \"precio\": 45,\n  \"iva\": \"aparte\",\n  \"unidades\": 60,\n  \"garantiaMeses\": 24\n}\n\nWait, I need to make sure about the order. The schema doesn't require a specific order, but I'll follow a logical order. Also need to ensure no markdown blocks, just raw JSON.\n\nLet me double check:\n- nombre: \"Webcam Full HD 1080p\" - correct, as written in email\n- precio: 45 - number, no currency\n- iva: \"aparte\" - email says \"IVA aparte\"\n- unidades: 60 - integer\n- garantiaMeses: 24 - two years = 24 months\n\nOutput should be raw JSON without ```json markers.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798144457-4JOP27ZrYPZ7RUxEN2Tl",
+        "reasoningContent" : "The user wants me to extract product information from an email and output it as JSON following a specific schema.\n\nLet me analyze the email:\n- Product name: \"Webcam Full HD 1080p\" (from \"oferta de la Webcam Full HD 1080p\")\n- Price: 45 (from \"45 € la unidad\")\n- IVA: \"IVA aparte\" -> \"aparte\"\n- Units: 60 (from \"tenemos 60 unidades en almacén\")\n- Warranty: \"dos años\" -> 24 months\n\nSchema requirements:\n- garantiaMeses: integer or null, format int32\n- iva: null or string enum [\"incluido\", \"aparte\"]\n- nombre: string\n- precio: number or null, format double\n- unidades: integer or null, format int32\n- All required\n- No additional properties\n- No markdown code blocks\n- RFC8259 compliant JSON\n- No explanations\n\nSo the JSON should be:\n{\n  \"nombre\": \"Webcam Full HD 1080p\",\n  \"precio\": 45,\n  \"iva\": \"aparte\",\n  \"unidades\": 60,\n  \"garantiaMeses\": 24\n}\n\nWait, I need to make sure about the order. The schema doesn't require a specific order, but I'll follow a logical order. Also need to ensure no markdown blocks, just raw JSON.\n\nLet me double check:\n- nombre: \"Webcam Full HD 1080p\" - correct, as written in email\n- precio: 45 - number, no currency\n- iva: \"aparte\" - email says \"IVA aparte\"\n- unidades: 60 - integer\n- garantiaMeses: 24 - two years = 24 months\n\nOutput should be raw JSON without ```json markers."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to extract product information from an email and output it as JSON following a specific schema.\n\nLet me analyze the email:\n- Product name: \"Webcam Full HD 1080p\" (from \"oferta de la Webcam Full HD 1080p\")\n- Price: 45 (from \"45 € la unidad\")\n- IVA: \"IVA aparte\" -> \"aparte\"\n- Units: 60 (from \"tenemos 60 unidades en almacén\")\n- Warranty: \"dos años\" -> 24 months\n\nSchema requirements:\n- garantiaMeses: integer or null, format int32\n- iva: null or string enum [\"incluido\", \"aparte\"]\n- nombre: string\n- precio: number or null, format double\n- unidades: integer or null, format int32\n- All required\n- No additional properties\n- No markdown code blocks\n- RFC8259 compliant JSON\n- No explanations\n\nSo the JSON should be:\n{\n  \"nombre\": \"Webcam Full HD 1080p\",\n  \"precio\": 45,\n  \"iva\": \"aparte\",\n  \"unidades\": 60,\n  \"garantiaMeses\": 24\n}\n\nWait, I need to make sure about the order. The schema doesn't require a specific order, but I'll follow a logical order. Also need to ensure no markdown blocks, just raw JSON.\n\nLet me double check:\n- nombre: \"Webcam Full HD 1080p\" - correct, as written in email\n- precio: 45 - number, no currency\n- iva: \"aparte\" - email says \"IVA aparte\"\n- unidades: 60 - integer\n- garantiaMeses: 24 - two years = 24 months\n\nOutput should be raw JSON without ```json markers.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "The user wants me to extract product information from an email and output it as JSON following a specific schema.\n\nLet me analyze the email:\n- Product name: \"Webcam Full HD 1080p\" (from \"oferta de la Webcam Full HD 1080p\")\n- Price: 45 (from \"45 € la unidad\")\n- IVA: \"IVA aparte\" -> \"aparte\"\n- Units: 60 (from \"tenemos 60 unidades en almacén\")\n- Warranty: \"dos años\" -> 24 months\n\nSchema requirements:\n- garantiaMeses: integer or null, format int32\n- iva: null or string enum [\"incluido\", \"aparte\"]\n- nombre: string\n- precio: number or null, format double\n- unidades: integer or null, format int32\n- All required\n- No additional properties\n- No markdown code blocks\n- RFC8259 compliant JSON\n- No explanations\n\nSo the JSON should be:\n{\n  \"nombre\": \"Webcam Full HD 1080p\",\n  \"precio\": 45,\n  \"iva\": \"aparte\",\n  \"unidades\": 60,\n  \"garantiaMeses\": 24\n}\n\nWait, I need to make sure about the order. The schema doesn't require a specific order, but I'll follow a logical order. Also need to ensure no markdown blocks, just raw JSON.\n\nLet me double check:\n- nombre: \"Webcam Full HD 1080p\" - correct, as written in email\n- precio: 45 - number, no currency\n- iva: \"aparte\" - email says \"IVA aparte\"\n- unidades: 60 - integer\n- garantiaMeses: 24 - two years = 24 months\n\nOutput should be raw JSON without ```json markers.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "{\"nombre\":\"Webcam Full HD 1080p\",\"precio\":45,\"iva\":\"aparte\",\"unidades\":60,\"garantiaMeses\":24}",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+2026-12-24T21:34:24.144+01:00  INFO 86427 --- [catalogo] [           main] c.e.catalogo.asistente.FichasService     : Extracción: 558 tokens de entrada y 446 de salida; motivo de parada STOP
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.64 s -- in com.ejemplo.catalogo.asistente.Cap04Test
+[INFO] Running com.ejemplo.catalogo.asistente.Cap10RecuperacionTest
+2026-12-24T21:34:24.211+01:00  INFO 86427 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap10RecuperacionTest]: Cap10RecuperacionTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:34:24.213+01:00  INFO 86427 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap10RecuperacionTest
+2026-12-24T21:34:27.106+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.107+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.108+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.109+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.110+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 3 chunks.
+2026-12-24T21:34:27.111+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.113+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.114+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 4 chunks.
+2026-12-24T21:34:27.115+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.transformer.splitter.TextSplitter  : Splitting up document into 5 chunks.
+2026-12-24T21:34:27.157+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Using the vector table name: fragmentos_por_tokens. Is empty: false
+2026-12-24T21:34:27.158+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : Initializing PGVectorStore schema for table: fragmentos_por_tokens in schema: public
+2026-12-24T21:34:27.158+01:00  INFO 86427 --- [catalogo] [           main] o.s.a.v.pgvector.PgVectorStore           : vectorTableValidationsEnabled false
+Medida de la recuperación, 2026-12-24 21:49
+Puesto del primer fragmento recuperado con la frase de cada pregunta
+(topK 5; «-»: no sale entre los 5 primeros)
+
+        vectores       texto     híbrida reescritura   expansión      tokens
+01             1           1           1           1           1           1
+02             1           1           1           1           1           1
+03             1           1           1           1           1           2
+04             2           1           1           1           1           1
+05             1           1           1           1           1           1
+06             1           1           1           1           1           1
+07             1           2           1           1           1           1
+08             1           1           1           1           1           1
+09             1           1           1           1           1           1
+10             1           1           1           1           1           1
+11             1           1           1           1           1           1
+12             1           1           1           1           1           1
+13             1           1           1           1           1           1
+14             1           1           1           1           1           1
+15             2           1           2           1           2           1
+16             1           1           1           1           1           1
+17             2           1           2           1           2           2
+18             1           1           1           2           1           1
+19             2           2           2           4           2           1
+20             1           1           1           1           1           1
+21             1           1           1           1           1           1
+22             1           1           1           1           1           1
+23             1           -           -           1           1           1
+24             1           1           1           1           1           1
+25             1           3           1           1           1           1
+26             1           2           1           1           1           1
+27             1           3           1           1           2           1
+28             1           1           1           1           1           1
+29             1           1           1           1           1           1
+30             1           1           1           1           1           1
+
+1.º     26 de 30    24 de 30    26 de 30    28 de 30    26 de 30    28 de 30
+1-5     30 de 30    29 de 30    29 de 30    30 de 30    30 de 30    30 de 30
+
+vectores: VectorStoreDocumentRetriever, sin umbral;
+    cada búsqueda, una petición al modelo de embeddings
+    30 búsquedas
+texto: RecuperadorTextoCompleto, sin modelo
+    30 búsquedas
+híbrida: RecuperadorHibrido: RRF de 10 candidatos por vectores
+    y 10 por texto completo
+    30 búsquedas
+reescritura: RewriteQueryTransformer y la búsqueda híbrida
+    con la pregunta reescrita
+    30 llamadas al modelo de chat
+    30 búsquedas
+expansión: MultiQueryExpander, la búsqueda híbrida de cada consulta
+    y ConcatenationDocumentJoiner; se miden los 5 primeros de lo que junta
+    30 llamadas al modelo de chat
+    120 búsquedas híbridas
+    216 fragmentos juntados
+tokens: los vectores sobre los documentos troceados solo por TokenTextSplitter,
+    130 tokens de jtokkit, sin secciones: 36 fragmentos
+    30 búsquedas
+
+01  ¿El teclado KM-87 funciona por Bluetooth?
+      reescrita: teclado KM-87 conectividad Bluetooth
+      expandida en 4:
+        ¿El teclado KM-87 funciona por Bluetooth?
+        ¿El teclado KM-87 tiene conectividad Bluetooth inalámbrica?
+        Especificaciones técnicas del teclado KM-87: ¿soporta conexión por Bluetooth?
+        ¿Cómo se empareja el teclado KM-87 mediante Bluetooth y es compatible con dispositivos inalámbricos?
+02  ¿Hay que instalar controladores para usar el teclado?
+      reescrita: instalación de controladores para teclado
+      expandida en 4:
+        ¿Hay que instalar controladores para usar el teclado?
+        ¿Los teclados funcionan sin instalar controladores o siempre requieren drivers?
+        ¿Es necesario instalar controladores de teclado en Windows para que el sistema lo reconozca?
+        ¿Se requieren controladores para usar todas las funciones de un teclado gaming o con teclas multimedia?
+03  Una tecla del teclado escribe la letra dos veces, ¿qué hago?
+      reescrita: Tecla del teclado escribe letra doble cómo solucionar
+      expandida en 4:
+        Una tecla del teclado escribe la letra dos veces, ¿qué hago?
+        Cómo arreglar que una tecla del teclado escriba la letra dos veces en Windows
+        Tecla del teclado repite caracteres al escribir: limpieza y solución de fallo mecánico
+        ¿Por qué mi teclado escribe doble letra al presionar una tecla y cómo diagnosticar si es software o hardware?
+04  ¿Cómo vuelvo el teclado a la configuración de fábrica?
+      reescrita: Restablecer teclado a configuración de fábrica
+      expandida en 4:
+        ¿Cómo vuelvo el teclado a la configuración de fábrica?
+        Restablecer el teclado a la configuración de fábrica paso a paso  
+        Cómo hacer un hard reset del teclado para volver a los ajustes originales  
+        Restaurar la configuración predeterminada del teclado en Windows y macOS
+05  ¿Qué resolución tiene el monitor?
+      reescrita: Resolución del monitor
+      expandida en 4:
+        ¿Qué resolución tiene el monitor?
+        ¿Cuál es la resolución nativa del monitor?
+        ¿Qué resoluciones de pantalla admite este monitor?
+        ¿Cómo puedo saber la resolución actual del monitor?
+06  ¿Puedo colgar el monitor en la pared?
+      reescrita: Colgar monitor en pared
+      expandida en 4:
+        ¿Puedo colgar el monitor en la pared?
+        ¿Qué soporte de pared necesito para colgar un monitor de computadora?
+        ¿A qué altura debo colocar el monitor en la pared para evitar problemas de postura?
+        ¿Es posible montar un monitor en la pared sin perforar la pared?
+07  La pantalla no encuentra la señal del ordenador, ¿qué hago?
+      reescrita: Pantalla no detecta señal de video del ordenador
+      expandida en 4:
+        La pantalla no encuentra la señal del ordenador, ¿qué hago?
+        Monitor dice "no hay señal": cómo revisar cables, adaptadores y puertos de video del ordenador
+        Pantalla sin señal del ordenador: solucionar problemas de controladores de gráficos y configuración de pantalla
+        El ordenador enciende pero el monitor no recibe señal: pasos para recuperar la imagen al iniciar
+08  ¿El monitor tiene altavoces?
+      reescrita: Monitor con altavoces integrados
+      expandida en 4:
+        ¿El monitor tiene altavoces?
+        ¿El monitor incluye altavoces integrados?
+        ¿Qué opciones de salida de audio tiene el monitor?
+        ¿Es necesario conectar altavoces externos al monitor para escuchar sonido?
+09  ¿Cuánto dura la pila del ratón?
+      reescrita: duración de la pila del ratón
+      expandida en 4:
+        ¿Cuánto dura la pila del ratón?
+        ¿Cuánto dura la batería de un ratón inalámbrico con una sola carga?
+        ¿Cuál es la duración promedio de la pila en un ratón de ordenador y qué factores afectan su autonomía?
+        ¿Cada cuánto tiempo es necesario reemplazar la pila de un ratón inalámbrico?
+10  ¿Puedo usar el ratón sin ocupar un puerto USB?
+      reescrita: ratón inalámbrico Bluetooth sin puerto USB
+      expandida en 4:
+        ¿Puedo usar el ratón sin ocupar un puerto USB?
+        ¿Puedo conectar un ratón por Bluetooth sin ocupar ningún puerto USB?
+        ¿Existen ratones que funcionen mediante puertos PS/2 o inalámbricos sin usar USB?
+        ¿Hay formas de usar un ratón sin ocupar un puerto USB disponible en la computadora?
+11  ¿Por qué el puntero del ratón se mueve a saltos?
+      reescrita: puntero del ratón se mueve a saltos causa
+      expandida en 4:
+        ¿Por qué el puntero del ratón se mueve a saltos?
+        ¿Por qué el cursor del ratón se mueve de forma entrecortada y cómo se puede arreglar?
+        ¿Qué causa que el puntero del mouse salte o se congele y cómo solucionarlo desde la configuración del sistema?
+        ¿Puede la interferencia inalámbrica o el bajo rendimiento del PC hacer que el puntero del ratón se mueva a saltos?
+12  En las videollamadas no me oyen con los auriculares
+      reescrita: auriculares micrófono no funciona en videollamadas no se me oye
+      expandida en 4:
+        En las videollamadas no me oyen con los auriculares
+        Configurar micrófono de auriculares en videollamadas: permisos de audio y selección de dispositivo de entrada  
+        No me oyen en Zoom, Teams ni Meet con auriculares: solución de problemas de entrada de sonido  
+        Auriculares con micrófono no se detectan en videollamadas: conexión jack, USB o Bluetooth y controladores de audio
+13  ¿Se pueden conectar los auriculares al móvil?
+      reescrita: Conectar auriculares al móvil
+      expandida en 4:
+        ¿Se pueden conectar los auriculares al móvil?
+        ¿Cómo conectar auriculares al móvil por Bluetooth o con cable?
+        ¿Por qué no se conectan los auriculares al teléfono móvil y cómo solucionarlo?
+        Pasos para emparejar auriculares inalámbricos con un smartphone Android o iPhone
+14  ¿Cuánto pesan los auriculares?
+      reescrita: Peso de los auriculares
+      expandida en 4:
+        ¿Cuánto pesan los auriculares?
+        ¿Cuál es el peso promedio de los auriculares según su tipo (intraurales, supraurales y circumaurales)?
+        ¿Cuánto pesan los auriculares inalámbricos de las marcas más populares del mercado?
+        ¿Cuáles son los auriculares más ligeros disponibles y cuál es su peso exacto en gramos?
+15  ¿El cable HDMI sirve para 4K a 120 hercios?
+      reescrita: Cable HDMI compatible con 4K a 120 Hz
+      expandida en 4:
+        ¿El cable HDMI sirve para 4K a 120 hercios?
+        ¿Qué versión de HDMI se requiere para 4K a 120 hercios?
+        ¿Qué tipo de cable HDMI admite resolución 4K a 120 Hz?
+        ¿Funciona cualquier cable HDMI para 4K a 120 hercios en consolas, PC y televisores?
+16  ¿Cuántos años de garantía tienen los productos?
+      reescrita: años de garantía de los productos
+      expandida en 4:
+        ¿Cuántos años de garantía tienen los productos?
+        ¿Cuál es el período de garantía estándar de los productos?
+        ¿Qué garantía ofrecen los productos según su categoría o marca?
+        ¿Existen opciones de garantía extendida y cuáles son sus términos?
+17  ¿La garantía cubre que se me caiga el monitor al suelo?
+      reescrita: Cobertura de garantía para daño por caída del monitor
+      expandida en 4:
+        ¿La garantía cubre que se me caiga el monitor al suelo?
+        ¿Cubre la garantía los daños accidentales por caídas del monitor?
+        Si se me rompe la pantalla al caer al suelo, ¿está incluido en la garantía?
+        ¿Incluye la garantía del monitor roturas por golpes o caídas accidentales?
+18  ¿Quién paga el envío de un producto en garantía?
+      reescrita: Pago de envío de producto en garantía
+      expandida en 4:
+        ¿Quién paga el envío de un producto en garantía?
+        ¿Quién asume legalmente los gastos de envío al hacer valer la garantía de un producto?
+        ¿Paga el comprador o el vendedor el envío de un producto en garantía?
+        ¿Cómo se gestionan los costos de envío para la reparación o reemplazo de un producto bajo garantía?
+19  ¿Cuánto tarda la reparación de un producto en garantía?
+      reescrita: Tiempo de reparación de producto en garantía
+      expandida en 4:
+        ¿Cuánto tarda la reparación de un producto en garantía?
+        ¿Cuánto tiempo tarda en promedio la reparación de un producto en garantía?
+        ¿Cuál es el plazo legal máximo para la reparación de un producto bajo garantía?
+        ¿Qué factores influyen en el tiempo de reparación de un producto en garantía?
+20  ¿Cuánto cuesta el envío de un pedido de 30 euros?
+      reescrita: costo envío pedido 30 euros
+      expandida en 4:
+        ¿Cuánto cuesta el envío de un pedido de 30 euros?
+        ¿Cuánto cuesta el envío estándar de un pedido de 30 euros?
+        ¿Un pedido de 30 euros califica para envío gratuito o cuál es el coste de entrega?
+        ¿Cuál es la tarifa de envío para una compra de 30 euros, incluyendo opciones exprés y normales?
+21  ¿Enviáis a Canarias?
+      reescrita: Rewritten query: ¿Realizan envíos a las Islas Canarias?
+      expandida en 4:
+        ¿Enviáis a Canarias?
+        ¿Realizáis envíos a las Islas Canarias?
+        ¿Cuánto cuesta el envío a Canarias?
+        ¿Existen restricciones aduaneras para los envíos a Canarias?
+22  El paquete llegó con la caja mojada, ¿qué hago?
+      reescrita: Paquete con caja mojada: pasos a seguir y reclamación
+      expandida en 4:
+        El paquete llegó con la caja mojada, ¿qué hago?
+        ¿Qué hacer si el paquete llegó con la caja mojada y cómo documentar el daño para hacer una reclamación?
+        ¿Cómo contactar al vendedor o mensajería cuando el paquete llega con la caja húmeda y solicitar un reembolso o reposición?
+        Paquete entregado con la caja mojada: ¿qué revisar en el contenido, cómo tomar fotos y cuáles son mis derechos como consumidor?
+23  ¿Cuánto tarda un pedido en llegar a Mallorca?
+      reescrita: Tiempo de entrega de pedidos a Mallorca
+      expandida en 4:
+        ¿Cuánto tarda un pedido en llegar a Mallorca?
+        ¿Cuál es el plazo medio de entrega de un pedido enviado a Mallorca?
+        ¿Cuánto tarda un envío en llegar a Mallorca desde la península con mensajería urgente o estándar?
+        Tiempo de tránsito y entrega de paquetes a Mallorca: días estimados y factores que influyen en la llegada
+24  ¿Cuántos días tengo para devolver un producto?
+      reescrita: Plazo de días para devolver un producto
+      expandida en 4:
+        ¿Cuántos días tengo para devolver un producto?
+        ¿Cuál es el plazo legal para devolver un producto?
+        ¿Cuántos días tengo para devolver un artículo comprado por internet?
+        ¿Cuál es el plazo máximo establecido en la política de devoluciones para devolver un producto?
+25  ¿Puedo devolver unos auriculares que ya he probado?
+      reescrita: devolución de auriculares ya probados
+      expandida en 4:
+        ¿Puedo devolver unos auriculares que ya he probado?
+        ¿Cuáles son mis derechos de devolución por auriculares usados bajo la ley de protección al consumidor?
+        Política de devolución de auriculares abiertos o probados en comercios físicos y online
+        Cómo devolver auriculares que ya he probado y solicitar el reembolso: requisitos y pasos
+26  ¿Cuándo me devolvéis el dinero de una devolución?
+      reescrita: Plazo de reembolso tras una devolución
+      expandida en 4:
+        ¿Cuándo me devolvéis el dinero de una devolución?
+        ¿Cuál es el plazo máximo para recibir el reembolso tras una devolución?
+        ¿Cuánto tarda en aparecer el dinero de una devolución en mi tarjeta o cuenta bancaria?
+        ¿Cómo puedo consultar el estado de mi reembolso y saber cuándo me devolverán el dinero?
+27  ¿Puedo cambiar un producto por otro en vez del dinero?
+      reescrita: Cambio de producto por otro artículo en lugar de devolución de dinero
+      expandida en 4:
+        ¿Puedo cambiar un producto por otro en vez del dinero?
+        ¿Puedo solicitar el cambio de un producto por otro artículo en lugar de recibir un reembolso en efectivo?
+        ¿Cuáles son los requisitos y condiciones para cambiar un producto comprado por otro diferente sin que se devuelva el dinero?
+        ¿Está permitido el intercambio o trueque de un producto por otro en tiendas o entre particulares, sin involucrar dinero?
+28  ¿Qué datos tiene que traer la oferta de un proveedor?
+      reescrita: Datos requeridos en la oferta de un proveedor
+      expandida en 4:
+        ¿Qué datos tiene que traer la oferta de un proveedor?
+        ¿Qué información obligatoria debe incluir la oferta de un proveedor según la normativa vigente?
+        ¿Qué elementos técnicos, económicos y administrativos debe contener la propuesta de un proveedor?
+        ¿Qué datos son esenciales en una oferta de proveedor para su evaluación y selección en un proceso de compra?
+29  ¿A cuántos días pagáis las facturas a los proveedores?
+      reescrita: Plazo de pago de facturas a proveedores en días
+      expandida en 4:
+        ¿A cuántos días pagáis las facturas a los proveedores?
+        ¿Cuál es el plazo de pago habitual para las facturas de los proveedores?
+        ¿En cuántos días se efectúa el pago de las facturas a proveedores?
+        ¿Qué condiciones de pago se aplican a las facturas de proveedores en términos de días?
+30  ¿Hay que mandar una muestra antes del primer pedido?
+      reescrita: muestra obligatoria antes del primer pedido
+      expandida en 4:
+        ¿Hay que mandar una muestra antes del primer pedido?
+        ¿Es obligatorio proporcionar una muestra de producto antes del primer pedido?
+        ¿Cómo se envía una muestra previa al primer pedido y quién asume los costos de envío?
+        ¿Es práctica común que los proveedores soliciten una muestra antes de aceptar el primer pedido?
+[INFO] Tests run: 180, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 881.8 s -- in com.ejemplo.catalogo.asistente.Cap10RecuperacionTest
+[INFO] Running com.ejemplo.catalogo.asistente.Cap03Test
+2026-12-24T21:49:06.018+01:00  INFO 86427 --- [catalogo] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ejemplo.catalogo.asistente.Cap03Test]: Cap03Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-24T21:49:06.020+01:00  INFO 86427 --- [catalogo] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ejemplo.catalogo.CatalogoApplication for test class com.ejemplo.catalogo.asistente.Cap03Test
+2026-12-24T21:49:06.063+01:00 DEBUG 86427 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : request: ChatClientRequest[prompt=Prompt{messages=[SystemMessage{textContent='Atiendes dudas sobre los productos de catalogo, una tienda de
+periféricos. Respondes en español y en pocas frases.
+', messageType=SYSTEM, metadata={messageType=SYSTEM}}, UserMessage{content='Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+', parts=[TextPart[text=Escribe una descripción de dos frases para la página de este
+producto en la tienda.
+Producto: Teclado mecánico
+Precio: 89,90 €
+Di el precio tal cual y no añadas datos que no estén aquí.
+, payload=null, attributes={}]], metadata={messageType=USER}, messageType=USER}], modelOptions=org.springframework.ai.openai.OpenAiChatOptions@9fc6cf6d}, context={registro-salidas.etiqueta=descripcion}]
+2026-12-24T21:49:15.558+01:00 DEBUG 86427 --- [catalogo] [           main] o.s.a.c.c.advisor.SimpleLoggerAdvisor    : response: {
+  "metadata" : {
+    "empty" : false,
+    "id" : "gen-1798145346-cBZ440BBo2t8nDgt9Lag",
+    "model" : "nvidia/nemotron-3.5-super-vl:free",
+    "promptMetadata" : [ ],
+    "rateLimit" : {
+      "requestsLimit" : 0,
+      "requestsRemaining" : 0,
+      "requestsReset" : "PT0S",
+      "tokensLimit" : 0,
+      "tokensRemaining" : 0,
+      "tokensReset" : "PT0S"
+    },
+    "usage" : {
+      "promptTokens" : 100,
+      "completionTokens" : 726,
+      "totalTokens" : 826,
+      "cacheReadInputTokens" : 0,
+      "nativeUsage" : {
+        "completion_tokens" : 726,
+        "prompt_tokens" : 100,
+        "total_tokens" : 826,
+        "completion_tokens_details" : {
+          "audio_tokens" : 0,
+          "reasoning_tokens" : 694,
+          "valid" : true,
+          "image_tokens" : 0
+        },
+        "prompt_tokens_details" : {
+          "audio_tokens" : 0,
+          "cache_write_tokens" : 0,
+          "cached_tokens" : 0,
+          "valid" : true,
+          "video_tokens" : 0
+        },
+        "valid" : true,
+        "cost_details" : {
+          "upstream_inference_cost" : 0,
+          "upstream_inference_prompt_cost" : 0,
+          "upstream_inference_completions_cost" : 0
+        },
+        "is_byok" : false,
+        "cost" : 0
+      }
+    }
+  },
+  "result" : {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798145346-cBZ440BBo2t8nDgt9Lag",
+        "reasoningContent" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple.\n\nOtra opción:\n\"Disfruta de la respuesta táctil de un teclado mecánico diseñado para el uso diario. Su precio es de 89,90 €.\"\n\nTambién válido. Usaré algo simple y directo.\n\nVerifico restricciones:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (con espacio antes del símbolo? El usuario escribió \"89,90 €\". Debo replicar exactamente \"89,90 €\").\n- No añadir datos que no estén aquí: no mencionar switches, retroiluminación, marca, etc.\n\nRespuesta final:\n\"Este teclado mecánico brinda una experiencia de escritura precisa y cómoda. Lo puedes adquirir por 89,90 €.\"\n\nO más corto:\n\"Teclado mecánico ideal para escribir y jugar con gran precisión. Precio: 89,90 €.\"\n\nPero \"ideal para escribir y jugar\" podría considerarse un dato no dado (asumir uso para juegos). Mejor evitar suposiciones de uso.\n\nMejor:\n\"Este teclado mecánico ofrece una respuesta táctil precisa al escribir. Su precio es de 89,90 €.\"\n\n\"respuesta táctil\" es inherente a un teclado mecánico, no es un dato inventado específico, es una característica general del tipo de producto. Pero para ser ultra seguro, puedo ser más genérico:\n\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEso es seguro. Dos frases. Precio tal cual.\n\nVoy con:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEspera, el usuario dijo \"Di el precio tal cual\". ¿Significa que debo escribir exactamente \"89,90 €\" o puedo decir \"Tiene un precio de 89,90 €\"? Creo que sí, incluir la cifra tal cual. No debo cambiar el formato (ej. no poner 89.90 o 89,90 euros). Usaré \"89,90 €\".\n\nFinal:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nSon dos frases. Cumple todo."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple.\n\nOtra opción:\n\"Disfruta de la respuesta táctil de un teclado mecánico diseñado para el uso diario. Su precio es de 89,90 €.\"\n\nTambién válido. Usaré algo simple y directo.\n\nVerifico restricciones:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (con espacio antes del símbolo? El usuario escribió \"89,90 €\". Debo replicar exactamente \"89,90 €\").\n- No añadir datos que no estén aquí: no mencionar switches, retroiluminación, marca, etc.\n\nRespuesta final:\n\"Este teclado mecánico brinda una experiencia de escritura precisa y cómoda. Lo puedes adquirir por 89,90 €.\"\n\nO más corto:\n\"Teclado mecánico ideal para escribir y jugar con gran precisión. Precio: 89,90 €.\"\n\nPero \"ideal para escribir y jugar\" podría considerarse un dato no dado (asumir uso para juegos). Mejor evitar suposiciones de uso.\n\nMejor:\n\"Este teclado mecánico ofrece una respuesta táctil precisa al escribir. Su precio es de 89,90 €.\"\n\n\"respuesta táctil\" es inherente a un teclado mecánico, no es un dato inventado específico, es una característica general del tipo de producto. Pero para ser ultra seguro, puedo ser más genérico:\n\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEso es seguro. Dos frases. Precio tal cual.\n\nVoy con:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEspera, el usuario dijo \"Di el precio tal cual\". ¿Significa que debo escribir exactamente \"89,90 €\" o puedo decir \"Tiene un precio de 89,90 €\"? Creo que sí, incluir la cifra tal cual. No debo cambiar el formato (ej. no poner 89.90 o 89,90 euros). Usaré \"89,90 €\".\n\nFinal:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nSon dos frases. Cumple todo.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple.\n\nOtra opción:\n\"Disfruta de la respuesta táctil de un teclado mecánico diseñado para el uso diario. Su precio es de 89,90 €.\"\n\nTambién válido. Usaré algo simple y directo.\n\nVerifico restricciones:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (con espacio antes del símbolo? El usuario escribió \"89,90 €\". Debo replicar exactamente \"89,90 €\").\n- No añadir datos que no estén aquí: no mencionar switches, retroiluminación, marca, etc.\n\nRespuesta final:\n\"Este teclado mecánico brinda una experiencia de escritura precisa y cómoda. Lo puedes adquirir por 89,90 €.\"\n\nO más corto:\n\"Teclado mecánico ideal para escribir y jugar con gran precisión. Precio: 89,90 €.\"\n\nPero \"ideal para escribir y jugar\" podría considerarse un dato no dado (asumir uso para juegos). Mejor evitar suposiciones de uso.\n\nMejor:\n\"Este teclado mecánico ofrece una respuesta táctil precisa al escribir. Su precio es de 89,90 €.\"\n\n\"respuesta táctil\" es inherente a un teclado mecánico, no es un dato inventado específico, es una característica general del tipo de producto. Pero para ser ultra seguro, puedo ser más genérico:\n\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEso es seguro. Dos frases. Precio tal cual.\n\nVoy con:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEspera, el usuario dijo \"Di el precio tal cual\". ¿Significa que debo escribir exactamente \"89,90 €\" o puedo decir \"Tiene un precio de 89,90 €\"? Creo que sí, incluir la cifra tal cual. No debo cambiar el formato (ej. no poner 89.90 o 89,90 euros). Usaré \"89,90 €\".\n\nFinal:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nSon dos frases. Cumple todo.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  },
+  "results" : [ {
+    "metadata" : {
+      "contentFilters" : [ ],
+      "empty" : true,
+      "finishReason" : "STOP",
+      "finishReasonCategory" : "COMPLETED"
+    },
+    "output" : {
+      "media" : [ ],
+      "messageType" : "ASSISTANT",
+      "metadata" : {
+        "role" : "assistant",
+        "messageType" : "ASSISTANT",
+        "finishReason" : "STOP",
+        "refusal" : "",
+        "annotations" : [ { } ],
+        "index" : 0,
+        "id" : "gen-1798145346-cBZ440BBo2t8nDgt9Lag",
+        "reasoningContent" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple.\n\nOtra opción:\n\"Disfruta de la respuesta táctil de un teclado mecánico diseñado para el uso diario. Su precio es de 89,90 €.\"\n\nTambién válido. Usaré algo simple y directo.\n\nVerifico restricciones:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (con espacio antes del símbolo? El usuario escribió \"89,90 €\". Debo replicar exactamente \"89,90 €\").\n- No añadir datos que no estén aquí: no mencionar switches, retroiluminación, marca, etc.\n\nRespuesta final:\n\"Este teclado mecánico brinda una experiencia de escritura precisa y cómoda. Lo puedes adquirir por 89,90 €.\"\n\nO más corto:\n\"Teclado mecánico ideal para escribir y jugar con gran precisión. Precio: 89,90 €.\"\n\nPero \"ideal para escribir y jugar\" podría considerarse un dato no dado (asumir uso para juegos). Mejor evitar suposiciones de uso.\n\nMejor:\n\"Este teclado mecánico ofrece una respuesta táctil precisa al escribir. Su precio es de 89,90 €.\"\n\n\"respuesta táctil\" es inherente a un teclado mecánico, no es un dato inventado específico, es una característica general del tipo de producto. Pero para ser ultra seguro, puedo ser más genérico:\n\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEso es seguro. Dos frases. Precio tal cual.\n\nVoy con:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEspera, el usuario dijo \"Di el precio tal cual\". ¿Significa que debo escribir exactamente \"89,90 €\" o puedo decir \"Tiene un precio de 89,90 €\"? Creo que sí, incluir la cifra tal cual. No debo cambiar el formato (ej. no poner 89.90 o 89,90 euros). Usaré \"89,90 €\".\n\nFinal:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nSon dos frases. Cumple todo."
+      },
+      "parts" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple.\n\nOtra opción:\n\"Disfruta de la respuesta táctil de un teclado mecánico diseñado para el uso diario. Su precio es de 89,90 €.\"\n\nTambién válido. Usaré algo simple y directo.\n\nVerifico restricciones:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (con espacio antes del símbolo? El usuario escribió \"89,90 €\". Debo replicar exactamente \"89,90 €\").\n- No añadir datos que no estén aquí: no mencionar switches, retroiluminación, marca, etc.\n\nRespuesta final:\n\"Este teclado mecánico brinda una experiencia de escritura precisa y cómoda. Lo puedes adquirir por 89,90 €.\"\n\nO más corto:\n\"Teclado mecánico ideal para escribir y jugar con gran precisión. Precio: 89,90 €.\"\n\nPero \"ideal para escribir y jugar\" podría considerarse un dato no dado (asumir uso para juegos). Mejor evitar suposiciones de uso.\n\nMejor:\n\"Este teclado mecánico ofrece una respuesta táctil precisa al escribir. Su precio es de 89,90 €.\"\n\n\"respuesta táctil\" es inherente a un teclado mecánico, no es un dato inventado específico, es una característica general del tipo de producto. Pero para ser ultra seguro, puedo ser más genérico:\n\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEso es seguro. Dos frases. Precio tal cual.\n\nVoy con:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEspera, el usuario dijo \"Di el precio tal cual\". ¿Significa que debo escribir exactamente \"89,90 €\" o puedo decir \"Tiene un precio de 89,90 €\"? Creo que sí, incluir la cifra tal cual. No debo cambiar el formato (ej. no poner 89.90 o 89,90 euros). Usaré \"89,90 €\".\n\nFinal:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nSon dos frases. Cumple todo.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      }, {
+        "type" : "text",
+        "text" : "Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.",
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "reasoning" : [ {
+        "type" : "reasoning",
+        "text" : "El usuario quiere una descripción de dos frases para una página de producto de una tienda de periféricos. El producto es un teclado mecánico, precio 89,90 €. Debo responder en español, en pocas frases (dos frases exactamente), decir el precio tal cual (89,90 €) y no añadir datos que no estén aquí (no inventar características como switches, iluminación, marca, etc.).\n\nDebo ser cuidadoso: solo dos frases, incluir el precio exactamente como \"89,90 €\", no añadir información extra no proporcionada.\n\nPosible respuesta:\n\"Este teclado mecánico ofrece una experiencia de escritura precisa y duradera. Está disponible por 89,90 €.\"\n\nEso son dos frases, incluye el precio tal cual, no añade datos inventados. Está en español. Cumple.\n\nOtra opción:\n\"Disfruta de la respuesta táctil de un teclado mecánico diseñado para el uso diario. Su precio es de 89,90 €.\"\n\nTambién válido. Usaré algo simple y directo.\n\nVerifico restricciones:\n- Dos frases: sí.\n- Español: sí.\n- Precio tal cual: 89,90 € (con espacio antes del símbolo? El usuario escribió \"89,90 €\". Debo replicar exactamente \"89,90 €\").\n- No añadir datos que no estén aquí: no mencionar switches, retroiluminación, marca, etc.\n\nRespuesta final:\n\"Este teclado mecánico brinda una experiencia de escritura precisa y cómoda. Lo puedes adquirir por 89,90 €.\"\n\nO más corto:\n\"Teclado mecánico ideal para escribir y jugar con gran precisión. Precio: 89,90 €.\"\n\nPero \"ideal para escribir y jugar\" podría considerarse un dato no dado (asumir uso para juegos). Mejor evitar suposiciones de uso.\n\nMejor:\n\"Este teclado mecánico ofrece una respuesta táctil precisa al escribir. Su precio es de 89,90 €.\"\n\n\"respuesta táctil\" es inherente a un teclado mecánico, no es un dato inventado específico, es una característica general del tipo de producto. Pero para ser ultra seguro, puedo ser más genérico:\n\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEso es seguro. Dos frases. Precio tal cual.\n\nVoy con:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nEspera, el usuario dijo \"Di el precio tal cual\". ¿Significa que debo escribir exactamente \"89,90 €\" o puedo decir \"Tiene un precio de 89,90 €\"? Creo que sí, incluir la cifra tal cual. No debo cambiar el formato (ej. no poner 89.90 o 89,90 euros). Usaré \"89,90 €\".\n\nFinal:\n\"Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.\"\n\nSon dos frases. Cumple todo.",
+        "summary" : null,
+        "payload" : null,
+        "attributes" : { }
+      } ],
+      "text" : "Este teclado mecánico está diseñado para ofrecer una escritura cómoda y eficiente. Tiene un precio de 89,90 €.",
+      "toolCalls" : [ ]
+    }
+  } ]
+}
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 9.546 s -- in com.ejemplo.catalogo.asistente.Cap03Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 182, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ catalogo ---
+[INFO] Building jar: …/cap10/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:4.2.1:repackage (repackage) @ catalogo ---
+[INFO] Replacing main artifact …/cap10/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to …/cap10/catalogo/target/catalogo-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15:05 min
+[INFO] Finished at: 2026-12-24T21:49:16+01:00
+[INFO] ------------------------------------------------------------------------

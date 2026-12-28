@@ -1,0 +1,98 @@
+Pasos del capítulo 8 en …, 2026-12-24 21:21
+Modelo de embeddings: intfloat/multilingual-e5-large (intfloat/multilingual-e5-large-20251117)
+Modelo de chat del libro: nvidia/nemotron-3.5-super-vl:free (nvidia/nemotron-3.5-super-vl-20261015)
+openjdk version "25.0.5.1" 2026-11-17 LTS; curl 8.7.1; jq-1.8.2; Python 3.14.5
+Docker 29.10.2 (motor 29.2.1); Docker Compose version 5.8.1
+catalogo de partida: ejemplos/cap07/catalogo de HEAD (…)
+Etiqueta testcontainers/ryuk:0.14.0 antes del guion: si
+
+El catalogo y el almacén del capítulo 7
+01-copia                           guardado
+02-clave-antes                     salida 0
+03-levantar                        salida 0
+04-estado7-productos               salida 0
+05-estado7-productos-recortada     guardado
+06-estado7-manual                  salida 0
+07-estado7-manual-recortada        guardado
+08-estado7-filas                   salida 0
+
+Leer los documentos
+09-leer                            salida 0
+10-leer-recortada                  guardado
+
+Trocear con criterio
+11-trocear                         salida 0
+12-trocear-recortada               guardado
+13-medir                           salida 0
+14-medir-recortada                 guardado
+15-trocear-100                     salida 0
+16-trocear-100-recortada           guardado
+17-trocear-100-sin-solape          salida 0
+18-trocear-100-sin-solape-recortada guardado
+19-vaciar                          salida 0
+20-trocear-20                      salida 0
+21-trocear-20-recortada            guardado
+22-ingerir-20                      salida 0
+23-ingerir-20-recortada            guardado
+24-cuenta-20                       salida 0
+25-buscar-20                       salida 0
+26-buscar-20-recortada             guardado
+27-vaciar-20                       salida 0
+28-ingerir                         salida 0
+29-ingerir-recortada               guardado
+30-cuenta                          salida 0
+31-buscar-secciones                salida 0
+32-buscar-secciones-recortada      guardado
+
+Metadatos para citar
+33-metadatos                       salida 0
+34-buscar-garantia                 salida 0
+35-buscar-garantia-recortada       guardado
+36-buscar-garantia-fuente          salida 0
+37-buscar-garantia-fuente-recortada guardado
+38-buscar-fabrica                  salida 0
+39-buscar-fabrica-recortada        guardado
+40-buscar-fabrica-producto         salida 0
+41-buscar-fabrica-producto-recortada guardado
+42-buscar-sin-campo                salida 0
+43-buscar-sin-campo-recortada      guardado
+44-filtro-sql                      salida 0
+
+Ingerir sin duplicar
+45-ids-antes                       salida 0
+46-ingerir-otra-vez                salida 0
+47-ingerir-otra-vez-recortada      guardado
+48-cuenta-duplicada                salida 0
+49-ids-duplicados                  salida 0
+50-buscar-duplicados               salida 0
+51-buscar-duplicados-recortada     guardado
+52-ingerir-determinista            salida 0
+53-ingerir-determinista-recortada  guardado
+54-cuenta-determinista             salida 0
+55-ids-determinista                salida 0
+56-ingerir-determinista-otra-vez   salida 0
+57-ingerir-determinista-otra-vez-recortada guardado
+58-cuenta-determinista-otra-vez    salida 0
+59-ids-determinista-otra-vez       salida 0
+60-servidor                        arranca
+61-servidor-recortada              guardado
+62-ingesta-post                    salida 0
+63-cuenta-post                     salida 0
+64-al-arrancar                     arranca
+65-al-arrancar-recortada           guardado
+66-cuenta-al-arrancar              salida 0
+67-verify                          salida 0
+68-verify-recortada                guardado
+69-buscar-cierre                   salida 0
+70-buscar-cierre-recortada         guardado
+
+Lo que ha costado
+71-clave-despues                   salida 0
+72-coste                           guardado
+  intfloat/multilingual-e5-large: 52 peticiones (52 con HTTP 200) con 475 textos; 30628 tokens; usage.cost sumado: 0.00030628
+  
+  usage de la clave: 0.002640579 antes de la primera petición y 0.002946859 al terminar
+  Diferencia: 0.00030628 dólares
+Pruebas por defecto: Tests run: 25, Failures: 0, Errors: 0, Skipped: 0
+testcontainers/ryuk:0.14.0: la huella fijada (sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0)
+Comparación con ejemplos/cap08/catalogo de HEAD: sin diferencias.
